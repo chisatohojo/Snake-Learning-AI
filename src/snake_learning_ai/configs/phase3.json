@@ -1,0 +1,15 @@
+{
+  "base": "training-v1.json",
+  "seeds": {"A": 1729, "B": 2718, "C": 3141, "D": 5772, "E": 7919},
+  "reuse": ["DDQN-A", "DDQN-B", "DDQN-C"],
+  "cnn": {
+    "observation": "O2",
+    "channels_last": true,
+    "architecture": {
+      "convolutions": [[7, 32, 3, 1, 1], [32, 32, 3, 2, 1], [32, 64, 3, 2, 1]],
+      "linear": [1600, 128, 3]
+    }
+  },
+  "extra_models": [10000, 50000],
+  "keep_checkpoints": 2
+}

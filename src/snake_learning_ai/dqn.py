@@ -65,8 +65,16 @@ class ReplayBuffer:
     def snapshot(self):
         return torch.from_numpy(self.data[:self.total])
 
+    def tensors(self, batch):
+        return batch[:, :11], batch[:, 11:22], batch[:, 22:23].long(), batch[:, 23], batch[:, 24].bool()
+
 
 class Trainer:
+    observation_type = "O1"
+    wrapper = FeatureObservation
+    buffer_type = ReplayBuffer
+    build_network = staticmethod(network)
+
     def __init__(self, algorithm: str, seed: int, config: dict, device: str):
         if algorithm not in ("DQN", "DDQN"):
             raise ValueError(algorithm)
@@ -75,17 +83,17 @@ class Trainer:
         self.config = config
         self.device = device
         self.protocol = load_protocol()
-        if config["protocol"] != self.protocol.settings["protocol_id"] or config["observation"] != "O1":
-            raise ValueError("Expected O1 and evaluation protocol v1")
-        self.env = FeatureObservation(self.protocol.make_env())
+        if config["protocol"] != self.protocol.settings["protocol_id"] or config["observation"] != self.observation_type:
+            raise ValueError("Unexpected observation or evaluation protocol")
+        self.env = self.wrapper(self.protocol.make_env())
         self.seed_range = self.protocol.seeds("training")
         self.rngs = [np.random.default_rng(child) for child in np.random.SeedSequence(seed).spawn(3)]
         self.episodes, self.explore, self.sampling = self.rngs
         torch.manual_seed(seed)
-        self.online = network(config).to(device)
+        self.online = self.build_network(config).to(device)
         self.target = deepcopy(self.online).requires_grad_(False)
         self.optimizer = torch.optim.Adam(self.online.parameters(), lr=config["learning_rate"], fused=True)
-        self.buffer = ReplayBuffer(config["capacity"])
+        self.buffer = self.buffer_type(config["capacity"])
         self.updates = 0
         self.completed_episodes = 0
         self._reset_episode()
@@ -100,11 +108,9 @@ class Trainer:
         self.actions = []
         self.episode_return = 0.0
 
-    def _update(self):
+    def _gradients(self, batch):
         config = self.config
-        batch = self.buffer.sample(self.sampling, config["batch_size"], self.device)
-        obs, next_obs = batch[:, :11], batch[:, 11:22]
-        actions, rewards, terminated = batch[:, 22:23].long(), batch[:, 23], batch[:, 24].bool()
+        obs, next_obs, actions, rewards, terminated = self.buffer.tensors(batch)
         with torch.no_grad():
             target_q = self.target(next_obs)
             online_q = self.online(next_obs) if self.algorithm == "DDQN" else None
@@ -114,12 +120,20 @@ class Trainer:
         self.optimizer.zero_grad(set_to_none=True)
         loss.backward()
         norm = nn.utils.clip_grad_norm_(self.online.parameters(), config["max_grad_norm"])
-        metrics = loss.item(), predicted.detach().mean().item(), norm.item()
+        return loss.detach(), predicted.detach().mean(), norm
+
+    def _update(self):
+        batch = self.buffer.sample(self.sampling, self.config["batch_size"], self.device)
+        metrics = tuple(value.item() for value in self._gradients(batch))
         if not all(map(math.isfinite, metrics)):
             raise FloatingPointError(f"Nonfinite loss, Q or gradient at step {self.steps}")
         self.optimizer.step()
         self.updates += 1
         return metrics
+
+    @torch.no_grad()
+    def greedy(self, obs):
+        return self.online(torch.from_numpy(obs).to(self.device)).argmax().item()
 
     def advance(self, until: int):
         config = self.config
@@ -129,9 +143,7 @@ class Trainer:
             if self.explore.random() < epsilon(self.steps, config):
                 action = int(self.explore.integers(3))
             else:
-                with torch.no_grad():
-                    observation = torch.from_numpy(self.obs).to(self.device)
-                    action = self.online(observation).argmax().item()
+                action = self.greedy(self.obs)
             next_obs, reward, terminated, truncated, info = self.env.step(action)
             self.buffer.add(self.obs, action, reward, next_obs, terminated, truncated)
             self.actions.append(action)

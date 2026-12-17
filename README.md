@@ -120,3 +120,28 @@ CLI はエピソードごとに連続する seed を使い、方策用の乱数�
 `training_report` は各試行の学習記録を集計し、リプレイの再生結果を照合して比較表と図を生成します。出力先は `--output` で指定できます。
 
 [Phase 2 レポート](docs/PHASE2_REPORT.md) · [学習設定](src/snake_learning_ai/configs/training-v1.json) · [比較結果とリプレイ](docs/phase2-results)
+
+## Phase 3　O1-DDQN と O2-CNN-DDQN
+
+Phase 2 の学習依存関係と CUDA 対応の PyTorch 2.9.1 を使います。比較には Phase 2 の `outputs/phase2/DDQN-A`、`DDQN-B`、`DDQN-C` の保存データを使用します。保存先が異なる場合は `compare` と `phase3_report` に `--phase2` を渡します。
+
+```powershell
+.\.venv\Scripts\python.exe -m snake_learning_ai.phase3 pilot --device cpu --threads 4
+.\.venv\Scripts\python.exe -m snake_learning_ai.phase3 pilot --device cuda
+.\.venv\Scripts\python.exe -m snake_learning_ai.phase3 train --device cuda
+.\.venv\Scripts\python.exe -m snake_learning_ai.phase3 compare --device cuda
+.\.venv\Scripts\python.exe -m snake_learning_ai.phase3_report --verify-models
+```
+
+`train` は CPU で DDQN-D/E、指定したデバイスで CNN-A/B/C/D/E を順番に実行します。保存先の既定値は `outputs/phase3` です。中断後は同じコマンドで最新の検証済みチェックポイントから再開します。`compare` は全試行の完了を確認し、既存の 3 試行からモデルを抽出して全 16 方策の固定比較を行います。チェックポイントとモデルは Git 管理外です。
+
+### モデル単体での再生
+
+モデルには重み、ネットワーク構成、試行名、学習 seed と遷移数が含まれます。次の例では 50 万遷移時点のモデルを開発用 seed で実行し、行動列を記録してから画面で再生します。保存済みの代表リプレイは 2 行目だけで再生できます。
+
+```powershell
+.\.venv\Scripts\python.exe -m snake_learning_ai.phase3 record --device cuda --model outputs/phase3/CNN-A/models/model-0500000.pt --seed 1000000 --output outputs/phase3/example.json
+.\.venv\Scripts\python.exe -m snake_learning_ai replay outputs/phase3/example.json --human --fps 30
+```
+
+[Phase 3 レポート](docs/PHASE3_REPORT.md) · [試行設定](src/snake_learning_ai/configs/phase3.json) · [代表リプレイ一覧](docs/phase3-results/replays.csv)

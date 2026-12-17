@@ -38,7 +38,6 @@ import torch
 from .comparison import representative_episode, summarize, write_table
 from .dqn import Trainer, epsilon, settings
 from .evaluation import EpisodeResult
-from .observations import FeatureObservation
 from .policies import PolicySpec
 from .replay import Replay
 
@@ -62,7 +61,7 @@ def resources(device):
 def evaluate(trainer, name, seeds):
     rows = []
     recordings = {}
-    with FeatureObservation(trainer.protocol.make_env()) as env:
+    with trainer.wrapper(trainer.protocol.make_env()) as env:
         for seed in seeds:
             start = perf_counter()
             obs, _ = env.reset(seed=seed)
@@ -72,7 +71,7 @@ def evaluate(trainer, name, seeds):
             actions = []
             while True:
                 before = perf_counter()
-                action = trainer.online(torch.from_numpy(obs).to(trainer.device)).argmax().item()
+                action = trainer.greedy(obs)
                 selected = perf_counter()
                 obs, reward, terminated, truncated, info = env.step(action)
                 after = perf_counter()
