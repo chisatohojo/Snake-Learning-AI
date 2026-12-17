@@ -1,0 +1,17 @@
+{
+  "base": "phase3.json",
+  "methods": {
+    "A": {"prefix": "CNN", "reuse": true},
+    "B": {"prefix": "MLP", "channels_last": false, "architecture": {
+      "convolutions": [],
+      "linear": [2800, 80, 128, 3]
+    }},
+    "C": {"prefix": "Wide", "channels_last": true, "parity": true, "architecture": {
+      "convolutions": [[7, 32, 3, 1, 1], [32, 32, 3, 2, 1], [32, 32, 3, 1, 2, 2], [32, 64, 3, 2, 1]],
+      "linear": [1600, 128, 3]
+    }}
+  },
+  "selection": {"split": "development", "steps": [800000, 900000, 1000000], "criterion": "mean_score", "tie_break": "ABC"},
+  "replay_seed": 1000000,
+  "lookbacks": [1, 5, 10, 20]
+}

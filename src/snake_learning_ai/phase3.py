@@ -33,9 +33,9 @@ def configure(device, threads):
     return nullcontext()
 
 
-def pilot(root, device, threads):
+def pilot(root, device, threads, config=None):
     root.mkdir(exist_ok=True, parents=True)
-    config = cnn_settings()
+    config = config or cnn_settings()
     before = resources(device)
     trainer = CNNTrainer("DDQN", 9031, config, device)
     trainer.advance(10400)
@@ -182,12 +182,12 @@ def assess(path, folder, split, device, single=False):
     return summary
 
 
-def train_one(root, name, device):
+def train_one(root, name, device, *, board_config=None):
     label = name[-1]
     spec = experiment()
     seed = spec["seeds"][label]
-    cnn = name.startswith("CNN-")
-    config = cnn_settings() if cnn else settings()
+    cnn = name.startswith("CNN-") or board_config is not None
+    config = board_config or (cnn_settings() if cnn else settings())
     folder = root / name
     folder.mkdir(parents=True, exist_ok=True)
     checkpoint_dir = folder / "checkpoints"

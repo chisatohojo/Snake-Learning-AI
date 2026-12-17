@@ -22,13 +22,33 @@ def cnn_settings():
     return {**settings(), **experiment()["cnn"]}
 
 
+class ParityConv2d(nn.Conv2d):
+    """Dilation two preserves both coordinate parities. Batch the four subgrids."""
+
+    def forward(self, x):
+        n, c, h, w = x.shape
+        if h % 2 or w % 2 or self.dilation != (2, 2) or self.padding != (2, 2) or self.stride != (1, 1):
+            raise ValueError("Parity convolution requires even dimensions, dilation=padding=2 and stride=1")
+        parts = x.permute(0, 2, 3, 1).reshape(n, h // 2, 2, w // 2, 2, c)
+        parts = parts.permute(0, 2, 4, 1, 3, 5).reshape(n * 4, h // 2, w // 2, c)
+        out = nn.functional.conv2d(parts.permute(0, 3, 1, 2), self.weight, self.bias, padding=1)
+        out = out.permute(0, 2, 3, 1).reshape(n, 2, 2, h // 2, w // 2, self.out_channels)
+        return out.permute(0, 3, 1, 4, 2, 5).reshape(n, h, w, self.out_channels).permute(0, 3, 1, 2)
+
+
 def cnn_network(config):
     layers = []
     architecture = config["architecture"]
-    for inputs, outputs, kernel, stride, padding in architecture["convolutions"]:
-        layers.extend([nn.Conv2d(inputs, outputs, kernel, stride, padding), nn.ReLU()])
-    features, hidden, actions = architecture["linear"]
-    layers.extend([nn.Flatten(), nn.Linear(features, hidden), nn.ReLU(), nn.Linear(hidden, actions)])
+    for inputs, outputs, kernel, stride, padding, *extra in architecture["convolutions"]:
+        dilation = extra[0] if extra else 1
+        conv = ParityConv2d if dilation == 2 and config.get("parity") else nn.Conv2d
+        layers.extend([conv(inputs, outputs, kernel, stride, padding, dilation), nn.ReLU()])
+    layers.append(nn.Flatten())
+    widths = architecture["linear"]
+    for index, (inputs, outputs) in enumerate(zip(widths, widths[1:])):
+        if index:
+            layers.append(nn.ReLU())
+        layers.append(nn.Linear(inputs, outputs))
     model = nn.Sequential(*layers)
     if config.get("channels_last"):
         model.to(memory_format=torch.channels_last)
@@ -88,14 +108,16 @@ class CNNInference:
     def __call__(self, obs):
         sample = torch.from_numpy(obs).unsqueeze(0)
         if self.device == "cpu":
-            return self.model(sample).argmax().item()
+            self.last_q = self.model(sample)
+            return self.last_q.argmax().item()
         if self.graph is None:
             self.image = sample.to(self.device)
             for _ in range(3):
                 self.model(self.image)
             self.graph = torch.cuda.CUDAGraph()
             with torch.cuda.graph(self.graph):
-                self.action = self.model(self.image).argmax()
+                self.last_q = self.model(self.image)
+                self.action = self.last_q.argmax()
         self.image.copy_(sample)
         self.graph.replay()
         return self.action.item()

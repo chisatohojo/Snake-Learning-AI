@@ -145,3 +145,32 @@ Phase 2 の学習依存関係と CUDA 対応の PyTorch 2.9.1 を使います。
 ```
 
 [Phase 3 レポート](docs/PHASE3_REPORT.md) · [試行設定](src/snake_learning_ai/configs/phase3.json) · [代表リプレイ一覧](docs/phase3-results/replays.csv)
+
+## Phase 4.0〜4.1　衝突診断と O2 のネットワーク比較
+
+[失敗原因](docs/PHASE4_0_REPORT.md) · [構造比較](docs/PHASE4_1_REPORT.md) · [構成](src/snake_learning_ai/configs/phase4.json) · [比較表](docs/phase4-results/summary.csv)
+
+[行動リプレイ](docs/phase4-results/viewer.html) はファイルを保存し、ブラウザで開きます。ネットワーク接続やモデルは不要です。左右キーで 1 手ずつ、ボタンで終了直前の 4 時点へ移動できます。[リプレイ一覧](docs/phase4-results/clips.csv) の JSON は従来の CLI で再生できます。
+
+再実験には Phase 3 と同じ PyTorch・CUDA 環境、分析依存関係、およびローカルの `outputs/phase2` と `outputs/phase3` の保存データが必要です。次のコマンドはリポジトリのルートで実行します。
+
+```powershell
+$python = ".\.venv\Scripts\python.exe"
+& $python -m snake_learning_ai.diagnostics initial
+& $python -m snake_learning_ai.failure_report initial
+& $python -m snake_learning_ai.phase4_media --initial
+& $python -m snake_learning_ai.phase4 pilot --device cpu
+& $python -m snake_learning_ai.phase4 pilot --device cpu --threads 4
+& $python -m snake_learning_ai.phase4 pilot --device cuda
+& $python -m snake_learning_ai.phase4 train --devices cuda cuda
+& $python -m snake_learning_ai.diagnostics new
+& $python -m snake_learning_ai.phase4 compare
+& $python -m snake_learning_ai.diagnostics fixed
+& $python -m snake_learning_ai.failure_report all
+& $python -m snake_learning_ai.phase4_report
+& $python -m snake_learning_ai.phase4_media
+```
+
+`train` のデバイス順は B・C です。同じコマンドで未完了試行の検証済みチェックポイントから再開します。A のモデル・開発評価・固定比較は Phase 3 の保存分を読みます。`compare` は延長候補を開発評価で選んでから B・C の固定比較を行います。延長学習は実行しません。
+
+新規試行の復元用データ、全手の診断、時点別モデルは Git 管理外の `outputs/phase4` にあります。`phase4_media` で同一開発 seed の全時点を含む `outputs/phase4/video/viewer.html` と公開用の抜粋版を生成します。初期分析の `--initial` は O1 と A の抜粋だけで公開用ビューアを更新します。
