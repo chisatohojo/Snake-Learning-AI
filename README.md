@@ -1,0 +1,93 @@
+# Snake-Learning-AI
+
+複数の AI 手法を同じルール、seed、評価指標で比較するためのオリジナル Snake 環境です。Phase 0 では、Gymnasium 環境 `SnakeGrid-v0`、手動プレイ、リプレイ、ランダム方策による評価を提供します。
+
+## Windows でのセットアップ
+
+Python 3.10 以上を使用します。VS Code では Python インタープリターに `.venv\Scripts\python.exe` を選択します。
+
+```powershell
+py -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -e '.[test]'
+.\.venv\Scripts\python.exe -m pytest
+```
+
+学習・評価だけを実行する場合は `pip install -e .`、画面表示や RGB 出力も使う場合は `pip install -e '.[render]'` を選べます。`[test]` には描画テスト用の依存関係も含まれます。
+
+## 手動プレイとリプレイ
+
+```powershell
+.\.venv\Scripts\python.exe -m snake_learning_ai play --seed 42 --fps 12 --record outputs/play.json
+.\.venv\Scripts\python.exe -m snake_learning_ai replay outputs/play.json --human --fps 6
+.\.venv\Scripts\python.exe -m snake_learning_ai replay outputs/play.json
+```
+
+矢印キーまたは WASD で方向を変え、`+` / `-` で速度を変更します。ゲーム終了後は結果画面を表示し、`Esc` またはウィンドウを閉じる操作で終了します。`--record` を指定した場合は、途中で閉じたときも入力済みの行動を保存します。リプレイには盤面設定、エピソードの seed、各手の相対行動が含まれます。
+
+## ゲームルールと Gymnasium API
+
+- 初期盤面は 20 列 × 20 行、初期体長は 3、初期方向は東です。`GameConfig` で幅（3 以上）と高さ（2 以上）を変更できます。CLI では `--width` と `--height` を使います。
+- 行動は `0` 直進、`1` 左折、`2` 右折です。餌は空きマスから一様に選ばれ、獲得するたびに体長が 1 増えます。プレイ中の盤面には餌が 1 個あり、全マスを埋めるとクリアです。
+- 壁または体との衝突で終了します。通常移動で尻尾が空くマスには入れます。衝突時は最後に有効だった盤面と方向を返します。
+- 連続して餌を取らずに 400 回移動すると打ち切ります。餌を取るとカウントが 0 に戻ります。`GameConfig(max_steps_without_food=...)` または CLI の `--no-food-limit` で設定でき、Python の `None` または CLI の `0` で無効化できます。
+- 観測は `board` と `direction` の辞書です。`board` は形状 `(高さ, 幅)` の `uint8` で、値は `0` 空き、`1` 頭、`2` 体、`3` 餌です。`direction` は `0` 北、`1` 東、`2` 南、`3` 西です。
+- 報酬は餌 `+1.0`、衝突 `-1.0`、通常移動 `0.0` です。クリアの手は餌の報酬、打ち切りの手は通常移動の報酬を使います。`Rewards` で変更でき、スコアは獲得した餌の数です。
+
+```python
+import gymnasium as gym
+from snake_learning_ai import ENV_ID, GameConfig, Rewards
+
+with gym.make(
+    ENV_ID,
+    config=GameConfig(width=20, height=20, max_steps_without_food=400),
+    rewards=Rewards(food=1.0, collision=-1.0, move=0.0),
+    render_mode=None,
+) as env:
+    observation, info = env.reset(seed=42)
+    observation, reward, terminated, truncated, info = env.step(0)
+```
+
+Gymnasium のモジュール指定付き ID `gym.make("snake_learning_ai:SnakeGrid-v0")` でも生成できます。衝突とクリアは `terminated`、無餌打ち切りは `truncated` で通知します。`reset()` で seed を省略した場合も、リプレイに使用できる実際の seed を `info["seed"]` で返します。[Gymnasium Env API](https://gymnasium.farama.org/api/env/)
+
+### RGB フレーム
+
+```python
+from pathlib import Path
+
+import gymnasium as gym
+import numpy as np
+
+with gym.make("snake_learning_ai:SnakeGrid-v0", render_mode="rgb_array") as env:
+    env.reset(seed=42)
+    frame = env.render()  # (高さ, 幅, 3) の uint8 RGB 配列
+    Path("outputs").mkdir(exist_ok=True)
+    np.save("outputs/frame.npy", frame)
+```
+
+ウィンドウ表示には `render_mode="human"` を使います。ヘッドレス実行の `render_mode=None` では描画ライブラリを読み込みません。学習用の観測変換は今後 `ObservationWrapper` として追加できます。
+
+## ヘッドレス評価
+
+```powershell
+.\.venv\Scripts\python.exe -m snake_learning_ai evaluate --episodes 100 --seed 42 `
+  --csv outputs/results.csv --json outputs/results.json
+.\.venv\Scripts\python.exe -m snake_learning_ai evaluate --episodes 20000 --seed 0
+```
+
+CLI はエピソードごとに連続する seed を使い、方策用の乱数は環境用の乱数から分離します。独自方策は `snake_learning_ai.evaluation.evaluate_episode(env, policy, seed=...)` に、観測を受け取って行動を返す関数として渡せます。`write_results` で CSV または JSON を保存できます。
+
+| 項目 | 意味 |
+| --- | --- |
+| `food_eaten` | 獲得した餌の数 |
+| `length` | 最終体長 |
+| `occupancy` | 最終体長 ÷ 全マス数（0〜1） |
+| `steps` | 衝突した手を含む `step()` の呼び出し数 |
+| `survival_steps` | 衝突せずに移動した手数 |
+| `end_reason` | `wall_collision`、`self_collision`、`board_filled`、`no_food_limit` |
+| `won` | 全マス占有でクリアしたか |
+| `seed` | エピソード開始時の seed |
+| `duration_seconds` | リセットから終了までの実測秒数（方策と環境を含む） |
+
+スループット計測では CSV・JSON の書き出し時間を含めません。比較時は盤面設定、打ち切り条件、評価 seed、実行モード、依存関係のバージョンを揃えます。再現性の検証では実測時間を除いて指標を比較します。
+
+[Phase 0 実装・検証レポート](docs/PHASE0_REPORT.md) · [ロードマップ](docs/ROADMAP.md)
