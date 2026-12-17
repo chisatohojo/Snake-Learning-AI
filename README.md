@@ -101,3 +101,22 @@ CLI はエピソードごとに連続する seed を使い、方策用の乱数�
 `compare` は各方策を同じ 100 seed で実行し、seed 別の CSV・JSON、集計表、代表リプレイを指定ディレクトリに保存します。`--plots` でスコア分布、クリア率、餌獲得効率の比較図を生成します。短い確認には `compare --split development --limit 3` を使えます。
 
 [Phase 1 実装・検証レポート](docs/PHASE1_REPORT.md) · [評価プロトコル](docs/EVALUATION_PROTOCOL.md) · [観測仕様](docs/OBSERVATION_SPEC.md) · [Phase 0 レポート](docs/PHASE0_REPORT.md) · [ロードマップ](docs/ROADMAP.md)
+
+## Phase 2　DQN と Double DQN
+
+学習には PyTorch 2.9.1 と psutil、集計図には Matplotlib を使います。以下はプロジェクトのルートから実行します。GPU パイロットには CUDA 対応版の PyTorch が必要です。
+
+```powershell
+.\.venv\Scripts\python.exe -m pip install -e '.[train,analysis]'
+.\.venv\Scripts\python.exe -m snake_learning_ai.training pilot --device cpu
+.\.venv\Scripts\python.exe -m snake_learning_ai.training pilot --device cuda
+.\.venv\Scripts\python.exe -m snake_learning_ai.training train --device cpu
+.\.venv\Scripts\python.exe -m snake_learning_ai compare --output outputs/phase2/baselines
+.\.venv\Scripts\python.exe -m snake_learning_ai.training_report
+```
+
+`train` は対応する学習 seed ごとに DQN と DDQN を逐次実行します。既定の保存先は `outputs/phase2` です。同じコマンドで再開すると、試行別に最後の保存済み区間から続行します。新たな実験には `train` と `training_report` の両方で別の `--root` を指定してください。チェックポイントを全件保持するため、6 試行で約 11 GiB を使用します。
+
+`training_report` は各試行の学習記録を集計し、リプレイの再生結果を照合して比較表と図を生成します。出力先は `--output` で指定できます。
+
+[Phase 2 レポート](docs/PHASE2_REPORT.md) · [学習設定](src/snake_learning_ai/configs/training-v1.json) · [比較結果とリプレイ](docs/phase2-results)

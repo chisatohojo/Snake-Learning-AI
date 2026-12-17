@@ -13,7 +13,7 @@ import gymnasium as gym
 import numpy as np
 
 from .evaluation import EpisodeResult
-from .policies import POLICIES, make_policy, policy_seed
+from .policies import POLICIES, PolicySpec, make_policy, policy_seed
 from .protocol import EvaluationProtocol
 from .replay import Replay
 
@@ -54,8 +54,9 @@ def run_baseline(env: gym.Env, name: str, seed: int, *, record: bool = False) ->
             }, actions
 
 
-def summarize(name: str, rows: list[dict]) -> dict:
-    spec = POLICIES[name]
+def summarize(name: str, rows: list[dict], *, spec: PolicySpec | None = None) -> dict:
+    if spec is None:
+        spec = POLICIES[name]
     scores = [row["food_eaten"] for row in rows]
     efficiency = [row["steps_per_food"] for row in rows if row["steps_per_food"] is not None]
     reasons = Counter(row["end_reason"] for row in rows)
@@ -104,12 +105,16 @@ def _write_json(path: Path, value) -> None:
     path.write_text(json.dumps(value, indent=2, allow_nan=False) + "\n", encoding="utf-8")
 
 
-def _record_representative(env: gym.Env, name: str, rows: list[dict], directory: Path) -> dict:
+def representative_episode(rows: list[dict]) -> dict:
     median_score = median(row["food_eaten"] for row in rows)
     median_steps = median(row["steps"] for row in rows)
-    representative = min(rows, key=lambda row: (
+    return min(rows, key=lambda row: (
         abs(row["food_eaten"] - median_score), abs(row["steps"] - median_steps), row["seed"]
     ))
+
+
+def _record_representative(env: gym.Env, name: str, rows: list[dict], directory: Path) -> dict:
+    representative = representative_episode(rows)
     seed = representative["seed"]
     result, actions = run_baseline(env, name, seed, record=True)
     result_fields = ("food_eaten", "steps", "end_reason", "won")

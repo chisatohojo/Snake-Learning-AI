@@ -1,0 +1,21 @@
+{
+  "protocol": "snake-grid-evaluation-v1",
+  "observation": "O1",
+  "architecture": [11, 128, 128, 3],
+  "seeds": {"A": 1729, "B": 2718, "C": 3141},
+  "learning_rate": 0.0003,
+  "gamma": 0.99,
+  "batch_size": 64,
+  "capacity": 200000,
+  "learning_starts": 10000,
+  "update_interval": 4,
+  "target_interval": 5000,
+  "epsilon_start": 1.0,
+  "epsilon_end": 0.05,
+  "decay_steps": 500000,
+  "max_grad_norm": 10.0,
+  "steps": 1000000,
+  "checkpoint_interval": 10000,
+  "development_interval": 100000,
+  "torch_threads": 1
+}
