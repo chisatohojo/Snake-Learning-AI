@@ -22,6 +22,20 @@ class EpisodeResult:
     seed: int
     duration_seconds: float
 
+    @classmethod
+    def from_info(cls, info: dict, *, terminated: bool, duration_seconds: float) -> "EpisodeResult":
+        return cls(
+            food_eaten=info["food_eaten"],
+            length=info["length"],
+            occupancy=info["occupancy"],
+            steps=info["steps"],
+            survival_steps=info["survival_steps"],
+            end_reason=info["end_reason"] or ("external_termination" if terminated else "external_truncation"),
+            won=info["won"],
+            seed=info["seed"],
+            duration_seconds=duration_seconds,
+        )
+
 
 def evaluate_episode(env: gym.Env, policy: Callable[[dict], int], *, seed: int) -> EpisodeResult:
     start = perf_counter()
@@ -29,15 +43,8 @@ def evaluate_episode(env: gym.Env, policy: Callable[[dict], int], *, seed: int) 
     while True:
         observation, _, terminated, truncated, info = env.step(policy(observation))
         if terminated or truncated:
-            return EpisodeResult(
-                food_eaten=info["food_eaten"],
-                length=info["length"],
-                occupancy=info["occupancy"],
-                steps=info["steps"],
-                survival_steps=info["survival_steps"],
-                end_reason=info["end_reason"] or ("external_termination" if terminated else "external_truncation"),
-                won=info["won"],
-                seed=info["seed"],
+            return EpisodeResult.from_info(
+                info, terminated=terminated,
                 duration_seconds=perf_counter() - start,
             )
 

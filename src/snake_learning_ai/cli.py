@@ -7,11 +7,11 @@ from statistics import mean
 from time import perf_counter
 
 import gymnasium as gym
-import numpy as np
 
 from . import ENV_ID, Action, GameConfig
 from .evaluation import evaluate_episode, write_results
 from .game import EAST, NORTH, SOUTH, WEST
+from .policies import policy_seed
 from .replay import Replay
 
 
@@ -106,8 +106,7 @@ def _evaluate(args: argparse.Namespace) -> None:
     results = []
     with gym.make(ENV_ID, config=config) as env:
         for seed in range(args.seed, args.seed + args.episodes):
-            policy_seed = np.random.SeedSequence(seed, spawn_key=(1,)).generate_state(1, dtype=np.uint64)
-            env.action_space.seed(int(policy_seed[0]))
+            env.action_space.seed(policy_seed(seed))
             results.append(evaluate_episode(env, lambda _: env.action_space.sample(), seed=seed))
     elapsed = perf_counter() - start
     steps = sum(result.steps for result in results)
@@ -115,6 +114,29 @@ def _evaluate(args: argparse.Namespace) -> None:
     print(f"{len(results):,} episodes | {steps:,} steps | {elapsed:.3f} s | {steps / elapsed:,.0f} steps/s")
     print(f"Mean food {mean(result.food_eaten for result in results):.3f} | "
           f"Wins {sum(result.won for result in results):,}")
+
+
+def _compare(args: argparse.Namespace) -> None:
+    from .comparison import run_comparison
+    from .protocol import load_protocol
+
+    output = args.output or Path("outputs/phase1") / args.split
+    rows, summaries = run_comparison(load_protocol(), output, split=args.split, limit=args.limit)
+    if args.plots:
+        from .plots import plot_comparison
+
+        plot_comparison(rows, summaries, output / "comparison.svg")
+    print(f"Results saved to {output}")
+
+
+def _benchmark_observations(args: argparse.Namespace) -> None:
+    from .observation_benchmark import benchmark_observations
+    from .protocol import load_protocol
+
+    rows = benchmark_observations(load_protocol(), args.output, steps=args.steps, height=args.height, width=args.width)
+    for row in rows:
+        print(f'{row["observation"]} | {row["steps_per_second"]:,.0f} steps/s | '
+              f'{row["transform_microseconds_per_step"]:.2f} us/transform')
 
 
 def _add_board_args(parser: argparse.ArgumentParser) -> None:
@@ -149,6 +171,20 @@ def main(argv: list[str] | None = None) -> None:
     evaluate.add_argument("--csv", type=Path)
     evaluate.add_argument("--json", type=Path)
     evaluate.set_defaults(run=_evaluate)
+
+    compare = commands.add_parser("compare", help="evaluate B0-B5 with the fixed protocol")
+    compare.add_argument("--split", choices=("comparison", "development"), default="comparison")
+    compare.add_argument("--limit", type=int, help="episode limit for a development pilot")
+    compare.add_argument("--output", type=Path, help="defaults to outputs/phase1/<split>")
+    compare.add_argument("--plots", action="store_true", help="write a comparison SVG (requires analysis extra)")
+    compare.set_defaults(run=_compare)
+
+    benchmark = commands.add_parser("benchmark-observations", help="measure O1-O3 on a shared trajectory")
+    benchmark.add_argument("--steps", type=int, default=10_000)
+    benchmark.add_argument("--height", type=int, default=84)
+    benchmark.add_argument("--width", type=int, default=84)
+    benchmark.add_argument("--output", type=Path, default=Path("outputs/phase1/observation-benchmark"))
+    benchmark.set_defaults(run=_benchmark_observations)
 
     args = parser.parse_args(argv)
     if getattr(args, "seed", None) is not None and args.seed < 0:

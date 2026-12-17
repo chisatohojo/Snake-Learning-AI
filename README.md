@@ -1,6 +1,6 @@
 # Snake-Learning-AI
 
-複数の AI 手法を同じルール、seed、評価指標で比較するためのオリジナル Snake 環境です。Phase 0 では、Gymnasium 環境 `SnakeGrid-v0`、手動プレイ、リプレイ、ランダム方策による評価を提供します。
+複数の AI 手法を同じルール、seed、評価指標で比較するためのオリジナル Snake 環境です。Gymnasium 環境 `SnakeGrid-v0`、手動プレイ、リプレイに加え、6 種類のベースラインと 3 種類の学習用観測を提供します。
 
 ## Windows でのセットアップ
 
@@ -64,7 +64,7 @@ with gym.make("snake_learning_ai:SnakeGrid-v0", render_mode="rgb_array") as env:
     np.save("outputs/frame.npy", frame)
 ```
 
-ウィンドウ表示には `render_mode="human"` を使います。ヘッドレス実行の `render_mode=None` では描画ライブラリを読み込みません。学習用の観測変換は今後 `ObservationWrapper` として追加できます。
+ウィンドウ表示には `render_mode="human"` を使います。ヘッドレス実行の `render_mode=None` では描画ライブラリを読み込みません。学習用の HUD なし RGB 画像は `RGBObservation` で取得できます。
 
 ## ヘッドレス評価
 
@@ -90,4 +90,14 @@ CLI はエピソードごとに連続する seed を使い、方策用の乱数�
 
 スループット計測では CSV・JSON の書き出し時間を含めません。比較時は盤面設定、打ち切り条件、評価 seed、実行モード、依存関係のバージョンを揃えます。再現性の検証では実測時間を除いて指標を比較します。
 
-[Phase 0 実装・検証レポート](docs/PHASE0_REPORT.md) · [ロードマップ](docs/ROADMAP.md)
+## 固定 seed でのベースライン比較
+
+```powershell
+.\.venv\Scripts\python.exe -m pip install -e '.[analysis]'
+.\.venv\Scripts\python.exe -m snake_learning_ai compare --output outputs/phase1/comparison --plots
+.\.venv\Scripts\python.exe -m snake_learning_ai benchmark-observations --output outputs/phase1/observation-benchmark
+```
+
+`compare` は各方策を同じ 100 seed で実行し、seed 別の CSV・JSON、集計表、代表リプレイを指定ディレクトリに保存します。`--plots` でスコア分布、クリア率、餌獲得効率の比較図を生成します。短い確認には `compare --split development --limit 3` を使えます。
+
+[Phase 1 実装・検証レポート](docs/PHASE1_REPORT.md) · [評価プロトコル](docs/EVALUATION_PROTOCOL.md) · [観測仕様](docs/OBSERVATION_SPEC.md) · [Phase 0 レポート](docs/PHASE0_REPORT.md) · [ロードマップ](docs/ROADMAP.md)

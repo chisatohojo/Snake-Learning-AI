@@ -1,0 +1,15 @@
+{
+  "protocol_id": "snake-grid-evaluation-v1",
+  "environment_id": "SnakeGrid-v0",
+  "board": {"width": 20, "height": 20, "max_steps_without_food": 400},
+  "initial_length": 3,
+  "render_mode": null,
+  "rewards": {"food": 1.0, "collision": -1.0, "move": 0.0},
+  "seed_ranges_inclusive": {
+    "training": [0, 999999],
+    "development": [1000000, 1000049],
+    "comparison": [2000000, 2000099],
+    "final": [3000000, 3000499]
+  },
+  "baseline_ids": ["B0", "B1", "B2", "B3", "B4", "B5"]
+}

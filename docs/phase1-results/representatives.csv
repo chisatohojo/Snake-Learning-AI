@@ -1,0 +1,7 @@
+policy,seed,file,food_eaten,steps,end_reason,won
+B0,2000019,replays/B0-2000019.json,0,53,wall_collision,False
+B1,2000000,replays/B1-2000000.json,0,400,no_food_limit,False
+B2,2000060,replays/B2-2000060.json,27,406,self_collision,False
+B3,2000098,replays/B3-2000098.json,61,960,self_collision,False
+B4,2000056,replays/B4-2000056.json,231,9967,no_food_limit,False
+B5,2000004,replays/B5-2000004.json,397,39757,board_filled,True
