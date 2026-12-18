@@ -117,6 +117,7 @@ def verified_checkpoint(trainer, folder, log):
         raise ValueError("Checkpoint replay data mismatch")
     for key, model in (("online", trainer.online), ("target", trainer.target), ("optimizer", trainer.optimizer)):
         torch.testing.assert_close(state[key], model.state_dict(), check_device=False, rtol=0, atol=0)
+    trainer.validate_extra(state)
     os.replace(candidate, path)
     write_json(path.with_suffix(".json"), log)
     generations = sorted(folder.glob("step-*.json"))

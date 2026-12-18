@@ -126,7 +126,7 @@ def fixed(p, device, verify=False):
                load_model=load_agent, verify_state=verify_checkpoint)
 
 
-def run_matrix(p, device, verify, *, root, groups, baseline, load_model, verify_state):
+def run_matrix(p, device, verify, *, root, groups, baseline, load_model, verify_state, diagnostics=None):
     """Three groups of five paired models crossed with M0, M1 and M2."""
     seeds = list(load_protocol().seeds("comparison"))
     if len(seeds) != 100:
@@ -166,6 +166,8 @@ def run_matrix(p, device, verify, *, root, groups, baseline, load_model, verify_
                         if saved_t0 is not None and mode == "M0":
                             same_trace(row, next(saved_t0))
                         summary = describe(row, method)
+                        if diagnostics is not None:
+                            summary.update(diagnostics(row, method))
                         if verify:
                             if summary != expected[len(rows)]:
                                 raise ValueError(f"Changed comparison at {name} / {mode} / {seed}")

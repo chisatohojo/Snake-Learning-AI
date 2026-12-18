@@ -141,6 +141,10 @@ class Trainer:
     def greedy(self, obs):
         return self.online(torch.from_numpy(obs).to(self.device)).argmax().item()
 
+    def _record(self, action, reward, next_obs, terminated, truncated, info):
+        self.buffer.add(self.obs, action, reward, next_obs, terminated, truncated)
+        return reward
+
     def advance(self, until: int, *, progress=None):
         config = self.config
         finished = []
@@ -151,7 +155,7 @@ class Trainer:
             else:
                 action = self.greedy(self.obs)
             next_obs, reward, terminated, truncated, info = self.env.step(action)
-            self.buffer.add(self.obs, action, reward, next_obs, terminated, truncated)
+            reward = self._record(action, reward, next_obs, terminated, truncated, info)
             self.actions.append(action)
             self.episode_return += reward
             self.obs = next_obs
@@ -172,6 +176,13 @@ class Trainer:
     def identity(self):
         return (self.algorithm, self.seed, self.config, self.protocol.settings, self.device)
 
+    def checkpoint_extra(self):
+        return {}
+
+    def validate_extra(self, state):
+        if any(state.get(key) != value for key, value in self.checkpoint_extra().items()):
+            raise ValueError("Checkpoint extension mismatch")
+
     def save(self, path: Path):
         state = {
             "identity": self.identity(), "steps": self.steps, "updates": self.updates,
@@ -183,6 +194,7 @@ class Trainer:
             "torch_rng": torch.get_rng_state(),
             "cuda_rng": torch.cuda.get_rng_state() if self.device == "cuda" else None,
         }
+        state.update(self.checkpoint_extra())
         tmp = path.with_suffix(".partial")
         torch.save(state, tmp)
         os.replace(tmp, path)
@@ -207,6 +219,7 @@ class Trainer:
             self.obs, _, terminated, truncated, _ = self.env.step(action)
             if terminated or truncated:
                 raise ValueError("Checkpoint contains a finished active episode")
+        self.validate_extra(state)
         for rng, saved in zip(self.rngs, state["generators"], strict=True):
             rng.bit_generator.state = saved
         torch.set_rng_state(state["torch_rng"])

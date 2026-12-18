@@ -49,6 +49,11 @@ hr{border:0;border-top:1px solid #dce6e9;margin:16px 0}
 <button id="prev" aria-label="前の手">◀</button><button id="play">再生</button><button id="next" aria-label="次の手">▶</button>
 <select id="fps" aria-label="毎秒の手数"><option>2</option><option selected>10</option><option>30</option><option>60</option></select> 手/秒
 </div><output id="step"></output></div>
+<div id="events" hidden>
+<div class="stats"><div>ゲーム報酬<b id="original"></b></div><div>学習用換算<b id="training"></b></div><div>移動結果<b id="event"></b></div></div>
+<p id="repeat"></p><div class="controls" id="seekEvent"></div>
+<p class="hint">報酬はこの手を実行した場合の値です。学習用換算は推論に使用しません。スコア線の下の紫は再訪、橙は身体順序も一致した循環です。</p>
+</div>
 <p class="hint">白い矢印は現在の向き。黄枠は尻尾、赤い丸は餌です。左右キーでコマ送りできます。</p>
 </section><section>
 <div class="between"><small id="seed"></small><span id="reason"></span></div>
@@ -84,8 +89,8 @@ const maps=["頭","身体","餌","北","東","南","西"].map(label=>{
  return tile.getContext("2d")
 })
 function inputs(f){
- const [head,food,dir,score]=f, v=f[11]
- const masked=/^(mask|gamma)-/.test(clip.series)
+ const [head,food,dir,score]=f, v=Array.isArray(f[11])?f[11]:null
+ const masked=/^(mask|gamma|reward)-/.test(clip.series)
  el("inputs").hidden=!v&&!masked;el("legend").hidden=!!v
  el("features").hidden=!!masked
  if(!v&&!masked)return
@@ -115,11 +120,23 @@ function inputs(f){
    "正規化距離　"+v[9].toFixed(4)+"　占有率　"+v[10].toFixed(4))
  el("vector").innerText=lines.join("\n")
 }
+function rewardPanel(f){
+ const active=clip.series?.startsWith("reward-")
+ el("events").hidden=!active
+ if(!active)return
+ const [base,training,revisit,period]=f.slice(11)
+ el("original").textContent=base>0?"+1":base
+ el("training").textContent=training>0?"+1":training
+ el("event").textContent=base>0?"餌獲得":base<0?"衝突":index+1===clip.steps?"打ち切り":"移動"
+ const event=period?"身体順序も一致 · "+period+" 手周期":revisit?"O2 再訪 · 身体順序は異なる":"再訪なし"
+ el("repeat").textContent=event+"　／　全体の O2 再訪 "+clip.revisits+" 回"
+}
 function show(i){
  index=Math.min(Math.max(0,i),clip.steps-1)
  el("seek").value=index
  const f=clip.frames[index], [head,food,dir,score,action,safe]=f
  inputs(f)
+ rewardPanel(f)
  const mask=f[9]??7, raw=f[10]??action, labels=["直進","左折","右折"]
  const feedback=mask===0?"候補なし → 最大 Q に復帰":raw===action?"最大 Q を採用":"介入　"+labels[raw]+" → "+labels[action]
  el("decision").textContent=feedback+(mask!==7&&(safe&~mask)?" ／ 尻尾も除外":"")
@@ -151,7 +168,13 @@ function show(i){
  const x=j=>j*797/Math.max(1,clip.steps-1)
  chart.clearRect(0,0,800,100);chart.strokeStyle="#188473";chart.lineWidth=4;chart.beginPath()
  clip.frames.forEach((v,j)=>chart.lineTo(x(j),94-87*v[3]/Math.max(1,clip.score)))
- chart.stroke();chart.strokeStyle="#be562b";chart.beginPath();chart.moveTo(x(index),0);chart.lineTo(x(index),100);chart.stroke()
+ chart.stroke()
+ if(!el("events").hidden)clip.frames.forEach((v,j)=>{
+   if(!v[13]&&!v[11])return
+   chart.fillStyle=v[11]===1?"#117363":v[11]===-1?"#c83533":v[14]?"#d87919":"#764baa"
+   chart.fillRect(x(j),v[11]?0:92,3,8)
+ })
+ chart.strokeStyle="#be562b";chart.beginPath();chart.moveTo(x(index),0);chart.lineTo(x(index),100);chart.stroke()
 }
 function stop(){clearInterval(timer);timer=null;el("play").textContent="再生"}
 function jump(i){stop();show(i)}
@@ -170,9 +193,9 @@ function select(at){
      b.onclick=()=>{el("clip").value=String(i);select(index)}
      el("compare").append(b)
    })
-   if(clip.frames[0][11]){
+   if(Array.isArray(clip.frames[0][11])){
      clips.forEach((c,i)=>{
-       if(!c.frames[0][11]||c.trial.slice(-1)!==clip.trial.slice(-1)||c.transition!==clip.transition)return
+       if(!Array.isArray(c.frames[0][11])||c.trial.slice(-1)!==clip.trial.slice(-1)||c.transition!==clip.transition)return
        const b=document.createElement("button")
        b.textContent=c.trial.startsWith("Wide")?"H0":c.trial.slice(0,2)
        b.setAttribute("aria-pressed",String(c===clip))
@@ -180,8 +203,8 @@ function select(at){
        el("compare").append(b)
      })
    }else if(clip.category!=="stage"){
-     if(/^(mask|gamma)-/.test(clip.series)){
-       const family=clip.series.startsWith("gamma-")?"gamma-":"mask-"
+     if(/^(mask|gamma|reward)-/.test(clip.series)){
+       const family=clip.series.split("-")[0]+"-"
        const link=(c,i,label)=>{
          const b=document.createElement("button")
          b.textContent=label;b.setAttribute("aria-pressed",String(c===clip))
@@ -189,9 +212,9 @@ function select(at){
          el("compare").append(b)
        }
        const group=clips.map((c,i)=>[c,i]).filter(([c])=>c.series?.startsWith(family)&&
-         c.trial.slice(-1)===clip.trial.slice(-1)&&c.category===clip.category)
+         c.trial.slice(-1)===clip.trial.slice(-1)&&c.category===clip.category&&c.seed===clip.seed)
        group.filter(([c])=>c.transition===clip.transition).forEach(([c,i])=>
-         link(c,i,c.trial.startsWith("Wide")?(family==="gamma-"?"G0":"T0"):c.trial.slice(0,2)))
+         link(c,i,c.trial.startsWith("Wide")?(family==="gamma-"?"G0":family==="reward-"?"R0":"T0"):c.trial.slice(0,2)))
        const stages=group.filter(([c])=>c.trial===clip.trial)
        if(stages.length>1)stages.forEach(([c,i])=>link(c,i,c.transition/10000+"万"))
      }
@@ -202,9 +225,21 @@ function select(at){
    }
  }
  el("seed").textContent="SEED "+clip.seed
- if(clip.series?.startsWith("gamma-"))el("seed").textContent+=" · "+clip.transition/10000+"万"
+ if(/^(reward|gamma)-/.test(clip.series))el("seed").textContent+=" · "+clip.transition/10000+"万"
  el("reason").textContent="結末　"+reasons[clip.end]+" · "+clip.score+" 点"
  el("seek").max=clip.steps-1
+ el("seekEvent").replaceChildren()
+ if(clip.series?.startsWith("reward-")){
+   for(const [label,match] of [["次の餌",f=>f[11]===1],["次の再訪",f=>f[13]],["循環の開始",f=>f[14]],["衝突",f=>f[11]===-1]]){
+     const btn=document.createElement("button"), first=clip.frames.findIndex(match)
+     btn.disabled=first<0;btn.textContent=label
+     btn.onclick=()=>{
+       const next=clip.frames.findIndex((f,j)=>j>index&&match(f))
+       jump(next<0||label==="循環の開始"?first:next)
+     }
+     el("seekEvent").append(btn)
+   }
+ }
  el("jumps").replaceChildren()
  for(const lag of [20,10,5,1]){
    const btn=document.createElement("button")

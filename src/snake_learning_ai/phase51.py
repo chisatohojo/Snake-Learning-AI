@@ -14,7 +14,7 @@ from .phase3 import configure, model_steps, pilot, read, save_model, verified_ch
 from .phase4 import SEEDS
 from .progress import Progress
 from .protocol import load_protocol
-from .training import evaluate, resources, write_json
+from .training import evaluate, memory, resources, write_json
 
 ROOT = Path("outputs/phase5_1")
 TRIALS = [f"{method}-{key}" for method in DESIGN["features"] for key in SEEDS]
@@ -54,7 +54,8 @@ def development(p, name, step, device):
 
 
 def train_trial(p, index, name, device, *, root=ROOT, config_factory=hybrid_config,
-                trainer_type=HybridTrainer, assess=development, record_extremes=False):
+                trainer_type=HybridTrainer, assess=development, record_extremes=False,
+                commit_reserve_mib=0):
     """Shared million-step DDQN schedule for the five paired training seeds."""
     folder = root / name
     folder.mkdir(exist_ok=True)
@@ -69,7 +70,7 @@ def train_trial(p, index, name, device, *, root=ROOT, config_factory=hybrid_conf
         trainer.restore(last.with_suffix(".pt"))
         if trainer.steps != read(last)["transition"] or trainer.steps > STEPS:
             raise ValueError("Invalid recovery boundary")
-        p.update(checkpoint=str(last.with_suffix(".pt")))
+        p.stage("training", checkpoint=str(last.with_suffix(".pt")), detail=f"{name} / {trainer.steps:,} 遷移から再開")
     previous = resources(device)
     interval = config["development_interval"]
     dev_size = len(trainer.protocol.seeds("development"))
@@ -93,7 +94,24 @@ def train_trial(p, index, name, device, *, root=ROOT, config_factory=hybrid_conf
             break
         p.training(name, seed, completed_steps=index * STEPS, steps=step, budget=STEPS, updates=trainer.updates)
         start = perf_counter()
-        episodes, metrics = trainer.advance(step + config["checkpoint_interval"], progress=p)
+        boundary = step + config["checkpoint_interval"]
+        if commit_reserve_mib:
+            episodes, metrics = [], []
+            minimum = float("inf")
+            while trainer.steps < boundary:
+                free = memory().get("commit_free_mib")
+                if free is not None:
+                    minimum = min(minimum, free)
+                    if free < commit_reserve_mib + 128:
+                        # Only the last committed boundary is visible on resume.
+                        p.wait("Windows コミット残量低下", "余裕を確保して直近の検証済み保存位置から再開")
+                        trainer.env.close()
+                        return False
+                finished, losses = trainer.advance(min(boundary, trainer.steps + 500), progress=p)
+                episodes.extend(finished)
+                metrics.extend(losses)
+        else:
+            episodes, metrics = trainer.advance(boundary, progress=p)
         elapsed = perf_counter() - start
         p.stage("saving", detail=f"{name} / {trainer.steps:,} 遷移")
         loss, q, norm = np.mean(metrics, axis=0).tolist()
@@ -102,6 +120,8 @@ def train_trial(p, index, name, device, *, root=ROOT, config_factory=hybrid_conf
                    completed_episodes=trainer.completed_episodes, train_seconds=elapsed,
                    steps_per_second=(trainer.steps - step) / elapsed, loss=loss, mean_q=q,
                    gradient_norm=norm, epsilon=epsilon(trainer.steps, config), **snapshot)
+        if commit_reserve_mib and "commit_free_mib" in snapshot:
+            log["min_commit_free_mib"] = min(minimum, snapshot["commit_free_mib"])
         if record_extremes:
             values = np.asarray(metrics)
             log.update(max_loss=float(values[:, 0].max()), max_abs_mean_q=float(abs(values[:, 1]).max()),
@@ -115,7 +135,8 @@ def train_trial(p, index, name, device, *, root=ROOT, config_factory=hybrid_conf
         if trainer.steps % interval == 0:
             print(name, trainer.steps, round(log["steps_per_second"]), flush=True)
         growth = max(0, snapshot.get("private_mib", 0) - previous.get("private_mib", 0))
-        if snapshot.get("commit_free_mib", float("inf")) < trainer.buffer.data.nbytes / 2**20 + growth:
+        required = commit_reserve_mib + trainer.buffer.data.nbytes / 2**20 + growth
+        if snapshot.get("commit_free_mib", float("inf")) < required:
             p.wait("Windows コミット残量低下・保存済み", "空き容量を確保して train を再実行")
             trainer.env.close()
             return False

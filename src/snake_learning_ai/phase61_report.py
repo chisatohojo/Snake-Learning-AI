@@ -19,7 +19,7 @@ COLORS = ("#436180", "#d36228", "#008672")
 SIGNALS = ("mean_q", "loss", "gradient_norm")
 
 
-def trial_logs(folder, name, method):
+def trial_logs(folder, name, method, *, gamma=None, interval=None):
     protocol = load_protocol()
     train_seeds = protocol.seeds("training")
     elapsed = episodes = 0
@@ -30,7 +30,10 @@ def trial_logs(folder, name, method):
         if (log["trial"] != name or log["seed"] != SEEDS[name[-1]] or log["transition"] != step
                 or log["updates"] != 1+(step-10_000)//4 or not np.isfinite([log[k] for k in SIGNALS]).all()):
             raise ValueError(f"Invalid learning log at {file}")
-        for episode in read(file.with_suffix(".episodes")):
+        completed = read(file.with_suffix(".episodes"))
+        if interval:
+            log.update(interval(completed))
+        for episode in completed:
             episodes += 1
             elapsed += episode["steps"]
             if (episode["seed"] not in train_seeds or episode["episode"] != episodes
@@ -46,12 +49,12 @@ def trial_logs(folder, name, method):
             if (summary.get("mode", "M0") != "M0" or summary["transition"] != step or
                     [r["seed"] for r in rows] != list(protocol.seeds("development"))):
                 raise ValueError(f"Wrong development evaluation: {source}")
-            dev.append(dict(method=method, trial=name, gamma=GAMMAS[method], step=step,
+            dev.append(dict(method=method, trial=name, gamma=GAMMAS[method] if gamma is None else gamma, step=step,
                             score=mean(r["food_eaten"] for r in rows)))
     return logs, dev
 
 
-def stability(method, name, logs):
+def stability(method, name, logs, *, gamma=None):
     """Only the 10k interval means are available in the archived G0 logs."""
     elapsed = sum(r["train_seconds"] for r in logs)
     final = logs[-20:]
@@ -62,19 +65,19 @@ def stability(method, name, logs):
         fields["late_sd_"+key] = pstdev(values)
         fields["peak_interval_"+key] = max(r[key] for r in logs)
     for key in ("max_abs_mean_q", "max_loss", "max_norm"):
-        fields[key] = max(r[key] for r in logs) if method != "G0" else None
-    fields["clipped"] = sum(r["clipped"] for r in logs) if method != "G0" else None
-    return dict(method=method, trial=name, seed=SEEDS[name[-1]], gamma=GAMMAS[method],
+        fields[key] = max(r[key] for r in logs) if method not in ("G0", "R0") else None
+    fields["clipped"] = sum(r["clipped"] for r in logs) if method not in ("G0", "R0") else None
+    return dict(method=method, trial=name, seed=SEEDS[name[-1]], gamma=GAMMAS[method] if gamma is None else gamma,
                 seconds=elapsed, speed=STEPS/elapsed, updates=logs[-1]["updates"], **fields,
                 max_rss_mib=max(r["rss_mib"] for r in logs), min_free_mib=min(r["available_mib"] for r in logs),
                 max_vram_mib=max(r["vram_used_mib"] for r in logs),
                 min_commit_free_mib=min(r["commit_free_mib"] for r in logs))
 
 
-def paired(scores):
+def paired(scores, groups=GROUPS):
     result = []
     for mode in MODES:
-        for a, b in combinations(GROUPS, 2):
+        for a, b in combinations(groups, 2):
             diff = np.array([scores[b, mode, k]-scores[a, mode, k] for k in SEEDS])
             means = diff.mean(axis=1)
             result.append(dict(mode=mode, difference=f"{b}-{a}", **dict(zip(SEEDS, means)),

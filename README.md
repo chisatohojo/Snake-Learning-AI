@@ -54,6 +54,14 @@ T は学習時、M は推論時の候補選択方式です。0 は全行動、1 
 
 `docs/phase6_1-results/viewer.html` をローカルで開くと、同じ開発 seed で G0（0.990）・G1（0.995）・G2（0.999）と、M0・M1・M2 を個別に切り替えられます。全時点版は `outputs/phase6_1/video/viewer.html` に保存しています。
 
+## Phase 6.2　報酬設計と無餌循環
+
+[結果・再現手順](docs/PHASE6_2_REPORT.md) · [9 条件の比較](docs/phase6_2-results/comparison.csv) · [学習曲線](docs/phase6_2-results/learning.png) · [循環の分析](docs/phase6_2-results/cycles.png) · [リプレイ](docs/phase6_2-results/viewer.html)
+
+広域 CNN・O2・γ=0.990 の DDQN で学習時の報酬だけを変えました。NN 単独の平均スコアは既存 R0 が 32.014、時間ペナルティ R1 が 28.660、再訪ペナルティ R2 が 28.108 点でした。R2 の無餌循環は 500 件中 3 件でしたが、1 試行で盤面によらず直進する挙動が生じました。
+
+`docs/phase6_2-results/viewer.html` を開くと、同じ seed で R0〜R2 と M0〜M2 を比較できます。各手のゲーム報酬と学習用換算を確認し、「循環の開始」で身体順序まで一致する再訪へ移動できます。全時点版は `outputs/phase6_2/video/viewer.html` にあります。
+
 ## 手動プレイとリプレイ
 
 ```powershell
