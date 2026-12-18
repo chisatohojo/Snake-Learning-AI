@@ -54,7 +54,7 @@ def development(p, name, step, device):
 
 
 def train_trial(p, index, name, device, *, root=ROOT, config_factory=hybrid_config,
-                trainer_type=HybridTrainer, assess=development):
+                trainer_type=HybridTrainer, assess=development, record_extremes=False):
     """Shared million-step DDQN schedule for the five paired training seeds."""
     folder = root / name
     folder.mkdir(exist_ok=True)
@@ -102,6 +102,11 @@ def train_trial(p, index, name, device, *, root=ROOT, config_factory=hybrid_conf
                    completed_episodes=trainer.completed_episodes, train_seconds=elapsed,
                    steps_per_second=(trainer.steps - step) / elapsed, loss=loss, mean_q=q,
                    gradient_norm=norm, epsilon=epsilon(trainer.steps, config), **snapshot)
+        if record_extremes:
+            values = np.asarray(metrics)
+            log.update(max_loss=float(values[:, 0].max()), max_abs_mean_q=float(abs(values[:, 1]).max()),
+                       max_norm=float(values[:, 2].max()),
+                       clipped=int((values[:, 2] > config["max_grad_norm"]).sum()))
         prefix = folder / f"step-{trainer.steps:07d}"
         write_json(prefix.with_suffix(".episodes"), episodes)
         write_json(prefix.with_suffix(".json"), log)

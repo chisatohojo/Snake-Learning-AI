@@ -1,0 +1,13 @@
+{
+  "base": "phase4.json",
+  "method": "C",
+  "algorithm": "DDQN",
+  "gamma": {"G0": 0.990, "G1": 0.995, "G2": 0.999},
+  "reuse": "Wide",
+  "steps": 1000000,
+  "training_mask": false,
+  "development": "M0",
+  "primary": "M0",
+  "evaluation": ["M0", "M1", "M2"],
+  "replay_seed": 1000000
+}

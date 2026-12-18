@@ -122,6 +122,12 @@ def verify_checkpoint(name, device):
 
 def fixed(p, device, verify=False):
     check_run(device)
+    run_matrix(p, device, verify, root=ROOT, groups=GROUPS, baseline="T0",
+               load_model=load_agent, verify_state=verify_checkpoint)
+
+
+def run_matrix(p, device, verify, *, root, groups, baseline, load_model, verify_state):
+    """Three groups of five paired models crossed with M0, M1 and M2."""
     seeds = list(load_protocol().seeds("comparison"))
     if len(seeds) != 100:
         raise ValueError("Expected 100 comparison seeds")
@@ -129,11 +135,11 @@ def fixed(p, device, verify=False):
         p.update(evaluated=DEV_EPISODES)
     count = 0
     started = time()
-    for method, names in GROUPS.items():
+    for method, names in groups.items():
         for name in names:
             p.stage("test" if verify else "evaluation", method=f"{method} DDQN", trial=name, seed=SEEDS[name[-1]],
                     detail=("再現性検証" if verify else "固定評価") + f" {method} / M0・M1・M2 / {count} 件処理済み")
-            folder = ROOT / "fixed" / name
+            folder = root / "fixed" / name
             folder.mkdir(exist_ok=True, parents=True)
             path = folder / "episodes.json"
             if verify or path.exists():
@@ -144,12 +150,12 @@ def fixed(p, device, verify=False):
                         p.evaluation(saved["food_eaten"])
                     count += len(expected)
                     continue
-            if verify and method != "T0":
-                verify_checkpoint(name, device)
-            agent = load_agent(name, device)
+            if verify and method != baseline:
+                verify_state(name, device)
+            agent = load_model(name, device)
             if not verify:
                 agent.greedy = CachedInference(agent.online, device)
-            saved_t0 = records(name, "comparison") if method == "T0" else None
+            saved_t0 = records(name, "comparison") if method == baseline else None
             rows, actions = [], {}
             with agent.wrapper(agent.protocol.make_env()) as env:
                 for seed in seeds:
@@ -180,7 +186,7 @@ def fixed(p, device, verify=False):
     if count != FIXED_EPISODES:
         raise ValueError("Incomplete comparison")
     dest = "verified" if verify else "evaluated"
-    write_json(ROOT / (dest + ".json"), dict(episodes=count, seconds=time()-started))
+    write_json(root / (dest + ".json"), dict(episodes=count, seconds=time()-started))
     p.wait("全件再現確認済み" if verify else "固定評価終了", "集計・検証と Git 反映")
 
 

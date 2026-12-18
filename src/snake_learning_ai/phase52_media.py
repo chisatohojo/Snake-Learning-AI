@@ -15,13 +15,13 @@ from .phase52_analysis import PUBLIC, CachedInference, check_run, load_agent, pl
 from .replay import Replay
 
 
-def archive(source, folder):
+def archive(source, folder, *, public=PUBLIC):
     text = (source / "viewer.html").read_text(encoding="utf-8")
     clips = json.loads(text.split('id="data">')[1].split("</script>")[0])
     for clip in clips:
-        if folder == PUBLIC:
+        if folder == public:
             if not clip["file"].startswith("../"):
-                clip["file"] = "../phase5_1-results/" + clip["file"]
+                clip["file"] = f"../{source.name}/" + clip["file"]
         else:
             Replay.load(source / clip["file"]).save(folder / clip["file"])
     return clips

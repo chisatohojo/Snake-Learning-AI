@@ -46,6 +46,14 @@ T は学習時、M は推論時の候補選択方式です。0 は全行動、1 
 
 `docs/phase5_2-results/viewer.html` を保存して開くと、同一の開発 seed で学習方式と評価方式を個別に切り替えられます。薄橙の行は除外された候補、▶ は実際の選択です。「次の介入」でマスクによって選択が変わる手へ移動します。全時点版は `outputs/phase5_2/video/viewer.html` にあります。
 
+## Phase 6.1　割引率比較
+
+[結果と再現手順](docs/PHASE6_1_REPORT.md) · [固定比較表](docs/phase6_1-results/comparison.csv) · [学習曲線](docs/phase6_1-results/learning.png) · [学習安定性](docs/phase6_1-results/stability.png) · [リプレイビューア](docs/phase6_1-results/viewer.html)
+
+広域 CNN・O2・マスクなし DDQN で割引率だけを変更しました。主評価の NN 単独推論では γ=0.990 が平均 32.01 点で最高でした。γ=0.999 は平均生存手数が最長でしたが、無餌循環が 500 件中 58 件あり、体長 40 以上への到達率は 22.6% でした。
+
+`docs/phase6_1-results/viewer.html` をローカルで開くと、同じ開発 seed で G0（0.990）・G1（0.995）・G2（0.999）と、M0・M1・M2 を個別に切り替えられます。全時点版は `outputs/phase6_1/video/viewer.html` に保存しています。
+
 ## 手動プレイとリプレイ
 
 ```powershell
