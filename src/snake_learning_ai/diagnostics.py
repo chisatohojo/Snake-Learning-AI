@@ -50,7 +50,7 @@ def choose(agent, obs):
 
 
 @torch.inference_mode()
-def trace(agent, env, seed):
+def trace(agent, env, seed, *, decision=None):
     obs, info = env.reset(seed=seed)
     game = env.unwrapped._game
     recent = deque(maxlen=max(LOOKBACKS))
@@ -58,6 +58,8 @@ def trace(agent, env, seed):
     actions, values, scores = [], [], []
     while True:
         action, q = choose(agent, obs)
+        if decision is not None:
+            action = decision(obs, action, q, game)
         body = tuple(map(GRID.index, game.snake))
         food = int(np.flatnonzero(game.board.ravel() == FOOD)[0])
         recent.append((SnakeState(body, game.direction), food, game.steps_without_food))

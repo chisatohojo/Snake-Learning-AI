@@ -1,0 +1,64 @@
+trial,category,transition,seed,score,steps,end,file,series,example,focus
+CNN-B,M0,1000000,1000043,15,229,self_collision,replays/CNN-B-gain-M0-1000000.json,CNN-1M-gain,M2 の得点増加が最大,228
+CNN-B,M1,1000000,1000043,15,231,self_collision,replays/CNN-B-gain-M1-1000000.json,CNN-1M-gain,M2 の得点増加が最大,228
+CNN-B,M2,1000000,1000043,56,1551,self_collision,replays/CNN-B-gain-M2-1000000.json,CNN-1M-gain,M2 の得点増加が最大,228
+Wide-B,M0,1000000,1000025,11,146,self_collision,replays/Wide-B-gain-M0-1000000.json,Wide-1M-gain,M2 の得点増加が最大,145
+Wide-B,M1,1000000,1000025,43,758,self_collision,replays/Wide-B-gain-M1-1000000.json,Wide-1M-gain,M2 の得点増加が最大,145
+Wide-B,M2,1000000,1000025,43,758,self_collision,replays/Wide-B-gain-M2-1000000.json,Wide-1M-gain,M2 の得点増加が最大,145
+Wide-D,M0,2000000,1000038,15,185,self_collision,replays/Wide-D-gain-M0-2000000.json,Wide-2M-gain,M2 の得点増加が最大,184
+Wide-D,M1,2000000,1000038,73,1457,self_collision,replays/Wide-D-gain-M1-2000000.json,Wide-2M-gain,M2 の得点増加が最大,184
+Wide-D,M2,2000000,1000038,73,1457,self_collision,replays/Wide-D-gain-M2-2000000.json,Wide-2M-gain,M2 の得点増加が最大,184
+CNN-B,M0,1000000,1000019,45,981,self_collision,replays/CNN-B-tail-M0-1000000.json,CNN-1M-tail,尻尾への移動を除外,980
+CNN-B,M1,1000000,1000019,32,780,self_collision,replays/CNN-B-tail-M1-1000000.json,CNN-1M-tail,尻尾への移動を除外,236
+CNN-B,M2,1000000,1000019,47,1035,self_collision,replays/CNN-B-tail-M2-1000000.json,CNN-1M-tail,尻尾への移動を除外,980
+Wide-D,M0,2000000,1000039,4,470,no_food_limit,replays/Wide-D-loop-M0-2000000.json,Wide-2M-loop,無餌の循環,469
+Wide-D,M1,2000000,1000039,4,470,no_food_limit,replays/Wide-D-loop-M1-2000000.json,Wide-2M-loop,無餌の循環,469
+Wide-D,M2,2000000,1000039,4,470,no_food_limit,replays/Wide-D-loop-M2-2000000.json,Wide-2M-loop,無餌の循環,469
+CNN-E,M0,1000000,1000027,32,554,self_collision,replays/CNN-E-fallback-M0-1000000.json,CNN-1M-fallback,尻尾だけが退路,553
+CNN-E,M1,1000000,1000027,45,946,self_collision,replays/CNN-E-fallback-M1-1000000.json,CNN-1M-fallback,尻尾だけが退路,945
+CNN-E,M2,1000000,1000027,51,1146,self_collision,replays/CNN-E-fallback-M2-1000000.json,CNN-1M-fallback,尻尾だけが退路,553
+Wide-C,M0,1000000,1000015,52,946,self_collision,replays/Wide-C-forced-M0-1000000.json,Wide-1M-forced,全方向が衝突,945
+Wide-C,M1,1000000,1000015,49,886,self_collision,replays/Wide-C-forced-M1-1000000.json,Wide-1M-forced,全方向が衝突,779
+Wide-C,M2,1000000,1000015,52,946,self_collision,replays/Wide-C-forced-M2-1000000.json,Wide-1M-forced,全方向が衝突,945
+Wide-C,M0,1000000,1000044,50,911,self_collision,replays/Wide-C-loss-M0-1000000.json,Wide-1M-loss,介入後の得点低下,910
+Wide-C,M1,1000000,1000044,26,407,self_collision,replays/Wide-C-loss-M1-1000000.json,Wide-1M-loss,介入後の得点低下,157
+Wide-C,M2,1000000,1000044,50,912,self_collision,replays/Wide-C-loss-M2-1000000.json,Wide-1M-loss,介入後の得点低下,910
+Wide-A,stage,1000000,1000000,26,482,self_collision,replays/Wide-A-extension-1000000.json,Wide-A,延長学習,0
+Wide-A,stage,1500000,1000000,45,635,self_collision,replays/Wide-A-extension-1500000.json,Wide-A,延長学習,0
+Wide-A,stage,2000000,1000000,20,254,self_collision,replays/Wide-A-extension-2000000.json,Wide-A,延長学習,0
+Wide-B,stage,1000000,1000000,46,869,self_collision,replays/Wide-B-extension-1000000.json,Wide-B,延長学習,0
+Wide-B,stage,1500000,1000000,30,448,wall_collision,replays/Wide-B-extension-1500000.json,Wide-B,延長学習,0
+Wide-B,stage,2000000,1000000,40,631,self_collision,replays/Wide-B-extension-2000000.json,Wide-B,延長学習,0
+Wide-C,stage,1000000,1000000,31,467,self_collision,replays/Wide-C-extension-1000000.json,Wide-C,延長学習,0
+Wide-C,stage,1500000,1000000,29,433,self_collision,replays/Wide-C-extension-1500000.json,Wide-C,延長学習,0
+Wide-C,stage,2000000,1000000,30,475,self_collision,replays/Wide-C-extension-2000000.json,Wide-C,延長学習,0
+Wide-D,stage,1000000,1000000,28,415,self_collision,replays/Wide-D-extension-1000000.json,Wide-D,延長学習,0
+Wide-D,stage,1500000,1000000,46,953,self_collision,replays/Wide-D-extension-1500000.json,Wide-D,延長学習,0
+Wide-D,stage,2000000,1000000,33,550,self_collision,replays/Wide-D-extension-2000000.json,Wide-D,延長学習,0
+Wide-E,stage,1000000,1000000,43,668,self_collision,replays/Wide-E-extension-1000000.json,Wide-E,延長学習,0
+Wide-E,stage,1500000,1000000,31,458,self_collision,replays/Wide-E-extension-1500000.json,Wide-E,延長学習,0
+Wide-E,stage,2000000,1000000,40,617,self_collision,replays/Wide-E-extension-2000000.json,Wide-E,延長学習,0
+DDQN-B,forced,1000000,1000012,28,407,self_collision,../phase4-results/replays/DDQN-B-forced-1000000.json,,,
+DDQN-B,long,1000000,1000043,57,934,self_collision,../phase4-results/replays/DDQN-B-long-1000000.json,,,
+DDQN-D,timeout,1000000,1000037,23,727,no_food_limit,../phase4-results/replays/DDQN-D-timeout-1000000.json,,,
+CNN-C,forced,1000000,1000006,35,589,self_collision,../phase4-results/replays/CNN-C-forced-1000000.json,,,
+CNN-C,alternative,1000000,1000000,32,460,self_collision,../phase4-results/replays/CNN-C-alternative-1000000.json,,,
+CNN-E,long,1000000,1000013,61,1429,self_collision,../phase4-results/replays/CNN-E-long-1000000.json,,,
+CNN-B,timeout,1000000,1000041,15,675,no_food_limit,../phase4-results/replays/CNN-B-timeout-1000000.json,,,
+MLP-B,timeout,1000000,1000025,1,402,no_food_limit,../phase4-results/replays/MLP-B-timeout-1000000.json,,,
+Wide-D,forced,1000000,1000002,36,675,self_collision,../phase4-results/replays/Wide-D-forced-1000000.json,,,
+Wide-C,alternative,1000000,1000001,34,611,self_collision,../phase4-results/replays/Wide-C-alternative-1000000.json,,,
+Wide-D,long,1000000,1000020,56,1345,self_collision,../phase4-results/replays/Wide-D-long-1000000.json,,,
+Wide-A,timeout,1000000,1000028,0,400,no_food_limit,../phase4-results/replays/Wide-A-timeout-1000000.json,,,
+DDQN-A,stage,10000,1000000,0,10,wall_collision,../phase4-results/replays/DDQN-A-stage-0010000.json,,,
+DDQN-A,stage,500000,1000000,12,143,self_collision,../phase4-results/replays/DDQN-A-stage-0500000.json,,,
+DDQN-A,stage,1000000,1000000,43,560,self_collision,../phase4-results/replays/DDQN-A-stage-1000000.json,,,
+CNN-A,stage,10000,1000000,0,22,wall_collision,../phase4-results/replays/CNN-A-stage-0010000.json,,,
+CNN-A,stage,500000,1000000,12,224,self_collision,../phase4-results/replays/CNN-A-stage-0500000.json,,,
+CNN-A,stage,1000000,1000000,49,904,self_collision,../phase4-results/replays/CNN-A-stage-1000000.json,,,
+MLP-A,stage,10000,1000000,0,10,wall_collision,../phase4-results/replays/MLP-A-stage-0010000.json,,,
+MLP-A,stage,500000,1000000,0,400,no_food_limit,../phase4-results/replays/MLP-A-stage-0500000.json,,,
+MLP-A,stage,1000000,1000000,0,400,no_food_limit,../phase4-results/replays/MLP-A-stage-1000000.json,,,
+Wide-A,stage,10000,1000000,0,400,no_food_limit,../phase4-results/replays/Wide-A-stage-0010000.json,,,
+Wide-A,stage,500000,1000000,21,420,self_collision,../phase4-results/replays/Wide-A-stage-0500000.json,,,
+Wide-A,stage,1000000,1000000,26,482,self_collision,../phase4-results/replays/Wide-A-stage-1000000.json,,,

@@ -159,11 +159,11 @@ class Agent:
         return self.online(torch.from_numpy(obs).to(self.device)).argmax().item()
 
 
-def assess(path, folder, split, device, single=False):
+def assess(path, folder, split, device, single=False, *, final_step=None):
     if split not in ("development", "comparison"):
         raise ValueError("Only development and fixed comparison are available")
     agent = Agent(path, device)
-    if split == "comparison" and (agent.steps != settings()["steps"] or single):
+    if split == "comparison" and (agent.steps != (final_step or settings()["steps"]) or single):
         raise ValueError("Fixed comparison requires a final model and all seeds")
     seeds = agent.protocol.seeds(split)
     marker = folder / "summary.json"
@@ -182,12 +182,15 @@ def assess(path, folder, split, device, single=False):
     return summary
 
 
-def train_one(root, name, device, *, board_config=None):
+def train_one(root, name, device, *, board_config=None, initial_checkpoint=None, until=None):
     label = name[-1]
     spec = experiment()
     seed = spec["seeds"][label]
     cnn = name.startswith("CNN-") or board_config is not None
     config = board_config or (cnn_settings() if cnn else settings())
+    stop = config["steps"] if until is None else until
+    if stop % config["checkpoint_interval"] or stop <= 0:
+        raise ValueError("Training must end on a checkpoint boundary")
     folder = root / name
     folder.mkdir(parents=True, exist_ok=True)
     checkpoint_dir = folder / "checkpoints"
@@ -200,14 +203,21 @@ def train_one(root, name, device, *, board_config=None):
         if trainer.steps != read(latest)["transition"]:
             raise ValueError("Mismatched checkpoint metadata")
         print(name, "resuming at", trainer.steps, flush=True)
+    elif initial_checkpoint is not None:
+        trainer.restore(initial_checkpoint)
+        if trainer.steps != config["steps"]:
+            raise ValueError("Extension requires the original final checkpoint")
+    if trainer.steps > stop or trainer.steps % config["checkpoint_interval"]:
+        raise ValueError("Invalid progress for the requested budget")
     previous = resources(device)
     while True:
         step = trainer.steps
         extra = step in spec["extra_models"]
-        if step and (extra or step % config["development_interval"] == 0):
+        inherited = initial_checkpoint is not None and step == config["steps"]
+        if step and not inherited and (extra or step % config["development_interval"] == 0):
             path = save_model(folder / "models", name, step, seed, config, trainer.online)
             assess(path, folder / f"development-{step}", "development", device, single=extra)
-        if step == config["steps"]:
+        if step == stop:
             break
         start = perf_counter()
         episodes, metrics = trainer.advance(step + config["checkpoint_interval"])

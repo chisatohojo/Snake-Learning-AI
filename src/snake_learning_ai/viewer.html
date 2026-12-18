@@ -24,6 +24,12 @@ b,output{font-variant-numeric:tabular-nums}b{display:block;font-size:22px}
 .qrow{border:1px solid #dce6e9;padding:9px 11px;border-radius:8px;margin:6px 0}
 .qrow.active{background:#e4f5ee;border-color:#1e8f71;font-weight:bold}
 .qrow span{width:31%}.qrow output{text-align:right}
+#compare{margin:0 0 14px;gap:6px}
+#compare button[aria-pressed=true]{background:#143b4a;color:white}
+#compare button{font-size:14px;padding:6px 10px}
+.qrow.excluded{background:#fff3ec;border-color:#f2c9a7}
+.qrow.excluded.active{border:2px solid #167461}
+#decision{color:#145c52;font-weight:600;margin-top:12px}
 .hit{color:#b63129}.hint{color:#526672;font-size:13px;margin:9px 0}
 hr{border:0;border-top:1px solid #dce6e9;margin:16px 0}
 #detail{min-height:45px}#chart{border-radius:0}#reason{font-weight:bold;color:#115c55}
@@ -31,6 +37,7 @@ hr{border:0;border-top:1px solid #dce6e9;margin:16px 0}
 </style>
 <main>
 <header><div><small>SNAKE LAB　/　04</small><h1>行動リプレイ</h1></div><select id="clip" aria-label="試行の選択"></select></header>
+<div class="controls" id="compare"></div>
 <article><section>
 <canvas id="board" width="640" height="640" aria-label="行動直前の盤面"></canvas>
 <input id="seek" type="range" min="0" value="0" aria-label="手数">
@@ -45,7 +52,8 @@ hr{border:0;border-top:1px solid #dce6e9;margin:16px 0}
 <canvas id="chart" height="100" width="800" aria-label="スコア推移"></canvas>
 <p class="hint">スコアの推移と現在位置。盤面と数値は選択行動の実行前です。</p>
 <hr><h2>選択行動と Q 値</h2><div id="choices"></div>
-<p class="hint">緑の行が実際の選択です。衝突判定は次の 1 手だけを調べた結果です。</p>
+<p id="decision" aria-live="polite"></p>
+<p class="hint">▶ は実際の選択、薄橙は除外候補です。衝突判定は次の 1 手のみです。M1 は盤面のみ、M2 は尻尾の位置も参照します。</p>
 <hr><h2>終了直前へ移動</h2>
 <div class="controls" id="jumps"></div><p class="hint" id="detail" aria-live="polite"></p>
 </section></article>
@@ -54,7 +62,7 @@ hr{border:0;border-top:1px solid #dce6e9;margin:16px 0}
 <script>
 const el=id=>document.getElementById(id), clips=JSON.parse(el("data").textContent)
 const ctx=el("board").getContext("2d"), chart=el("chart").getContext("2d")
-const names={alternative:"回避手あり",forced:"全方向衝突",long:"長期生存",stage:"学習経過",timeout:"打ち切り"}
+const names={alternative:"回避手あり",forced:"全方向衝突",long:"長期生存",stage:"学習経過",timeout:"打ち切り",M0:"M0 通常",M1:"M1 盤面",M2:"M2 尻尾"}
 const reasons={wall_collision:"壁衝突",self_collision:"自己衝突",no_food_limit:"無餌打ち切り",board_filled:"クリア"}
 let clip,index=0,timer
 function cell(pos,color,pad=2){
@@ -65,6 +73,9 @@ function show(i){
  index=Math.min(Math.max(0,i),clip.steps-1)
  el("seek").value=index
  const f=clip.frames[index], [head,food,dir,score,action,safe]=f
+ const mask=f[9]??7, raw=f[10]??action, labels=["直進","左折","右折"]
+ const feedback=mask===0?"候補なし → 最大 Q に復帰":raw===action?"最大 Q を採用":"介入　"+labels[raw]+" → "+labels[action]
+ el("decision").textContent=feedback+(mask!==7&&(safe&~mask)?" ／ 尻尾も除外":"")
  el("step").textContent=(index+1)+" / "+clip.steps
  el("score").textContent=score
  el("length").textContent=score+3
@@ -80,10 +91,12 @@ function show(i){
  ctx.save();ctx.translate(head%20*32+16,Math.floor(head/20)*32+16);ctx.rotate(dir*Math.PI/2)
  ctx.fillStyle="white";ctx.beginPath();ctx.moveTo(0,-11);ctx.lineTo(10,8);ctx.lineTo(0,4);ctx.lineTo(-10,8);ctx.fill();ctx.restore()
  el("choices").replaceChildren()
- ;["直進","左折","右折"].forEach((label,a)=>{
+ labels.forEach((label,a)=>{
    const row=document.createElement("div"), ok=safe&(1<<a)
-   row.className="qrow"+(action===a?" active":"")
-   row.innerHTML="<span>"+(action===a?"▶ ":"")+label+"</span><output>"+f[6+a].toFixed(5)+"</output><span class='"+(ok?"":"hit")+"'>"+(ok?"衝突なし":"衝突")+"</span>"
+   const excluded=!(mask&(1<<a))
+   row.className="qrow"+(action===a?" active":"")+(excluded?" excluded":"")
+   const status=excluded?(ok?"除外・尻尾":"除外・衝突"):(ok?"衝突なし":"衝突")
+   row.innerHTML="<span>"+(action===a?"▶ ":"")+label+"</span><output>"+f[6+a].toFixed(5)+"</output><span class='"+(ok?"":"hit")+"'>"+status+"</span>"
    el("choices").append(row)
  })
  const s=clip.windows.find(s=>s.lag===clip.steps-index)
@@ -95,8 +108,28 @@ function show(i){
 }
 function stop(){clearInterval(timer);timer=null;el("play").textContent="再生"}
 function jump(i){stop();show(i)}
-function select(){
+function select(at){
  clip=clips[Number(el("clip").value)]
+ el("compare").replaceChildren()
+ if(clip.series){
+   const title=document.createElement("b")
+   title.style.fontSize="15px";title.textContent=clip.example
+   el("compare").append(title)
+   clips.forEach((c,i)=>{
+     if(c.series!==clip.series)return
+     const b=document.createElement("button")
+     b.textContent=(c.category==="stage"?c.transition/10000+"万":names[c.category])+" · "+c.score+"点"
+     b.setAttribute("aria-pressed",String(c===clip))
+     b.onclick=()=>{el("clip").value=String(i);select(index)}
+     el("compare").append(b)
+   })
+   if(clip.category!=="stage"){
+     const b=document.createElement("button")
+     b.textContent="次の介入";b.disabled=!clip.frames.some(f=>f[10]!==f[4])
+     b.onclick=()=>{const j=clip.frames.findIndex((f,i)=>i>index&&f[10]!==f[4]);jump(j<0?clip.frames.findIndex(f=>f[10]!==f[4]):j)}
+     el("compare").append(b)
+   }
+ }
  el("seed").textContent="SEED "+clip.seed
  el("reason").textContent="結末　"+reasons[clip.end]+" · "+clip.score+" 点"
  el("seek").max=clip.steps-1
@@ -105,9 +138,9 @@ function select(){
    const btn=document.createElement("button")
    btn.textContent=lag+" 手前";btn.disabled=clip.steps<lag;btn.onclick=()=>jump(clip.steps-lag);el("jumps").append(btn)
  }
- jump(clip.category==="stage"?0:clip.steps-1)
+ jump(typeof at==="number"?at:(clip.focus??(clip.category==="stage"?0:clip.steps-1)))
 }
-clips.forEach((c,i)=>el("clip").add(new Option(c.trial+"　"+names[c.category]+"　"+c.transition/10000+"万　"+c.score+"点",i)))
+clips.forEach((c,i)=>el("clip").add(new Option([c.example,c.trial,names[c.category],c.transition/10000+"万",c.score+"点"].filter(Boolean).join("　"),i)))
 el("clip").onchange=select
 el("prev").onclick=()=>jump(index-1);el("next").onclick=()=>jump(index+1)
 el("seek").oninput=e=>jump(+e.target.value)

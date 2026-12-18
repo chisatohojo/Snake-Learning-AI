@@ -174,3 +174,24 @@ $python = ".\.venv\Scripts\python.exe"
 `train` のデバイス順は B・C です。同じコマンドで未完了試行の検証済みチェックポイントから再開します。A のモデル・開発評価・固定比較は Phase 3 の保存分を読みます。`compare` は延長候補を開発評価で選んでから B・C の固定比較を行います。延長学習は実行しません。
 
 新規試行の復元用データ、全手の診断、時点別モデルは Git 管理外の `outputs/phase4` にあります。`phase4_media` で同一開発 seed の全時点を含む `outputs/phase4/video/viewer.html` と公開用の抜粋版を生成します。初期分析の `--initial` は O1 と A の抜粋だけで公開用ビューアを更新します。
+
+## Phase 4.2〜4.3　延長学習と衝突回避補助
+
+[延長学習](docs/PHASE4_2_REPORT.md) · [衝突回避補助](docs/PHASE4_3_REPORT.md) · [更新版ビューア](docs/phase4_2-results/viewer.html) · [収録例](docs/phase4_2-results/clips.csv)
+
+更新版 HTML を保存してブラウザで開くと、同じ試行・seed の 100 万、150 万、200 万遷移を切り替えられます。補助の比較では M0・M1・M2 ボタンで手数を保ったまま移動できます。介入後は局面が異なる場合があります。薄橙の行は除外候補です。「次の介入」で、最大 Q 値から実際に選択を変更した手に移動できます。
+
+再実験は Phase 4.1 と同じ環境で行います。Wide-A〜E の 100 万遷移の完全チェックポイント、既存の Phase 3・4 出力と診断記録を参照します。元の設定は維持し、停止地点を別途 200 万遷移に設定します。中断した場合は同じ `train` コマンドで新しい保存先の最新世代から再開します。
+
+```powershell
+$python = ".\.venv\Scripts\python.exe"
+& $python -m snake_learning_ai.phase42 check
+& $python -m snake_learning_ai.phase42 train
+& $python -m snake_learning_ai.phase42 compare
+& $python -m snake_learning_ai.phase42_report
+& $python -m snake_learning_ai.phase43
+& $python -m snake_learning_ai.phase43_report
+& $python -m snake_learning_ai.phase42_media
+```
+
+`phase42 compare` では通常推論のみを固定 100 seed で評価します。`phase43` は開発 50 seed 限定の推論実験です。出力は `outputs/phase4_2/` 以下に分離し、補助評価の詳細は `assistance/`、全時点版の再生資料は `video/viewer.html` に保存します。
