@@ -108,12 +108,18 @@ class Trainer:
         self.actions = []
         self.episode_return = 0.0
 
+    def _random_action(self):
+        return int(self.explore.integers(3))
+
+    def _next_online(self, next_obs, batch):
+        return self.online(next_obs)
+
     def _gradients(self, batch):
         config = self.config
         obs, next_obs, actions, rewards, terminated = self.buffer.tensors(batch)
         with torch.no_grad():
             target_q = self.target(next_obs)
-            online_q = self.online(next_obs) if self.algorithm == "DDQN" else None
+            online_q = self._next_online(next_obs, batch) if self.algorithm == "DDQN" else None
             expected = td_target(rewards, terminated, target_q, config["gamma"], online_q)
         predicted = self.online(obs).gather(1, actions).squeeze(1)
         loss = nn.functional.huber_loss(predicted, expected)
@@ -141,7 +147,7 @@ class Trainer:
         losses = []
         while self.steps < until:
             if self.explore.random() < epsilon(self.steps, config):
-                action = int(self.explore.integers(3))
+                action = self._random_action()
             else:
                 action = self.greedy(self.obs)
             next_obs, reward, terminated, truncated, info = self.env.step(action)

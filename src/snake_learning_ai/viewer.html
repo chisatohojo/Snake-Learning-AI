@@ -61,7 +61,7 @@ hr{border:0;border-top:1px solid #dce6e9;margin:16px 0}
 <div id="inputs" hidden>
 <h2>O2　CNN 入力 <span class="hint">7 × 20 × 20　明色が 1、暗色が 0</span></h2>
 <div id="planes"></div><div id="vector"></div>
-<p class="hint">身体面は尻尾を含みます。危険度は移動で空く尻尾を考慮します。行動マスクなし。</p>
+<p class="hint" id="features">身体面は尻尾を含みます。危険度は移動で空く尻尾を考慮します。行動マスクなし。</p>
 </div>
 <hr><h2>終了直前へ移動</h2>
 <div class="controls" id="jumps"></div><p class="hint" id="detail" aria-live="polite"></p>
@@ -85,8 +85,10 @@ const maps=["頭","身体","餌","北","東","南","西"].map(label=>{
 })
 function inputs(f){
  const [head,food,dir,score]=f, v=f[11]
- el("inputs").hidden=!v;el("legend").hidden=!!v
- if(!v)return
+ const masked=clip.series?.startsWith("mask-")
+ el("inputs").hidden=!v&&!masked;el("legend").hidden=!!v
+ el("features").hidden=!!masked
+ if(!v&&!masked)return
  maps.forEach((m,k)=>{
    m.fillStyle=k===dir+3?"#62ddbd":"#102e40";m.fillRect(0,0,20,20)
  })
@@ -98,6 +100,13 @@ function inputs(f){
  for(let n=1;n<score+3;n++){
    const j=index-n
    mark(1,j<0?210+j:clip.frames[j][0])
+ }
+ if(masked){
+   const bits=f[9]
+   const choices=["直進","左折","右折"].filter((_,i)=>bits&(1<<i))
+   el("vector").innerText=(clip.category==="M0"?"NN 単独":"ルール補助あり")+"　候補　"+
+     (bits?choices.join(" / "):"なし → 3 行動に復帰")
+   return
  }
  let lines=["H0　O2 のみ"]
  if(v.length)lines=["O1　危険度（直進・左折・右折）　"+v.slice(0,3).join(" / ")]
@@ -171,6 +180,20 @@ function select(at){
        el("compare").append(b)
      })
    }else if(clip.category!=="stage"){
+     if(clip.series.startsWith("mask-")){
+       const link=(c,i,label)=>{
+         const b=document.createElement("button")
+         b.textContent=label;b.setAttribute("aria-pressed",String(c===clip))
+         b.onclick=()=>{el("clip").value=String(i);select(index)}
+         el("compare").append(b)
+       }
+       const group=clips.map((c,i)=>[c,i]).filter(([c])=>c.series?.startsWith("mask-")&&
+         c.trial.slice(-1)===clip.trial.slice(-1)&&c.category===clip.category)
+       group.filter(([c])=>c.transition===clip.transition).forEach(([c,i])=>
+         link(c,i,c.trial.startsWith("Wide")?"T0":c.trial.slice(0,2)))
+       const stages=group.filter(([c])=>c.trial===clip.trial)
+       if(stages.length>1)stages.forEach(([c,i])=>link(c,i,c.transition/10000+"万"))
+     }
      const b=document.createElement("button")
      b.textContent="次の介入";b.disabled=!clip.frames.some(f=>f[10]!==f[4])
      b.onclick=()=>{const j=clip.frames.findIndex((f,i)=>i>index&&f[10]!==f[4]);jump(j<0?clip.frames.findIndex(f=>f[10]!==f[4]):j)}
@@ -187,7 +210,8 @@ function select(at){
  }
  jump(typeof at==="number"?at:(clip.focus??(clip.category==="stage"?0:clip.steps-1)))
 }
-clips.forEach((c,i)=>el("clip").add(new Option([c.example,c.trial,names[c.category],c.transition/10000+"万",c.score+"点"].filter(Boolean).join("　"),i)))
+clips.forEach((c,i)=>el("clip").add(new Option([c.example,c.trial,names[c.category],
+ c.series?.startsWith("mask-")?"":c.transition/10000+"万",c.score+"点"].filter(Boolean).join("　"),i)))
 el("clip").onchange=select
 el("prev").onclick=()=>jump(index-1);el("next").onclick=()=>jump(index+1)
 el("seek").oninput=e=>jump(+e.target.value)

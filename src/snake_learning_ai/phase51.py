@@ -53,14 +53,16 @@ def development(p, name, step, device):
     write_json(folder / "summary.json", dict(summarize(name, rows, spec=spec), transition=step))
 
 
-def train_trial(p, index, name, device):
-    folder = ROOT / name
+def train_trial(p, index, name, device, *, root=ROOT, config_factory=hybrid_config,
+                trainer_type=HybridTrainer, assess=development):
+    """Shared million-step DDQN schedule for the five paired training seeds."""
+    folder = root / name
     folder.mkdir(exist_ok=True)
     checkpoints = folder / "checkpoints"
     method = name.split("-")[0]
-    config = hybrid_config(method)
+    config = config_factory(method)
     seed = SEEDS[name[-1]]
-    trainer = HybridTrainer(DESIGN["algorithm"], seed, config, device)
+    trainer = trainer_type("DDQN", seed, config, device)
     generations = sorted(checkpoints.glob("step-*.json"))
     if generations:
         last = generations[-1]
@@ -83,11 +85,11 @@ def train_trial(p, index, name, device):
             summary = folder / f"development-{step}" / "summary.json"
             if not summary.exists():
                 p.update(evaluated=((index * STEPS + step) // interval - 1) * dev_size)
-                development(p, name, step, device)
+                assess(p, name, step, device)
             if read(summary)["episodes"] != dev_size:
                 raise ValueError("Incomplete development evaluation")
         p.update(evaluated=((index * STEPS + step) // interval) * dev_size)
-        if step == STEPS:
+        if step == config["steps"]:
             break
         p.training(name, seed, completed_steps=index * STEPS, steps=step, budget=STEPS, updates=trainer.updates)
         start = perf_counter()

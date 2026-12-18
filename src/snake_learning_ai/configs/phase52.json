@@ -1,0 +1,12 @@
+{
+  "base": "phase4.json",
+  "method": "C",
+  "algorithm": "DDQN",
+  "training_masks": {"T1": "M1", "T2": "M2"},
+  "development": "same_as_training",
+  "fixed_masks": ["M0", "M1", "M2"],
+  "fallback": [0, 1, 2],
+  "reuse": "Wide",
+  "fixed_step": 1000000,
+  "replay_seed": 1000000
+}

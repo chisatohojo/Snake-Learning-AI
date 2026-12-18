@@ -9,6 +9,8 @@
 
 ## 新規 Phase の進捗通知
 
+- 実験作業の開始時には Windows の進捗 GUI を必ず自動起動します。まず `Snake Learning AI · 進捗モニター` のウィンドウと `snake_learning_ai.progress_monitor` の常駐プロセス（`--once` を除く）を確認し、両方とも存在しない場合に限りルートの `progress-monitor.bat` を起動します。既存の GUI は二重起動せず、対象 Phase の通知と全工程完了表示を確認します。
+
 - 学習・評価・集計・検証を行う新規 Phase では、[共通モニター](docs/PHASE5_0_REPORT.md)への通知を実装します。リポジトリ直下で `snake_learning_ai.progress.Progress` を使い、Phase 固有の出力先に `status.json` を原子的に保存します。同じ出力先への通知元は同時に 1 プロセスとします。
 - 工程の切り替えは `stage` で即時通知し、実行中は 6 秒ごとの自動更新を維持します。学習では試行・seed・予算・絶対カウンタ・チェックポイント、評価では件数とスコアを渡します。GA や NEAT は `unit` と `generation` を設定します。復元時は `resume=True` で実行 ID を引き継ぎ、保存済みカウンタを使って二重計上を防ぎます。
 - 待機時には理由と再開条件、失敗時にはエラーを通知します。学習完了は `trained`、依頼された全工程の完了は `done` で区別します。テストや Git 操作など別プロセスの工程には `python -m snake_learning_ai.progress` を利用できます。

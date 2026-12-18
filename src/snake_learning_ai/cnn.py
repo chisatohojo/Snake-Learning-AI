@@ -66,8 +66,10 @@ def pack_into(row, planes):
 class PackedReplay(ReplayBuffer):
     """Two 101-byte O2 states followed by action, signed reward and two end flags."""
 
+    row_bytes = 206
+
     def __init__(self, capacity):
-        self.data = np.zeros((capacity, 206), dtype=np.uint8)
+        self.data = np.zeros((capacity, self.row_bytes), dtype=np.uint8)
         self.total = 0
         self.encode_seconds = 0.0
         self._bits = torch.from_numpy(np.unpackbits(np.arange(256, dtype=np.uint8)[:, None], axis=1))
@@ -81,7 +83,7 @@ class PackedReplay(ReplayBuffer):
         self.encode_seconds += perf_counter() - start
         if reward not in (-1, 0, 1):
             raise ValueError("Expected the v1 reward values")
-        row[202:] = action, int(reward) + 1, terminated, truncated
+        row[202:206] = action, int(reward) + 1, terminated, truncated
         self.total += 1
 
     def tensors(self, batch):
@@ -127,6 +129,7 @@ class CNNTrainer(Trainer):
     observation_type = "O2"
     wrapper = BoardObservation
     buffer_type = PackedReplay
+    inference_type = CNNInference
     build_network = staticmethod(cnn_network)
 
     def __init__(self, algorithm, seed, config, device):
@@ -134,7 +137,7 @@ class CNNTrainer(Trainer):
         if device == "cuda":
             self.optimizer.param_groups[0]["capturable"] = True
         self._graph = None
-        self.greedy = CNNInference(self.online, device)
+        self.greedy = self.inference_type(self.online, device)
         self._warmup = 5
 
     def _update(self):
@@ -162,5 +165,5 @@ class CNNTrainer(Trainer):
         super().restore(path)
         # Optimizer tensors have new addresses after loading.
         self._graph = None
-        self.greedy = CNNInference(self.online, self.device)
+        self.greedy = self.inference_type(self.online, self.device)
         self._warmup = 5

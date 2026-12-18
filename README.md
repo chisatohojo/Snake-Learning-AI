@@ -38,6 +38,14 @@ py -m venv .venv
 
 `docs/phase5_1-results/viewer.html` をローカルで開くと、同じ開発 seed・学習時点の H0 / H1 / H2 を手数を保って切り替えられます。選択した手が一方の再生範囲を超える場合は、その最終手を表示します。全時点のローカル版は `outputs/phase5_1/video/viewer.html` です。
 
+## Phase 5.2　行動マスク付き DDQN
+
+[結果と再現手順](docs/PHASE5_2_REPORT.md) · [全 9 条件](docs/phase5_2-results/comparison.csv) · [学習曲線](docs/phase5_2-results/learning.png) · [失敗分析](docs/phase5_2-results/failures.png) · [リプレイビューア](docs/phase5_2-results/viewer.html)
+
+T は学習時、M は推論時の候補選択方式です。0 は全行動、1 は盤面だけで衝突を避ける方式、2 は空く尻尾も考慮する方式です。全モデルに同じ O2 盤面観測を与えます。
+
+`docs/phase5_2-results/viewer.html` を保存して開くと、同一の開発 seed で学習方式と評価方式を個別に切り替えられます。薄橙の行は除外された候補、▶ は実際の選択です。「次の介入」でマスクによって選択が変わる手へ移動します。全時点版は `outputs/phase5_2/video/viewer.html` にあります。
+
 ## 手動プレイとリプレイ
 
 ```powershell
