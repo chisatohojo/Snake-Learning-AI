@@ -33,11 +33,11 @@ def configure(device, threads):
     return nullcontext()
 
 
-def pilot(root, device, threads, config=None):
+def pilot(root, device, threads, config=None, *, trainer_type=CNNTrainer):
     root.mkdir(exist_ok=True, parents=True)
     config = config or cnn_settings()
     before = resources(device)
-    trainer = CNNTrainer("DDQN", 9031, config, device)
+    trainer = trainer_type("DDQN", 9031, config, device)
     trainer.advance(10400)
     warm = resources(device)
     encoded = trainer.buffer.encode_seconds
@@ -70,7 +70,7 @@ def pilot(root, device, threads, config=None):
     print(result, flush=True)
     path = root / f"pilot-{device}-{threads}.pt"
     trainer.save(path)
-    restored = CNNTrainer("DDQN", 9031, config, device)
+    restored = trainer_type("DDQN", 9031, config, device)
     restored.restore(path)
     episodes, updates = trainer.advance(12560)
     replayed, resumed = restored.advance(12560)

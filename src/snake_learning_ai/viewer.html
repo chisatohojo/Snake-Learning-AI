@@ -33,10 +33,14 @@ b,output{font-variant-numeric:tabular-nums}b{display:block;font-size:22px}
 .hit{color:#b63129}.hint{color:#526672;font-size:13px;margin:9px 0}
 hr{border:0;border-top:1px solid #dce6e9;margin:16px 0}
 #detail{min-height:45px}#chart{border-radius:0}#reason{font-weight:bold;color:#115c55}
+#inputs{border-top:1px solid #dce6e9;margin-top:14px;padding-top:12px}
+#planes{display:grid;grid-template-columns:repeat(7,1fr);gap:5px;font-size:12px;text-align:center}
+#planes canvas{border-radius:4px;image-rendering:pixelated}
+#vector{margin-top:9px;font-variant-numeric:tabular-nums;font-size:14px}
 @media(max-width:800px){article{grid-template-columns:1fr}main{width:min(550px,96vw)}section{padding:13px}}
 </style>
 <main>
-<header><div><small>SNAKE LAB　/　04</small><h1>行動リプレイ</h1></div><select id="clip" aria-label="試行の選択"></select></header>
+<header><div><small>SNAKE LAB　/　REPLAY</small><h1>行動リプレイ</h1></div><select id="clip" aria-label="試行の選択"></select></header>
 <div class="controls" id="compare"></div>
 <article><section>
 <canvas id="board" width="640" height="640" aria-label="行動直前の盤面"></canvas>
@@ -53,7 +57,12 @@ hr{border:0;border-top:1px solid #dce6e9;margin:16px 0}
 <p class="hint">スコアの推移と現在位置。盤面と数値は選択行動の実行前です。</p>
 <hr><h2>選択行動と Q 値</h2><div id="choices"></div>
 <p id="decision" aria-live="polite"></p>
-<p class="hint">▶ は実際の選択、薄橙は除外候補です。衝突判定は次の 1 手のみです。M1 は盤面のみ、M2 は尻尾の位置も参照します。</p>
+<p class="hint" id="legend">▶ は実際の選択、薄橙は除外候補です。衝突判定は次の 1 手のみです。M1 は盤面のみ、M2 は尻尾の位置も参照します。</p>
+<div id="inputs" hidden>
+<h2>O2　CNN 入力 <span class="hint">7 × 20 × 20　明色が 1、暗色が 0</span></h2>
+<div id="planes"></div><div id="vector"></div>
+<p class="hint">身体面は尻尾を含みます。危険度は移動で空く尻尾を考慮します。行動マスクなし。</p>
+</div>
 <hr><h2>終了直前へ移動</h2>
 <div class="controls" id="jumps"></div><p class="hint" id="detail" aria-live="polite"></p>
 </section></article>
@@ -69,10 +78,39 @@ function cell(pos,color,pad=2){
  ctx.fillStyle=color
  ctx.fillRect((pos%20)*32+pad,Math.floor(pos/20)*32+pad,32-pad*2,32-pad*2)
 }
+const maps=["頭","身体","餌","北","東","南","西"].map(label=>{
+ const box=document.createElement("div"), tile=document.createElement("canvas")
+ tile.width=tile.height=20;box.append(tile,label);el("planes").append(box)
+ return tile.getContext("2d")
+})
+function inputs(f){
+ const [head,food,dir,score]=f, v=f[11]
+ el("inputs").hidden=!v;el("legend").hidden=!!v
+ if(!v)return
+ maps.forEach((m,k)=>{
+   m.fillStyle=k===dir+3?"#62ddbd":"#102e40";m.fillRect(0,0,20,20)
+ })
+ function mark(k,pos){
+   maps[k].fillStyle=k===2?"#ff9386":"#62ddbd"
+   maps[k].fillRect(pos%20,Math.floor(pos/20),1,1)
+ }
+ mark(0,head);mark(2,food)
+ for(let n=1;n<score+3;n++){
+   const j=index-n
+   mark(1,j<0?210+j:clip.frames[j][0])
+ }
+ let lines=["H0　O2 のみ"]
+ if(v.length)lines=["O1　危険度（直進・左折・右折）　"+v.slice(0,3).join(" / ")]
+ if(v.length===11)lines.push("方向（北・東・南・西）　"+v.slice(3,7).join(" / "),
+   "餌の相対位置　x "+v[7].toFixed(4)+"　y "+v[8].toFixed(4),
+   "正規化距離　"+v[9].toFixed(4)+"　占有率　"+v[10].toFixed(4))
+ el("vector").innerText=lines.join("\n")
+}
 function show(i){
  index=Math.min(Math.max(0,i),clip.steps-1)
  el("seek").value=index
  const f=clip.frames[index], [head,food,dir,score,action,safe]=f
+ inputs(f)
  const mask=f[9]??7, raw=f[10]??action, labels=["直進","左折","右折"]
  const feedback=mask===0?"候補なし → 最大 Q に復帰":raw===action?"最大 Q を採用":"介入　"+labels[raw]+" → "+labels[action]
  el("decision").textContent=feedback+(mask!==7&&(safe&~mask)?" ／ 尻尾も除外":"")
@@ -123,7 +161,16 @@ function select(at){
      b.onclick=()=>{el("clip").value=String(i);select(index)}
      el("compare").append(b)
    })
-   if(clip.category!=="stage"){
+   if(clip.frames[0][11]){
+     clips.forEach((c,i)=>{
+       if(!c.frames[0][11]||c.trial.slice(-1)!==clip.trial.slice(-1)||c.transition!==clip.transition)return
+       const b=document.createElement("button")
+       b.textContent=c.trial.startsWith("Wide")?"H0":c.trial.slice(0,2)
+       b.setAttribute("aria-pressed",String(c===clip))
+       b.onclick=()=>{el("clip").value=String(i);select(index)}
+       el("compare").append(b)
+     })
+   }else if(clip.category!=="stage"){
      const b=document.createElement("button")
      b.textContent="次の介入";b.disabled=!clip.frames.some(f=>f[10]!==f[4])
      b.onclick=()=>{const j=clip.frames.findIndex((f,i)=>i>index&&f[10]!==f[4]);jump(j<0?clip.frames.findIndex(f=>f[10]!==f[4]):j)}

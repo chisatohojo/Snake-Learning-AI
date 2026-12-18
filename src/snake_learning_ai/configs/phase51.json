@@ -1,0 +1,12 @@
+{
+  "base": "phase4.json",
+  "method": "C",
+  "algorithm": "DDQN",
+  "features": {"H1": 3, "H2": 11},
+  "reuse": "Wide",
+  "fixed_step": 1000000,
+  "replay_seed": 1000000,
+  "action_mask": false,
+  "imitation": false,
+  "reward_shaping": false
+}

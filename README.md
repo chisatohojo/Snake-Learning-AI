@@ -30,6 +30,14 @@ py -m venv .venv
 
 [実験側の通知方法と動作確認](docs/PHASE5_0_REPORT.md)に短い CPU 試験の手順があります。過去の Phase のログだけでは進捗は表示されません。
 
+## Phase 5.1　ハイブリッド DDQN
+
+[結果と再現手順](docs/PHASE5_1_REPORT.md) · [固定比較表](docs/phase5_1-results/comparison.csv) · [学習曲線](docs/phase5_1-results/learning.png) · [入力比較ビューア](docs/phase5_1-results/viewer.html)
+
+広域 CNN に衝突危険度 3 要素（H1）または O1 全 11 要素（H2）を結合しました。固定比較で直前に安全な手があった衝突は、各 500 件中 H0 の 371 件から H1 の 21 件、H2 の 8 件に減りました。一方で全方向が衝突する局面での終了が増え、平均スコアは H0 が最も高くなりました。
+
+`docs/phase5_1-results/viewer.html` をローカルで開くと、同じ開発 seed・学習時点の H0 / H1 / H2 を手数を保って切り替えられます。選択した手が一方の再生範囲を超える場合は、その最終手を表示します。全時点のローカル版は `outputs/phase5_1/video/viewer.html` です。
+
 ## 手動プレイとリプレイ
 
 ```powershell
