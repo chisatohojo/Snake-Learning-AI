@@ -135,7 +135,7 @@ class Trainer:
     def greedy(self, obs):
         return self.online(torch.from_numpy(obs).to(self.device)).argmax().item()
 
-    def advance(self, until: int):
+    def advance(self, until: int, *, progress=None):
         config = self.config
         finished = []
         losses = []
@@ -159,6 +159,8 @@ class Trainer:
                 finished.append(dict(info, episode=self.completed_episodes, transition=step,
                                      episode_reward=self.episode_return))
                 self._reset_episode()
+            if progress is not None and (step % 32 == 0 or step == until):
+                progress.tick(step, self.updates)
         return finished, losses
 
     def identity(self):

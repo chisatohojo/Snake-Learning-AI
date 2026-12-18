@@ -58,7 +58,7 @@ def resources(device):
 
 
 @torch.inference_mode()
-def evaluate(trainer, name, seeds):
+def evaluate(trainer, name, seeds, *, progress=None):
     rows = []
     recordings = {}
     with trainer.wrapper(trainer.protocol.make_env()) as env:
@@ -86,6 +86,8 @@ def evaluate(trainer, name, seeds):
                              reward_total=rewards, policy_seconds=policy_time, env_seconds=env_time,
                              steps_per_food=episode.steps / episode.food_eaten if episode.food_eaten else None))
             recordings[seed] = actions
+            if progress is not None:
+                progress.evaluation(episode.food_eaten)
     selected = representative_episode(rows)["seed"]
     replay = Replay(selected, trainer.protocol.config, tuple(recordings[selected]))
     return rows, replay

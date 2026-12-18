@@ -14,6 +14,22 @@ py -m venv .venv
 
 学習・評価だけを実行する場合は `pip install -e .`、画面表示や RGB 出力も使う場合は `pip install -e '.[render]'` を選べます。`[test]` には描画テスト用の依存関係も含まれます。
 
+## Phase 5.0　実験の進捗モニター
+
+セットアップ後、リポジトリ直下の **`progress-monitor.bat` をダブルクリック**します。Tkinter を含む Windows 版 Python と `.venv` の環境を使います。モニターは読み取り専用です。いつでも閉じられ、学習は独立して続きます。
+
+起動時は最新の通知元を自動選択します。上部の一覧で出力先を固定でき、一覧にない場所は「フォルダー…」で選べます。「自動（現在の実験）」に戻すと、次の実験も追跡します。
+
+```powershell
+.\progress-monitor.bat --phase 5.0
+.\progress-monitor.bat --output "outputs\phase5_0"
+.\progress-monitor.bat --once
+```
+
+`--once` は GUI を開かずに現在の表示内容を JSON で出力します。通知は通常 6 秒ごとです。実行中に 20 秒を超えて更新が途絶えると「更新途絶」を表示します。学習が 100% に達しても、評価やテストなどが続く場合があります。
+
+[実験側の通知方法と動作確認](docs/PHASE5_0_REPORT.md)に短い CPU 試験の手順があります。過去の Phase のログだけでは進捗は表示されません。
+
 ## 手動プレイとリプレイ
 
 ```powershell
