@@ -2,6 +2,18 @@
 
 複数の AI 手法を同じルール、seed、評価指標で比較するためのオリジナル Snake 環境です。Gymnasium 環境 `SnakeGrid-v0`、手動プレイ、リプレイに加え、6 種類のベースラインと 3 種類の学習用観測を提供します。
 
+## 研究対象
+
+学習・評価・操作は本リポジトリの内部シミュレータ `SnakeGrid-v0` で完結します。外部ゲームへの応用、画面キャプチャー、外部入力制御は研究対象外です。Phase 8.0 の RGB 画像学習は実施しません。内部描画、RGB フレーム出力、O3 観測と既存テストは維持します。
+
+## Phase 9.0　広域 CNN-DDQN を 400 万遷移まで継続
+
+[実験レポート](docs/PHASE9_0_REPORT.md) · [学習曲線](docs/phase9_0-results/learning.png) · [固定比較](docs/phase9_0-results/comparison.csv) · [体長別分析](docs/phase9_0-results/length.png) · [リプレイ](docs/phase9_0-results/viewer.html)
+
+Phase 4.2 の完全チェックポイントを使い、Wide-A〜E に各 200 万遷移を追加しました。固定 100 seed での NN 単独平均は 100 万で 32.014 点、200 万で 36.714 点、300 万で 37.658 点、400 万で 38.620 点です。200 万から 400 万で体長 60 以上への到達は 10/500 件から 28/500 件に増えました。
+
+公開版 HTML を保存してブラウザで開くと、4 時点・A〜E・M0〜M2 を同じ開発盤面で比較できます。Wide-A の M0 は 10 万刻みで、全試行・全方式の 10 万刻みの記録は `outputs/phase9_0/video/viewer.html` で確認できます。
+
 ## Windows でのセットアップ
 
 Python 3.10 以上を使用します。VS Code では Python インタープリターに `.venv\Scripts\python.exe` を選択します。

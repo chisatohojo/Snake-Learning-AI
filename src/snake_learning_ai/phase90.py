@@ -1,0 +1,305 @@
+"""Read-only Phase 4.2 sources. Continue the same DDQN identity to an external stop."""
+import argparse
+from contextlib import contextmanager
+import hashlib
+from pathlib import Path
+import shutil
+from time import perf_counter, time
+
+import numpy as np
+import torch
+
+from . import phase42 as old
+from .cnn import CNNTrainer
+from .dqn import epsilon
+from .phase3 import Agent, configure, load_state, read, save_model, verified_checkpoint
+from .phase4 import SEEDS, config_for
+from .phase63 import ROOT as PROBES, develop
+from .phase63_probe import bank_id, load_banks, measure
+from .progress import Progress
+from .protocol import load_protocol
+from .training import memory, resources, write_json
+
+ROOT = Path("outputs/phase9_0")
+PUBLIC = Path("docs/phase9_0-results")
+START, END = 2_000_000, 4_000_000
+EXTRA = END - START
+INTERVAL, PERIOD = 10_000, 100_000
+NAMES = old.NAMES
+TOTAL = EXTRA*len(NAMES)
+FIXED = (1000000, START, 3000000, END)
+RESERVE = 4096
+
+
+def weights(name, step):
+    if step <= START:
+        return old.weights(name, step)
+    return ROOT/name/"models"/f"model-{step}.pt"
+
+
+def source(name):
+    return old.ROOT/name/"checkpoints"/f"step-{START}.pt"
+
+
+def agent(name, device, step):
+    result = Agent(weights(name, step), device)
+    if ((result.name, result.seed, result.steps, result.config) !=
+            (name, SEEDS[name[-1]], step, config_for("C"))):
+        raise ValueError(f"Invalid Wide model {name}/{step}")
+    return result
+
+
+def validate_count(step, updates):
+    if not START <= step <= END or updates != 497501+(step-START)//4:
+        raise ValueError(f"Invalid continuation counters {step}/{updates}")
+
+
+def same_state(left, right):
+    for key in ("online", "target", "buffer", "torch_rng", "cuda_rng"):
+        torch.testing.assert_close(left[key], right[key], rtol=0, atol=0)
+    torch.testing.assert_close(left["optimizer"]["state"], right["optimizer"]["state"], rtol=0, atol=0)
+    if (left.keys() != right.keys() or left["optimizer"]["param_groups"] != right["optimizer"]["param_groups"]
+            or any(left[k] != right[k] for k in left if k not in
+                   ("online", "target", "buffer", "torch_rng", "cuda_rng", "optimizer"))):
+        raise ValueError("Different environment, RNG, Adam or continuation state")
+
+
+def fingerprint(path):
+    return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+@contextmanager
+def recovered(name, path, step):
+    trainer = CNNTrainer("DDQN", SEEDS[name[-1]], config_for("C"), "cuda")
+    try:
+        trainer.restore(path)
+        validate_count(trainer.steps, trainer.updates)
+        adam = trainer.optimizer.state
+        if (step != trainer.steps or epsilon(step, trainer.config) != 0.05
+                or len(adam) != len(list(trainer.online.parameters()))
+                or any(v["step"].item() != trainer.updates for v in adam.values())
+                or sum(v.numel() for v in trainer.online.parameters()) != 244355
+                or not isinstance(trainer.online[-2], torch.nn.ReLU)):
+            raise ValueError(f"Invalid restored state {name}/{step}")
+        if trainer.actions:
+            buf = trainer.buffer
+            idx = np.arange(step-len(trainer.actions), step) % len(buf.data)
+            np.testing.assert_array_equal(buf.data[idx, 202], trainer.actions)
+            if (buf.data[idx, 203].astype(int)-1).sum() != trainer.episode_return:
+                raise ValueError("Active episode reward mismatch")
+            _, obs, *_ = buf.tensors(torch.from_numpy(buf.data[idx[-1:]]))
+            np.testing.assert_array_equal(obs[0].numpy(), trainer.obs)
+        yield trainer
+    finally:
+        trainer.env.close()
+
+
+def plan(bank):
+    manifest = read(old.ROOT/"manifest.json")
+    if (manifest["config"] != config_for("C") or manifest["device"] != "cuda" or manifest["end"] != START
+            or manifest["protocol"] != load_protocol().settings or manifest["torch"] != str(torch.__version__)
+            or "3050" not in torch.cuda.get_device_name() or read(PROBES/"design.json")["bank"] != bank_id(bank)):
+        raise ValueError("Unexpected hardware, configuration, protocol or diagnostic observations")
+    return dict(base="2d758d900b25cad9a5d3843bbe3308551029a514", start=START, until=END, seeds=SEEDS,
+                config=config_for("C"), protocol=manifest["protocol"], bank=bank_id(bank), fixed=list(FIXED),
+                sources={n: fingerprint(source(n)) for n in NAMES},
+                device=torch.cuda.get_device_name(), torch=str(torch.__version__))
+
+
+def diagnose(trainer, bank, start, previous, losses):
+    stats, _ = measure(trainer, bank, start, previous, losses)
+    stats["q_mean"] = stats["layers"][-1]["pre"][1]
+    stats["norm"] = float(np.mean([r[2] for r in losses]))
+    stats["weight_change"] = float(np.linalg.norm([layer["weight_delta"] for layer in stats["layers"]]))
+    return stats
+
+
+def pilot(p, bank):
+    folder = ROOT/"pilot"
+    folder.mkdir(exist_ok=True)
+    p.stage("pilot", method="Wide DDQN / CUDA", detail="元の設定・モデル・完全保存の照合")
+    design = plan(bank)
+    checks = {}
+    for name in NAMES:
+        p.update(trial=name, seed=SEEDS[name[-1]])
+        with recovered(name, source(name), START) as t:
+            path = folder/"roundtrip.pt"
+            t.save(path)
+            same_state(load_state(source(name)), load_state(path))
+            with torch.random.fork_rng(devices=[]):
+                model = agent(name, "cpu", START)
+            torch.testing.assert_close(model.online.state_dict(), t.online.state_dict(),
+                                       check_device=False, rtol=0, atol=0)
+            torch.testing.assert_close(t.online.state_dict(), t.target.state_dict(), rtol=0, atol=0)
+            checks[name] = dict(steps=t.steps, updates=t.updates, episode_seed=t.episode_seed,
+                                actions=len(t.actions), completed=t.completed_episodes,
+                                model=fingerprint(weights(name, START)))
+            print(name, checks[name], flush=True)
+    write_json(folder/"recovery.json", checks)
+    name = NAMES[0]
+    p.stage("pilot", trial=name, seed=SEEDS["A"], detail="復元後の速度・診断非干渉・メモリ検証")
+    samples = []
+    for diagnostic in (False, True):
+        with recovered(name, source(name), START) as t:
+            t.advance(START+500)
+            previous = {k: x.clone() for k, x in t.online.state_dict().items()}
+            begin = perf_counter()
+            for j in range(8):
+                if memory()["commit_free_mib"] < RESERVE+384:
+                    raise MemoryError("Low commit during pilot")
+                episodes, metrics = t.advance(t.steps+500)
+                if diagnostic and j == 3:
+                    write_json(folder/"probe.json", diagnose(t, bank, START+500, previous, metrics))
+                samples.append(resources("cuda"))
+            elapsed = perf_counter()-begin
+            dest = folder/f"pilot-{int(diagnostic)}.pt"
+            t.save(dest)
+            if not diagnostic:
+                speed = 4000/elapsed
+            else:
+                same_state(load_state(dest), load_state(folder/"pilot-0.pt"))
+                speed = min(speed, 4000/elapsed)
+    result = dict(speed=speed, train_estimate_s=TOTAL/speed, disk_gib=shutil.disk_usage(ROOT).free/2**30,
+                  min_commit_mib=min(r["commit_free_mib"] for r in samples),
+                  **{k: max(r[k] for r in samples) for k in ("rss_mib", "vram_used_mib", "peak_reserved_mib")})
+    write_json(ROOT/"design.json", design)
+    write_json(folder/"resources.json", samples)
+    write_json(ROOT/"pilot.json", result)
+    print(result, flush=True)
+    p.wait("全5試行の完全復元・パイロット検証済み", "追加1,000万遷移へ")
+
+
+class AddedProgress:
+    """Absolute trainer counter, incremental budget for the Phase 9.0 dashboard."""
+
+    def __init__(self, p, index, t):
+        self.p = p
+        p.training(NAMES[index], t.seed, completed_steps=index*EXTRA, steps=t.steps-START,
+                   budget=EXTRA, updates=t.updates, method=f"Wide DDQN · 累計 {t.steps:,}",
+                   done_trials=index, unit="追加遷移", cumulative=t.steps)
+
+    def tick(self, steps, updates):
+        self.p.tick(steps-START, updates)
+        self.p.update(cumulative=steps, method=f"Wide DDQN · 累計 {steps:,}")
+
+
+def save_block(t, folder, episodes, metrics, seconds, minimum, p):
+    validate_count(t.steps, t.updates)
+    p.stage("saving", detail=f"追加 {t.steps-START:,} / 累計 {t.steps:,} · 完全保存")
+    log = dict(trial=folder.name, seed=t.seed, transition=t.steps, updates=t.updates,
+               completed_episodes=t.completed_episodes, train_seconds=seconds,
+               steps_per_second=4*len(metrics)/seconds, min_commit_free_mib=minimum,
+               batch_count=len(metrics), **dict(zip(("loss", "mean_q", "norm"), np.mean(metrics, axis=0).tolist())),
+               **resources("cuda"))
+    write_json(folder/f"step-{t.steps}.episodes", episodes)
+    write_json(folder/f"step-{t.steps}.json", log)
+    verified_checkpoint(t, folder/"checkpoints", log)
+    p.update(checkpoint=str(folder/"checkpoints"/f"step-{t.steps}.pt"))
+
+
+def train_trial(p, bank, index, name):
+    folder = ROOT/name
+    folder.mkdir(exist_ok=True)
+    saves = sorted((folder/"checkpoints").glob("step-*.json"))
+    path = saves[-1].with_suffix(".pt") if saves else source(name)
+    begin = read(saves[-1])["transition"] if saves else START
+    p.stage("saving", trial=name, seed=SEEDS[name[-1]], detail=f"{name} 累計 {begin:,} から復元",
+            checkpoint=str(path), trial_steps=begin-START, trial_total=EXTRA,
+            transitions=index*EXTRA+begin-START, done_trials=index)
+    with recovered(name, path, begin) as t:
+        while True:
+            if t.steps > START and t.steps % PERIOD == 0:
+                offset = (index*20+(t.steps-START)//PERIOD-1)*50
+                with torch.random.fork_rng(devices=[0]):
+                    develop(p, name, folder, t.steps, offset, agent)
+            if t.steps == END:
+                break
+            if memory()["commit_free_mib"] < RESERVE+384:
+                p.wait("コミット残量低下・保存済み", "空き確保後に train で再開")
+                return False
+            counter = AddedProgress(p, index, t)
+            previous = t.steps//INTERVAL*INTERVAL
+            end = previous+INTERVAL
+            episodes, metrics = [], []
+            elapsed, minimum = 0., float("inf")
+            if t.steps > previous:
+                log = read(folder/f"step-{t.steps}.json")
+                episodes = read(folder/f"step-{t.steps}.episodes")
+                metrics = [(log["loss"], log["mean_q"], log["norm"])]*log["batch_count"]
+                elapsed, minimum = log["train_seconds"], log["min_commit_free_mib"]
+            while t.steps < end:
+                before = perf_counter()
+                rows, batch = t.advance(min(t.steps+500, end), progress=counter)
+                elapsed += perf_counter()-before
+                episodes.extend(rows)
+                metrics.extend(batch)
+                minimum = min(minimum, memory()["commit_free_mib"])
+                if minimum < RESERVE+256 and t.steps < end:
+                    save_block(t, folder, episodes, metrics, elapsed, minimum, p)
+                    p.wait("コミット残量低下・途中保存済み", "空き確保後に train で再開")
+                    return False
+            if len(metrics) != INTERVAL//4:
+                raise ValueError("Missing update metrics")
+            if end % PERIOD == 0:
+                p.stage("aggregation", detail=f"{name} / {end:,} · Q値・活性化・勾配診断")
+                old_weights = load_state(weights(name, end-PERIOD))["online"]
+                previous_weights = {k: v.to("cuda") for k, v in old_weights.items()}
+                history = [read(folder/f"step-{j}.json") for j in range(end-PERIOD+INTERVAL, end, INTERVAL)]
+                stats = diagnose(t, bank, end-PERIOD, previous_weights,
+                                 [(r["loss"], r["mean_q"], r["norm"]) for r in history]+[np.mean(metrics, axis=0)])
+                write_json(folder/f"probe-{end}.json", stats)
+                save_model(folder/"models", name, end, t.seed, t.config, t.online)
+                print(name, end, t.updates, round(INTERVAL/elapsed), flush=True)
+            save_block(t, folder, episodes, metrics, elapsed, minimum, p)
+        write_json(folder/"finished.json", dict(steps=t.steps, updates=t.updates, end=time()))
+        p.update(done_trials=index+1)
+    return True
+
+
+def train(p, bank):
+    marker = ROOT/"training.json"
+    if not marker.exists():
+        write_json(marker, dict(start=time()))
+    for i, name in enumerate(NAMES):
+        completed = ROOT/name/"finished.json"
+        if not completed.exists():
+            if not train_trial(p, bank, i, name):
+                return
+            torch.cuda.empty_cache()
+        validate_count(END, read(completed)["updates"])
+    p.stage("trained", transitions=TOTAL, done_trials=5, evaluated=5000)
+    p.wait("追加学習と開発評価完了", "復元再計算・固定評価・検証へ")
+
+
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("mode", choices=["pilot", "train", "restore", "compare", "verify", "report", "replay"])
+    mode = parser.parse_args().mode
+    with Progress(ROOT, "9.0", resume=(ROOT/"status.json").exists(), total_trials=5,
+                  total_transitions=TOTAL, total_evaluations=11000) as p, configure("cuda", 1):
+        if memory()["commit_free_mib"] < RESERVE+1536:
+            p.wait("コミット残量低下", "4 GiB と起動余裕を確保して再開")
+            return
+        bank = load_banks(PROBES, "cuda")
+        if mode == "pilot":
+            return pilot(p, bank)
+        if plan(bank) != read(ROOT/"design.json") or not read(ROOT/"pilot.json")["speed"]:
+            raise ValueError("Design or source mismatch")
+        if mode == "train":
+            return train(p, bank)
+        if any(read(ROOT/name/"finished.json")["steps"] != END for name in NAMES):
+            raise ValueError("Missing completed trial")
+        if mode in ("restore", "compare", "verify"):
+            from .phase90_eval import run
+            return run(p, mode)
+        if read(ROOT/"verified.json")["episodes"] != 4000 or len(read(ROOT/"restored.json")) != 5:
+            raise ValueError("Unverified results")
+        if mode == "report":
+            from .phase90_report import publish
+        else:
+            from .phase90_media import publish
+        publish(p)
+
+
+if __name__ == "__main__":
+    main()

@@ -289,6 +289,39 @@ function evolutionControls(){
  ctx.fillStyle="#ba4c21";ctx.fillRect(x(clip.selected),7,4,135)
  el("scale").textContent="緑は最高、青は平均、橙は選出時点。縦軸 0〜"+high+"、横軸 0〜200万遷移。各世代の評価盤面は異なります。"
 }
+function wideControls(){
+ const target=el("compare"), pool=clips.filter(c=>c.group==="wide")
+ const list=pool.filter(c=>c.seed===clip.seed&&c.example===clip.example)
+ function change(c){
+   el("clip").value=String(clips.indexOf(c));select(index)
+ }
+ function link(label,c){
+   const b=document.createElement("button")
+   b.textContent=label;b.disabled=!c;b.setAttribute("aria-pressed",String(c===clip))
+   b.onclick=()=>change(c);target.append(b)
+ }
+ const heading=document.createElement("strong")
+ heading.textContent=clip.trial+" · "+clip.transition/10000+"万 · "+clip.example
+ target.append(heading)
+ const stages=list.filter(c=>c.trial===clip.trial&&c.category===clip.category).sort((a,b)=>a.transition-b.transition)
+ for(const n of [1,2,3,4])link(n*100+"万",stages.find(c=>c.transition===n*1000000))
+ const menu=document.createElement("select")
+ menu.id="modelStep";menu.setAttribute("aria-label","学習遷移数")
+ stages.forEach((c,i)=>menu.add(new Option(c.transition.toLocaleString()+" 遷移",i,false,c===clip)))
+ menu.onchange=()=>change(stages[+menu.value]);target.append(menu)
+ const at=list.filter(c=>c.transition===clip.transition)
+ for(const k of "ABCDE")link(k,at.find(c=>c.trial.endsWith(k)&&c.category===clip.category))
+ for(const m of ["M0","M1","M2"])link(m,at.find(c=>c.trial===clip.trial&&c.category===m))
+ const intervention=document.createElement("button"), hit=f=>f[10]!==f[4]
+ intervention.textContent="次の介入";intervention.disabled=!clip.frames.some(hit)
+ intervention.onclick=()=>{
+   const next=clip.frames.findIndex((f,j)=>j>index&&hit(f))
+   jump(next<0?clip.frames.findIndex(hit):next)
+ }
+ target.append(intervention)
+ if(clip.seed!==1000000)link("共通盤面",pool.find(c=>c.seed===1000000&&c.trial===clip.trial&&
+   c.transition===clip.transition&&c.category===clip.category))
+}
 function activationControls(){
  const target=el("compare")
  const caption=document.createElement("strong")
@@ -398,6 +431,7 @@ function select(at){
  el("compare").replaceChildren()
  el("ancestry").hidden=true
  if(clip.series==="evolution")evolutionControls()
+ else if(clip.group==="wide")wideControls()
  else if(clip.group)activationControls()
  else if(clip.series){
    const title=document.createElement("b")
