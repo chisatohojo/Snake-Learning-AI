@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "seed": 1000001,
+  "config": {
+    "width": 20,
+    "height": 20,
+    "max_steps_without_food": 400
+  },
+  "actions": [
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ]
+}

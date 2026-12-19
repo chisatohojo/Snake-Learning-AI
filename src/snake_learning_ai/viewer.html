@@ -49,6 +49,11 @@ hr{border:0;border-top:1px solid #dce6e9;margin:16px 0}
 <button id="prev" aria-label="前の手">◀</button><button id="play">再生</button><button id="next" aria-label="次の手">▶</button>
 <select id="fps" aria-label="毎秒の手数"><option>2</option><option selected>10</option><option>30</option><option>60</option></select> 手/秒
 </div><output id="step"></output></div>
+<div id="network" hidden>
+<hr><div class="between"><strong id="structure"></strong><select id="wire" aria-label="接続の詳細" style="max-width:52%"></select></div>
+<canvas id="graph" width="1040" height="572" aria-label="NEAT の接続と各ノード出力"></canvas>
+<p class="hint">左から O1、隠れノード、行動選好値。緑は正、橙は負、太さは絶対値、破線は無効な接続。選択行動を緑枠で表示します。</p>
+</div>
 <div id="ancestry" hidden>
 <hr><div class="between"><strong id="identity"></strong><strong id="fitness"></strong></div>
 <p id="actual"></p><p id="origin" class="hint"></p>
@@ -189,6 +194,31 @@ function drawUnits(f){
  }
  rates.fillStyle="#bd3951";rates.fillRect(x(index),18,3,182)
 }
+function drawTopology(frame){
+ const section=el("network")
+ section.hidden=clip.family!=="NEAT"
+ if(section.hidden)return
+ const ctx=el("graph").getContext("2d"), entries=Object.entries(clip.topology.edges)
+ const xy=i=>[92+clip.coords[i][0]*856,10+clip.coords[i][1]*552]
+ ctx.fillStyle="#f1f6f6";ctx.fillRect(0,0,1040,572)
+ const selected=el("wire").value
+ for(const [k,[i,j,w,on]] of entries){
+   const active=k===selected
+   ctx.globalAlpha=selected&&!active ? .14 : active ? 1 : .64
+   ctx.strokeStyle=w<0?"#cf5621":"#017567"
+   ctx.setLineDash(on?[]:[8,7]);ctx.lineWidth=(active?5:1)+Math.min(6,Math.abs(w)*1.25)
+   ctx.beginPath();ctx.moveTo(...xy(i));ctx.lineTo(...xy(j));ctx.stroke()
+ }
+ ctx.globalAlpha=1;ctx.setLineDash([]);ctx.font="bold 22px monospace";ctx.textAlign="center"
+ const ids=Object.keys(clip.topology.nodes).map(Number).sort((a,b)=>a-b)
+ for(const i of Object.keys(clip.coords).map(Number)){
+   const [x,y]=xy(i), value=i<11?frame[11][i]:frame[12][ids.indexOf(i)]
+   const label=i<11?"I"+i:i<14?["直","左","右"][i-11]:"#"+i
+   ctx.fillStyle=i>=14?"#614583":i<11?"#244450":frame[4]===i-11?"#007565":"#223f6e"
+   ctx.fillRect(x-88,y-20,176,40)
+   ctx.fillStyle="white";ctx.fillText(label+" "+value.toFixed(3),x,y+7,168)
+ }
+}
 function evolutionControls(){
  const target=el("compare"), key=clip.trial.slice(-1)
  const options=clips.filter(c=>c.series==="evolution")
@@ -213,7 +243,7 @@ function evolutionControls(){
    target.append(select)
  }
  const pair=standard.filter(c=>c.training_seed===clip.training_seed)
- for(const family of ["GA","DDQN"]){
+ for(const family of (options.some(c=>c.family==="NEAT")?["NEAT","GA","DDQN"]:["GA","DDQN"])){
    const same=pair.filter(c=>c.family===family&&c.category===clip.category)
    const match=same.find(c=>c.transition===clip.transition)
    link(family+(match?"":" 100万"),match||same.find(c=>c.transition===1000000))
@@ -226,17 +256,26 @@ function evolutionControls(){
  }
  const stages=pair.filter(c=>c.trial===clip.trial&&c.category===clip.category).sort((a,b)=>a.transition-b.transition)
  menu("学習遷移数",stages,c=>c.transition?c.transition/10000+"万 遷移":"初期個体 #0")
- const ga=options.filter(c=>c.trial==="GA-"+key)
+ const ga=options.filter(c=>c.trial===(clip.family==="NEAT"?"NEAT-":"GA-")+key)
  link("初期個体",ga.find(c=>c.sample==="initial"&&c.category===clip.category))
  link("好例",ga.find(c=>c.sample==="best"))
  link("低得点例",ga.find(c=>c.sample==="worst"))
  menu("世代別 M0",ga.filter(c=>c.sample==="generation"),c=>"第"+c.generation+"世代 · "+c.score+"点")
- const genetic=clip.family==="GA"
+ const genetic=clip.family==="GA"||clip.family==="NEAT"
  el("ancestry").hidden=!genetic
  if(!genetic)return
  const o=clip.origin
  el("identity").textContent=clip.generation?"第 "+clip.generation+" 世代　最優秀 #"+clip.individual:"ランダム初期個体 #0"
  el("fitness").textContent=clip.fitness===null?"未評価":"Fitness "+clip.fitness.toFixed(2)
+ if(clip.family==="NEAT"){
+   const edges=Object.entries(clip.topology.edges), wire=el("wire")
+   el("structure").textContent="種 #"+o.species+"　隠れ "+(Object.keys(clip.topology.nodes).length-3)+"　有効 "+edges.filter(e=>e[1][3]).length+"/"+edges.length
+   wire.replaceChildren(new Option("全接続を表示",""))
+   for(const [k,[i,j,w,on]] of edges)
+     wire.add(new Option("#"+k+"　"+i+"→"+j+"　"+w.toFixed(4)+(on?"":" 無効"),k))
+   wire.onchange=()=>drawTopology(clip.frames[index])
+   el("origin").textContent=(o.parents.length?"親 #"+o.parents.join(" · #")+"　親の種 #"+o.parent_species+"　変異 "+Object.values(o.mutations).flat().length+" 件":"ランダム初期化")+"　保持 "+o.age+" 世代"
+ }else
  el("origin").textContent=(o.parents.length?"親 #"+o.parents.join(" · #")+"　"+(o.crossed?"交叉あり":"交叉なし")+"　誕生時の変異 "+o.mutations+" 箇所":"ランダム初期化")+
    "　保持 "+o.age+" 世代"
  el("actual").textContent="選出時 "+clip.selected.toLocaleString()+" 遷移　／　"+(clip.sample==="generation"?"世代完了時":"予算 "+clip.transition.toLocaleString()+" 遷移")
@@ -305,11 +344,12 @@ function show(i){
  el("seek").value=index
  const f=clip.frames[index], [head,food,dir,score,action,safe]=f
  inputs(f)
+ drawTopology(f)
  rewardPanel(f)
  drawUnits(f)
  const mask=f[9]??7, raw=f[10]??action, labels=["直進","左折","右折"]
- const maximum=clip.family==="GA"?"最大選好値":"最大 Q"
- el("outputTitle").textContent=clip.family==="GA"?"選択行動と行動選好値":"選択行動と Q 値"
+ const maximum=["GA","NEAT"].includes(clip.family)?"最大選好値":"最大 Q"
+ el("outputTitle").textContent=["GA","NEAT"].includes(clip.family)?"選択行動と行動選好値":"選択行動と Q 値"
  const feedback=mask===0?"候補なし → "+maximum+" に復帰":raw===action?maximum+" を採用":"介入　"+labels[raw]+" → "+labels[action]
  el("decision").textContent=feedback+(mask!==7&&(safe&~mask)?" ／ 尻尾も除外":"")
  el("step").textContent=(index+1)+" / "+clip.steps

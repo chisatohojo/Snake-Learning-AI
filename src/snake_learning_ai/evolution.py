@@ -149,10 +149,16 @@ class Evolution:
         self.gen_start = self.steps
         self._reset()
 
+    def _network(self, genome):
+        return policy(genome, self.device)
+
+    def _action(self):
+        return int(self.net(torch.from_numpy(self.obs).to(self.device)).argmax())
+
     def _reset(self):
         self.obs, _ = self.env.reset(seed=self.seeds[len(self.scores)])
         if not self.scores:
-            self.net = policy(self.genes[len(self.rows)], self.device)
+            self.net = self._network(self.genes[len(self.rows)])
 
     def _complete(self):
         scores = np.array([r["fitness"] for r in self.rows])
@@ -174,8 +180,7 @@ class Evolution:
         if not self.steps <= limit <= GA["budget"]:
             raise ValueError("Invalid transition boundary")
         while self.steps < limit:
-            values = self.net(torch.from_numpy(self.obs).to(self.device))
-            action = int(values.argmax())
+            action = self._action()
             if trace is not None:
                 trace.append(action)
             self.actions.append(action)

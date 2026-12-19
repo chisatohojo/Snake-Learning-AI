@@ -1,9 +1,11 @@
 """Measured, transition-limited O1 GA experiments."""
 import argparse
+import hashlib
 from pathlib import Path
 from statistics import mean
 from time import perf_counter, time
 
+import numpy as np
 import torch
 
 from .evolution import COUNT, GA, IDENTITY, N, PLAN, Evolution, atomic_save, policy
@@ -66,7 +68,10 @@ def check_model(expected, stored):
     if expected.keys() != stored.keys() or any(
             expected[k] != stored[k] for k in expected if k != "genes"):
         raise ValueError("Generation metadata mismatch")
-    torch.testing.assert_close(expected["genes"], stored["genes"], rtol=0, atol=0)
+    if torch.is_tensor(expected["genes"]):
+        torch.testing.assert_close(expected["genes"], stored["genes"], rtol=0, atol=0)
+    elif expected["genes"] != stored["genes"]:
+        raise ValueError("Structural genome mismatch")
 
 
 def summary(model):
@@ -112,18 +117,19 @@ def pilot(p):
 
 
 @torch.inference_mode()
-def develop(p, run, name, trial_index):
+def develop(p, run, name, trial_index, *, root=None, agent_factory=Individual):
+    root = root or ROOT
     budget = run.steps
     selected = run.winner(budget)
-    path = model_path(name, budget)
+    path = root/name/"models"/f"model-{budget:07d}.pt"
     if path.exists():
         saved = load_state(path)
         check_model(selected, saved)
     else:
         atomic_save(path, selected)
-    net = policy(selected["genes"])
+    agent = agent_factory(name, selected)
     seeds = list(PROTOCOL.seeds("development"))
-    journal = ROOT/name/f"development-{budget}.json"
+    journal = root/name/f"development-{budget}.json"
     rows = read(journal) if journal.exists() else []
     if [r["seed"] for r in rows] != seeds[:len(rows)]:
         raise ValueError("Invalid development cursor")
@@ -133,7 +139,7 @@ def develop(p, run, name, trial_index):
         for seed in seeds[len(rows):]:
             obs, _ = env.reset(seed=seed)
             while True:
-                obs, _, done, truncated, info = env.step(int(net(torch.from_numpy(obs)).argmax()))
+                obs, _, done, truncated, info = env.step(agent.greedy(obs))
                 if done or truncated:
                     break
             rows.append(info)
@@ -160,18 +166,21 @@ def display(run):
                 detail=f"{label} 最高 {fmt(top)} / 平均 {fmt(avg)} · 個体内 {len(run.scores)+1}/{COUNT} 話")
 
 
-def train_trial(p, name, index):
-    folder = ROOT/name
+def train_trial(p, name, index, *, root=ROOT, engine=Evolution, agent_factory=Individual,
+                telemetry=display, identity=IDENTITY):
+    folder = root/name
     folder.mkdir(exist_ok=True)
-    run = Evolution(SEEDS[name[-1]])
-    directory = checkpoint_dir(name)
+    run = engine(SEEDS[name[-1]])
+    directory = folder/"checkpoints"
     saves = sorted(directory.glob("step-*.pt"))
     if saves:
         run.restore(saves[-1])
         p.stage("saving", detail=f"{name} 保存点から復元 {run.steps:,}", checkpoint=str(saves[-1]))
     else:
-        atomic_save(model_path(name, 0), dict(training_seed=run.seed, budget=0, identity=IDENTITY,
-                    generation=0, steps=0, id=0, origin=run.members[0], fitness=None, genes=run.genes[0].clone()))
+        initial = run.genes[0]
+        atomic_save(folder/"models"/"model-0000000.pt", dict(
+            training_seed=run.seed, budget=0, identity=identity, generation=0, steps=0, id=0,
+            origin=run.members[0], fitness=None, genes=initial.clone() if torch.is_tensor(initial) else initial))
     marks = folder/"resources.json"
     records = read(marks) if marks.exists() else []
     records = [r for r in records if r["steps"] <= run.steps]
@@ -190,7 +199,7 @@ def train_trial(p, name, index):
         minimum = available()
         while True:
             if run.steps in DEV and len(run.development) == DEV.index(run.steps):
-                develop(p, run, name, index)
+                develop(p, run, name, index, root=root, agent_factory=agent_factory)
                 save()
             if run.steps == BUDGET:
                 break
@@ -202,8 +211,8 @@ def train_trial(p, name, index):
                 p.wait("Windows コミット残量低下・保存済み", "4 GiB と保存用余裕を確保して train を再開")
                 return False
             speed = (run.steps-base)/(now-start) if run.steps > base else None
-            values = dict(**display(run), trial_steps=run.steps, transitions=offset+run.steps, speed=speed,
-                          remaining_s=(len(TRIALS)*BUDGET-offset-run.steps)/speed if speed else None)
+            values = dict(**telemetry(run), trial_steps=run.steps, transitions=offset+run.steps, speed=speed,
+                          remaining_s=(len(SEEDS)*BUDGET-offset-run.steps)/speed if speed else None)
             if p.state["stage"] != "training":
                 p.stage("training", **values)
             elif now-notified >= 1:
@@ -233,50 +242,51 @@ def train_trial(p, name, index):
         run.env.close()
 
 
-def train(p):
-    if not (ROOT/"training.json").exists():
-        write_json(ROOT/"training.json", dict(start=time(), identity=IDENTITY))
-    for i, name in enumerate(TRIALS):
-        final = ROOT/name/"finished.json"
-        if not final.exists() and not train_trial(p, name, i):
+def train(p, *, trials=TRIALS, root=ROOT, identity=IDENTITY, **kwargs):
+    if not (root/"training.json").exists():
+        write_json(root/"training.json", dict(start=time(), identity=identity))
+    for i, name in enumerate(trials):
+        final = root/name/"finished.json"
+        if not final.exists() and not train_trial(p, name, i, root=root, identity=identity, **kwargs):
             return
         if read(final)["steps"] != BUDGET:
             raise ValueError("Missing training transitions")
         p.update(done_trials=i+1)
-    p.stage("trained", transitions=BUDGET*len(TRIALS), evaluated=5000)
+    p.stage("trained", transitions=BUDGET*len(trials), evaluated=5000)
     p.wait("全試行と開発評価完了", "固定比較と再現性検証へ")
 
 
-def verify_models(name):
-    paths = sorted(checkpoint_dir(name).glob("step-*.pt"))
+def verify_models(name, *, root=ROOT, engine=Evolution):
+    paths = sorted((root/name/"checkpoints").glob("step-*.pt"))
     if len(paths) != 2:
         raise ValueError("Invalid checkpoint rotation")
-    run = Evolution(SEEDS[name[-1]])
+    run = engine(SEEDS[name[-1]])
     run.restore(paths[-1])
-    if (run.steps != BUDGET or run.history != read(ROOT/name/"history.json")
+    if (run.steps != BUDGET or run.history != read(root/name/"history.json")
             or len(run.development) != len(DEV)):
-        raise ValueError("Incomplete GA experiment")
+        raise ValueError("Incomplete evolution experiment")
     for step in DEV:
-        check_model(run.winner(step), load_state(model_path(name, step)))
+        check_model(run.winner(step), load_state(root/name/"models"/f"model-{step:07d}.pt"))
     run.env.close()
 
 
-def fixed(p, verify):
+def fixed(p, verify, *, trials=TRIALS, root=ROOT, engine=Evolution, agent_factory=Individual):
     count = 0
     start = time()
     seeds = list(PROTOCOL.seeds("comparison"))
-    for name in TRIALS:
+    for name in trials:
         if verify:
-            verify_models(name)
+            verify_models(name, root=root, engine=engine)
+        family = name.split("-")[0]
         for step in GA["fixed"]:
-            model = load_state(model_path(name, step))
-            agent = Individual(name, model)
-            path = ROOT/name/f"fixed-{step}.json"
+            model = load_state(root/name/"models"/f"model-{step:07d}.pt")
+            agent = agent_factory(name, model)
+            path = root/name/f"fixed-{step}.json"
             expected = read(path) if path.exists() else None
             if verify and not expected:
                 raise ValueError("Missing evaluation")
             p.stage("test" if verify else "evaluation", trial=name, seed=SEEDS[name[-1]],
-                    generation=model["generation"], method=f"GA {step:,} · 個体 ID {model['id']}",
+                    generation=model["generation"], method=f"{family} {step:,} · 個体 ID {model['id']}",
                     evaluated=8000 if verify else 5000+count,
                     detail=("再現性検証" if verify else "固定評価") + f" M0・M1・M2 / {count} 件済み")
             records = []
@@ -284,7 +294,9 @@ def fixed(p, verify):
                 for seed in seeds:
                     for mode in MODES:
                         row = play(agent, env, seed, mode)
-                        result = describe(row, f"GA-{step}", seeds=SEEDS)
+                        result = describe(row, f"{family}-{step}", seeds=SEEDS)
+                        if family == "NEAT":
+                            result["preference_digest"] = hashlib.sha256(np.asarray(row["q"], "<f8").tobytes()).hexdigest()
                         result.update(analyze(row, dict(move=0., revisit=0.)))
                         result.update(budget=step, selection_steps=model["steps"],
                                       generation=model["generation"], individual=model["id"], fitness=model["fitness"])
@@ -302,7 +314,7 @@ def fixed(p, verify):
             print(name, step, count, flush=True)
     if count != 3000:
         raise ValueError("Incomplete matrix")
-    write_json(ROOT/("verified.json" if verify else "evaluated.json"), dict(episodes=count, seconds=time()-start))
+    write_json(root/("verified.json" if verify else "evaluated.json"), dict(episodes=count, seconds=time()-start))
     p.wait("再現確認済み" if verify else "固定評価完了", "再現検証・集計・Git 反映")
 
 

@@ -62,6 +62,14 @@ T は学習時、M は推論時の候補選択方式です。0 は全行動、1 
 
 `docs/phase6_2-results/viewer.html` を開くと、同じ seed で R0〜R2 と M0〜M2 を比較できます。各手のゲーム報酬と学習用換算を確認し、「循環の開始」で身体順序まで一致する再訪へ移動できます。全時点版は `outputs/phase6_2/video/viewer.html` にあります。
 
+## Phase 7.1　NEAT で構造と重みを進化
+
+[実験レポート](docs/PHASE7_1_REPORT.md) · [対応比較](docs/phase7_1-results/paired.csv) · [構造の変化](docs/phase7_1-results/complexity.png) · [進化リプレイ](docs/phase7_1-results/viewer.html)
+
+11 入力・隠れノードなしの 32 個体から開始し、5 試行で 1,000 万遷移を実行しました。全試行で GA より初回の餌獲得が早く、200 万遷移の NN 単独平均は NEAT が 0.632 点、GA が 2.528 点でした。
+
+公開版 HTML をブラウザで開くと、NEAT・GA・O1-DDQN を切り替えられます。NEAT では接続を選んで重みと有効状態を確認できます。全完了世代を収録したローカル版は `outputs/phase7_1/video/viewer.html` です。
+
 ## Phase 7.0　遺伝的アルゴリズムで重みを進化
 
 [実験レポート](docs/PHASE7_0_REPORT.md) · [固定評価](docs/phase7_0-results/comparison.csv) · [学習曲線](docs/phase7_0-results/learning.png) · [進化リプレイ](docs/phase7_0-results/viewer.html)
