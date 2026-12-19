@@ -155,14 +155,14 @@ def compare_archive(name, trainer, bank):
     return differences
 
 
-def develop(p, name, folder, step, offset):
+def develop(p, name, folder, step, offset, agent_loader=load_agent):
     path = folder/f"development-{step}"
     marker = path/"summary.json"
     p.update(evaluated=offset)
     if not marker.exists():
         p.stage("evaluation", detail=f"{name} / 開発 M0 / {step:,}")
         with torch.random.fork_rng(devices=[]):
-            agent = load_agent(name, "cuda", step)
+            agent = agent_loader(name, "cuda", step)
         rows, replay = evaluate(agent, name, agent.protocol.seeds("development"), progress=p)
         write_table(path/"episodes", rows)
         replay.save(path/"replay.json")
@@ -173,13 +173,14 @@ def develop(p, name, folder, step, offset):
     p.update(evaluated=offset+50)
 
 
-def run_trial(p, bank, name, index, offset):
-    folder = ROOT/name
+def run_trial(p, bank, name, index, offset, *, root=ROOT, trainer_factory=trainer_for,
+              agent_loader=load_agent, signed=False):
+    folder = root/name
     folder.mkdir(exist_ok=True)
     checkpoints = folder/"checkpoints"
-    seed = seed_for(name)
     total = budget(name)
-    session = trainer_for(name)
+    session = trainer_factory(name)
+    seed = session.seed
     cfg = session.config
     stages = EARLY if name in SHORT else EARLY+LATE
     generations = sorted(checkpoints.glob("step-*.json"))
@@ -191,12 +192,17 @@ def run_trial(p, bank, name, index, offset):
         if session.steps != read(generations[-1])["transition"]:
             raise ValueError("Checkpoint boundary mismatch")
         start = max(t for t in stages if t <= session.steps)
-        previous = {k: v.to("cuda") for k, v in load_state(weights(name, start))["online"].items()}
+        saved_model = folder/"models"/f"model-{start:07d}.pt"
+        previous = {k: v.to("cuda") for k, v in load_state(saved_model)["online"].items()}
         p.stage("training", checkpoint=str(path), detail=f"{name} 復元 / {session.steps:,}")
     version = "6.3.0" if name in SHORT else "6.3.1"
-    p.update(method=f"{version} / {' · '.join(condition(name))} DDQN", trial=name, seed=seed,
+    completed = index if signed else max(0, index-len(SHORT))
+    if signed:
+        version = "6.4"
+    method = "R0 · Leaky ReLU" if signed else " · ".join(condition(name))
+    p.update(method=f"{version} / {method} DDQN", trial=name, seed=seed,
              done_trials=index, trial_steps=session.steps, trial_total=total, transitions=offset+session.steps,
-             updates=session.updates, evaluated=max(0, index-len(SHORT))*500)
+             updates=session.updates, evaluated=completed*500)
     last = resources("cuda")
     progress = []
     # On resume include per-interval losses persisted since the previous diagnostic.
@@ -207,7 +213,7 @@ def run_trial(p, bank, name, index, offset):
         nonlocal start, previous, progress
         p.stage("aggregation", detail=f"{version} / {name} / {step:,} 活性化・勾配診断")
         diag, previous = measure(session, bank, start, previous, progress,
-                                 unit_path=folder/f"units-{step:07d}.npz")
+                                 unit_path=folder/f"units-{step:07d}.npz", signed=signed)
         if name in ("D0", "D1") and step in (10000, 50000):
             diag["archive"] = compare_archive(name, session, bank)
         write_json(folder/f"probe-{step:07d}.json", diag)
@@ -220,7 +226,7 @@ def run_trial(p, bank, name, index, offset):
     while True:
         step = session.steps
         if step in LATE and name not in SHORT:
-            develop(p, name, folder, step, ((index-len(SHORT))*10+LATE.index(step))*50)
+            develop(p, name, folder, step, (completed*10+LATE.index(step))*50, agent_loader)
         if step == total:
             break
         if step % 10000 == 0:

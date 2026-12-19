@@ -62,6 +62,14 @@ T は学習時、M は推論時の候補選択方式です。0 は全行動、1 
 
 `docs/phase6_2-results/viewer.html` を開くと、同じ seed で R0〜R2 と M0〜M2 を比較できます。各手のゲーム報酬と学習用換算を確認し、「循環の開始」で身体順序まで一致する再訪へ移動できます。全時点版は `outputs/phase6_2/video/viewer.html` にあります。
 
+## Phase 6.4　標準 DDQN の最終隠れ層
+
+[比較レポート](docs/PHASE6_4_REPORT.md) · [固定評価](docs/phase6_4-results/comparison.csv) · [学習曲線と 10 組の対応差](docs/phase6_4-results/learning.png) · [リプレイ](docs/phase6_4-results/viewer.html)
+
+標準構成には R0・γ 0.990・O2・広域 CNN・ReLU のマスクなし DDQN を推奨します。100 万遷移の NN 単独評価は ReLU が 32.062 点、最終隠れ層を Leaky ReLU にした場合は 30.653 点でした。持続的不活性化はどちらも 0/10 試行で、予防効果は未確認です。
+
+HTML をローカルで開くと同一盤面で A〜J、活性化関数、評価補助を切り替えられます。D と F では学習時点も比較できます。全保存時点版は `outputs/phase6_4/video/viewer.html` にあります。
+
 ## Phase 6.3　ReLU の不活性化と追加 seed 比較
 
 [実験結果と再現手順](docs/PHASE6_3_REPORT.md) · [新旧比較](docs/phase6_3-results/comparison.csv) · [活性化の推移](docs/phase6_3-results/activation.png) · [ユニット別ヒートマップ](docs/phase6_3-results/heatmap.png) · [リプレイ](docs/phase6_3-results/viewer.html)

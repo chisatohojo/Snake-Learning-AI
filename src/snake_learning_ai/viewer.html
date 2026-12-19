@@ -53,9 +53,9 @@ hr{border:0;border-top:1px solid #dce6e9;margin:16px 0}
 <hr><div class="between"><h2>最終隠れ層 · 128 ユニット</h2><strong id="active"></strong></div>
 <div style="display:grid;grid-template-columns:1fr 1.35fr;gap:12px;align-items:center">
 <canvas id="units" width="320" height="160" aria-label="128 ユニットの出力"></canvas>
-<canvas id="rates" width="432" height="216" aria-label="各手の正出力率"></canvas>
+<canvas id="rates" width="432" height="216" aria-label="各手の正・負・ゼロ出力率"></canvas>
 </div>
-<p class="hint">左は緑が正、橙が負、濃紺がゼロ。明るさはこの手の最大絶対値に対する対数表示です。右は各手の正出力率と現在位置です。</p>
+<p class="hint">緑は正、橙は負、紺はゼロ。左の明るさはこの手の最大絶対値に対する対数表示です。右は各出力の割合と現在位置です。</p>
 </div>
 <div id="events" hidden>
 <div class="stats"><div>ゲーム報酬<b id="original"></b></div><div>学習用換算<b id="training"></b></div><div>移動結果<b id="event"></b></div></div>
@@ -66,8 +66,8 @@ hr{border:0;border-top:1px solid #dce6e9;margin:16px 0}
 </section><section>
 <div class="between"><small id="seed"></small><span id="reason"></span></div>
 <div class="stats"><div>スコア<b id="score"></b></div><div>体長<b id="length"></b></div><div>占有率<b id="share"></b></div></div>
-<canvas id="chart" height="100" width="800" aria-label="スコア推移"></canvas>
-<p class="hint">スコアの推移と現在位置。盤面と数値は選択行動の実行前です。</p>
+<canvas id="chart" height="100" width="800" aria-label="スコアと体長の推移"></canvas>
+<p class="hint">緑はスコア、青は体長（スコア＋3）。縦線は現在位置。盤面と数値は選択行動の実行前です。</p>
 <hr><h2>選択行動と Q 値</h2><div id="choices"></div>
 <p id="decision" aria-live="polite"></p>
 <p class="hint" id="legend">▶ は実際の選択、薄橙は除外候補です。衝突判定は次の 1 手のみです。M1 は盤面のみ、M2 は尻尾の位置も参照します。</p>
@@ -152,7 +152,7 @@ function drawUnits(f){
    units.fillStyle=!code?"#1b364e":"hsl("+(code>127?30:161)+" 78% "+light+"%)"
    units.fillRect((i%16)*20+1,Math.floor(i/16)*20+1,18,18)
  }
- el("active").textContent=zeros===128?"全出力ゼロ":"正 "+f[16]+" / 128 · "+(f[16]*100/128).toFixed(1)+"%"
+ el("active").textContent=zeros===128?"全出力ゼロ":"正 "+f[16]+"　負 "+(128-zeros-f[16])+"　ゼロ "+zeros
  el("active").style.color=zeros===128?"#b63129":"#116854"
  const x=i=>62+i*356/Math.max(1,clip.steps-1)
  rates.fillStyle="#f1f6f8";rates.fillRect(0,0,432,216)
@@ -161,17 +161,24 @@ function drawUnits(f){
    rates.fillStyle="#cedde3";rates.fillRect(62,192-y*1.64,356,1)
    rates.fillStyle="#28425a";rates.fillText(y+"%",6,197-y*1.64)
  }
- rates.beginPath();rates.strokeStyle="#138573";rates.lineWidth=4
- clip.frames.forEach((v,j)=>rates.lineTo(x(j),192-164*v[16]/128))
- rates.stroke();rates.fillStyle="#bc522a";rates.fillRect(x(index),18,3,182)
+ if(clip.frames[0][17]===undefined){
+   for(const v of clip.frames)v[17]=Array.from(atob(v[15])).filter(c=>c.charCodeAt(0)>127).length
+ }
+ for(const [color,count] of [["#203956",v=>128-v[16]-v[17]],["#d67524",v=>v[17]],["#138573",v=>v[16]]]){
+   rates.beginPath();rates.strokeStyle=color;rates.lineWidth=3
+   clip.frames.forEach((v,j)=>rates.lineTo(x(j),192-164*count(v)/128))
+   rates.stroke()
+ }
+ rates.fillStyle="#bd3951";rates.fillRect(x(index),18,3,182)
 }
 function activationControls(){
  const target=el("compare")
  const caption=document.createElement("strong")
  caption.textContent=clip.trial+" · "+clip.example
  target.append(caption)
- const options=clips.filter(c=>c.group&&c.seed===clip.seed)
- const sorted=options.filter(c=>c.trial===clip.trial).sort((a,b)=>a.transition-b.transition)
+ const long=clip.group==="long"
+ const options=clips.filter(c=>c.group&&c.seed===clip.seed&&(c.group==="long")===long)
+ const sorted=options.filter(c=>c.trial===clip.trial&&c.category===clip.category).sort((a,b)=>a.transition-b.transition)
  function change(c){
    el("clip").value=String(clips.indexOf(c));select(index)
  }
@@ -182,7 +189,14 @@ function activationControls(){
    b.onclick=()=>change(c);target.append(b)
  }
  const at=options.filter(c=>c.transition===clip.transition)
- if(clip.group==="probe"){
+ if(long){
+   const current=at.filter(c=>c.training_seed===clip.training_seed)
+   for(const a of ["ReLU","Leaky ReLU"])link(a,current.find(c=>c.activation===a&&c.category===clip.category))
+   for(const m of ["M0","M1","M2"])link(m,current.find(c=>c.activation===clip.activation&&c.category===m))
+   for(const k of "ABCDEFGHIJ"){
+     link(k,at.find(c=>c.trial.endsWith(k)&&c.category===clip.category&&c.activation===clip.activation))
+   }
+ }else if(clip.group==="probe"){
    for(let k=0;k<4;k++)link("D"+k,at.find(c=>c.trial==="D"+k))
    link("旧 D の100万",options.find(c=>c.group==="old"&&c.trial.endsWith("D")&&c.reward===clip.reward&&c.transition===1000000))
  }else{
@@ -198,6 +212,11 @@ function activationControls(){
  menu.setAttribute("aria-label","学習遷移数");menu.id="modelStep"
  sorted.forEach((c,i)=>menu.add(new Option(c.transition.toLocaleString()+" 遷移",i,false,c===clip)))
  menu.onchange=()=>change(sorted[Number(menu.value)]);target.append(menu)
+ if(long){
+   link("6.3 不活性化例",clips.find(c=>c.trial==="D1"&&c.transition===13000))
+   return
+ }
+ link("6.4 長期比較",clips.find(c=>c.group==="long"&&c.trial.endsWith("D")&&c.category==="M0"))
  const probe=clip.group==="probe"
  link(probe?"12,000":"不活性化の直前",options.find(c=>c.trial===(probe?clip.trial:"D1")&&c.transition===12000))
  link(probe?"13,000":"不活性化の直後",options.find(c=>c.trial===(probe?clip.trial:"D1")&&c.transition===13000))
@@ -238,9 +257,12 @@ function show(i){
  const s=clip.windows.find(s=>s.lag===clip.steps-index)
  el("detail").textContent=s?("到達可能 "+s.free+" マス ／ 尻尾への静的経路"+(s.tail?"あり":"なし")+" ／ "+(s.food_steps?"餌まで "+s.food_steps+" 手、取得後の静的退路"+(s.post_food_tail?"あり":"なし"):"餌への静的経路なし")):"衝突例では終了の 1・5・10・20 手前に静的経路の診断を表示します。"
  const x=j=>j*797/Math.max(1,clip.steps-1)
- chart.clearRect(0,0,800,100);chart.strokeStyle="#188473";chart.lineWidth=4;chart.beginPath()
- clip.frames.forEach((v,j)=>chart.lineTo(x(j),94-87*v[3]/Math.max(1,clip.score)))
- chart.stroke()
+ chart.clearRect(0,0,800,100)
+ for(const [offset,color] of [[3,"#456499"],[0,"#188473"]]){
+   chart.strokeStyle=color;chart.lineWidth=3;chart.beginPath()
+   clip.frames.forEach((v,j)=>chart.lineTo(x(j),94-87*(v[3]+offset)/(clip.score+3)))
+   chart.stroke()
+ }
  if(!el("events").hidden)clip.frames.forEach((v,j)=>{
    if(!v[13]&&!v[11])return
    chart.fillStyle=v[11]===1?"#117363":v[11]===-1?"#c83533":v[14]?"#d87919":"#764baa"

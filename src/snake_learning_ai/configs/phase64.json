@@ -1,0 +1,54 @@
+{
+  "base": "639070449170065a2de8c3c61941199ee3a194ab",
+  "architecture": "C",
+  "reward": "R0",
+  "algorithm": "DDQN",
+  "seeds": {
+    "A": 1729,
+    "B": 2718,
+    "C": 3141,
+    "D": 5772,
+    "E": 7919,
+    "F": 104729,
+    "G": 130363,
+    "H": 155921,
+    "I": 196613,
+    "J": 262147
+  },
+  "steps": 1000000,
+  "A0": "archived relu",
+  "A1": {
+    "final_activation": "leaky_relu",
+    "final_negative_slope": 0.01
+  },
+  "monitor": "phase63.json",
+  "development": "M0",
+  "primary": "M0",
+  "evaluation": [
+    "M0",
+    "M1",
+    "M2"
+  ],
+  "bootstrap": {
+    "generator": "PCG64",
+    "seed": 64001,
+    "samples": 100000,
+    "unit": "paired training seed A1 minus A0",
+    "percentiles": [
+      2.5,
+      97.5
+    ],
+    "method": "linear"
+  },
+  "early": [
+    100000,
+    200000,
+    300000
+  ],
+  "late": [
+    800000,
+    900000,
+    1000000
+  ],
+  "early_collision_steps": 100
+}

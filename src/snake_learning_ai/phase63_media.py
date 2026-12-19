@@ -43,11 +43,11 @@ def encode(vector):
     return b64encode(code).decode("ascii")
 
 
-def record(agent, seed):
+def record(agent, seed, mode="M0"):
     agent.greedy = Capture(agent.online, agent.device)
     try:
         with agent.wrapper(agent.protocol.make_env()) as env:
-            row = play(agent, env, seed, "M0")
+            row = play(agent, env, seed, mode)
     finally:
         agent.greedy.handle.remove()
     values = np.stack(agent.greedy.values)

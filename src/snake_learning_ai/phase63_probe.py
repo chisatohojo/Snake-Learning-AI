@@ -59,7 +59,7 @@ def classify(hidden, q):
 
 
 @torch.inference_mode()
-def responses(model, bank, *, details=False, units=None):
+def responses(model, bank, *, details=False, units=None, signed=False):
     """No random sampling, optimizer step, backward pass or mode switch."""
     x = bank
     activations, layers = [], []
@@ -79,6 +79,11 @@ def responses(model, bank, *, details=False, units=None):
                 layers[-1].update(positive=float(per_unit.mean()), inactive_units=float((per_unit == 0).float().mean()),
                                   silent_inputs=float((x.flatten(1) == 0).all(1).float().mean()),
                                   nonpositive_inputs=float((~positive.flatten(1).any(1)).float().mean()))
+        if details and signed and (isinstance(layer, (nn.ReLU, nn.LeakyReLU)) or i == len(model)-1):
+            layers[-1].update(post=distribution(x), positive=float((x > 0).float().mean()),
+                              negative=float((x < 0).float().mean()), zero_rate=float((x == 0).float().mean()))
+            if isinstance(layer, nn.LeakyReLU):
+                layers[-1]["inactive_units"] = float((x == 0).all(0).float().mean())
     return activations, x, layers
 
 
@@ -123,12 +128,15 @@ def events(buffer, start):
 
 
 @torch.inference_mode()
-def measure(trainer, bank, start, previous, losses, *, unit_path=None):
+def measure(trainer, bank, start, previous, losses, *, unit_path=None, signed=False):
     units = {} if unit_path else None
-    activations, q, layers = responses(trainer.online, bank, details=True, units=units)
-    if unit_path:
+    activations, q, layers = responses(trainer.online, bank, details=True, units=units, signed=signed)
+    if unit_path and not signed:
         np.savez(unit_path, **units)
     hidden = activations[-1]
+    if signed and unit_path:
+        units["hidden_negative"] = (hidden < 0).sum(0).cpu().numpy().astype(np.uint16)
+        np.savez(unit_path, **units)
     for stats in layers:
         layer = trainer.online[stats["layer"]]
         gradients = []
