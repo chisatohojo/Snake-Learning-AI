@@ -49,6 +49,12 @@ hr{border:0;border-top:1px solid #dce6e9;margin:16px 0}
 <button id="prev" aria-label="前の手">◀</button><button id="play">再生</button><button id="next" aria-label="次の手">▶</button>
 <select id="fps" aria-label="毎秒の手数"><option>2</option><option selected>10</option><option>30</option><option>60</option></select> 手/秒
 </div><output id="step"></output></div>
+<div id="ancestry" hidden>
+<hr><div class="between"><strong id="identity"></strong><strong id="fitness"></strong></div>
+<p id="actual"></p><p id="origin" class="hint"></p>
+<canvas id="trend" width="800" height="150" aria-label="世代別 Fitness"></canvas>
+<p class="hint" id="scale"></p>
+</div>
 <div id="neurons" hidden>
 <hr><div class="between"><h2>最終隠れ層 · 128 ユニット</h2><strong id="active"></strong></div>
 <div style="display:grid;grid-template-columns:1fr 1.35fr;gap:12px;align-items:center">
@@ -68,7 +74,7 @@ hr{border:0;border-top:1px solid #dce6e9;margin:16px 0}
 <div class="stats"><div>スコア<b id="score"></b></div><div>体長<b id="length"></b></div><div>占有率<b id="share"></b></div></div>
 <canvas id="chart" height="100" width="800" aria-label="スコアと体長の推移"></canvas>
 <p class="hint">緑はスコア、青は体長（スコア＋3）。縦線は現在位置。盤面と数値は選択行動の実行前です。</p>
-<hr><h2>選択行動と Q 値</h2><div id="choices"></div>
+<hr><h2 id="outputTitle">選択行動と Q 値</h2><div id="choices"></div>
 <p id="decision" aria-live="polite"></p>
 <p class="hint" id="legend">▶ は実際の選択、薄橙は除外候補です。衝突判定は次の 1 手のみです。M1 は盤面のみ、M2 は尻尾の位置も参照します。</p>
 <div id="inputs" hidden>
@@ -98,6 +104,18 @@ const maps=["頭","身体","餌","北","東","南","西"].map(label=>{
 })
 function inputs(f){
  const [head,food,dir,score]=f, v=Array.isArray(f[11])?f[11]:null
+ const evolution=clip.series==="evolution"
+ el("inputs").querySelector("h2").hidden=evolution
+ el("planes").style.display=evolution?"none":"grid"
+ if(evolution){
+   el("inputs").hidden=false;el("features").hidden=false;el("legend").hidden=false
+   el("features").textContent="危険度は移動で空く尻尾を考慮します。学習時の行動マスクはありません。"
+   el("vector").innerText=["O1　入力 11 要素","危険度（直進・左折・右折）　"+v.slice(0,3).join(" / "),
+     "方向（北・東・南・西）　"+v.slice(3,7).join(" / "),
+     "餌の相対位置　x "+v[7].toFixed(4)+"　y "+v[8].toFixed(4),
+     "正規化距離　"+v[9].toFixed(4)+"　占有率　"+v[10].toFixed(4)].join("\n")
+   return
+ }
  const masked=/^(mask|gamma|reward|activation)-/.test(clip.series)
  el("inputs").hidden=!v&&!masked;el("legend").hidden=!!v
  el("features").hidden=!!masked
@@ -171,6 +189,67 @@ function drawUnits(f){
  }
  rates.fillStyle="#bd3951";rates.fillRect(x(index),18,3,182)
 }
+function evolutionControls(){
+ const target=el("compare"), key=clip.trial.slice(-1)
+ const options=clips.filter(c=>c.series==="evolution")
+ const common=c=>c.sample==="budget"||c.sample==="initial"
+ const standard=options.filter(common)
+ function change(c){
+   el("clip").value=String(clips.indexOf(c));select(index)
+ }
+ function link(label,c){
+   const b=document.createElement("button")
+   b.textContent=label;b.disabled=!c
+   b.setAttribute("aria-pressed",String(c===clip))
+   b.onclick=()=>change(c);target.append(b)
+ }
+ function menu(label,list,format){
+   if(!list.length)return
+   const select=document.createElement("select")
+   select.setAttribute("aria-label",label)
+   select.add(new Option(label,""))
+   list.forEach((c,i)=>select.add(new Option(format(c),i,false,c===clip)))
+   select.onchange=()=>{if(select.value!=="")change(list[+select.value])}
+   target.append(select)
+ }
+ const pair=standard.filter(c=>c.training_seed===clip.training_seed)
+ for(const family of ["GA","DDQN"]){
+   const same=pair.filter(c=>c.family===family&&c.category===clip.category)
+   const match=same.find(c=>c.transition===clip.transition)
+   link(family+(match?"":" 100万"),match||same.find(c=>c.transition===1000000))
+ }
+ for(const k of "ABCDE"){
+   link(k,standard.find(c=>c.trial===clip.family+"-"+k&&c.transition===clip.transition&&c.category===clip.category))
+ }
+ for(const m of ["M0","M1","M2"]){
+   link(m,options.find(c=>c.trial===clip.trial&&c.transition===clip.transition&&c.sample===clip.sample&&c.category===m))
+ }
+ const stages=pair.filter(c=>c.trial===clip.trial&&c.category===clip.category).sort((a,b)=>a.transition-b.transition)
+ menu("学習遷移数",stages,c=>c.transition?c.transition/10000+"万 遷移":"初期個体 #0")
+ const ga=options.filter(c=>c.trial==="GA-"+key)
+ link("初期個体",ga.find(c=>c.sample==="initial"&&c.category===clip.category))
+ link("好例",ga.find(c=>c.sample==="best"))
+ link("低得点例",ga.find(c=>c.sample==="worst"))
+ menu("世代別 M0",ga.filter(c=>c.sample==="generation"),c=>"第"+c.generation+"世代 · "+c.score+"点")
+ const genetic=clip.family==="GA"
+ el("ancestry").hidden=!genetic
+ if(!genetic)return
+ const o=clip.origin
+ el("identity").textContent=clip.generation?"第 "+clip.generation+" 世代　最優秀 #"+clip.individual:"ランダム初期個体 #0"
+ el("fitness").textContent=clip.fitness===null?"未評価":"Fitness "+clip.fitness.toFixed(2)
+ el("origin").textContent=(o.parents.length?"親 #"+o.parents.join(" · #")+"　"+(o.crossed?"交叉あり":"交叉なし")+"　誕生時の変異 "+o.mutations+" 箇所":"ランダム初期化")+
+   "　保持 "+o.age+" 世代"
+ el("actual").textContent="選出時 "+clip.selected.toLocaleString()+" 遷移　／　"+(clip.sample==="generation"?"世代完了時":"予算 "+clip.transition.toLocaleString()+" 遷移")
+ const data=ga.find(c=>c.trend).trend, ctx=el("trend").getContext("2d")
+ const high=Math.max(1,...data.map(r=>r[1])), x=v=>12+v/2000000*776
+ ctx.fillStyle="#edf4f4";ctx.fillRect(0,0,800,150)
+ for(const [i,color] of [[1,"#007c6d"],[2,"#365097"]]){
+   ctx.strokeStyle=color;ctx.lineWidth=2;ctx.beginPath()
+   data.forEach(r=>ctx.lineTo(x(r[0]),136-r[i]/high*122));ctx.stroke()
+ }
+ ctx.fillStyle="#ba4c21";ctx.fillRect(x(clip.selected),7,4,135)
+ el("scale").textContent="緑は最高、青は平均、橙は選出時点。縦軸 0〜"+high+"、横軸 0〜200万遷移。各世代の評価盤面は異なります。"
+}
 function activationControls(){
  const target=el("compare")
  const caption=document.createElement("strong")
@@ -229,7 +308,9 @@ function show(i){
  rewardPanel(f)
  drawUnits(f)
  const mask=f[9]??7, raw=f[10]??action, labels=["直進","左折","右折"]
- const feedback=mask===0?"候補なし → 最大 Q に復帰":raw===action?"最大 Q を採用":"介入　"+labels[raw]+" → "+labels[action]
+ const maximum=clip.family==="GA"?"最大選好値":"最大 Q"
+ el("outputTitle").textContent=clip.family==="GA"?"選択行動と行動選好値":"選択行動と Q 値"
+ const feedback=mask===0?"候補なし → "+maximum+" に復帰":raw===action?maximum+" を採用":"介入　"+labels[raw]+" → "+labels[action]
  el("decision").textContent=feedback+(mask!==7&&(safe&~mask)?" ／ 尻尾も除外":"")
  el("step").textContent=(index+1)+" / "+clip.steps
  el("score").textContent=score
@@ -275,7 +356,9 @@ function jump(i){stop();show(i)}
 function select(at){
  clip=clips[Number(el("clip").value)]
  el("compare").replaceChildren()
- if(clip.group)activationControls()
+ el("ancestry").hidden=true
+ if(clip.series==="evolution")evolutionControls()
+ else if(clip.group)activationControls()
  else if(clip.series){
    const title=document.createElement("b")
    title.style.fontSize="15px";title.textContent=clip.example
@@ -321,7 +404,7 @@ function select(at){
  }
  el("seed").textContent="SEED "+clip.seed
  if(/^(reward|gamma)-/.test(clip.series))el("seed").textContent+=" · "+clip.transition/10000+"万"
- if(clip.group)el("seed").textContent=(clip.seed>=2000000?"固定 ":"開発 ")+clip.seed+" · 学習 "+clip.training_seed
+ if(clip.group||clip.family)el("seed").textContent=(clip.seed>=2000000?"固定 ":"開発 ")+clip.seed+" · 学習 "+clip.training_seed
  el("reason").textContent="結末　"+reasons[clip.end]+" · "+clip.score+" 点"
  el("seek").max=clip.steps-1
  el("seekEvent").replaceChildren()
@@ -344,7 +427,7 @@ function select(at){
  jump(typeof at==="number"?at:(clip.focus??(clip.category==="stage"?0:clip.steps-1)))
 }
 clips.forEach((c,i)=>el("clip").add(new Option([c.example,c.trial,names[c.category],
- c.group?c.transition.toLocaleString()+" 手":c.series?.startsWith("mask-")?"":c.transition/10000+"万",c.score+"点"].filter(Boolean).join("　"),i)))
+ c.group||c.family?c.transition.toLocaleString()+" 手":c.series?.startsWith("mask-")?"":c.transition/10000+"万",c.score+"点"].filter(Boolean).join("　"),i)))
 el("clip").onchange=select
 el("prev").onclick=()=>jump(index-1);el("next").onclick=()=>jump(index+1)
 el("seek").oninput=e=>jump(+e.target.value)

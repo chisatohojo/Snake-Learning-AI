@@ -62,6 +62,14 @@ T は学習時、M は推論時の候補選択方式です。0 は全行動、1 
 
 `docs/phase6_2-results/viewer.html` を開くと、同じ seed で R0〜R2 と M0〜M2 を比較できます。各手のゲーム報酬と学習用換算を確認し、「循環の開始」で身体順序まで一致する再訪へ移動できます。全時点版は `outputs/phase6_2/video/viewer.html` にあります。
 
+## Phase 7.0　遺伝的アルゴリズムで重みを進化
+
+[実験レポート](docs/PHASE7_0_REPORT.md) · [固定評価](docs/phase7_0-results/comparison.csv) · [学習曲線](docs/phase7_0-results/learning.png) · [進化リプレイ](docs/phase7_0-results/viewer.html)
+
+O1 の 11 入力と 128 × 128 の隠れ層を共通にし、ランダム初期化から 32 個体の GA を 5 試行実行しました。100 万遷移予算での NN 単独平均は GA が 0.702 点、O1-DDQN が 26.914 点でした。GA を 200 万まで進めた結果は 2.528 点です。
+
+リプレイ HTML を保存してブラウザで開き、初期個体、学習予算、A〜E、M0〜M2 を切り替えます。GA には行動選好値・世代・親・変異箇所数、DDQN には Q 値を表示します。全完了世代の首位を含むローカル版は `outputs/phase7_0/video/viewer.html` です。
+
 ## Phase 6.4　標準 DDQN の最終隠れ層
 
 [比較レポート](docs/PHASE6_4_REPORT.md) · [固定評価](docs/phase6_4-results/comparison.csv) · [学習曲線と 10 組の対応差](docs/phase6_4-results/learning.png) · [リプレイ](docs/phase6_4-results/viewer.html)
