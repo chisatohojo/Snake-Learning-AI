@@ -47,7 +47,10 @@ def cnn_network(config):
     widths = architecture["linear"]
     for index, (inputs, outputs) in enumerate(zip(widths, widths[1:])):
         if index:
-            layers.append(nn.ReLU())
+            if index == len(widths) - 2 and "final_negative_slope" in config:
+                layers.append(nn.LeakyReLU(config["final_negative_slope"]))
+            else:
+                layers.append(nn.ReLU())
         layers.append(nn.Linear(inputs, outputs))
     model = nn.Sequential(*layers)
     if config.get("channels_last"):

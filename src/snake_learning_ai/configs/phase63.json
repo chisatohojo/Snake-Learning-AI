@@ -1,0 +1,28 @@
+{
+  "base": "18700e740d60c248c46c2a4782be0f5181660082",
+  "diagnostic": {
+    "D0": ["R0", "relu"], "D1": ["R2", "relu"],
+    "D2": ["R0", "leaky"], "D3": ["R2", "leaky"]
+  },
+  "diagnostic_seed": 5772,
+  "negative_slope": 0.01,
+  "diagnostic_steps": 50000,
+  "formal": {"S0": "R0", "S1": "R2"},
+  "formal_seeds": {"F":104729,"G":130363,"H":155921,"I":196613,"J":262147},
+  "formal_steps": 1000000,
+  "reserve_mib": 4096,
+  "monitor": {
+    "initial": 0, "early_interval": 1000, "early_end": 50000, "later_interval": 100000,
+    "banks": ["straight 10 states per development seed", "Wide-A ten equally spaced pre-action states per development seed"],
+    "zero": "All 128 outputs exactly zero on every input in both banks",
+    "constant_q": "Each action's Q range across both banks exactly zero",
+    "single_action": "Exactly one greedy action across both banks",
+    "persistent": "True at all last three scheduled samples including endpoint",
+    "temporary": "True at least once and later false",
+    "failure": "M0 endpoint fixed mean score below 1.0 including all zero-score episodes",
+    "low_score_cutoff": 1.0
+  },
+  "development": "M0",
+  "primary": "M0",
+  "evaluation": ["M0","M1","M2"]
+}

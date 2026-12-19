@@ -36,14 +36,14 @@ def endpoint(name, device):
     return agent
 
 
-def outcomes(row, method):
+def outcomes(row, method, *, seeds=SEEDS):
     collision = row["end_reason"] in COLLISIONS
     if collision != bool(row["windows"]):
         raise ValueError("Missing or unexpected collision diagnosis")
     avoidable = collision and bool(row["windows"][0]["safe"])
     return dict(method=method, **{k: row[k] for k in (
         "policy", "seed", "food_eaten", "length", "occupancy", "steps", "survival_steps", "end_reason", "won")},
-        train_seed=SEEDS[row["policy"][-1]], avoidable=avoidable, forced=collision and not avoidable,
+        train_seed=seeds[row["policy"][-1]], avoidable=avoidable, forced=collision and not avoidable,
         period=cycle_period(row), steps_per_food=row["steps"]/row["food_eaten"] if row["food_eaten"] else None)
 
 

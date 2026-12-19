@@ -75,9 +75,9 @@ def play(agent, env, seed, mode):
     return dict(row, masks=decision.masks, counts=decision.counts, mode=mode)
 
 
-def describe(row, method):
+def describe(row, method, *, seeds=SEEDS):
     mode = row["mode"]
-    result = outcomes(row, method + "-" + mode)
+    result = outcomes(row, method + "-" + mode, seeds=seeds)
     c = row["counts"]
     if (c["forced"] != result["forced"] or c["avoidable"] != result["avoidable"]
             or c["changed"] != c["prevented"] + c["safe_redirect"]
@@ -126,8 +126,9 @@ def fixed(p, device, verify=False):
                load_model=load_agent, verify_state=verify_checkpoint)
 
 
-def run_matrix(p, device, verify, *, root, groups, baseline, load_model, verify_state, diagnostics=None):
-    """Three groups of five paired models crossed with M0, M1 and M2."""
+def run_matrix(p, device, verify, *, root, groups, baseline, load_model, verify_state, diagnostics=None,
+               training_seeds=SEEDS, expected_count=FIXED_EPISODES):
+    """Paired endpoint models crossed with M0, M1 and M2."""
     seeds = list(load_protocol().seeds("comparison"))
     if len(seeds) != 100:
         raise ValueError("Expected 100 comparison seeds")
@@ -137,7 +138,7 @@ def run_matrix(p, device, verify, *, root, groups, baseline, load_model, verify_
     started = time()
     for method, names in groups.items():
         for name in names:
-            p.stage("test" if verify else "evaluation", method=f"{method} DDQN", trial=name, seed=SEEDS[name[-1]],
+            p.stage("test" if verify else "evaluation", method=f"{method} DDQN", trial=name, seed=training_seeds[name[-1]],
                     detail=("再現性検証" if verify else "固定評価") + f" {method} / M0・M1・M2 / {count} 件処理済み")
             folder = root / "fixed" / name
             folder.mkdir(exist_ok=True, parents=True)
@@ -165,7 +166,7 @@ def run_matrix(p, device, verify, *, root, groups, baseline, load_model, verify_
                         row = play(agent, env, seed, mode)
                         if saved_t0 is not None and mode == "M0":
                             same_trace(row, next(saved_t0))
-                        summary = describe(row, method)
+                        summary = describe(row, method, seeds=training_seeds)
                         if diagnostics is not None:
                             summary.update(diagnostics(row, method))
                         if verify:
@@ -185,7 +186,7 @@ def run_matrix(p, device, verify, *, root, groups, baseline, load_model, verify_
                     Replay(seed, agent.protocol.config, tuple(actions[seed, mode])).save(folder / (mode+".json"))
                 write_json(path, rows)
             print(name, count, flush=True)
-    if count != FIXED_EPISODES:
+    if count != expected_count:
         raise ValueError("Incomplete comparison")
     dest = "verified" if verify else "evaluated"
     write_json(root / (dest + ".json"), dict(episodes=count, seconds=time()-started))

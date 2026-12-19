@@ -1,0 +1,398 @@
+trial,category,transition,seed,score,steps,end,file,series,example,focus,revisits,period,group,reward,activation,training_seed
+D0,M0,50000,1000000,0,400,no_food_limit,replays/D0-activation-1000000-0050000.json,activation-D0-50000-1000000,診断 R0 ReLU,0,349,14,probe,R0,ReLU,5772
+D0,M0,20000,1000000,0,400,no_food_limit,replays/D0-activation-1000000-0020000.json,activation-D0-20000-1000000,診断 R0 ReLU,0,396,4,probe,R0,ReLU,5772
+D0,M0,15000,1000000,0,400,no_food_limit,replays/D0-activation-1000000-0015000.json,activation-D0-15000-1000000,診断 R0 ReLU,0,396,4,probe,R0,ReLU,5772
+D0,M0,14000,1000000,0,10,wall_collision,replays/D0-activation-1000000-0014000.json,activation-D0-14000-1000000,診断 R0 ReLU,0,0,,probe,R0,ReLU,5772
+D0,M0,13000,1000000,0,400,no_food_limit,replays/D0-activation-1000000-0013000.json,activation-D0-13000-1000000,診断 R0 ReLU,0,396,4,probe,R0,ReLU,5772
+D0,M0,12000,1000000,0,19,wall_collision,replays/D0-activation-1000000-0012000.json,activation-D0-12000-1000000,診断 R0 ReLU,0,0,,probe,R0,ReLU,5772
+D0,M0,11000,1000000,0,400,no_food_limit,replays/D0-activation-1000000-0011000.json,activation-D0-11000-1000000,診断 R0 ReLU,0,396,4,probe,R0,ReLU,5772
+D0,M0,10000,1000000,0,400,no_food_limit,replays/D0-activation-1000000-0010000.json,activation-D0-10000-1000000,診断 R0 ReLU,0,396,4,probe,R0,ReLU,5772
+D0,M0,0,1000000,0,400,no_food_limit,replays/D0-activation-1000000-0000000.json,activation-D0-0-1000000,診断 R0 ReLU,0,396,4,probe,R0,ReLU,5772
+D1,M0,50000,1000000,0,400,no_food_limit,replays/D1-activation-1000000-0050000.json,activation-D1-50000-1000000,診断 R2 ReLU,0,396,4,probe,R2,ReLU,5772
+D1,M0,20000,1000000,0,400,no_food_limit,replays/D1-activation-1000000-0020000.json,activation-D1-20000-1000000,診断 R2 ReLU,0,396,4,probe,R2,ReLU,5772
+D1,M0,15000,1000000,0,400,no_food_limit,replays/D1-activation-1000000-0015000.json,activation-D1-15000-1000000,診断 R2 ReLU,0,396,4,probe,R2,ReLU,5772
+D1,M0,14000,1000000,0,400,no_food_limit,replays/D1-activation-1000000-0014000.json,activation-D1-14000-1000000,診断 R2 ReLU,0,396,4,probe,R2,ReLU,5772
+D1,M0,13000,1000000,0,400,no_food_limit,replays/D1-activation-1000000-0013000.json,activation-D1-13000-1000000,診断 R2 ReLU,0,396,4,probe,R2,ReLU,5772
+D1,M0,12000,1000000,0,400,no_food_limit,replays/D1-activation-1000000-0012000.json,activation-D1-12000-1000000,診断 R2 ReLU,0,396,4,probe,R2,ReLU,5772
+D1,M0,11000,1000000,0,400,no_food_limit,replays/D1-activation-1000000-0011000.json,activation-D1-11000-1000000,診断 R2 ReLU,0,396,4,probe,R2,ReLU,5772
+D1,M0,10000,1000000,0,400,no_food_limit,replays/D1-activation-1000000-0010000.json,activation-D1-10000-1000000,診断 R2 ReLU,0,396,4,probe,R2,ReLU,5772
+D1,M0,0,1000000,0,400,no_food_limit,replays/D1-activation-1000000-0000000.json,activation-D1-0-1000000,診断 R2 ReLU,0,396,4,probe,R2,ReLU,5772
+D2,M0,50000,1000000,0,400,no_food_limit,replays/D2-activation-1000000-0050000.json,activation-D2-50000-1000000,診断 R0 Leaky ReLU,0,383,4,probe,R0,Leaky ReLU,5772
+D2,M0,20000,1000000,0,400,no_food_limit,replays/D2-activation-1000000-0020000.json,activation-D2-20000-1000000,診断 R0 Leaky ReLU,0,396,4,probe,R0,Leaky ReLU,5772
+D2,M0,15000,1000000,0,400,no_food_limit,replays/D2-activation-1000000-0015000.json,activation-D2-15000-1000000,診断 R0 Leaky ReLU,0,396,4,probe,R0,Leaky ReLU,5772
+D2,M0,14000,1000000,0,400,no_food_limit,replays/D2-activation-1000000-0014000.json,activation-D2-14000-1000000,診断 R0 Leaky ReLU,0,396,4,probe,R0,Leaky ReLU,5772
+D2,M0,13000,1000000,0,400,no_food_limit,replays/D2-activation-1000000-0013000.json,activation-D2-13000-1000000,診断 R0 Leaky ReLU,0,396,4,probe,R0,Leaky ReLU,5772
+D2,M0,12000,1000000,0,11,wall_collision,replays/D2-activation-1000000-0012000.json,activation-D2-12000-1000000,診断 R0 Leaky ReLU,0,0,,probe,R0,Leaky ReLU,5772
+D2,M0,11000,1000000,0,400,no_food_limit,replays/D2-activation-1000000-0011000.json,activation-D2-11000-1000000,診断 R0 Leaky ReLU,0,396,4,probe,R0,Leaky ReLU,5772
+D2,M0,10000,1000000,0,400,no_food_limit,replays/D2-activation-1000000-0010000.json,activation-D2-10000-1000000,診断 R0 Leaky ReLU,0,396,4,probe,R0,Leaky ReLU,5772
+D2,M0,0,1000000,0,400,no_food_limit,replays/D2-activation-1000000-0000000.json,activation-D2-0-1000000,診断 R0 Leaky ReLU,0,396,4,probe,R0,Leaky ReLU,5772
+D3,M0,50000,1000000,0,400,no_food_limit,replays/D3-activation-1000000-0050000.json,activation-D3-50000-1000000,診断 R2 Leaky ReLU,0,384,4,probe,R2,Leaky ReLU,5772
+D3,M0,20000,1000000,0,11,wall_collision,replays/D3-activation-1000000-0020000.json,activation-D3-20000-1000000,診断 R2 Leaky ReLU,0,0,,probe,R2,Leaky ReLU,5772
+D3,M0,15000,1000000,0,400,no_food_limit,replays/D3-activation-1000000-0015000.json,activation-D3-15000-1000000,診断 R2 Leaky ReLU,0,396,4,probe,R2,Leaky ReLU,5772
+D3,M0,14000,1000000,0,10,wall_collision,replays/D3-activation-1000000-0014000.json,activation-D3-14000-1000000,診断 R2 Leaky ReLU,0,0,,probe,R2,Leaky ReLU,5772
+D3,M0,13000,1000000,0,400,no_food_limit,replays/D3-activation-1000000-0013000.json,activation-D3-13000-1000000,診断 R2 Leaky ReLU,0,396,4,probe,R2,Leaky ReLU,5772
+D3,M0,12000,1000000,0,400,no_food_limit,replays/D3-activation-1000000-0012000.json,activation-D3-12000-1000000,診断 R2 Leaky ReLU,0,396,4,probe,R2,Leaky ReLU,5772
+D3,M0,11000,1000000,0,400,no_food_limit,replays/D3-activation-1000000-0011000.json,activation-D3-11000-1000000,診断 R2 Leaky ReLU,0,396,4,probe,R2,Leaky ReLU,5772
+D3,M0,10000,1000000,0,400,no_food_limit,replays/D3-activation-1000000-0010000.json,activation-D3-10000-1000000,診断 R2 Leaky ReLU,0,396,4,probe,R2,Leaky ReLU,5772
+D3,M0,0,1000000,0,400,no_food_limit,replays/D3-activation-1000000-0000000.json,activation-D3-0-1000000,診断 R2 Leaky ReLU,0,396,4,probe,R2,Leaky ReLU,5772
+S0-F,M0,1000000,1000000,31,483,self_collision,replays/S0-F-activation-1000000-1000000.json,activation-S0-F-1000000-1000000,新規 R0 ReLU,0,0,,new,R0,ReLU,104729
+S0-F,M0,500000,1000000,14,221,self_collision,replays/S0-F-activation-1000000-0500000.json,activation-S0-F-500000-1000000,新規 R0 ReLU,0,0,,new,R0,ReLU,104729
+S0-F,M0,50000,1000000,0,400,no_food_limit,replays/S0-F-activation-1000000-0050000.json,activation-S0-F-50000-1000000,新規 R0 ReLU,0,386,4,new,R0,ReLU,104729
+S0-F,M0,10000,1000000,0,10,wall_collision,replays/S0-F-activation-1000000-0010000.json,activation-S0-F-10000-1000000,新規 R0 ReLU,0,0,,new,R0,ReLU,104729
+S0-F,M0,1000000,2000010,43,715,self_collision,replays/S0-F-activation-2000010-1000000.json,activation-S0-F-1000000-2000010,新規 循環例 2000010 R0 ReLU,0,0,,new,R0,ReLU,104729
+S0-G,M0,1000000,1000000,46,879,self_collision,replays/S0-G-activation-1000000-1000000.json,activation-S0-G-1000000-1000000,新規 R0 ReLU,0,0,,new,R0,ReLU,130363
+S0-G,M0,1000000,2000010,9,140,self_collision,replays/S0-G-activation-2000010-1000000.json,activation-S0-G-1000000-2000010,新規 循環例 2000010 R0 ReLU,0,0,,new,R0,ReLU,130363
+S0-H,M0,1000000,1000000,28,471,self_collision,replays/S0-H-activation-1000000-1000000.json,activation-S0-H-1000000-1000000,新規 R0 ReLU,0,0,,new,R0,ReLU,155921
+S0-H,M0,1000000,2000010,41,991,self_collision,replays/S0-H-activation-2000010-1000000.json,activation-S0-H-1000000-2000010,新規 循環例 2000010 R0 ReLU,0,0,,new,R0,ReLU,155921
+S0-I,M0,1000000,1000000,18,258,self_collision,replays/S0-I-activation-1000000-1000000.json,activation-S0-I-1000000-1000000,新規 R0 ReLU,0,0,,new,R0,ReLU,196613
+S0-I,M0,1000000,2000010,36,634,self_collision,replays/S0-I-activation-2000010-1000000.json,activation-S0-I-1000000-2000010,新規 循環例 2000010 R0 ReLU,0,0,,new,R0,ReLU,196613
+S0-J,M0,1000000,1000000,26,356,self_collision,replays/S0-J-activation-1000000-1000000.json,activation-S0-J-1000000-1000000,新規 R0 ReLU,0,0,,new,R0,ReLU,262147
+S0-J,M0,1000000,2000010,39,834,self_collision,replays/S0-J-activation-2000010-1000000.json,activation-S0-J-1000000-2000010,新規 循環例 2000010 R0 ReLU,0,0,,new,R0,ReLU,262147
+S1-F,M0,1000000,1000000,41,642,self_collision,replays/S1-F-activation-1000000-1000000.json,activation-S1-F-1000000-1000000,新規 R2 ReLU,0,0,,new,R2,ReLU,104729
+S1-F,M0,500000,1000000,24,418,self_collision,replays/S1-F-activation-1000000-0500000.json,activation-S1-F-500000-1000000,新規 R2 ReLU,0,0,,new,R2,ReLU,104729
+S1-F,M0,50000,1000000,0,400,no_food_limit,replays/S1-F-activation-1000000-0050000.json,activation-S1-F-50000-1000000,新規 R2 ReLU,0,388,4,new,R2,ReLU,104729
+S1-F,M0,10000,1000000,0,10,wall_collision,replays/S1-F-activation-1000000-0010000.json,activation-S1-F-10000-1000000,新規 R2 ReLU,0,0,,new,R2,ReLU,104729
+S1-F,M0,1000000,2000010,33,607,self_collision,replays/S1-F-activation-2000010-1000000.json,activation-S1-F-1000000-2000010,新規 循環例 2000010 R2 ReLU,0,0,,new,R2,ReLU,104729
+S1-G,M0,1000000,1000000,35,595,self_collision,replays/S1-G-activation-1000000-1000000.json,activation-S1-G-1000000-1000000,新規 R2 ReLU,0,0,,new,R2,ReLU,130363
+S1-G,M0,1000000,2000010,38,681,self_collision,replays/S1-G-activation-2000010-1000000.json,activation-S1-G-1000000-2000010,新規 循環例 2000010 R2 ReLU,0,0,,new,R2,ReLU,130363
+S1-H,M0,1000000,1000000,30,426,self_collision,replays/S1-H-activation-1000000-1000000.json,activation-S1-H-1000000-1000000,新規 R2 ReLU,0,0,,new,R2,ReLU,155921
+S1-H,M0,1000000,2000010,0,400,no_food_limit,replays/S1-H-activation-2000010-1000000.json,activation-S1-H-1000000-2000010,新規 循環例 2000010 R2 ReLU,0,392,4,new,R2,ReLU,155921
+S1-I,M0,1000000,1000000,37,732,self_collision,replays/S1-I-activation-1000000-1000000.json,activation-S1-I-1000000-1000000,新規 R2 ReLU,0,0,,new,R2,ReLU,196613
+S1-I,M0,1000000,2000010,31,569,self_collision,replays/S1-I-activation-2000010-1000000.json,activation-S1-I-1000000-2000010,新規 循環例 2000010 R2 ReLU,0,0,,new,R2,ReLU,196613
+S1-J,M0,1000000,1000000,20,263,self_collision,replays/S1-J-activation-1000000-1000000.json,activation-S1-J-1000000-1000000,新規 R2 ReLU,0,0,,new,R2,ReLU,262147
+S1-J,M0,1000000,2000010,37,642,self_collision,replays/S1-J-activation-2000010-1000000.json,activation-S1-J-1000000-2000010,新規 循環例 2000010 R2 ReLU,0,0,,new,R2,ReLU,262147
+Wide-A,M0,1000000,1000000,26,482,self_collision,replays/Wide-A-activation-1000000-1000000.json,activation-Wide-A-1000000-1000000,旧 R0 ReLU,0,0,,old,R0,ReLU,1729
+Wide-A,M0,1000000,2000010,36,678,self_collision,replays/Wide-A-activation-2000010-1000000.json,activation-Wide-A-1000000-2000010,旧 循環例 2000010 R0 ReLU,0,0,,old,R0,ReLU,1729
+R2-A,M0,1000000,1000000,45,761,self_collision,replays/R2-A-activation-1000000-1000000.json,activation-R2-A-1000000-1000000,旧 R2 ReLU,0,0,,old,R2,ReLU,1729
+R2-A,M0,1000000,2000010,39,636,self_collision,replays/R2-A-activation-2000010-1000000.json,activation-R2-A-1000000-2000010,旧 循環例 2000010 R2 ReLU,0,0,,old,R2,ReLU,1729
+Wide-B,M0,1000000,1000000,46,869,self_collision,replays/Wide-B-activation-1000000-1000000.json,activation-Wide-B-1000000-1000000,旧 R0 ReLU,0,0,,old,R0,ReLU,2718
+Wide-B,M0,1000000,2000010,43,868,wall_collision,replays/Wide-B-activation-2000010-1000000.json,activation-Wide-B-1000000-2000010,旧 循環例 2000010 R0 ReLU,0,0,,old,R0,ReLU,2718
+R2-B,M0,1000000,1000000,28,415,self_collision,replays/R2-B-activation-1000000-1000000.json,activation-R2-B-1000000-1000000,旧 R2 ReLU,0,0,,old,R2,ReLU,2718
+R2-B,M0,1000000,2000010,36,726,self_collision,replays/R2-B-activation-2000010-1000000.json,activation-R2-B-1000000-2000010,旧 循環例 2000010 R2 ReLU,0,0,,old,R2,ReLU,2718
+Wide-C,M0,1000000,1000000,31,467,self_collision,replays/Wide-C-activation-1000000-1000000.json,activation-Wide-C-1000000-1000000,旧 R0 ReLU,0,0,,old,R0,ReLU,3141
+Wide-C,M0,1000000,2000010,32,538,self_collision,replays/Wide-C-activation-2000010-1000000.json,activation-Wide-C-1000000-2000010,旧 循環例 2000010 R0 ReLU,0,0,,old,R0,ReLU,3141
+R2-C,M0,1000000,1000000,30,526,self_collision,replays/R2-C-activation-1000000-1000000.json,activation-R2-C-1000000-1000000,旧 R2 ReLU,0,0,,old,R2,ReLU,3141
+R2-C,M0,1000000,2000010,42,927,self_collision,replays/R2-C-activation-2000010-1000000.json,activation-R2-C-1000000-2000010,旧 循環例 2000010 R2 ReLU,0,0,,old,R2,ReLU,3141
+Wide-D,M0,1000000,1000000,28,415,self_collision,replays/Wide-D-activation-1000000-1000000.json,activation-Wide-D-1000000-1000000,旧 R0 ReLU,0,0,,old,R0,ReLU,5772
+Wide-D,M0,500000,1000000,21,369,self_collision,replays/Wide-D-activation-1000000-0500000.json,activation-Wide-D-500000-1000000,旧 R0 ReLU,0,0,,old,R0,ReLU,5772
+Wide-D,M0,50000,1000000,0,400,no_food_limit,replays/Wide-D-activation-1000000-0050000.json,activation-Wide-D-50000-1000000,旧 R0 ReLU,0,349,14,old,R0,ReLU,5772
+Wide-D,M0,10000,1000000,0,400,no_food_limit,replays/Wide-D-activation-1000000-0010000.json,activation-Wide-D-10000-1000000,旧 R0 ReLU,0,396,4,old,R0,ReLU,5772
+Wide-D,M0,1000000,2000010,39,705,self_collision,replays/Wide-D-activation-2000010-1000000.json,activation-Wide-D-1000000-2000010,旧 循環例 2000010 R0 ReLU,0,0,,old,R0,ReLU,5772
+R2-D,M0,1000000,1000000,0,10,wall_collision,replays/R2-D-activation-1000000-1000000.json,activation-R2-D-1000000-1000000,旧 R2 ReLU,0,0,,old,R2,ReLU,5772
+R2-D,M0,500000,1000000,0,10,wall_collision,replays/R2-D-activation-1000000-0500000.json,activation-R2-D-500000-1000000,旧 R2 ReLU,0,0,,old,R2,ReLU,5772
+R2-D,M0,50000,1000000,0,400,no_food_limit,replays/R2-D-activation-1000000-0050000.json,activation-R2-D-50000-1000000,旧 R2 ReLU,0,396,4,old,R2,ReLU,5772
+R2-D,M0,10000,1000000,0,400,no_food_limit,replays/R2-D-activation-1000000-0010000.json,activation-R2-D-10000-1000000,旧 R2 ReLU,0,396,4,old,R2,ReLU,5772
+R2-D,M0,1000000,2000010,0,10,wall_collision,replays/R2-D-activation-2000010-1000000.json,activation-R2-D-1000000-2000010,旧 循環例 2000010 R2 ReLU,0,0,,old,R2,ReLU,5772
+Wide-E,M0,1000000,1000000,43,668,self_collision,replays/Wide-E-activation-1000000-1000000.json,activation-Wide-E-1000000-1000000,旧 R0 ReLU,0,0,,old,R0,ReLU,7919
+Wide-E,M0,1000000,2000010,30,510,self_collision,replays/Wide-E-activation-2000010-1000000.json,activation-Wide-E-1000000-2000010,旧 循環例 2000010 R0 ReLU,0,0,,old,R0,ReLU,7919
+R2-E,M0,1000000,1000000,46,900,self_collision,replays/R2-E-activation-1000000-1000000.json,activation-R2-E-1000000-1000000,旧 R2 ReLU,0,0,,old,R2,ReLU,7919
+R2-E,M0,1000000,2000010,34,689,self_collision,replays/R2-E-activation-2000010-1000000.json,activation-R2-E-1000000-2000010,旧 循環例 2000010 R2 ReLU,0,0,,old,R2,ReLU,7919
+Wide-A,M0,1000000,1000000,26,482,self_collision,../phase6_2-results/replays/Wide-A-reward-1000000-M0-1000000.json,reward-Wide-A-1000000-1000000,R0 元の報酬,0,0,,,,,
+Wide-A,M1,1000000,1000000,47,929,self_collision,../phase6_2-results/replays/Wide-A-reward-1000000-M1-1000000.json,reward-Wide-A-1000000-1000000,R0 元の報酬,0,0,,,,,
+Wide-A,M2,1000000,1000000,48,1132,self_collision,../phase6_2-results/replays/Wide-A-reward-1000000-M2-1000000.json,reward-Wide-A-1000000-1000000,R0 元の報酬,0,0,,,,,
+Wide-A,M0,500000,1000000,21,420,self_collision,../phase6_2-results/replays/Wide-A-reward-1000000-M0-0500000.json,reward-Wide-A-1000000-500000,R0 元の報酬,0,0,,,,,
+Wide-A,M1,500000,1000000,21,422,self_collision,../phase6_2-results/replays/Wide-A-reward-1000000-M1-0500000.json,reward-Wide-A-1000000-500000,R0 元の報酬,0,0,,,,,
+Wide-A,M2,500000,1000000,21,422,self_collision,../phase6_2-results/replays/Wide-A-reward-1000000-M2-0500000.json,reward-Wide-A-1000000-500000,R0 元の報酬,0,0,,,,,
+Wide-A,M0,200000,1000000,3,70,self_collision,../phase6_2-results/replays/Wide-A-reward-1000000-M0-0200000.json,reward-Wide-A-1000000-200000,R0 元の報酬,0,0,,,,,
+Wide-A,M1,200000,1000000,5,507,no_food_limit,../phase6_2-results/replays/Wide-A-reward-1000000-M1-0200000.json,reward-Wide-A-1000000-200000,R0 元の報酬,0,379,10,,,,
+Wide-A,M2,200000,1000000,5,507,no_food_limit,../phase6_2-results/replays/Wide-A-reward-1000000-M2-0200000.json,reward-Wide-A-1000000-200000,R0 元の報酬,0,385,8,,,,
+Wide-A,M0,10000,1000000,0,400,no_food_limit,../phase6_2-results/replays/Wide-A-reward-1000000-M0-0010000.json,reward-Wide-A-1000000-10000,R0 元の報酬,0,396,4,,,,
+Wide-A,M1,10000,1000000,0,400,no_food_limit,../phase6_2-results/replays/Wide-A-reward-1000000-M1-0010000.json,reward-Wide-A-1000000-10000,R0 元の報酬,0,396,4,,,,
+Wide-A,M2,10000,1000000,0,400,no_food_limit,../phase6_2-results/replays/Wide-A-reward-1000000-M2-0010000.json,reward-Wide-A-1000000-10000,R0 元の報酬,0,396,4,,,,
+Wide-A,M0,1000000,2000036,0,400,no_food_limit,../phase6_2-results/replays/Wide-A-reward-2000036-M0-1000000.json,reward-Wide-A-2000036-1000000,R0 循環例 2000036,0,386,4,,,,
+Wide-A,M1,1000000,2000036,0,400,no_food_limit,../phase6_2-results/replays/Wide-A-reward-2000036-M1-1000000.json,reward-Wide-A-2000036-1000000,R0 循環例 2000036,0,386,4,,,,
+Wide-A,M2,1000000,2000036,0,400,no_food_limit,../phase6_2-results/replays/Wide-A-reward-2000036-M2-1000000.json,reward-Wide-A-2000036-1000000,R0 循環例 2000036,0,386,4,,,,
+Wide-A,M0,1000000,2000006,38,770,self_collision,../phase6_2-results/replays/Wide-A-reward-2000006-M0-1000000.json,reward-Wide-A-2000006-1000000,R0 循環例 2000006,0,0,,,,,
+Wide-A,M1,1000000,2000006,38,770,self_collision,../phase6_2-results/replays/Wide-A-reward-2000006-M1-1000000.json,reward-Wide-A-2000006-1000000,R0 循環例 2000006,0,0,,,,,
+Wide-A,M2,1000000,2000006,38,770,self_collision,../phase6_2-results/replays/Wide-A-reward-2000006-M2-1000000.json,reward-Wide-A-2000006-1000000,R0 循環例 2000006,0,0,,,,,
+Wide-B,M0,1000000,1000000,46,869,self_collision,../phase6_2-results/replays/Wide-B-reward-1000000-M0-1000000.json,reward-Wide-B-1000000-1000000,R0 元の報酬,0,0,,,,,
+Wide-B,M1,1000000,1000000,41,608,self_collision,../phase6_2-results/replays/Wide-B-reward-1000000-M1-1000000.json,reward-Wide-B-1000000-1000000,R0 元の報酬,0,0,,,,,
+Wide-B,M2,1000000,1000000,46,890,self_collision,../phase6_2-results/replays/Wide-B-reward-1000000-M2-1000000.json,reward-Wide-B-1000000-1000000,R0 元の報酬,0,0,,,,,
+Wide-B,M0,1000000,2000082,19,296,self_collision,../phase6_2-results/replays/Wide-B-reward-2000082-M0-1000000.json,reward-Wide-B-2000082-1000000,R0 循環例 2000082,0,0,,,,,
+Wide-B,M1,1000000,2000082,19,296,self_collision,../phase6_2-results/replays/Wide-B-reward-2000082-M1-1000000.json,reward-Wide-B-2000082-1000000,R0 循環例 2000082,0,0,,,,,
+Wide-B,M2,1000000,2000082,19,296,self_collision,../phase6_2-results/replays/Wide-B-reward-2000082-M2-1000000.json,reward-Wide-B-2000082-1000000,R0 循環例 2000082,0,0,,,,,
+Wide-C,M0,1000000,1000000,31,467,self_collision,../phase6_2-results/replays/Wide-C-reward-1000000-M0-1000000.json,reward-Wide-C-1000000-1000000,R0 元の報酬,0,0,,,,,
+Wide-C,M1,1000000,1000000,34,528,self_collision,../phase6_2-results/replays/Wide-C-reward-1000000-M1-1000000.json,reward-Wide-C-1000000-1000000,R0 元の報酬,0,0,,,,,
+Wide-C,M2,1000000,1000000,34,528,self_collision,../phase6_2-results/replays/Wide-C-reward-1000000-M2-1000000.json,reward-Wide-C-1000000-1000000,R0 元の報酬,0,0,,,,,
+Wide-D,M0,1000000,1000000,28,415,self_collision,../phase6_2-results/replays/Wide-D-reward-1000000-M0-1000000.json,reward-Wide-D-1000000-1000000,R0 元の報酬,0,0,,,,,
+Wide-D,M1,1000000,1000000,28,419,self_collision,../phase6_2-results/replays/Wide-D-reward-1000000-M1-1000000.json,reward-Wide-D-1000000-1000000,R0 元の報酬,0,0,,,,,
+Wide-D,M2,1000000,1000000,28,415,self_collision,../phase6_2-results/replays/Wide-D-reward-1000000-M2-1000000.json,reward-Wide-D-1000000-1000000,R0 元の報酬,0,0,,,,,
+Wide-E,M0,1000000,1000000,43,668,self_collision,../phase6_2-results/replays/Wide-E-reward-1000000-M0-1000000.json,reward-Wide-E-1000000-1000000,R0 元の報酬,0,0,,,,,
+Wide-E,M1,1000000,1000000,43,669,self_collision,../phase6_2-results/replays/Wide-E-reward-1000000-M1-1000000.json,reward-Wide-E-1000000-1000000,R0 元の報酬,0,0,,,,,
+Wide-E,M2,1000000,1000000,43,669,self_collision,../phase6_2-results/replays/Wide-E-reward-1000000-M2-1000000.json,reward-Wide-E-1000000-1000000,R0 元の報酬,0,0,,,,,
+R1-A,M0,1000000,1000000,43,765,self_collision,../phase6_2-results/replays/R1-A-reward-1000000-M0-1000000.json,reward-R1-A-1000000-1000000,R1 時間,0,0,,,,,
+R1-A,M1,1000000,1000000,47,908,self_collision,../phase6_2-results/replays/R1-A-reward-1000000-M1-1000000.json,reward-R1-A-1000000-1000000,R1 時間,0,0,,,,,
+R1-A,M2,1000000,1000000,47,908,self_collision,../phase6_2-results/replays/R1-A-reward-1000000-M2-1000000.json,reward-R1-A-1000000-1000000,R1 時間,0,0,,,,,
+R1-A,M0,500000,1000000,19,280,self_collision,../phase6_2-results/replays/R1-A-reward-1000000-M0-0500000.json,reward-R1-A-1000000-500000,R1 時間,0,0,,,,,
+R1-A,M1,500000,1000000,19,284,self_collision,../phase6_2-results/replays/R1-A-reward-1000000-M1-0500000.json,reward-R1-A-1000000-500000,R1 時間,0,0,,,,,
+R1-A,M2,500000,1000000,19,284,self_collision,../phase6_2-results/replays/R1-A-reward-1000000-M2-0500000.json,reward-R1-A-1000000-500000,R1 時間,0,0,,,,,
+R1-A,M0,200000,1000000,0,400,no_food_limit,../phase6_2-results/replays/R1-A-reward-1000000-M0-0200000.json,reward-R1-A-1000000-200000,R1 時間,0,389,4,,,,
+R1-A,M1,200000,1000000,0,400,no_food_limit,../phase6_2-results/replays/R1-A-reward-1000000-M1-0200000.json,reward-R1-A-1000000-200000,R1 時間,0,389,4,,,,
+R1-A,M2,200000,1000000,0,400,no_food_limit,../phase6_2-results/replays/R1-A-reward-1000000-M2-0200000.json,reward-R1-A-1000000-200000,R1 時間,0,389,4,,,,
+R1-A,M0,10000,1000000,0,400,no_food_limit,../phase6_2-results/replays/R1-A-reward-1000000-M0-0010000.json,reward-R1-A-1000000-10000,R1 時間,0,396,4,,,,
+R1-A,M1,10000,1000000,0,400,no_food_limit,../phase6_2-results/replays/R1-A-reward-1000000-M1-0010000.json,reward-R1-A-1000000-10000,R1 時間,0,396,4,,,,
+R1-A,M2,10000,1000000,0,400,no_food_limit,../phase6_2-results/replays/R1-A-reward-1000000-M2-0010000.json,reward-R1-A-1000000-10000,R1 時間,0,396,4,,,,
+R1-A,M0,1000000,2000036,40,811,self_collision,../phase6_2-results/replays/R1-A-reward-2000036-M0-1000000.json,reward-R1-A-2000036-1000000,R1 循環例 2000036,0,0,,,,,
+R1-A,M1,1000000,2000036,40,820,wall_collision,../phase6_2-results/replays/R1-A-reward-2000036-M1-1000000.json,reward-R1-A-2000036-1000000,R1 循環例 2000036,0,0,,,,,
+R1-A,M2,1000000,2000036,55,1344,self_collision,../phase6_2-results/replays/R1-A-reward-2000036-M2-1000000.json,reward-R1-A-2000036-1000000,R1 循環例 2000036,0,0,,,,,
+R1-A,M0,1000000,2000006,14,605,no_food_limit,../phase6_2-results/replays/R1-A-reward-2000006-M0-1000000.json,reward-R1-A-2000006-1000000,R1 循環例 2000006,0,295,32,,,,
+R1-A,M1,1000000,2000006,14,605,no_food_limit,../phase6_2-results/replays/R1-A-reward-2000006-M1-1000000.json,reward-R1-A-2000006-1000000,R1 循環例 2000006,0,295,32,,,,
+R1-A,M2,1000000,2000006,14,605,no_food_limit,../phase6_2-results/replays/R1-A-reward-2000006-M2-1000000.json,reward-R1-A-2000006-1000000,R1 循環例 2000006,0,295,32,,,,
+R1-B,M0,1000000,1000000,19,266,self_collision,../phase6_2-results/replays/R1-B-reward-1000000-M0-1000000.json,reward-R1-B-1000000-1000000,R1 時間,0,0,,,,,
+R1-B,M1,1000000,1000000,19,266,self_collision,../phase6_2-results/replays/R1-B-reward-1000000-M1-1000000.json,reward-R1-B-1000000-1000000,R1 時間,0,0,,,,,
+R1-B,M2,1000000,1000000,19,266,self_collision,../phase6_2-results/replays/R1-B-reward-1000000-M2-1000000.json,reward-R1-B-1000000-1000000,R1 時間,0,0,,,,,
+R1-B,M0,1000000,2000082,32,554,self_collision,../phase6_2-results/replays/R1-B-reward-2000082-M0-1000000.json,reward-R1-B-2000082-1000000,R1 循環例 2000082,0,0,,,,,
+R1-B,M1,1000000,2000082,31,532,self_collision,../phase6_2-results/replays/R1-B-reward-2000082-M1-1000000.json,reward-R1-B-2000082-1000000,R1 循環例 2000082,0,0,,,,,
+R1-B,M2,1000000,2000082,35,695,self_collision,../phase6_2-results/replays/R1-B-reward-2000082-M2-1000000.json,reward-R1-B-2000082-1000000,R1 循環例 2000082,0,0,,,,,
+R1-C,M0,1000000,1000000,35,592,self_collision,../phase6_2-results/replays/R1-C-reward-1000000-M0-1000000.json,reward-R1-C-1000000-1000000,R1 時間,0,0,,,,,
+R1-C,M1,1000000,1000000,35,592,self_collision,../phase6_2-results/replays/R1-C-reward-1000000-M1-1000000.json,reward-R1-C-1000000-1000000,R1 時間,0,0,,,,,
+R1-C,M2,1000000,1000000,35,592,self_collision,../phase6_2-results/replays/R1-C-reward-1000000-M2-1000000.json,reward-R1-C-1000000-1000000,R1 時間,0,0,,,,,
+R1-D,M0,1000000,1000000,21,305,self_collision,../phase6_2-results/replays/R1-D-reward-1000000-M0-1000000.json,reward-R1-D-1000000-1000000,R1 時間,0,0,,,,,
+R1-D,M1,1000000,1000000,43,644,self_collision,../phase6_2-results/replays/R1-D-reward-1000000-M1-1000000.json,reward-R1-D-1000000-1000000,R1 時間,0,0,,,,,
+R1-D,M2,1000000,1000000,21,306,self_collision,../phase6_2-results/replays/R1-D-reward-1000000-M2-1000000.json,reward-R1-D-1000000-1000000,R1 時間,0,0,,,,,
+R1-E,M0,1000000,1000000,34,523,self_collision,../phase6_2-results/replays/R1-E-reward-1000000-M0-1000000.json,reward-R1-E-1000000-1000000,R1 時間,0,0,,,,,
+R1-E,M1,1000000,1000000,34,523,self_collision,../phase6_2-results/replays/R1-E-reward-1000000-M1-1000000.json,reward-R1-E-1000000-1000000,R1 時間,0,0,,,,,
+R1-E,M2,1000000,1000000,34,523,self_collision,../phase6_2-results/replays/R1-E-reward-1000000-M2-1000000.json,reward-R1-E-1000000-1000000,R1 時間,0,0,,,,,
+R2-A,M0,1000000,1000000,45,761,self_collision,../phase6_2-results/replays/R2-A-reward-1000000-M0-1000000.json,reward-R2-A-1000000-1000000,R2 再訪,0,0,,,,,
+R2-A,M1,1000000,1000000,37,609,self_collision,../phase6_2-results/replays/R2-A-reward-1000000-M1-1000000.json,reward-R2-A-1000000-1000000,R2 再訪,0,0,,,,,
+R2-A,M2,1000000,1000000,45,764,self_collision,../phase6_2-results/replays/R2-A-reward-1000000-M2-1000000.json,reward-R2-A-1000000-1000000,R2 再訪,0,0,,,,,
+R2-A,M0,500000,1000000,20,369,self_collision,../phase6_2-results/replays/R2-A-reward-1000000-M0-0500000.json,reward-R2-A-1000000-500000,R2 再訪,0,0,,,,,
+R2-A,M1,500000,1000000,20,371,self_collision,../phase6_2-results/replays/R2-A-reward-1000000-M1-0500000.json,reward-R2-A-1000000-500000,R2 再訪,0,0,,,,,
+R2-A,M2,500000,1000000,20,371,self_collision,../phase6_2-results/replays/R2-A-reward-1000000-M2-0500000.json,reward-R2-A-1000000-500000,R2 再訪,0,0,,,,,
+R2-A,M0,200000,1000000,5,79,self_collision,../phase6_2-results/replays/R2-A-reward-1000000-M0-0200000.json,reward-R2-A-1000000-200000,R2 再訪,0,0,,,,,
+R2-A,M1,200000,1000000,5,459,no_food_limit,../phase6_2-results/replays/R2-A-reward-1000000-M1-0200000.json,reward-R2-A-1000000-200000,R2 再訪,0,368,12,,,,
+R2-A,M2,200000,1000000,11,594,no_food_limit,../phase6_2-results/replays/R2-A-reward-1000000-M2-0200000.json,reward-R2-A-1000000-200000,R2 再訪,0,0,,,,,
+R2-A,M0,10000,1000000,0,400,no_food_limit,../phase6_2-results/replays/R2-A-reward-1000000-M0-0010000.json,reward-R2-A-1000000-10000,R2 再訪,0,396,4,,,,
+R2-A,M1,10000,1000000,0,400,no_food_limit,../phase6_2-results/replays/R2-A-reward-1000000-M1-0010000.json,reward-R2-A-1000000-10000,R2 再訪,0,396,4,,,,
+R2-A,M2,10000,1000000,0,400,no_food_limit,../phase6_2-results/replays/R2-A-reward-1000000-M2-0010000.json,reward-R2-A-1000000-10000,R2 再訪,0,396,4,,,,
+R2-A,M0,1000000,2000036,32,546,self_collision,../phase6_2-results/replays/R2-A-reward-2000036-M0-1000000.json,reward-R2-A-2000036-1000000,R2 循環例 2000036,0,0,,,,,
+R2-A,M1,1000000,2000036,34,602,self_collision,../phase6_2-results/replays/R2-A-reward-2000036-M1-1000000.json,reward-R2-A-2000036-1000000,R2 循環例 2000036,0,0,,,,,
+R2-A,M2,1000000,2000036,34,602,self_collision,../phase6_2-results/replays/R2-A-reward-2000036-M2-1000000.json,reward-R2-A-2000036-1000000,R2 循環例 2000036,0,0,,,,,
+R2-A,M0,1000000,2000006,35,574,self_collision,../phase6_2-results/replays/R2-A-reward-2000006-M0-1000000.json,reward-R2-A-2000006-1000000,R2 循環例 2000006,0,0,,,,,
+R2-A,M1,1000000,2000006,55,1051,self_collision,../phase6_2-results/replays/R2-A-reward-2000006-M1-1000000.json,reward-R2-A-2000006-1000000,R2 循環例 2000006,0,0,,,,,
+R2-A,M2,1000000,2000006,55,1051,self_collision,../phase6_2-results/replays/R2-A-reward-2000006-M2-1000000.json,reward-R2-A-2000006-1000000,R2 循環例 2000006,0,0,,,,,
+R2-B,M0,1000000,1000000,28,415,self_collision,../phase6_2-results/replays/R2-B-reward-1000000-M0-1000000.json,reward-R2-B-1000000-1000000,R2 再訪,0,0,,,,,
+R2-B,M1,1000000,1000000,28,422,self_collision,../phase6_2-results/replays/R2-B-reward-1000000-M1-1000000.json,reward-R2-B-1000000-1000000,R2 再訪,0,0,,,,,
+R2-B,M2,1000000,1000000,28,416,self_collision,../phase6_2-results/replays/R2-B-reward-1000000-M2-1000000.json,reward-R2-B-1000000-1000000,R2 再訪,0,0,,,,,
+R2-B,M0,1000000,2000082,25,829,no_food_limit,../phase6_2-results/replays/R2-B-reward-2000082-M0-1000000.json,reward-R2-B-2000082-1000000,R2 循環例 2000082,0,282,50,,,,
+R2-B,M1,1000000,2000082,50,1077,self_collision,../phase6_2-results/replays/R2-B-reward-2000082-M1-1000000.json,reward-R2-B-2000082-1000000,R2 循環例 2000082,0,0,,,,,
+R2-B,M2,1000000,2000082,25,829,no_food_limit,../phase6_2-results/replays/R2-B-reward-2000082-M2-1000000.json,reward-R2-B-2000082-1000000,R2 循環例 2000082,0,282,50,,,,
+R2-C,M0,1000000,1000000,30,526,self_collision,../phase6_2-results/replays/R2-C-reward-1000000-M0-1000000.json,reward-R2-C-1000000-1000000,R2 再訪,0,0,,,,,
+R2-C,M1,1000000,1000000,30,526,self_collision,../phase6_2-results/replays/R2-C-reward-1000000-M1-1000000.json,reward-R2-C-1000000-1000000,R2 再訪,0,0,,,,,
+R2-C,M2,1000000,1000000,30,526,self_collision,../phase6_2-results/replays/R2-C-reward-1000000-M2-1000000.json,reward-R2-C-1000000-1000000,R2 再訪,0,0,,,,,
+R2-D,M0,1000000,1000000,0,10,wall_collision,../phase6_2-results/replays/R2-D-reward-1000000-M0-1000000.json,reward-R2-D-1000000-1000000,R2 再訪,0,0,,,,,
+R2-D,M1,1000000,1000000,0,400,no_food_limit,../phase6_2-results/replays/R2-D-reward-1000000-M1-1000000.json,reward-R2-D-1000000-1000000,R2 再訪,0,314,76,,,,
+R2-D,M2,1000000,1000000,0,400,no_food_limit,../phase6_2-results/replays/R2-D-reward-1000000-M2-1000000.json,reward-R2-D-1000000-1000000,R2 再訪,0,314,76,,,,
+R2-E,M0,1000000,1000000,46,900,self_collision,../phase6_2-results/replays/R2-E-reward-1000000-M0-1000000.json,reward-R2-E-1000000-1000000,R2 再訪,0,0,,,,,
+R2-E,M1,1000000,1000000,55,1248,self_collision,../phase6_2-results/replays/R2-E-reward-1000000-M1-1000000.json,reward-R2-E-1000000-1000000,R2 再訪,0,0,,,,,
+R2-E,M2,1000000,1000000,55,1248,self_collision,../phase6_2-results/replays/R2-E-reward-1000000-M2-1000000.json,reward-R2-E-1000000-1000000,R2 再訪,0,0,,,,,
+Wide-A,M0,1000000,1000000,26,482,self_collision,../phase6_1-results/replays/Wide-A-gamma-M0-1000000.json,gamma-Wide-A-1000000,G0 γ=0.990,0,,,,,,
+Wide-A,M1,1000000,1000000,47,929,self_collision,../phase6_1-results/replays/Wide-A-gamma-M1-1000000.json,gamma-Wide-A-1000000,G0 γ=0.990,0,,,,,,
+Wide-A,M2,1000000,1000000,48,1132,self_collision,../phase6_1-results/replays/Wide-A-gamma-M2-1000000.json,gamma-Wide-A-1000000,G0 γ=0.990,0,,,,,,
+Wide-A,M0,500000,1000000,21,420,self_collision,../phase6_1-results/replays/Wide-A-gamma-M0-0500000.json,gamma-Wide-A-500000,G0 γ=0.990,0,,,,,,
+Wide-A,M1,500000,1000000,21,422,self_collision,../phase6_1-results/replays/Wide-A-gamma-M1-0500000.json,gamma-Wide-A-500000,G0 γ=0.990,0,,,,,,
+Wide-A,M2,500000,1000000,21,422,self_collision,../phase6_1-results/replays/Wide-A-gamma-M2-0500000.json,gamma-Wide-A-500000,G0 γ=0.990,0,,,,,,
+Wide-A,M0,10000,1000000,0,400,no_food_limit,../phase6_1-results/replays/Wide-A-gamma-M0-0010000.json,gamma-Wide-A-10000,G0 γ=0.990,0,,,,,,
+Wide-A,M1,10000,1000000,0,400,no_food_limit,../phase6_1-results/replays/Wide-A-gamma-M1-0010000.json,gamma-Wide-A-10000,G0 γ=0.990,0,,,,,,
+Wide-A,M2,10000,1000000,0,400,no_food_limit,../phase6_1-results/replays/Wide-A-gamma-M2-0010000.json,gamma-Wide-A-10000,G0 γ=0.990,0,,,,,,
+Wide-B,M0,1000000,1000000,46,869,self_collision,../phase6_1-results/replays/Wide-B-gamma-M0-1000000.json,gamma-Wide-B-1000000,G0 γ=0.990,0,,,,,,
+Wide-B,M1,1000000,1000000,41,608,self_collision,../phase6_1-results/replays/Wide-B-gamma-M1-1000000.json,gamma-Wide-B-1000000,G0 γ=0.990,0,,,,,,
+Wide-B,M2,1000000,1000000,46,890,self_collision,../phase6_1-results/replays/Wide-B-gamma-M2-1000000.json,gamma-Wide-B-1000000,G0 γ=0.990,0,,,,,,
+Wide-C,M0,1000000,1000000,31,467,self_collision,../phase6_1-results/replays/Wide-C-gamma-M0-1000000.json,gamma-Wide-C-1000000,G0 γ=0.990,0,,,,,,
+Wide-C,M1,1000000,1000000,34,528,self_collision,../phase6_1-results/replays/Wide-C-gamma-M1-1000000.json,gamma-Wide-C-1000000,G0 γ=0.990,0,,,,,,
+Wide-C,M2,1000000,1000000,34,528,self_collision,../phase6_1-results/replays/Wide-C-gamma-M2-1000000.json,gamma-Wide-C-1000000,G0 γ=0.990,0,,,,,,
+Wide-D,M0,1000000,1000000,28,415,self_collision,../phase6_1-results/replays/Wide-D-gamma-M0-1000000.json,gamma-Wide-D-1000000,G0 γ=0.990,0,,,,,,
+Wide-D,M1,1000000,1000000,28,419,self_collision,../phase6_1-results/replays/Wide-D-gamma-M1-1000000.json,gamma-Wide-D-1000000,G0 γ=0.990,0,,,,,,
+Wide-D,M2,1000000,1000000,28,415,self_collision,../phase6_1-results/replays/Wide-D-gamma-M2-1000000.json,gamma-Wide-D-1000000,G0 γ=0.990,0,,,,,,
+Wide-E,M0,1000000,1000000,43,668,self_collision,../phase6_1-results/replays/Wide-E-gamma-M0-1000000.json,gamma-Wide-E-1000000,G0 γ=0.990,0,,,,,,
+Wide-E,M1,1000000,1000000,43,669,self_collision,../phase6_1-results/replays/Wide-E-gamma-M1-1000000.json,gamma-Wide-E-1000000,G0 γ=0.990,0,,,,,,
+Wide-E,M2,1000000,1000000,43,669,self_collision,../phase6_1-results/replays/Wide-E-gamma-M2-1000000.json,gamma-Wide-E-1000000,G0 γ=0.990,0,,,,,,
+G1-A,M0,1000000,1000000,22,378,self_collision,../phase6_1-results/replays/G1-A-gamma-M0-1000000.json,gamma-G1-A-1000000,G1 γ=0.995,0,,,,,,
+G1-A,M1,1000000,1000000,22,379,self_collision,../phase6_1-results/replays/G1-A-gamma-M1-1000000.json,gamma-G1-A-1000000,G1 γ=0.995,0,,,,,,
+G1-A,M2,1000000,1000000,22,379,self_collision,../phase6_1-results/replays/G1-A-gamma-M2-1000000.json,gamma-G1-A-1000000,G1 γ=0.995,0,,,,,,
+G1-A,M0,500000,1000000,19,393,self_collision,../phase6_1-results/replays/G1-A-gamma-M0-0500000.json,gamma-G1-A-500000,G1 γ=0.995,0,,,,,,
+G1-A,M1,500000,1000000,24,656,self_collision,../phase6_1-results/replays/G1-A-gamma-M1-0500000.json,gamma-G1-A-500000,G1 γ=0.995,0,,,,,,
+G1-A,M2,500000,1000000,24,656,self_collision,../phase6_1-results/replays/G1-A-gamma-M2-0500000.json,gamma-G1-A-500000,G1 γ=0.995,0,,,,,,
+G1-A,M0,10000,1000000,0,400,no_food_limit,../phase6_1-results/replays/G1-A-gamma-M0-0010000.json,gamma-G1-A-10000,G1 γ=0.995,0,,,,,,
+G1-A,M1,10000,1000000,0,400,no_food_limit,../phase6_1-results/replays/G1-A-gamma-M1-0010000.json,gamma-G1-A-10000,G1 γ=0.995,0,,,,,,
+G1-A,M2,10000,1000000,0,400,no_food_limit,../phase6_1-results/replays/G1-A-gamma-M2-0010000.json,gamma-G1-A-10000,G1 γ=0.995,0,,,,,,
+G1-B,M0,1000000,1000000,29,413,self_collision,../phase6_1-results/replays/G1-B-gamma-M0-1000000.json,gamma-G1-B-1000000,G1 γ=0.995,0,,,,,,
+G1-B,M1,1000000,1000000,29,416,self_collision,../phase6_1-results/replays/G1-B-gamma-M1-1000000.json,gamma-G1-B-1000000,G1 γ=0.995,0,,,,,,
+G1-B,M2,1000000,1000000,29,416,self_collision,../phase6_1-results/replays/G1-B-gamma-M2-1000000.json,gamma-G1-B-1000000,G1 γ=0.995,0,,,,,,
+G1-C,M0,1000000,1000000,17,251,self_collision,../phase6_1-results/replays/G1-C-gamma-M0-1000000.json,gamma-G1-C-1000000,G1 γ=0.995,0,,,,,,
+G1-C,M1,1000000,1000000,36,691,self_collision,../phase6_1-results/replays/G1-C-gamma-M1-1000000.json,gamma-G1-C-1000000,G1 γ=0.995,0,,,,,,
+G1-C,M2,1000000,1000000,36,691,self_collision,../phase6_1-results/replays/G1-C-gamma-M2-1000000.json,gamma-G1-C-1000000,G1 γ=0.995,0,,,,,,
+G1-D,M0,1000000,1000000,32,538,self_collision,../phase6_1-results/replays/G1-D-gamma-M0-1000000.json,gamma-G1-D-1000000,G1 γ=0.995,0,,,,,,
+G1-D,M1,1000000,1000000,38,684,self_collision,../phase6_1-results/replays/G1-D-gamma-M1-1000000.json,gamma-G1-D-1000000,G1 γ=0.995,0,,,,,,
+G1-D,M2,1000000,1000000,38,684,self_collision,../phase6_1-results/replays/G1-D-gamma-M2-1000000.json,gamma-G1-D-1000000,G1 γ=0.995,0,,,,,,
+G1-E,M0,1000000,1000000,28,434,self_collision,../phase6_1-results/replays/G1-E-gamma-M0-1000000.json,gamma-G1-E-1000000,G1 γ=0.995,0,,,,,,
+G1-E,M1,1000000,1000000,28,434,self_collision,../phase6_1-results/replays/G1-E-gamma-M1-1000000.json,gamma-G1-E-1000000,G1 γ=0.995,0,,,,,,
+G1-E,M2,1000000,1000000,28,434,self_collision,../phase6_1-results/replays/G1-E-gamma-M2-1000000.json,gamma-G1-E-1000000,G1 γ=0.995,0,,,,,,
+G2-A,M0,1000000,1000000,0,400,no_food_limit,../phase6_1-results/replays/G2-A-gamma-M0-1000000.json,gamma-G2-A-1000000,G2 γ=0.999,0,,,,,,
+G2-A,M1,1000000,1000000,0,400,no_food_limit,../phase6_1-results/replays/G2-A-gamma-M1-1000000.json,gamma-G2-A-1000000,G2 γ=0.999,0,,,,,,
+G2-A,M2,1000000,1000000,0,400,no_food_limit,../phase6_1-results/replays/G2-A-gamma-M2-1000000.json,gamma-G2-A-1000000,G2 γ=0.999,0,,,,,,
+G2-A,M0,500000,1000000,14,223,self_collision,../phase6_1-results/replays/G2-A-gamma-M0-0500000.json,gamma-G2-A-500000,G2 γ=0.999,0,,,,,,
+G2-A,M1,500000,1000000,14,223,self_collision,../phase6_1-results/replays/G2-A-gamma-M1-0500000.json,gamma-G2-A-500000,G2 γ=0.999,0,,,,,,
+G2-A,M2,500000,1000000,14,223,self_collision,../phase6_1-results/replays/G2-A-gamma-M2-0500000.json,gamma-G2-A-500000,G2 γ=0.999,0,,,,,,
+G2-A,M0,10000,1000000,0,400,no_food_limit,../phase6_1-results/replays/G2-A-gamma-M0-0010000.json,gamma-G2-A-10000,G2 γ=0.999,0,,,,,,
+G2-A,M1,10000,1000000,0,400,no_food_limit,../phase6_1-results/replays/G2-A-gamma-M1-0010000.json,gamma-G2-A-10000,G2 γ=0.999,0,,,,,,
+G2-A,M2,10000,1000000,0,400,no_food_limit,../phase6_1-results/replays/G2-A-gamma-M2-0010000.json,gamma-G2-A-10000,G2 γ=0.999,0,,,,,,
+G2-B,M0,1000000,1000000,46,1027,self_collision,../phase6_1-results/replays/G2-B-gamma-M0-1000000.json,gamma-G2-B-1000000,G2 γ=0.999,0,,,,,,
+G2-B,M1,1000000,1000000,55,1354,wall_collision,../phase6_1-results/replays/G2-B-gamma-M1-1000000.json,gamma-G2-B-1000000,G2 γ=0.999,0,,,,,,
+G2-B,M2,1000000,1000000,55,1354,wall_collision,../phase6_1-results/replays/G2-B-gamma-M2-1000000.json,gamma-G2-B-1000000,G2 γ=0.999,0,,,,,,
+G2-C,M0,1000000,1000000,36,690,self_collision,../phase6_1-results/replays/G2-C-gamma-M0-1000000.json,gamma-G2-C-1000000,G2 γ=0.999,0,,,,,,
+G2-C,M1,1000000,1000000,49,1185,self_collision,../phase6_1-results/replays/G2-C-gamma-M1-1000000.json,gamma-G2-C-1000000,G2 γ=0.999,0,,,,,,
+G2-C,M2,1000000,1000000,49,1185,self_collision,../phase6_1-results/replays/G2-C-gamma-M2-1000000.json,gamma-G2-C-1000000,G2 γ=0.999,0,,,,,,
+G2-D,M0,1000000,1000000,9,123,self_collision,../phase6_1-results/replays/G2-D-gamma-M0-1000000.json,gamma-G2-D-1000000,G2 γ=0.999,0,,,,,,
+G2-D,M1,1000000,1000000,26,495,self_collision,../phase6_1-results/replays/G2-D-gamma-M1-1000000.json,gamma-G2-D-1000000,G2 γ=0.999,0,,,,,,
+G2-D,M2,1000000,1000000,26,477,self_collision,../phase6_1-results/replays/G2-D-gamma-M2-1000000.json,gamma-G2-D-1000000,G2 γ=0.999,0,,,,,,
+G2-E,M0,1000000,1000000,35,592,wall_collision,../phase6_1-results/replays/G2-E-gamma-M0-1000000.json,gamma-G2-E-1000000,G2 γ=0.999,0,,,,,,
+G2-E,M1,1000000,1000000,35,592,wall_collision,../phase6_1-results/replays/G2-E-gamma-M1-1000000.json,gamma-G2-E-1000000,G2 γ=0.999,0,,,,,,
+G2-E,M2,1000000,1000000,35,592,wall_collision,../phase6_1-results/replays/G2-E-gamma-M2-1000000.json,gamma-G2-E-1000000,G2 γ=0.999,0,,,,,,
+Wide-A,M0,1000000,1000000,26,482,self_collision,../phase5_2-results/replays/Wide-A-mask-M0-1000000.json,mask-Wide-A-1000000,T0 学習 / 100万,0,,,,,,
+Wide-A,M1,1000000,1000000,47,929,self_collision,../phase5_2-results/replays/Wide-A-mask-M1-1000000.json,mask-Wide-A-1000000,T0 学習 / 100万,0,,,,,,
+Wide-A,M2,1000000,1000000,48,1132,self_collision,../phase5_2-results/replays/Wide-A-mask-M2-1000000.json,mask-Wide-A-1000000,T0 学習 / 100万,0,,,,,,
+Wide-A,M0,500000,1000000,21,420,self_collision,../phase5_2-results/replays/Wide-A-mask-M0-0500000.json,mask-Wide-A-500000,T0 学習 / 50万,0,,,,,,
+Wide-A,M1,500000,1000000,21,422,self_collision,../phase5_2-results/replays/Wide-A-mask-M1-0500000.json,mask-Wide-A-500000,T0 学習 / 50万,0,,,,,,
+Wide-A,M2,500000,1000000,21,422,self_collision,../phase5_2-results/replays/Wide-A-mask-M2-0500000.json,mask-Wide-A-500000,T0 学習 / 50万,0,,,,,,
+Wide-A,M0,10000,1000000,0,400,no_food_limit,../phase5_2-results/replays/Wide-A-mask-M0-0010000.json,mask-Wide-A-10000,T0 学習 / 1万,0,,,,,,
+Wide-A,M1,10000,1000000,0,400,no_food_limit,../phase5_2-results/replays/Wide-A-mask-M1-0010000.json,mask-Wide-A-10000,T0 学習 / 1万,0,,,,,,
+Wide-A,M2,10000,1000000,0,400,no_food_limit,../phase5_2-results/replays/Wide-A-mask-M2-0010000.json,mask-Wide-A-10000,T0 学習 / 1万,0,,,,,,
+Wide-B,M0,1000000,1000000,46,869,self_collision,../phase5_2-results/replays/Wide-B-mask-M0-1000000.json,mask-Wide-B-1000000,T0 学習 / 100万,0,,,,,,
+Wide-B,M1,1000000,1000000,41,608,self_collision,../phase5_2-results/replays/Wide-B-mask-M1-1000000.json,mask-Wide-B-1000000,T0 学習 / 100万,0,,,,,,
+Wide-B,M2,1000000,1000000,46,890,self_collision,../phase5_2-results/replays/Wide-B-mask-M2-1000000.json,mask-Wide-B-1000000,T0 学習 / 100万,0,,,,,,
+Wide-C,M0,1000000,1000000,31,467,self_collision,../phase5_2-results/replays/Wide-C-mask-M0-1000000.json,mask-Wide-C-1000000,T0 学習 / 100万,0,,,,,,
+Wide-C,M1,1000000,1000000,34,528,self_collision,../phase5_2-results/replays/Wide-C-mask-M1-1000000.json,mask-Wide-C-1000000,T0 学習 / 100万,0,,,,,,
+Wide-C,M2,1000000,1000000,34,528,self_collision,../phase5_2-results/replays/Wide-C-mask-M2-1000000.json,mask-Wide-C-1000000,T0 学習 / 100万,0,,,,,,
+Wide-D,M0,1000000,1000000,28,415,self_collision,../phase5_2-results/replays/Wide-D-mask-M0-1000000.json,mask-Wide-D-1000000,T0 学習 / 100万,0,,,,,,
+Wide-D,M1,1000000,1000000,28,419,self_collision,../phase5_2-results/replays/Wide-D-mask-M1-1000000.json,mask-Wide-D-1000000,T0 学習 / 100万,0,,,,,,
+Wide-D,M2,1000000,1000000,28,415,self_collision,../phase5_2-results/replays/Wide-D-mask-M2-1000000.json,mask-Wide-D-1000000,T0 学習 / 100万,0,,,,,,
+Wide-E,M0,1000000,1000000,43,668,self_collision,../phase5_2-results/replays/Wide-E-mask-M0-1000000.json,mask-Wide-E-1000000,T0 学習 / 100万,0,,,,,,
+Wide-E,M1,1000000,1000000,43,669,self_collision,../phase5_2-results/replays/Wide-E-mask-M1-1000000.json,mask-Wide-E-1000000,T0 学習 / 100万,0,,,,,,
+Wide-E,M2,1000000,1000000,43,669,self_collision,../phase5_2-results/replays/Wide-E-mask-M2-1000000.json,mask-Wide-E-1000000,T0 学習 / 100万,0,,,,,,
+T1-A,M0,1000000,1000000,0,400,no_food_limit,../phase5_2-results/replays/T1-A-mask-M0-1000000.json,mask-T1-A-1000000,T1 学習 / 100万,0,,,,,,
+T1-A,M1,1000000,1000000,0,400,no_food_limit,../phase5_2-results/replays/T1-A-mask-M1-1000000.json,mask-T1-A-1000000,T1 学習 / 100万,0,,,,,,
+T1-A,M2,1000000,1000000,0,400,no_food_limit,../phase5_2-results/replays/T1-A-mask-M2-1000000.json,mask-T1-A-1000000,T1 学習 / 100万,0,,,,,,
+T1-A,M0,500000,1000000,0,400,no_food_limit,../phase5_2-results/replays/T1-A-mask-M0-0500000.json,mask-T1-A-500000,T1 学習 / 50万,0,,,,,,
+T1-A,M1,500000,1000000,0,400,no_food_limit,../phase5_2-results/replays/T1-A-mask-M1-0500000.json,mask-T1-A-500000,T1 学習 / 50万,0,,,,,,
+T1-A,M2,500000,1000000,0,400,no_food_limit,../phase5_2-results/replays/T1-A-mask-M2-0500000.json,mask-T1-A-500000,T1 学習 / 50万,0,,,,,,
+T1-A,M0,10000,1000000,0,400,no_food_limit,../phase5_2-results/replays/T1-A-mask-M0-0010000.json,mask-T1-A-10000,T1 学習 / 1万,0,,,,,,
+T1-A,M1,10000,1000000,0,400,no_food_limit,../phase5_2-results/replays/T1-A-mask-M1-0010000.json,mask-T1-A-10000,T1 学習 / 1万,0,,,,,,
+T1-A,M2,10000,1000000,0,400,no_food_limit,../phase5_2-results/replays/T1-A-mask-M2-0010000.json,mask-T1-A-10000,T1 学習 / 1万,0,,,,,,
+T1-B,M0,1000000,1000000,3,35,self_collision,../phase5_2-results/replays/T1-B-mask-M0-1000000.json,mask-T1-B-1000000,T1 学習 / 100万,0,,,,,,
+T1-B,M1,1000000,1000000,33,563,self_collision,../phase5_2-results/replays/T1-B-mask-M1-1000000.json,mask-T1-B-1000000,T1 学習 / 100万,0,,,,,,
+T1-B,M2,1000000,1000000,40,712,self_collision,../phase5_2-results/replays/T1-B-mask-M2-1000000.json,mask-T1-B-1000000,T1 学習 / 100万,0,,,,,,
+T1-C,M0,1000000,1000000,3,35,wall_collision,../phase5_2-results/replays/T1-C-mask-M0-1000000.json,mask-T1-C-1000000,T1 学習 / 100万,0,,,,,,
+T1-C,M1,1000000,1000000,49,848,self_collision,../phase5_2-results/replays/T1-C-mask-M1-1000000.json,mask-T1-C-1000000,T1 学習 / 100万,0,,,,,,
+T1-C,M2,1000000,1000000,49,850,self_collision,../phase5_2-results/replays/T1-C-mask-M2-1000000.json,mask-T1-C-1000000,T1 学習 / 100万,0,,,,,,
+T1-D,M0,1000000,1000000,3,35,self_collision,../phase5_2-results/replays/T1-D-mask-M0-1000000.json,mask-T1-D-1000000,T1 学習 / 100万,0,,,,,,
+T1-D,M1,1000000,1000000,33,530,self_collision,../phase5_2-results/replays/T1-D-mask-M1-1000000.json,mask-T1-D-1000000,T1 学習 / 100万,0,,,,,,
+T1-D,M2,1000000,1000000,35,657,self_collision,../phase5_2-results/replays/T1-D-mask-M2-1000000.json,mask-T1-D-1000000,T1 学習 / 100万,0,,,,,,
+T1-E,M0,1000000,1000000,0,400,no_food_limit,../phase5_2-results/replays/T1-E-mask-M0-1000000.json,mask-T1-E-1000000,T1 学習 / 100万,0,,,,,,
+T1-E,M1,1000000,1000000,0,400,no_food_limit,../phase5_2-results/replays/T1-E-mask-M1-1000000.json,mask-T1-E-1000000,T1 学習 / 100万,0,,,,,,
+T1-E,M2,1000000,1000000,0,400,no_food_limit,../phase5_2-results/replays/T1-E-mask-M2-1000000.json,mask-T1-E-1000000,T1 学習 / 100万,0,,,,,,
+T2-A,M0,1000000,1000000,5,55,self_collision,../phase5_2-results/replays/T2-A-mask-M0-1000000.json,mask-T2-A-1000000,T2 学習 / 100万,0,,,,,,
+T2-A,M1,1000000,1000000,32,525,self_collision,../phase5_2-results/replays/T2-A-mask-M1-1000000.json,mask-T2-A-1000000,T2 学習 / 100万,0,,,,,,
+T2-A,M2,1000000,1000000,38,700,self_collision,../phase5_2-results/replays/T2-A-mask-M2-1000000.json,mask-T2-A-1000000,T2 学習 / 100万,0,,,,,,
+T2-A,M0,500000,1000000,8,97,self_collision,../phase5_2-results/replays/T2-A-mask-M0-0500000.json,mask-T2-A-500000,T2 学習 / 50万,0,,,,,,
+T2-A,M1,500000,1000000,34,533,self_collision,../phase5_2-results/replays/T2-A-mask-M1-0500000.json,mask-T2-A-500000,T2 学習 / 50万,0,,,,,,
+T2-A,M2,500000,1000000,34,527,self_collision,../phase5_2-results/replays/T2-A-mask-M2-0500000.json,mask-T2-A-500000,T2 学習 / 50万,0,,,,,,
+T2-A,M0,10000,1000000,0,400,no_food_limit,../phase5_2-results/replays/T2-A-mask-M0-0010000.json,mask-T2-A-10000,T2 学習 / 1万,0,,,,,,
+T2-A,M1,10000,1000000,0,400,no_food_limit,../phase5_2-results/replays/T2-A-mask-M1-0010000.json,mask-T2-A-10000,T2 学習 / 1万,0,,,,,,
+T2-A,M2,10000,1000000,0,400,no_food_limit,../phase5_2-results/replays/T2-A-mask-M2-0010000.json,mask-T2-A-10000,T2 学習 / 1万,0,,,,,,
+T2-B,M0,1000000,1000000,2,20,self_collision,../phase5_2-results/replays/T2-B-mask-M0-1000000.json,mask-T2-B-1000000,T2 学習 / 100万,0,,,,,,
+T2-B,M1,1000000,1000000,17,254,self_collision,../phase5_2-results/replays/T2-B-mask-M1-1000000.json,mask-T2-B-1000000,T2 学習 / 100万,0,,,,,,
+T2-B,M2,1000000,1000000,17,238,self_collision,../phase5_2-results/replays/T2-B-mask-M2-1000000.json,mask-T2-B-1000000,T2 学習 / 100万,0,,,,,,
+T2-C,M0,1000000,1000000,3,34,self_collision,../phase5_2-results/replays/T2-C-mask-M0-1000000.json,mask-T2-C-1000000,T2 学習 / 100万,0,,,,,,
+T2-C,M1,1000000,1000000,34,547,self_collision,../phase5_2-results/replays/T2-C-mask-M1-1000000.json,mask-T2-C-1000000,T2 学習 / 100万,0,,,,,,
+T2-C,M2,1000000,1000000,34,545,self_collision,../phase5_2-results/replays/T2-C-mask-M2-1000000.json,mask-T2-C-1000000,T2 学習 / 100万,0,,,,,,
+T2-D,M0,1000000,1000000,18,255,self_collision,../phase5_2-results/replays/T2-D-mask-M0-1000000.json,mask-T2-D-1000000,T2 学習 / 100万,0,,,,,,
+T2-D,M1,1000000,1000000,56,1094,self_collision,../phase5_2-results/replays/T2-D-mask-M1-1000000.json,mask-T2-D-1000000,T2 学習 / 100万,0,,,,,,
+T2-D,M2,1000000,1000000,54,1100,self_collision,../phase5_2-results/replays/T2-D-mask-M2-1000000.json,mask-T2-D-1000000,T2 学習 / 100万,0,,,,,,
+T2-E,M0,1000000,1000000,2,25,self_collision,../phase5_2-results/replays/T2-E-mask-M0-1000000.json,mask-T2-E-1000000,T2 学習 / 100万,0,,,,,,
+T2-E,M1,1000000,1000000,49,856,self_collision,../phase5_2-results/replays/T2-E-mask-M1-1000000.json,mask-T2-E-1000000,T2 学習 / 100万,0,,,,,,
+T2-E,M2,1000000,1000000,49,806,self_collision,../phase5_2-results/replays/T2-E-mask-M2-1000000.json,mask-T2-E-1000000,T2 学習 / 100万,0,,,,,,
+H2-A,stage,1000000,1000000,19,289,self_collision,../phase5_1-results/replays/H2-A-inputs-1000000.json,hybrid-H2-A,入力比較,0,,,,,,
+H2-A,stage,500000,1000000,11,153,self_collision,../phase5_1-results/replays/H2-A-inputs-0500000.json,hybrid-H2-A,入力比較,0,,,,,,
+H2-A,stage,10000,1000000,0,400,no_food_limit,../phase5_1-results/replays/H2-A-inputs-0010000.json,hybrid-H2-A,入力比較,0,,,,,,
+H2-B,stage,1000000,1000000,19,261,self_collision,../phase5_1-results/replays/H2-B-inputs-1000000.json,hybrid-H2-B,入力比較,0,,,,,,
+H2-C,stage,1000000,1000000,10,127,self_collision,../phase5_1-results/replays/H2-C-inputs-1000000.json,hybrid-H2-C,入力比較,0,,,,,,
+H2-D,stage,1000000,1000000,14,234,self_collision,../phase5_1-results/replays/H2-D-inputs-1000000.json,hybrid-H2-D,入力比較,0,,,,,,
+H2-E,stage,1000000,1000000,32,473,self_collision,../phase5_1-results/replays/H2-E-inputs-1000000.json,hybrid-H2-E,入力比較,0,,,,,,
+H1-A,stage,1000000,1000000,25,405,self_collision,../phase5_1-results/replays/H1-A-inputs-1000000.json,hybrid-H1-A,入力比較,0,,,,,,
+H1-A,stage,500000,1000000,12,191,self_collision,../phase5_1-results/replays/H1-A-inputs-0500000.json,hybrid-H1-A,入力比較,0,,,,,,
+H1-A,stage,10000,1000000,0,400,no_food_limit,../phase5_1-results/replays/H1-A-inputs-0010000.json,hybrid-H1-A,入力比較,0,,,,,,
+H1-B,stage,1000000,1000000,13,219,wall_collision,../phase5_1-results/replays/H1-B-inputs-1000000.json,hybrid-H1-B,入力比較,0,,,,,,
+H1-C,stage,1000000,1000000,37,556,self_collision,../phase5_1-results/replays/H1-C-inputs-1000000.json,hybrid-H1-C,入力比較,0,,,,,,
+H1-D,stage,1000000,1000000,28,414,self_collision,../phase5_1-results/replays/H1-D-inputs-1000000.json,hybrid-H1-D,入力比較,0,,,,,,
+H1-E,stage,1000000,1000000,25,359,self_collision,../phase5_1-results/replays/H1-E-inputs-1000000.json,hybrid-H1-E,入力比較,0,,,,,,
+Wide-A,stage,1000000,1000000,26,482,self_collision,../phase5_1-results/replays/Wide-A-inputs-1000000.json,hybrid-Wide-A,入力比較,0,,,,,,
+Wide-A,stage,500000,1000000,21,420,self_collision,../phase5_1-results/replays/Wide-A-inputs-0500000.json,hybrid-Wide-A,入力比較,0,,,,,,
+Wide-A,stage,10000,1000000,0,400,no_food_limit,../phase5_1-results/replays/Wide-A-inputs-0010000.json,hybrid-Wide-A,入力比較,0,,,,,,
+Wide-B,stage,1000000,1000000,46,869,self_collision,../phase5_1-results/replays/Wide-B-inputs-1000000.json,hybrid-Wide-B,入力比較,0,,,,,,
+Wide-C,stage,1000000,1000000,31,467,self_collision,../phase5_1-results/replays/Wide-C-inputs-1000000.json,hybrid-Wide-C,入力比較,0,,,,,,
+Wide-D,stage,1000000,1000000,28,415,self_collision,../phase5_1-results/replays/Wide-D-inputs-1000000.json,hybrid-Wide-D,入力比較,0,,,,,,
+Wide-E,stage,1000000,1000000,43,668,self_collision,../phase5_1-results/replays/Wide-E-inputs-1000000.json,hybrid-Wide-E,入力比較,0,,,,,,
+CNN-B,M0,1000000,1000043,15,229,self_collision,../phase4_2-results/replays/CNN-B-gain-M0-1000000.json,CNN-1M-gain,M2 の得点増加が最大,228,,,,,,
+CNN-B,M1,1000000,1000043,15,231,self_collision,../phase4_2-results/replays/CNN-B-gain-M1-1000000.json,CNN-1M-gain,M2 の得点増加が最大,228,,,,,,
+CNN-B,M2,1000000,1000043,56,1551,self_collision,../phase4_2-results/replays/CNN-B-gain-M2-1000000.json,CNN-1M-gain,M2 の得点増加が最大,228,,,,,,
+Wide-B,M0,1000000,1000025,11,146,self_collision,../phase4_2-results/replays/Wide-B-gain-M0-1000000.json,Wide-1M-gain,M2 の得点増加が最大,145,,,,,,
+Wide-B,M1,1000000,1000025,43,758,self_collision,../phase4_2-results/replays/Wide-B-gain-M1-1000000.json,Wide-1M-gain,M2 の得点増加が最大,145,,,,,,
+Wide-B,M2,1000000,1000025,43,758,self_collision,../phase4_2-results/replays/Wide-B-gain-M2-1000000.json,Wide-1M-gain,M2 の得点増加が最大,145,,,,,,
+Wide-D,M0,2000000,1000038,15,185,self_collision,../phase4_2-results/replays/Wide-D-gain-M0-2000000.json,Wide-2M-gain,M2 の得点増加が最大,184,,,,,,
+Wide-D,M1,2000000,1000038,73,1457,self_collision,../phase4_2-results/replays/Wide-D-gain-M1-2000000.json,Wide-2M-gain,M2 の得点増加が最大,184,,,,,,
+Wide-D,M2,2000000,1000038,73,1457,self_collision,../phase4_2-results/replays/Wide-D-gain-M2-2000000.json,Wide-2M-gain,M2 の得点増加が最大,184,,,,,,
+CNN-B,M0,1000000,1000019,45,981,self_collision,../phase4_2-results/replays/CNN-B-tail-M0-1000000.json,CNN-1M-tail,尻尾への移動を除外,980,,,,,,
+CNN-B,M1,1000000,1000019,32,780,self_collision,../phase4_2-results/replays/CNN-B-tail-M1-1000000.json,CNN-1M-tail,尻尾への移動を除外,236,,,,,,
+CNN-B,M2,1000000,1000019,47,1035,self_collision,../phase4_2-results/replays/CNN-B-tail-M2-1000000.json,CNN-1M-tail,尻尾への移動を除外,980,,,,,,
+Wide-D,M0,2000000,1000039,4,470,no_food_limit,../phase4_2-results/replays/Wide-D-loop-M0-2000000.json,Wide-2M-loop,無餌の循環,469,,,,,,
+Wide-D,M1,2000000,1000039,4,470,no_food_limit,../phase4_2-results/replays/Wide-D-loop-M1-2000000.json,Wide-2M-loop,無餌の循環,469,,,,,,
+Wide-D,M2,2000000,1000039,4,470,no_food_limit,../phase4_2-results/replays/Wide-D-loop-M2-2000000.json,Wide-2M-loop,無餌の循環,469,,,,,,
+CNN-E,M0,1000000,1000027,32,554,self_collision,../phase4_2-results/replays/CNN-E-fallback-M0-1000000.json,CNN-1M-fallback,尻尾だけが退路,553,,,,,,
+CNN-E,M1,1000000,1000027,45,946,self_collision,../phase4_2-results/replays/CNN-E-fallback-M1-1000000.json,CNN-1M-fallback,尻尾だけが退路,945,,,,,,
+CNN-E,M2,1000000,1000027,51,1146,self_collision,../phase4_2-results/replays/CNN-E-fallback-M2-1000000.json,CNN-1M-fallback,尻尾だけが退路,553,,,,,,
+Wide-C,M0,1000000,1000015,52,946,self_collision,../phase4_2-results/replays/Wide-C-forced-M0-1000000.json,Wide-1M-forced,全方向が衝突,945,,,,,,
+Wide-C,M1,1000000,1000015,49,886,self_collision,../phase4_2-results/replays/Wide-C-forced-M1-1000000.json,Wide-1M-forced,全方向が衝突,779,,,,,,
+Wide-C,M2,1000000,1000015,52,946,self_collision,../phase4_2-results/replays/Wide-C-forced-M2-1000000.json,Wide-1M-forced,全方向が衝突,945,,,,,,
+Wide-C,M0,1000000,1000044,50,911,self_collision,../phase4_2-results/replays/Wide-C-loss-M0-1000000.json,Wide-1M-loss,介入後の得点低下,910,,,,,,
+Wide-C,M1,1000000,1000044,26,407,self_collision,../phase4_2-results/replays/Wide-C-loss-M1-1000000.json,Wide-1M-loss,介入後の得点低下,157,,,,,,
+Wide-C,M2,1000000,1000044,50,912,self_collision,../phase4_2-results/replays/Wide-C-loss-M2-1000000.json,Wide-1M-loss,介入後の得点低下,910,,,,,,
+Wide-A,stage,1000000,1000000,26,482,self_collision,../phase4_2-results/replays/Wide-A-extension-1000000.json,Wide-A,延長学習,0,,,,,,
+Wide-A,stage,1500000,1000000,45,635,self_collision,../phase4_2-results/replays/Wide-A-extension-1500000.json,Wide-A,延長学習,0,,,,,,
+Wide-A,stage,2000000,1000000,20,254,self_collision,../phase4_2-results/replays/Wide-A-extension-2000000.json,Wide-A,延長学習,0,,,,,,
+Wide-B,stage,1000000,1000000,46,869,self_collision,../phase4_2-results/replays/Wide-B-extension-1000000.json,Wide-B,延長学習,0,,,,,,
+Wide-B,stage,1500000,1000000,30,448,wall_collision,../phase4_2-results/replays/Wide-B-extension-1500000.json,Wide-B,延長学習,0,,,,,,
+Wide-B,stage,2000000,1000000,40,631,self_collision,../phase4_2-results/replays/Wide-B-extension-2000000.json,Wide-B,延長学習,0,,,,,,
+Wide-C,stage,1000000,1000000,31,467,self_collision,../phase4_2-results/replays/Wide-C-extension-1000000.json,Wide-C,延長学習,0,,,,,,
+Wide-C,stage,1500000,1000000,29,433,self_collision,../phase4_2-results/replays/Wide-C-extension-1500000.json,Wide-C,延長学習,0,,,,,,
+Wide-C,stage,2000000,1000000,30,475,self_collision,../phase4_2-results/replays/Wide-C-extension-2000000.json,Wide-C,延長学習,0,,,,,,
+Wide-D,stage,1000000,1000000,28,415,self_collision,../phase4_2-results/replays/Wide-D-extension-1000000.json,Wide-D,延長学習,0,,,,,,
+Wide-D,stage,1500000,1000000,46,953,self_collision,../phase4_2-results/replays/Wide-D-extension-1500000.json,Wide-D,延長学習,0,,,,,,
+Wide-D,stage,2000000,1000000,33,550,self_collision,../phase4_2-results/replays/Wide-D-extension-2000000.json,Wide-D,延長学習,0,,,,,,
+Wide-E,stage,1000000,1000000,43,668,self_collision,../phase4_2-results/replays/Wide-E-extension-1000000.json,Wide-E,延長学習,0,,,,,,
+Wide-E,stage,1500000,1000000,31,458,self_collision,../phase4_2-results/replays/Wide-E-extension-1500000.json,Wide-E,延長学習,0,,,,,,
+Wide-E,stage,2000000,1000000,40,617,self_collision,../phase4_2-results/replays/Wide-E-extension-2000000.json,Wide-E,延長学習,0,,,,,,
+DDQN-B,forced,1000000,1000012,28,407,self_collision,../phase4-results/replays/DDQN-B-forced-1000000.json,,,,,,,,,
+DDQN-B,long,1000000,1000043,57,934,self_collision,../phase4-results/replays/DDQN-B-long-1000000.json,,,,,,,,,
+DDQN-D,timeout,1000000,1000037,23,727,no_food_limit,../phase4-results/replays/DDQN-D-timeout-1000000.json,,,,,,,,,
+CNN-C,forced,1000000,1000006,35,589,self_collision,../phase4-results/replays/CNN-C-forced-1000000.json,,,,,,,,,
+CNN-C,alternative,1000000,1000000,32,460,self_collision,../phase4-results/replays/CNN-C-alternative-1000000.json,,,,,,,,,
+CNN-E,long,1000000,1000013,61,1429,self_collision,../phase4-results/replays/CNN-E-long-1000000.json,,,,,,,,,
+CNN-B,timeout,1000000,1000041,15,675,no_food_limit,../phase4-results/replays/CNN-B-timeout-1000000.json,,,,,,,,,
+MLP-B,timeout,1000000,1000025,1,402,no_food_limit,../phase4-results/replays/MLP-B-timeout-1000000.json,,,,,,,,,
+Wide-D,forced,1000000,1000002,36,675,self_collision,../phase4-results/replays/Wide-D-forced-1000000.json,,,,,,,,,
+Wide-C,alternative,1000000,1000001,34,611,self_collision,../phase4-results/replays/Wide-C-alternative-1000000.json,,,,,,,,,
+Wide-D,long,1000000,1000020,56,1345,self_collision,../phase4-results/replays/Wide-D-long-1000000.json,,,,,,,,,
+Wide-A,timeout,1000000,1000028,0,400,no_food_limit,../phase4-results/replays/Wide-A-timeout-1000000.json,,,,,,,,,
+DDQN-A,stage,10000,1000000,0,10,wall_collision,../phase4-results/replays/DDQN-A-stage-0010000.json,,,,,,,,,
+DDQN-A,stage,500000,1000000,12,143,self_collision,../phase4-results/replays/DDQN-A-stage-0500000.json,,,,,,,,,
+DDQN-A,stage,1000000,1000000,43,560,self_collision,../phase4-results/replays/DDQN-A-stage-1000000.json,,,,,,,,,
+CNN-A,stage,10000,1000000,0,22,wall_collision,../phase4-results/replays/CNN-A-stage-0010000.json,,,,,,,,,
+CNN-A,stage,500000,1000000,12,224,self_collision,../phase4-results/replays/CNN-A-stage-0500000.json,,,,,,,,,
+CNN-A,stage,1000000,1000000,49,904,self_collision,../phase4-results/replays/CNN-A-stage-1000000.json,,,,,,,,,
+MLP-A,stage,10000,1000000,0,10,wall_collision,../phase4-results/replays/MLP-A-stage-0010000.json,,,,,,,,,
+MLP-A,stage,500000,1000000,0,400,no_food_limit,../phase4-results/replays/MLP-A-stage-0500000.json,,,,,,,,,
+MLP-A,stage,1000000,1000000,0,400,no_food_limit,../phase4-results/replays/MLP-A-stage-1000000.json,,,,,,,,,
+Wide-A,stage,10000,1000000,0,400,no_food_limit,../phase4-results/replays/Wide-A-stage-0010000.json,,,,,,,,,
+Wide-A,stage,500000,1000000,21,420,self_collision,../phase4-results/replays/Wide-A-stage-0500000.json,,,,,,,,,
+Wide-A,stage,1000000,1000000,26,482,self_collision,../phase4-results/replays/Wide-A-stage-1000000.json,,,,,,,,,

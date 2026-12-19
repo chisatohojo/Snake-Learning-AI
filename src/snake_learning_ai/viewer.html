@@ -49,6 +49,14 @@ hr{border:0;border-top:1px solid #dce6e9;margin:16px 0}
 <button id="prev" aria-label="前の手">◀</button><button id="play">再生</button><button id="next" aria-label="次の手">▶</button>
 <select id="fps" aria-label="毎秒の手数"><option>2</option><option selected>10</option><option>30</option><option>60</option></select> 手/秒
 </div><output id="step"></output></div>
+<div id="neurons" hidden>
+<hr><div class="between"><h2>最終隠れ層 · 128 ユニット</h2><strong id="active"></strong></div>
+<div style="display:grid;grid-template-columns:1fr 1.35fr;gap:12px;align-items:center">
+<canvas id="units" width="320" height="160" aria-label="128 ユニットの出力"></canvas>
+<canvas id="rates" width="432" height="216" aria-label="各手の正出力率"></canvas>
+</div>
+<p class="hint">左は緑が正、橙が負、濃紺がゼロ。明るさはこの手の最大絶対値に対する対数表示です。右は各手の正出力率と現在位置です。</p>
+</div>
 <div id="events" hidden>
 <div class="stats"><div>ゲーム報酬<b id="original"></b></div><div>学習用換算<b id="training"></b></div><div>移動結果<b id="event"></b></div></div>
 <p id="repeat"></p><div class="controls" id="seekEvent"></div>
@@ -90,7 +98,7 @@ const maps=["頭","身体","餌","北","東","南","西"].map(label=>{
 })
 function inputs(f){
  const [head,food,dir,score]=f, v=Array.isArray(f[11])?f[11]:null
- const masked=/^(mask|gamma|reward)-/.test(clip.series)
+ const masked=/^(mask|gamma|reward|activation)-/.test(clip.series)
  el("inputs").hidden=!v&&!masked;el("legend").hidden=!!v
  el("features").hidden=!!masked
  if(!v&&!masked)return
@@ -121,7 +129,7 @@ function inputs(f){
  el("vector").innerText=lines.join("\n")
 }
 function rewardPanel(f){
- const active=clip.series?.startsWith("reward-")
+ const active=/^(reward|activation)-/.test(clip.series)
  el("events").hidden=!active
  if(!active)return
  const [base,training,revisit,period]=f.slice(11)
@@ -131,12 +139,76 @@ function rewardPanel(f){
  const event=period?"身体順序も一致 · "+period+" 手周期":revisit?"O2 再訪 · 身体順序は異なる":"再訪なし"
  el("repeat").textContent=event+"　／　全体の O2 再訪 "+clip.revisits+" 回"
 }
+function drawUnits(f){
+ el("neurons").hidden=!clip.group
+ if(!clip.group)return
+ const data=atob(f[15]), units=el("units").getContext("2d"), rates=el("rates").getContext("2d")
+ units.fillStyle="#12293c";units.fillRect(0,0,320,160)
+ let zeros=0
+ for(let i=0;i<128;i++){
+   const code=data.charCodeAt(i)
+   if(!code)zeros++
+   const light=code?27+((code-1)%127)/126*45:0
+   units.fillStyle=!code?"#1b364e":"hsl("+(code>127?30:161)+" 78% "+light+"%)"
+   units.fillRect((i%16)*20+1,Math.floor(i/16)*20+1,18,18)
+ }
+ el("active").textContent=zeros===128?"全出力ゼロ":"正 "+f[16]+" / 128 · "+(f[16]*100/128).toFixed(1)+"%"
+ el("active").style.color=zeros===128?"#b63129":"#116854"
+ const x=i=>62+i*356/Math.max(1,clip.steps-1)
+ rates.fillStyle="#f1f6f8";rates.fillRect(0,0,432,216)
+ rates.font="18px system-ui"
+ for(const y of [0,50,100]){
+   rates.fillStyle="#cedde3";rates.fillRect(62,192-y*1.64,356,1)
+   rates.fillStyle="#28425a";rates.fillText(y+"%",6,197-y*1.64)
+ }
+ rates.beginPath();rates.strokeStyle="#138573";rates.lineWidth=4
+ clip.frames.forEach((v,j)=>rates.lineTo(x(j),192-164*v[16]/128))
+ rates.stroke();rates.fillStyle="#bc522a";rates.fillRect(x(index),18,3,182)
+}
+function activationControls(){
+ const target=el("compare")
+ const caption=document.createElement("strong")
+ caption.textContent=clip.trial+" · "+clip.example
+ target.append(caption)
+ const options=clips.filter(c=>c.group&&c.seed===clip.seed)
+ const sorted=options.filter(c=>c.trial===clip.trial).sort((a,b)=>a.transition-b.transition)
+ function change(c){
+   el("clip").value=String(clips.indexOf(c));select(index)
+ }
+ function link(label,c){
+   const b=document.createElement("button")
+   b.textContent=label;b.disabled=!c
+   b.setAttribute("aria-pressed",String(c===clip))
+   b.onclick=()=>change(c);target.append(b)
+ }
+ const at=options.filter(c=>c.transition===clip.transition)
+ if(clip.group==="probe"){
+   for(let k=0;k<4;k++)link("D"+k,at.find(c=>c.trial==="D"+k))
+   link("旧 D の100万",options.find(c=>c.group==="old"&&c.trial.endsWith("D")&&c.reward===clip.reward&&c.transition===1000000))
+ }else{
+   for(const r of ["R0","R2"])link(r,at.find(c=>c.training_seed===clip.training_seed&&c.reward===r))
+   const keys="ABCDEFGHIJ"
+   for(const key of keys){
+     const same=c=>c.group!=="probe"&&c.trial.endsWith(key)&&c.reward===clip.reward
+     const match=at.find(same), fallback=options.find(c=>same(c)&&c.transition===1000000)
+     link((key<"F"?"旧 ":"新 ")+key+(match?"":" 100万"),match||fallback)
+   }
+ }
+ const menu=document.createElement("select")
+ menu.setAttribute("aria-label","学習遷移数");menu.id="modelStep"
+ sorted.forEach((c,i)=>menu.add(new Option(c.transition.toLocaleString()+" 遷移",i,false,c===clip)))
+ menu.onchange=()=>change(sorted[Number(menu.value)]);target.append(menu)
+ const probe=clip.group==="probe"
+ link(probe?"12,000":"不活性化の直前",options.find(c=>c.trial===(probe?clip.trial:"D1")&&c.transition===12000))
+ link(probe?"13,000":"不活性化の直後",options.find(c=>c.trial===(probe?clip.trial:"D1")&&c.transition===13000))
+}
 function show(i){
  index=Math.min(Math.max(0,i),clip.steps-1)
  el("seek").value=index
  const f=clip.frames[index], [head,food,dir,score,action,safe]=f
  inputs(f)
  rewardPanel(f)
+ drawUnits(f)
  const mask=f[9]??7, raw=f[10]??action, labels=["直進","左折","右折"]
  const feedback=mask===0?"候補なし → 最大 Q に復帰":raw===action?"最大 Q を採用":"介入　"+labels[raw]+" → "+labels[action]
  el("decision").textContent=feedback+(mask!==7&&(safe&~mask)?" ／ 尻尾も除外":"")
@@ -181,7 +253,8 @@ function jump(i){stop();show(i)}
 function select(at){
  clip=clips[Number(el("clip").value)]
  el("compare").replaceChildren()
- if(clip.series){
+ if(clip.group)activationControls()
+ else if(clip.series){
    const title=document.createElement("b")
    title.style.fontSize="15px";title.textContent=clip.example
    el("compare").append(title)
@@ -226,10 +299,11 @@ function select(at){
  }
  el("seed").textContent="SEED "+clip.seed
  if(/^(reward|gamma)-/.test(clip.series))el("seed").textContent+=" · "+clip.transition/10000+"万"
+ if(clip.group)el("seed").textContent=(clip.seed>=2000000?"固定 ":"開発 ")+clip.seed+" · 学習 "+clip.training_seed
  el("reason").textContent="結末　"+reasons[clip.end]+" · "+clip.score+" 点"
  el("seek").max=clip.steps-1
  el("seekEvent").replaceChildren()
- if(clip.series?.startsWith("reward-")){
+ if(/^(reward|activation)-/.test(clip.series)){
    for(const [label,match] of [["次の餌",f=>f[11]===1],["次の再訪",f=>f[13]],["循環の開始",f=>f[14]],["衝突",f=>f[11]===-1]]){
      const btn=document.createElement("button"), first=clip.frames.findIndex(match)
      btn.disabled=first<0;btn.textContent=label
@@ -248,7 +322,7 @@ function select(at){
  jump(typeof at==="number"?at:(clip.focus??(clip.category==="stage"?0:clip.steps-1)))
 }
 clips.forEach((c,i)=>el("clip").add(new Option([c.example,c.trial,names[c.category],
- c.series?.startsWith("mask-")?"":c.transition/10000+"万",c.score+"点"].filter(Boolean).join("　"),i)))
+ c.group?c.transition.toLocaleString()+" 手":c.series?.startsWith("mask-")?"":c.transition/10000+"万",c.score+"点"].filter(Boolean).join("　"),i)))
 el("clip").onchange=select
 el("prev").onclick=()=>jump(index-1);el("next").onclick=()=>jump(index+1)
 el("seek").oninput=e=>jump(+e.target.value)

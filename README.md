@@ -62,6 +62,14 @@ T は学習時、M は推論時の候補選択方式です。0 は全行動、1 
 
 `docs/phase6_2-results/viewer.html` を開くと、同じ seed で R0〜R2 と M0〜M2 を比較できます。各手のゲーム報酬と学習用換算を確認し、「循環の開始」で身体順序まで一致する再訪へ移動できます。全時点版は `outputs/phase6_2/video/viewer.html` にあります。
 
+## Phase 6.3　ReLU の不活性化と追加 seed 比較
+
+[実験結果と再現手順](docs/PHASE6_3_REPORT.md) · [新旧比較](docs/phase6_3-results/comparison.csv) · [活性化の推移](docs/phase6_3-results/activation.png) · [ユニット別ヒートマップ](docs/phase6_3-results/heatmap.png) · [リプレイ](docs/phase6_3-results/viewer.html)
+
+R2-D を再現し、最終隠れ層の全出力ゼロを 13,000 遷移で初めて観測しました。新規 5 組では同じ現象は検出されず、NN 単独の平均点は既存報酬 32.110、再訪ペナルティ 31.808 でした。旧試行と新規試行は別に集計しています。
+
+`docs/phase6_3-results/viewer.html` をローカルで開き、D1 の「12,000」と「13,000」を切り替えると、同じ手の 128 ユニットと Q 値を確認できます。D3 は最終隠れ層に Leaky ReLU を使った短期対照です。全診断時点版は `outputs/phase6_3/video/viewer.html` にあります。
+
 ## 手動プレイとリプレイ
 
 ```powershell
