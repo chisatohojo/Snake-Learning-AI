@@ -57,12 +57,20 @@ def validate_count(step, updates):
 
 
 def same_state(left, right):
+    for key in ("heads", "risk"):
+        if key in left:
+            for k, v in left[key].items():
+                other = right[key][k]
+                if torch.is_tensor(v):
+                    torch.testing.assert_close(v, other, rtol=0, atol=0)
+                elif v != other:
+                    raise ValueError("Different pending labels")
     for key in ("online", "target", "buffer", "torch_rng", "cuda_rng"):
         torch.testing.assert_close(left[key], right[key], rtol=0, atol=0)
     torch.testing.assert_close(left["optimizer"]["state"], right["optimizer"]["state"], rtol=0, atol=0)
     if (left.keys() != right.keys() or left["optimizer"]["param_groups"] != right["optimizer"]["param_groups"]
             or any(left[k] != right[k] for k in left if k not in
-                   ("online", "target", "buffer", "torch_rng", "cuda_rng", "optimizer"))):
+                   ("online", "target", "buffer", "torch_rng", "cuda_rng", "optimizer", "heads", "risk"))):
         raise ValueError("Different environment, RNG, Adam or continuation state")
 
 
@@ -72,14 +80,15 @@ def fingerprint(path):
 
 @contextmanager
 def recovered(name, path, step, run=None):
-    trainer = CNNTrainer("DDQN", SEEDS[name[-1]], config_for("C"), "cuda")
+    run = run or DEFAULT
+    trainer = run.trainer_type("DDQN", SEEDS[name[-1]], config_for("C"), "cuda")
     try:
         trainer.restore(path)
-        (run or DEFAULT).validate(trainer.steps, trainer.updates)
+        run.validate(trainer.steps, trainer.updates)
         adam = trainer.optimizer.state
         if (step != trainer.steps or epsilon(step, trainer.config) != 0.05
-                or len(adam) != len(list(trainer.online.parameters()))
-                or any(v["step"].item() != trainer.updates for v in adam.values())
+                or any(param not in adam or adam[param]["step"].item() != trainer.updates
+                       for param in trainer.online.parameters())
                 or sum(v.numel() for v in trainer.online.parameters()) != 244355
                 or not isinstance(trainer.online[-2], torch.nn.ReLU)):
             raise ValueError(f"Invalid restored state {name}/{step}")
@@ -126,6 +135,8 @@ class Extension:
     agent: Callable
     plan: Callable
     margin: int = 384
+    trainer_type: type = CNNTrainer
+    metrics: tuple = ("loss", "mean_q", "norm")
 
     @property
     def extra(self):
@@ -220,7 +231,7 @@ def save_block(t, folder, episodes, metrics, seconds, minimum, p, run=DEFAULT):
     log = dict(trial=folder.name, seed=t.seed, transition=t.steps, updates=t.updates,
                completed_episodes=t.completed_episodes, train_seconds=seconds,
                steps_per_second=4*len(metrics)/seconds, min_commit_free_mib=minimum,
-               batch_count=len(metrics), **dict(zip(("loss", "mean_q", "norm"), np.mean(metrics, axis=0).tolist())),
+               batch_count=len(metrics), **dict(zip(run.metrics, np.mean(metrics, axis=0).tolist())),
                disk_free_gib=shutil.disk_usage(folder).free/2**30, **resources("cuda"))
     write_json(folder/f"step-{t.steps}.episodes", episodes)
     write_json(folder/f"step-{t.steps}.json", log)
@@ -259,7 +270,7 @@ def train_trial(p, bank, index, name, run=DEFAULT):
             if t.steps > previous:
                 log = read(folder/f"step-{t.steps}.json")
                 episodes = read(folder/f"step-{t.steps}.episodes")
-                metrics = [(log["loss"], log["mean_q"], log["norm"])]*log["batch_count"]
+                metrics = [tuple(log[k] for k in run.metrics)]*log["batch_count"]
                 elapsed, minimum = log["train_seconds"], log["min_commit_free_mib"]
             while t.steps < end:
                 before = perf_counter()
@@ -267,6 +278,10 @@ def train_trial(p, bank, index, name, run=DEFAULT):
                 elapsed += perf_counter()-before
                 episodes.extend(rows)
                 metrics.extend(batch)
+                if len(run.metrics) > 3 and batch:
+                    avg = np.mean(metrics, axis=0)
+                    p.update(detail=f"TD {avg[0]:.5f} · BCE10 {avg[3]:.4f} · BCE50 {avg[4]:.4f}",
+                             ddqn_loss=avg[0], bce10=avg[3], bce50=avg[4])
                 free = memory()["commit_free_mib"]
                 minimum = min(minimum, free)
                 if free < RESERVE+run.margin and t.steps < end:
@@ -281,9 +296,10 @@ def train_trial(p, bank, index, name, run=DEFAULT):
                 previous_weights = {k: v.to("cuda") for k, v in old_weights.items()}
                 history = [read(folder/f"step-{j}.json") for j in range(end-PERIOD+INTERVAL, end, INTERVAL)]
                 stats = diagnose(t, bank, end-PERIOD, previous_weights,
-                                 [(r["loss"], r["mean_q"], r["norm"]) for r in history]+[np.mean(metrics, axis=0)])
+                                 [(r["loss"], r["mean_q"], r["norm"]) for r in history]+[np.mean(metrics, axis=0)[:3]])
                 write_json(folder/f"probe-{end}.json", stats)
-                save_model(folder/"models", name, end, t.seed, t.config, t.online)
+                save_model(folder/"models", name, end, t.seed, t.config, t.online,
+                           extra=t.model_extra() if hasattr(t, "model_extra") else None)
                 print(name, end, t.updates, round(INTERVAL/elapsed), flush=True)
             save_block(t, folder, episodes, metrics, elapsed, minimum, p, run)
         write_json(folder/"finished.json", dict(steps=t.steps, updates=t.updates, end=time()))

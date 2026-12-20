@@ -126,12 +126,18 @@ def verified_checkpoint(trainer, folder, log):
         stale.with_suffix(".pt").unlink(missing_ok=True)
 
 
-def save_model(folder, name, step, seed, config, model):
+def save_model(folder, name, step, seed, config, model, *, extra=None):
     folder.mkdir(parents=True, exist_ok=True)
     path = folder / f"model-{step:07d}.pt"
     tmp = path.with_suffix(".tmp")
-    torch.save(dict(name=name, transition=step, seed=seed, config=config, online=model.state_dict()), tmp)
-    torch.testing.assert_close(load_state(tmp)["online"], model.state_dict(), check_device=False, rtol=0, atol=0)
+    data = dict(name=name, transition=step, seed=seed, config=config, online=model.state_dict(), **(extra or {}))
+    torch.save(data, tmp)
+    saved = load_state(tmp)
+    for key in ("online", *(extra or {})):
+        if isinstance(data[key], dict):
+            torch.testing.assert_close(saved[key], data[key], check_device=False, rtol=0, atol=0)
+        elif saved[key] != data[key]:
+            raise ValueError("Model metadata mismatch")
     os.replace(tmp, path)
     return path
 

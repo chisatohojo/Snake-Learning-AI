@@ -6,6 +6,14 @@
 
 学習・評価・操作は本リポジトリの内部シミュレータ `SnakeGrid-v0` で完結します。外部ゲームへの応用、画面キャプチャー、外部入力制御は研究対象外です。Phase 8.0 の RGB 画像学習は実施しません。内部描画、RGB フレーム出力、O3 観測と既存テストは維持します。
 
+## Phase 9.0.3　衝突予測を補助学習にした DDQN
+
+[実験レポート](docs/PHASE9_0_3_REPORT.md) · [性能比較](docs/phase9_0_3-results/comparison.csv) · [学習曲線](docs/phase9_0_3-results/learning.png) · [予測の校正](docs/phase9_0_3-results/calibration.png) · [リプレイ](docs/phase9_0_3-results/viewer.html)
+
+同じ 400 万遷移の完全保存（P0）から 100 万遷移ずつ継続しました。固定 M0 平均は標準 DDQN（P1）の 36.054 点に対し、10 手・50 手衝突予測を学習した P2 が 23.970 点で、5 組とも P2 が下回りました。M0 は Q 値だけで行動を選びます。
+
+公開 HTML を保存して開くと、P0・P1・P2 の同一盤面を比較できます。上部の分岐例では、行動別予測と一手だけ変えた場合の実測を並べて確認できます。全試行の継続区間を 10 万刻みで再生するローカル版は `outputs/phase9_0_3/video/viewer.html` にあります。
+
 ## Phase 9.0.1〜9.0.2　500 万遷移と衝突前の分岐
 
 [継続学習の結果](docs/PHASE9_0_1_REPORT.md) · [反実仮想分析](docs/PHASE9_0_2_REPORT.md) · [5 時点の比較](docs/phase9_0_1-results/comparison.csv) · [分岐グラフ](docs/phase9_0_1-results/branches.png) · [並列リプレイ](docs/phase9_0_1-results/viewer.html)

@@ -46,6 +46,9 @@ def restore(p, run=None):
             same_state(load_state(paths[1]), load_state(check))
             torch.testing.assert_close(t.online.state_dict(), load_state(run.weights(name, end))["online"],
                                        check_device=False, rtol=0, atol=0)
+            if hasattr(t, "heads"):
+                torch.testing.assert_close(t.heads.state_dict(), load_state(run.weights(name, end))["heads"],
+                                           check_device=False, rtol=0, atol=0)
             results[name] = dict(steps=t.steps, updates=t.updates, exact=True)
             print(name, results[name], flush=True)
         del t

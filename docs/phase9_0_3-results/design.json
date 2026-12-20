@@ -1,0 +1,184 @@
+{
+  "base": "86998dbde7fd87c76b2a1afa8951a25ff532bf52",
+  "parent": {
+    "base": "01484a186791421bec2fcb208c9474e052e8bc2d",
+    "start": 4000000,
+    "until": 5000000,
+    "config": {
+      "protocol": "snake-grid-evaluation-v1",
+      "observation": "O2",
+      "architecture": {
+        "convolutions": [
+          [
+            7,
+            32,
+            3,
+            1,
+            1
+          ],
+          [
+            32,
+            32,
+            3,
+            2,
+            1
+          ],
+          [
+            32,
+            32,
+            3,
+            1,
+            2,
+            2
+          ],
+          [
+            32,
+            64,
+            3,
+            2,
+            1
+          ]
+        ],
+        "linear": [
+          1600,
+          128,
+          3
+        ]
+      },
+      "seeds": {
+        "A": 1729,
+        "B": 2718,
+        "C": 3141
+      },
+      "learning_rate": 0.0003,
+      "gamma": 0.99,
+      "batch_size": 64,
+      "capacity": 200000,
+      "learning_starts": 10000,
+      "update_interval": 4,
+      "target_interval": 5000,
+      "epsilon_start": 1.0,
+      "epsilon_end": 0.05,
+      "decay_steps": 500000,
+      "max_grad_norm": 10.0,
+      "steps": 1000000,
+      "checkpoint_interval": 10000,
+      "development_interval": 100000,
+      "torch_threads": 1,
+      "channels_last": true,
+      "parity": true
+    },
+    "protocol": {
+      "protocol_id": "snake-grid-evaluation-v1",
+      "environment_id": "SnakeGrid-v0",
+      "board": {
+        "width": 20,
+        "height": 20,
+        "max_steps_without_food": 400
+      },
+      "initial_length": 3,
+      "render_mode": null,
+      "rewards": {
+        "food": 1.0,
+        "collision": -1.0,
+        "move": 0.0
+      },
+      "seed_ranges_inclusive": {
+        "training": [
+          0,
+          999999
+        ],
+        "development": [
+          1000000,
+          1000049
+        ],
+        "comparison": [
+          2000000,
+          2000099
+        ],
+        "final": [
+          3000000,
+          3000499
+        ]
+      },
+      "baseline_ids": [
+        "B0",
+        "B1",
+        "B2",
+        "B3",
+        "B4",
+        "B5"
+      ]
+    },
+    "seeds": {
+      "A": 1729,
+      "B": 2718,
+      "C": 3141,
+      "D": 5772,
+      "E": 7919
+    },
+    "fixed": [
+      1000000,
+      2000000,
+      3000000,
+      4000000,
+      5000000
+    ],
+    "device": "NVIDIA GeForce RTX 3050",
+    "torch": "2.9.1+cu126",
+    "lags": [
+      0,
+      1,
+      3,
+      5,
+      10,
+      20,
+      30
+    ],
+    "horizons": [
+      5,
+      10,
+      20,
+      50,
+      100
+    ],
+    "bank": "ed88a926575870130e06decc0b60500a8a46791bf11fa1ca7afdcaca88475abb",
+    "sources": {
+      "Wide-A": "2248e613f5a6b9031013cbc368612604395164928e1648bb1cdc09b0f6a9c017",
+      "Wide-B": "e12041dc3856fb4f92bebdd101c98ed3e0236422f9c7d4aff078eb4954b31588",
+      "Wide-C": "46cd567924360f46afaad48436d59f3463f6c09083e124c7f246d17d004eb3a8",
+      "Wide-D": "b373e8362da18598a1481f14cb34ae288d5e451db61e051adb7057bf1723aa34",
+      "Wide-E": "7f8c483774d3ffb8657888824a9a3dc0a072bb6c608f727122ac9bfde5b89590"
+    },
+    "archived": "c5352b8af4ad21e09117fa3a7744414b013cb61cf4bf716cc8a968e2b8b7e0d2"
+  },
+  "start": 4000000,
+  "until": 5000000,
+  "schema": "packed-risk-v1",
+  "heads": [
+    128,
+    3
+  ],
+  "horizons": [
+    10,
+    50
+  ],
+  "head_seed_offset": 9030000,
+  "coefficient": 0.1,
+  "weighted": false,
+  "threshold": 0.5,
+  "diagnostic": "all pre-action states of the 50 development M0 episodes per final model",
+  "calibration": "10 equal-width bins",
+  "pr_auc": "average precision, tied scores grouped",
+  "archive": "161cb995e034b2e2eaff021277b49608bb6113a45f9e90cbc3d9ff2c43ab388b",
+  "lags": [
+    0,
+    1,
+    3,
+    5,
+    10,
+    20,
+    30
+  ],
+  "limit": 100
+}
