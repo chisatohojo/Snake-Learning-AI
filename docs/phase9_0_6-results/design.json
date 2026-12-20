@@ -1,0 +1,245 @@
+{
+  "base": "66159e631a07cdc0614fa02914df4095871b3e65",
+  "trials": [
+    {
+      "condition": "P0",
+      "name": "Wide-A",
+      "step": 4000000,
+      "seed": 1729,
+      "model": "outputs/phase9_0/Wide-A/models/model-4000000.pt",
+      "weights": "7ed7e1a2aae4ed36071780b101ac0f8de67cde6af5b848330cc1cddddf674077",
+      "refs": "outputs/phase9_0/Wide-A/development-4000000/episodes.json",
+      "reference": "1ab25edd2b3ca21a7ef11e2be959bb4be8977ac4516f5deb51d073a1aa20eb7a",
+      "steps": 30666
+    },
+    {
+      "condition": "P0",
+      "name": "Wide-B",
+      "step": 4000000,
+      "seed": 2718,
+      "model": "outputs/phase9_0/Wide-B/models/model-4000000.pt",
+      "weights": "5a71e73f6afbdf74d48e5e2c191b052b5b9352e0ca843eda24c3243ce234a533",
+      "refs": "outputs/phase9_0/Wide-B/development-4000000/episodes.json",
+      "reference": "0e5cdf59abcc07cf4961626a44586fc39f7f0d0245a9f42c565a2702f75bb4af",
+      "steps": 34709
+    },
+    {
+      "condition": "P0",
+      "name": "Wide-C",
+      "step": 4000000,
+      "seed": 3141,
+      "model": "outputs/phase9_0/Wide-C/models/model-4000000.pt",
+      "weights": "a3ac636fd6186cefbe7254726b792bfe4e487d1b741279d8e23a937458a35fcb",
+      "refs": "outputs/phase9_0/Wide-C/development-4000000/episodes.json",
+      "reference": "47d829962d16fdd2a5544ffcdf4ee4f0aecbf3478811d268a312722e2cc5d73b",
+      "steps": 34529
+    },
+    {
+      "condition": "P0",
+      "name": "Wide-D",
+      "step": 4000000,
+      "seed": 5772,
+      "model": "outputs/phase9_0/Wide-D/models/model-4000000.pt",
+      "weights": "02b5cd281fa339257068a47c221f2c1c8ccb7a557e807c8085109b63e4cb1f48",
+      "refs": "outputs/phase9_0/Wide-D/development-4000000/episodes.json",
+      "reference": "95fec1e328d29a2caeb1b94392f082f4e6785c219d20a4fd0b662c9c88b52c00",
+      "steps": 30283
+    },
+    {
+      "condition": "P0",
+      "name": "Wide-E",
+      "step": 4000000,
+      "seed": 7919,
+      "model": "outputs/phase9_0/Wide-E/models/model-4000000.pt",
+      "weights": "96254e59d42808d320aaab4ff8a8b585b3a95d35dd90a50a09d17ee2e687e49c",
+      "refs": "outputs/phase9_0/Wide-E/development-4000000/episodes.json",
+      "reference": "9cf7248748c4cb0d670aadf1b410dddc341bed2dfe7a4ec5fb124abc71e74df3",
+      "steps": 36888
+    },
+    {
+      "condition": "P1",
+      "name": "Wide-A",
+      "step": 5000000,
+      "seed": 1729,
+      "model": "outputs/phase9_0_1/Wide-A/models/model-5000000.pt",
+      "weights": "3e60e36ee3cb6ddfc69989d882542c8c16098929dea100ee983bc4824189e657",
+      "refs": "outputs/phase9_0_1/Wide-A/development-5000000/episodes.json",
+      "reference": "b143f334c31a080ef4b4a702b81088fc7442fa85ce2c4ccbd0fc979159ceab0c",
+      "steps": 32334
+    },
+    {
+      "condition": "P1",
+      "name": "Wide-B",
+      "step": 5000000,
+      "seed": 2718,
+      "model": "outputs/phase9_0_1/Wide-B/models/model-5000000.pt",
+      "weights": "e640ba95754575fa3677d3536479e4952cdc81ffcef6cebceefc4205e61fc7c7",
+      "refs": "outputs/phase9_0_1/Wide-B/development-5000000/episodes.json",
+      "reference": "5fc99e647b510b0dadd75f7b38768105f5dbffed574510e2b6342cb244984978",
+      "steps": 27684
+    },
+    {
+      "condition": "P1",
+      "name": "Wide-C",
+      "step": 5000000,
+      "seed": 3141,
+      "model": "outputs/phase9_0_1/Wide-C/models/model-5000000.pt",
+      "weights": "cc1ab098c58f130638d5e2a5bd8a1d1e619afa3dc811a8b269b1a64c4f34e417",
+      "refs": "outputs/phase9_0_1/Wide-C/development-5000000/episodes.json",
+      "reference": "0c7949ca4e714bd57cc9132700b2ee872c6c2f2a1859851826795e3d864cac3d",
+      "steps": 30013
+    },
+    {
+      "condition": "P1",
+      "name": "Wide-D",
+      "step": 5000000,
+      "seed": 5772,
+      "model": "outputs/phase9_0_1/Wide-D/models/model-5000000.pt",
+      "weights": "9320b360b35c7852910236c60a902fc140fa3babe0d276829410f6db7e257a64",
+      "refs": "outputs/phase9_0_1/Wide-D/development-5000000/episodes.json",
+      "reference": "9c39f6b78c3e12126293fbf670ff19121c4ef2e512e6a83fbeea2565e59c3554",
+      "steps": 33554
+    },
+    {
+      "condition": "P1",
+      "name": "Wide-E",
+      "step": 5000000,
+      "seed": 7919,
+      "model": "outputs/phase9_0_1/Wide-E/models/model-5000000.pt",
+      "weights": "ac2ca23fb16627cb9d92470623130b471b844e6891ffda09f5b5448d68581507",
+      "refs": "outputs/phase9_0_1/Wide-E/development-5000000/episodes.json",
+      "reference": "e806d6914c95927c729a2c93a46188a4d1c79f687814fd25e219afefc48b9e45",
+      "steps": 35469
+    },
+    {
+      "condition": "P2",
+      "name": "Wide-A",
+      "step": 5000000,
+      "seed": 1729,
+      "model": "outputs/phase9_0_3/Wide-A/models/model-5000000.pt",
+      "weights": "4afa92bbb3334d9ab81b9eecbcec95df4813708614e55a8f89ebc40a6936f948",
+      "refs": "outputs/phase9_0_3/Wide-A/development-5000000/episodes.json",
+      "reference": "8b690cdc7934773f322115ac0d21d9c98e6dfc2eec54f0a02c6370de6e30a69d",
+      "steps": 22746
+    },
+    {
+      "condition": "P2",
+      "name": "Wide-B",
+      "step": 5000000,
+      "seed": 2718,
+      "model": "outputs/phase9_0_3/Wide-B/models/model-5000000.pt",
+      "weights": "4e645534bfda0713edb32200bef3920493d8e16fe11b05b47ef47fe8bf6422a6",
+      "refs": "outputs/phase9_0_3/Wide-B/development-5000000/episodes.json",
+      "reference": "f2a531345ad82a91921d372554a0a8be6423ac68963e46acc8be748c37a034d8",
+      "steps": 24929
+    },
+    {
+      "condition": "P2",
+      "name": "Wide-C",
+      "step": 5000000,
+      "seed": 3141,
+      "model": "outputs/phase9_0_3/Wide-C/models/model-5000000.pt",
+      "weights": "e202d24302150c630e3698fa36bd05edcae39d8ccd51779bd4a28939b89b8a33",
+      "refs": "outputs/phase9_0_3/Wide-C/development-5000000/episodes.json",
+      "reference": "92caa680558ee7098d79e92dbc452da85d14ba5ca1e65fbddacaee2f1f9e1772",
+      "steps": 22762
+    },
+    {
+      "condition": "P2",
+      "name": "Wide-D",
+      "step": 5000000,
+      "seed": 5772,
+      "model": "outputs/phase9_0_3/Wide-D/models/model-5000000.pt",
+      "weights": "a832d20a56759bc8b1fce687d0ea1e4efdac2b273d9800db8574890afa55e204",
+      "refs": "outputs/phase9_0_3/Wide-D/development-5000000/episodes.json",
+      "reference": "7f380b77a0a773096d7b6648512daf66d4dadec33a2ed47637aabd58bf548220",
+      "steps": 23468
+    },
+    {
+      "condition": "P2",
+      "name": "Wide-E",
+      "step": 5000000,
+      "seed": 7919,
+      "model": "outputs/phase9_0_3/Wide-E/models/model-5000000.pt",
+      "weights": "8bd7a2dbed37deff4dd6a09c894171f1e4d587a6ef94152c2ca3b2f6febcf25f",
+      "refs": "outputs/phase9_0_3/Wide-E/development-5000000/episodes.json",
+      "reference": "c8688f87cba101b47ab7c246e5cc87cd81f3b69278a08413dd7eb982832c3241",
+      "steps": 30079
+    }
+  ],
+  "lags": [
+    0,
+    1,
+    3,
+    5,
+    10,
+    20,
+    30,
+    50
+  ],
+  "mode": "M0",
+  "horizon": 50,
+  "high": 30,
+  "previous": [
+    {
+      "name": "Wide-A",
+      "seed": 1729,
+      "steps": 22746,
+      "boards": 11373,
+      "fixed": 0.014127349853515625,
+      "p5": 0.003538966178894043,
+      "p10": 0.007075309753417969,
+      "p20": 0.015266895294189453,
+      "p30": 0.024421215057373047,
+      "p50": 0.04579615592956543
+    },
+    {
+      "name": "Wide-B",
+      "seed": 2718,
+      "steps": 24929,
+      "boards": 12465,
+      "fixed": 0.01690330505371094,
+      "p5": 0.003876209259033203,
+      "p10": 0.00770416259765625,
+      "p20": 0.01545228958129883,
+      "p30": 0.023658657073974607,
+      "p50": 0.043347835540771484
+    },
+    {
+      "name": "Wide-C",
+      "seed": 3141,
+      "steps": 22762,
+      "boards": 11381,
+      "fixed": 0.016742229461669922,
+      "p5": 0.0043771743774414056,
+      "p10": 0.008743524551391602,
+      "p20": 0.01761054992675781,
+      "p30": 0.0266538143157959,
+      "p50": 0.04739117622375488
+    },
+    {
+      "name": "Wide-D",
+      "seed": 5772,
+      "steps": 23468,
+      "boards": 11734,
+      "fixed": 0.015468406677246095,
+      "p5": 0.0038031339645385747,
+      "p10": 0.007805967330932621,
+      "p20": 0.01564769744873047,
+      "p30": 0.024470043182373044,
+      "p50": 0.04501008987426758
+    },
+    {
+      "name": "Wide-E",
+      "seed": 7919,
+      "steps": 30079,
+      "boards": 15040,
+      "fixed": 0.01946258544921875,
+      "p5": 0.004587507247924805,
+      "p10": 0.009219455718994142,
+      "p20": 0.018951892852783203,
+      "p30": 0.029122924804687495,
+      "p50": 0.05306196212768555
+    }
+  ]
+}

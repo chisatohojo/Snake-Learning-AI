@@ -66,6 +66,8 @@ hr{border:0;border-top:1px solid #dce6e9;margin:16px 0}
 <select id="alt" aria-label="代替行動"></select>
 <button id="forkPlay">並列再生</button>
 <button id="forkReset">分岐点へ</button>
+<button id="afterOne" hidden>初手の結果</button>
+<label id="releaseOptions" hidden><input id="releaseTime" type="checkbox" checked> 解放予定手数（成長なし）</label>
 <output id="forkTime"></output></div>
 <input type="range" id="forkSeek" aria-label="分岐からの手数" min="0" value="0">
 <article id="forkBoards">
@@ -506,16 +508,26 @@ function drawFork(id,r,t){
  }
  c.fillStyle="#f6f9fa";c.fillRect(0,0,480,480)
  for(let j=0;j<400;j++)tile(j,(mask.charCodeAt(j>>3)&(128>>(j%8)))?"#cce7ec":"#ffcd94")
- f.body.forEach(j=>tile(j,"#127766"))
- tile(f.body.at(-1),"#ffcf42",5)
+ f.body.forEach((j,k)=>{
+   const tail=k===f.body.length-1
+   tile(j,clip.escape?(tail?"#ffcf42":"hsl(173,58%,"+(22+44*k/f.body.length)+"%)"):"#127766",clip.escape?1:0)
+   if(clip.escape&&el("releaseTime").checked){
+     c.fillStyle=tail||k/f.body.length>.54?"#092e38":"white"
+     c.textAlign="center";c.font="bold 13px sans-serif"
+     c.fillText(f.body.length-k,j%20*24+12,Math.floor(j/20)*24+17)
+   }
+ })
+ if(!clip.escape)tile(f.body.at(-1),"#ffcf42",5)
  tile(f.head,"#123749");c.fillStyle="white";c.font="bold 20px sans-serif";c.textAlign="center"
- c.fillText("↑→↓←"[f.direction],f.head%20*24+12,Math.floor(f.head/20)*24+19)
+ if(clip.escape&&el("releaseTime").checked)c.font="bold 12px sans-serif"
+ c.fillText("↑→↓←"[f.direction]+(clip.escape&&el("releaseTime").checked?f.body.length:""),f.head%20*24+12,Math.floor(f.head/20)*24+17)
  if(f.apple!=null){
    c.fillStyle="#c32736";c.beginPath();c.arc(f.apple%20*24+12,Math.floor(f.apple/20)*24+12,9,0,2*Math.PI);c.fill()
  }
  el(id+"Title").textContent=(id==="actual"?"実際":"代替")+"　"+turns[r.action]+"　Q "+r.q.toFixed(3)+"（"+r.rank+"位）"
  const end=i===r.actions.length?(reasons[r.end]||(clip.audit?50:100)+"手観測上限"):"次は"+turns[r.actions[i]]
  el(id+"Stats").textContent=[end,(f.body.length-3)+"点","体長 "+f.body.length,"到達 "+f.free+"マス","尻尾 "+(f.tail?"可":"不可")].join(" · ")
+ if(clip.escape)el(id+"Stats").textContent+=" · 空き領域 "+f.components+" 区画 · 分断 "+f.blocked+" マス"
 }
 function forkShow(t){
  const a=forkPoint.options[forkPoint.raw], b=forkPoint.options[+el("alt").value]
@@ -549,6 +561,9 @@ function forks(){
  el("fork").hidden=!clip.counterfactual
  if(!clip.counterfactual)return
  el("third").hidden=!clip.audit
+ el("releaseOptions").hidden=el("afterOne").hidden=!clip.escape
+ el("afterOne").onclick=()=>{stopFork();forkShow(1)}
+ el("releaseTime").onchange=()=>forkShow(+el("forkSeek").value)
  el("lag").hidden=el("alt").hidden=!!clip.audit
  el("forkBoards").classList.toggle("triple",!!clip.audit)
  el("cap").textContent=clip.audit?50:100
@@ -568,7 +583,7 @@ el("forkPlay").onclick=()=>{
  forkTimer=setInterval(()=>forkShow(+bar.value+1),1000/+el("fps").value)
 }
 clips.forEach((c,i)=>{
- if(!c.counterfactual||(c.condition&&c.condition!=="P2"))return
+ if(!c.counterfactual||!c.escape&&(c.condition&&c.condition!=="P2"))return
  const b=document.createElement("button")
  b.textContent=c.example+" ↗";b.onclick=()=>{el("clip").value=i;select()}
  el("forkLinks").hidden=false;el("forkLinks").append(b)

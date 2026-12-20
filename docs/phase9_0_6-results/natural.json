@@ -1,0 +1,14 @@
+[
+  {
+    "distinct": 419630,
+    "repeated": 12582,
+    "extra": 30483,
+    "order": 30,
+    "tail": 30,
+    "release": 30,
+    "mask": 0,
+    "hunger": 1780,
+    "area10": 9,
+    "area50": 0
+  }
+]
