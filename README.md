@@ -6,6 +6,12 @@
 
 学習・評価・操作は本リポジトリの内部シミュレータ `SnakeGrid-v0` で完結します。外部ゲームへの応用、画面キャプチャー、外部入力制御は研究対象外です。Phase 8.0 の RGB 画像学習は実施しません。内部描画、RGB フレーム出力、O3 観測と既存テストは維持します。
 
+## Phase 9.0.5　Q 値が拮抗した盤面での再検証
+
+[結果と再現手順](docs/PHASE9_0_5_REPORT.md) · [選択結果](docs/phase9_0_5-results/choices.csv) · [閾値別の傾向](docs/phase9_0_5-results/gaps.png) · [3 行動を並列再生](docs/phase9_0_5-results/viewer.html)
+
+同じ開発軌跡から新たに 23,617 盤面を抽出しました。Q 上位 2 手のうち 10 手危険度が低い手に初手だけ変えると、最大 Q に比べて 10 手以内の衝突は差し引き 20 件減り、50 手以内では 53 件増えました。前回の安全手ペアで見えた正解率の差は縮小し、Wide-A を除くと逆転しました。実行方策は引き続き M0 です。
+
 ## Phase 9.0.4　即時衝突を除いても危険を予測できるか
 
 [診断レポート](docs/PHASE9_0_4_REPORT.md) · [予測精度](docs/phase9_0_4-results/metrics.csv) · [盤面内の比較](docs/phase9_0_4-results/pairs.csv) · [3 行動の並列再生](docs/phase9_0_4-results/viewer.html)

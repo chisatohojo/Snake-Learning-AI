@@ -488,7 +488,8 @@ function forkTable(){
  el("forkTable").hidden=el("hindsight").hidden=!rows[0].actual_hits
  if(!rows[0].actual_hits)return
  const title="<tr><th>初手</th><th>Q</th><th>予測10手</th><th>予測50手</th><th>実測10手 / 50手</th><th>生存</th><th>餌</th></tr>"
- el("forkTable").innerHTML=title+rows.map((r,a)=>"<tr class='"+(a===forkPoint.raw?"active":"")+"'><td>"+turns[a]+"</td><td>"+r.q.toFixed(3)+"</td>"+riskCell(f,0,a)+riskCell(f,1,a)+"<td>"+r.actual_hits.map(hit=>hit==null?"欠測":hit?"衝突":"なし").join(" / ")+"</td><td>"+r.survival+"</td><td>"+r.food+"</td></tr>").join("")
+ const tags=a=>clip.decisions?" · "+(Object.keys(clip.decisions).filter(k=>clip.decisions[k]===a).join("/")||"—"):""
+ el("forkTable").innerHTML=title+rows.map((r,a)=>"<tr class='"+(a===forkPoint.raw?"active":"")+"'><td>"+turns[a]+tags(a)+"</td><td>"+r.q.toFixed(clip.decisions?6:3)+"</td>"+riskCell(f,0,a)+riskCell(f,1,a)+"<td>"+r.actual_hits.map(hit=>hit==null?"欠測":hit?"衝突":"なし").join(" / ")+"</td><td>"+r.survival+"</td><td>"+r.food+"</td></tr>").join("")
  const longest=Math.max(...rows.map(r=>r.survival))
  el("hindsight").textContent="緑は実行手。"+(clip.audit?50:100)+"手以内の実測で最長生存した初手は "+rows.filter(r=>r.survival===longest).map(r=>turns[r.action]).join("・")+"。これは事後比較で、推論には使用しません。"
 }
