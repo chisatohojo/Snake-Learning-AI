@@ -6,6 +6,12 @@
 
 学習・評価・操作は本リポジトリの内部シミュレータ `SnakeGrid-v0` で完結します。外部ゲームへの応用、画面キャプチャー、外部入力制御は研究対象外です。Phase 8.0 の RGB 画像学習は実施しません。内部描画、RGB フレーム出力、O3 観測と既存テストは維持します。
 
+## Phase 10.0　身体順序を 1 面加えた DDQN
+
+[正式比較レポート](docs/PHASE10_0_REPORT.md) · [学習曲線](docs/phase10_0-results/performance.png) · [体長別の退路](docs/phase10_0-results/escape.png) · [同一 seed の並列再生](docs/phase10_0-results/viewer.html)
+
+100 万遷移での固定 M0 は O2-Base 32.014 点、O2-Order 30.788 点でした。身体順序は行動選択に影響しましたが、平均得点の改善は確認できませんでした。標準構成は 7 面の広域 CNN-DDQN を維持します。並列再生は `viewer.html` を保存してブラウザーで開けます。
+
 ## Phase 9.0.6　高体長の退路喪失と循環
 
 [診断レポート](docs/PHASE9_0_6_REPORT.md) · [退路と衝突の推移](docs/phase9_0_6-results/escape.png) · [3 行動の並列再生](docs/phase9_0_6-results/viewer.html) · [Afterstate 事前設計](docs/AFTERSTATE_DESIGN.md)

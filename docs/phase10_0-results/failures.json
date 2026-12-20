@@ -1,0 +1,42 @@
+[
+  {
+    "name": "Order-A",
+    "score": 31.99,
+    "failed": false,
+    "persistent_zero": false,
+    "persistent_single_action": false,
+    "persistent_constant_q": false
+  },
+  {
+    "name": "Order-B",
+    "score": 32.27,
+    "failed": false,
+    "persistent_zero": false,
+    "persistent_single_action": false,
+    "persistent_constant_q": false
+  },
+  {
+    "name": "Order-C",
+    "score": 31.41,
+    "failed": false,
+    "persistent_zero": false,
+    "persistent_single_action": false,
+    "persistent_constant_q": false
+  },
+  {
+    "name": "Order-D",
+    "score": 27.5,
+    "failed": false,
+    "persistent_zero": false,
+    "persistent_single_action": false,
+    "persistent_constant_q": false
+  },
+  {
+    "name": "Order-E",
+    "score": 30.77,
+    "failed": false,
+    "persistent_zero": false,
+    "persistent_single_action": false,
+    "persistent_constant_q": false
+  }
+]

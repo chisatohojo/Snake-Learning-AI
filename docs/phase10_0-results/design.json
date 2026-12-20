@@ -1,0 +1,156 @@
+{
+  "plan": {
+    "base": "2a8a8f6bc21c0bda5ed5f88b1c7d039a1bc66897",
+    "parent": "phase4.C",
+    "order": "(length - index from head)/400",
+    "init": "paired 7-plane weights + zero first-conv slice",
+    "pilot": 90010,
+    "bootstrap": {
+      "seed": 100010,
+      "draws": 50000,
+      "interval": [
+        0.025,
+        0.975
+      ],
+      "unit": "paired training seed"
+    },
+    "bands": [
+      3,
+      10,
+      20,
+      30,
+      40,
+      50,
+      60
+    ],
+    "dev": "development",
+    "fixed": "comparison",
+    "primary": "M0",
+    "modes": [
+      "M0",
+      "M1",
+      "M2"
+    ],
+    "reserve_mib": 4096,
+    "saving_margin_mib": 768,
+    "steps": 1000000,
+    "training_seeds": [
+      1729,
+      2718,
+      3141,
+      5772,
+      7919
+    ]
+  },
+  "config": {
+    "protocol": "snake-grid-evaluation-v1",
+    "observation": "O2-Order",
+    "architecture": {
+      "convolutions": [
+        [
+          8,
+          32,
+          3,
+          1,
+          1
+        ],
+        [
+          32,
+          32,
+          3,
+          2,
+          1
+        ],
+        [
+          32,
+          32,
+          3,
+          1,
+          2,
+          2
+        ],
+        [
+          32,
+          64,
+          3,
+          2,
+          1
+        ]
+      ],
+      "linear": [
+        1600,
+        128,
+        3
+      ]
+    },
+    "seeds": {
+      "A": 1729,
+      "B": 2718,
+      "C": 3141,
+      "D": 5772,
+      "E": 7919
+    },
+    "learning_rate": 0.0003,
+    "gamma": 0.99,
+    "batch_size": 64,
+    "capacity": 200000,
+    "learning_starts": 10000,
+    "update_interval": 4,
+    "target_interval": 5000,
+    "epsilon_start": 1.0,
+    "epsilon_end": 0.05,
+    "decay_steps": 500000,
+    "max_grad_norm": 10.0,
+    "steps": 1000000,
+    "checkpoint_interval": 10000,
+    "development_interval": 100000,
+    "torch_threads": 1,
+    "channels_last": true,
+    "parity": true,
+    "replay_schema": "order-links-v1"
+  },
+  "protocol": {
+    "protocol_id": "snake-grid-evaluation-v1",
+    "environment_id": "SnakeGrid-v0",
+    "board": {
+      "width": 20,
+      "height": 20,
+      "max_steps_without_food": 400
+    },
+    "initial_length": 3,
+    "render_mode": null,
+    "rewards": {
+      "food": 1.0,
+      "collision": -1.0,
+      "move": 0.0
+    },
+    "seed_ranges_inclusive": {
+      "training": [
+        0,
+        999999
+      ],
+      "development": [
+        1000000,
+        1000049
+      ],
+      "comparison": [
+        2000000,
+        2000099
+      ],
+      "final": [
+        3000000,
+        3000499
+      ]
+    },
+    "baseline_ids": [
+      "B0",
+      "B1",
+      "B2",
+      "B3",
+      "B4",
+      "B5"
+    ]
+  },
+  "torch": "2.9.1+cu126",
+  "device": "NVIDIA GeForce RTX 3050"
+}

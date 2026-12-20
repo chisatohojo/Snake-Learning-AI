@@ -53,10 +53,34 @@ hr{border:0;border-top:1px solid #dce6e9;margin:16px 0}
 #riskTable td.warn{color:#b33618;font-weight:bold}
 #forkPlay{background:#126453;color:white}
 [hidden]{display:none!important}
+#orderSeek{width:100%;accent-color:#126453;margin:15px 0}
+#orderPair article{grid-template-columns:repeat(2,minmax(0,1fr))}
+#orderPair section{font-variant-numeric:tabular-nums}
+#orderPair h2{border-left:5px solid #3b628c;padding-left:10px}
+#orderPair section+section h2{border-color:#cb532a}
+#orderPair p{padding-top:7px}
+#orderPair strong{color:#963811}
+#orderPair .controls{margin:10px 0}
+@media(max-width:650px){#orderPair article{grid-template-columns:1fr}}
 </style>
 <main>
 <header><div><small>SNAKE LAB　/　REPLAY</small><h1>行動リプレイ</h1></div><select id="clip" aria-label="試行の選択"></select></header>
 <div class="controls" id="compare"></div>
+<div id="orderPair" hidden>
+<article>
+<section><h2>O2-Base　7 面</h2><canvas id="baseBoard" width="480" height="480"></canvas><div id="baseResult"></div></section>
+<section><h2>O2-Order　8 面</h2><canvas id="orderBoard" width="480" height="480"></canvas><div id="orderResult"></div></section>
+</article>
+<section>
+<div class="between"><b id="pairTitle"></b><output id="pairStep"></output></div>
+<input type="range" id="orderSeek" min="0" aria-label="共通手数">
+<div class="controls"><button id="pairFirst">初期盤面</button><button id="pairPrev">◀</button>
+<button id="pairPlay">並列再生</button><button id="pairNext">▶</button>
+<select id="pairFps" aria-label="再生速度"><option>2</option><option selected>10</option><option>30</option><option>60</option></select> 手/秒
+<label><input id="pairNumbers" type="checkbox" checked> 身体順序の分子</label></div>
+<div id="pairJumps" class="controls"></div>
+<p class="hint">水色は到達可能、橙は分断、黄色は尻尾。数字を400で割った値が順序面の入力です。空きと餌は0。左は診断表示のみ。各手の行動直前を示し、終了側は最終判断で停止します。両者の行動が異なると同一 seed でもその後の盤面は異なります。</p>
+</section></div>
 <div id="forkLinks" class="controls" hidden></div>
 <section id="fork" hidden>
 <small>COUNTERFACTUAL　/　M0</small>
@@ -501,7 +525,15 @@ function stopFork(){
  clearInterval(forkTimer);forkTimer=null;el("forkPlay").textContent="並列再生"
 }
 function drawFork(id,r,t){
- const i=Math.min(t,r.frames.length-1), f=r.frames[i], mask=atob(f.mask)
+ const i=Math.min(t,r.frames.length-1), f=r.frames[i]
+ drawSpace(id,f,clip.escape,el("releaseTime").checked)
+ el(id+"Title").textContent=(id==="actual"?"実際":"代替")+"　"+turns[r.action]+"　Q "+r.q.toFixed(3)+"（"+r.rank+"位）"
+ const end=i===r.actions.length?(reasons[r.end]||(clip.audit?50:100)+"手観測上限"):"次は"+turns[r.actions[i]]
+ el(id+"Stats").textContent=[end,(f.body.length-3)+"点","体長 "+f.body.length,"到達 "+f.free+"マス","尻尾 "+(f.tail?"可":"不可")].join(" · ")
+ if(clip.escape)el(id+"Stats").textContent+=" · 空き領域 "+f.components+" 区画 · 分断 "+f.blocked+" マス"
+}
+function drawSpace(id,f,gradient,numbers){
+ const mask=atob(f.mask)
  const c=el(id+"Board").getContext("2d")
  function tile(j,color,inset=1){
    c.fillStyle=color;c.fillRect(j%20*24+inset,Math.floor(j/20)*24+inset,24-inset*2,24-inset*2)
@@ -510,24 +542,20 @@ function drawFork(id,r,t){
  for(let j=0;j<400;j++)tile(j,(mask.charCodeAt(j>>3)&(128>>(j%8)))?"#cce7ec":"#ffcd94")
  f.body.forEach((j,k)=>{
    const tail=k===f.body.length-1
-   tile(j,clip.escape?(tail?"#ffcf42":"hsl(173,58%,"+(22+44*k/f.body.length)+"%)"):"#127766",clip.escape?1:0)
-   if(clip.escape&&el("releaseTime").checked){
+   tile(j,gradient?(tail?"#ffcf42":"hsl(173,58%,"+(22+44*k/f.body.length)+"%)"):"#127766",gradient?1:0)
+   if(gradient&&numbers){
      c.fillStyle=tail||k/f.body.length>.54?"#092e38":"white"
      c.textAlign="center";c.font="bold 13px sans-serif"
      c.fillText(f.body.length-k,j%20*24+12,Math.floor(j/20)*24+17)
    }
  })
- if(!clip.escape)tile(f.body.at(-1),"#ffcf42",5)
+ if(!gradient)tile(f.body.at(-1),"#ffcf42",5)
  tile(f.head,"#123749");c.fillStyle="white";c.font="bold 20px sans-serif";c.textAlign="center"
- if(clip.escape&&el("releaseTime").checked)c.font="bold 12px sans-serif"
- c.fillText("↑→↓←"[f.direction]+(clip.escape&&el("releaseTime").checked?f.body.length:""),f.head%20*24+12,Math.floor(f.head/20)*24+17)
+ if(gradient&&numbers)c.font="bold 12px sans-serif"
+ c.fillText("↑→↓←"[f.direction]+(gradient&&numbers?f.body.length:""),f.head%20*24+12,Math.floor(f.head/20)*24+17)
  if(f.apple!=null){
    c.fillStyle="#c32736";c.beginPath();c.arc(f.apple%20*24+12,Math.floor(f.apple/20)*24+12,9,0,2*Math.PI);c.fill()
  }
- el(id+"Title").textContent=(id==="actual"?"実際":"代替")+"　"+turns[r.action]+"　Q "+r.q.toFixed(3)+"（"+r.rank+"位）"
- const end=i===r.actions.length?(reasons[r.end]||(clip.audit?50:100)+"手観測上限"):"次は"+turns[r.actions[i]]
- el(id+"Stats").textContent=[end,(f.body.length-3)+"点","体長 "+f.body.length,"到達 "+f.free+"マス","尻尾 "+(f.tail?"可":"不可")].join(" · ")
- if(clip.escape)el(id+"Stats").textContent+=" · 空き領域 "+f.components+" 区画 · 分断 "+f.blocked+" マス"
 }
 function forkShow(t){
  const a=forkPoint.options[forkPoint.raw], b=forkPoint.options[+el("alt").value]
@@ -588,9 +616,60 @@ clips.forEach((c,i)=>{
  b.textContent=c.example+" ↗";b.onclick=()=>{el("clip").value=i;select()}
  el("forkLinks").hidden=false;el("forkLinks").append(b)
 })
-function jump(i){stop();show(i)}
+function pairStop(){
+ clearInterval(timer);timer=null;el("pairPlay").textContent="並列再生"
+}
+function pairShow(i){
+ index=Math.max(0,Math.min(i,clip.steps-1))
+ el("orderSeek").value=index
+ el("pairStep").textContent=(index+1)+" / "+clip.steps+" 手"
+ clip.frames.forEach((c,k)=>{
+  const id=k?"order":"base", j=Math.min(index,c.steps-1), f=c.frames[j]
+  const [head,apple,direction,score,action]=f
+  drawSpace(id,{head,apple,direction,body:f[9],mask:f[10]},true,el("pairNumbers").checked)
+  const decision=turns.map((a,b)=>(action===b?"<b>▶ ":"")+a+" "+f[6+b].toFixed(4)+(action===b?"</b>":"")).join("　")
+  const events=[f[13]?"退路喪失":"",f[14]?"餌取得直後":"",f[15]?"閉じ込め":"",j===c.steps-1?reasons[c.end]:""].filter(Boolean)
+  el(id+"Result").innerHTML="<p>"+score+" 点　体長 "+(score+3)+"　到達 "+f[11]+" マス　尻尾 "+(f[12]?"可":"不可")+"</p><p>Q　"+decision+"</p><p>"+(j+1)+" / "+c.steps+"　<strong>"+events.join(" · ")+"</strong></p>"
+ })
+}
+function pairSelect(){
+ pairStop()
+ el("orderPair").hidden=false
+ el("board").closest("article").hidden=true
+ el("pairTitle").textContent=clip.example+"　"+clip.trial+" · "+clip.transition/10000+"万 · seed "+clip.seed
+ el("orderSeek").max=clip.steps-1
+ el("pairJumps").replaceChildren()
+ clip.frames.forEach((c,k)=>{
+  for(const [key,label] of [[13,"退路喪失"],[15,"餌直後の閉じ込め"],[0,"最終手"]]){
+   const events=key?c.frames.flatMap((f,i)=>f[key]?[i]:[]):[c.steps-1]
+   const b=document.createElement("button")
+   b.textContent=(k?"Order ":"Base ")+label+" ("+events.length+")"
+   b.disabled=!events.length
+   b.onclick=()=>jump(events.find(i=>i>index)??events[0])
+   el("pairJumps").append(b)
+  }
+ })
+ el("pairFirst").onclick=()=>jump(0)
+ el("pairNext").onclick=()=>jump(index+1)
+ el("pairPrev").onclick=()=>jump(index-1)
+ el("orderSeek").oninput=e=>jump(+e.target.value)
+ el("pairNumbers").onchange=()=>pairShow(index)
+ el("pairFps").onchange=pairStop
+ el("pairPlay").onclick=()=>{
+  if(timer)return pairStop()
+  if(index===clip.steps-1)pairShow(0)
+  el("pairPlay").textContent="停止"
+  timer=setInterval(()=>{pairShow(index+1);if(index===clip.steps-1)pairStop()},1000/+el("pairFps").value)
+ }
+ pairShow(0)
+}
+function jump(i){
+ if(clip.condition==="Order comparison"){pairStop();pairShow(i);return}
+ stop();show(i)
+}
 function select(at){
  clip=clips[Number(el("clip").value)]
+ if(clip.condition==="Order comparison")return pairSelect()
  el("compare").replaceChildren()
  el("ancestry").hidden=true
  if(clip.audit)el("compare").textContent=clip.trial+" · 開発 seed "+clip.seed+" · "+(clip.counterfactual.points[0].index+1)+"手目から分岐"
@@ -665,7 +744,8 @@ function select(at){
  jump(typeof at==="number"?at:(clip.focus??(clip.category==="stage"?0:clip.steps-1)))
  forks()
 }
-clips.forEach((c,i)=>el("clip").add(new Option([c.condition,c.example,c.trial,names[c.category],
+clips.forEach((c,i)=>el("clip").add(new Option(c.condition==="Order comparison"?
+ [c.example,c.trial,c.transition/10000+"万",c.left+" vs "+c.right+" 点"].join("　"):[c.condition,c.example,c.trial,names[c.category],
  c.group||c.family?c.transition.toLocaleString()+" 手":c.series?.startsWith("mask-")?"":c.transition/10000+"万",c.score+"点"].filter(Boolean).join("　"),i)))
 el("clip").onchange=select
 el("prev").onclick=()=>jump(index-1);el("next").onclick=()=>jump(index+1)

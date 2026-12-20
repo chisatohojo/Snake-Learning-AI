@@ -1,0 +1,43 @@
+{
+  "base": "2a8a8f6bc21c0bda5ed5f88b1c7d039a1bc66897",
+  "parent": "phase4.C",
+  "order": "(length - index from head)/400",
+  "init": "paired 7-plane weights + zero first-conv slice",
+  "pilot": 90010,
+  "bootstrap": {
+    "seed": 100010,
+    "draws": 50000,
+    "interval": [
+      0.025,
+      0.975
+    ],
+    "unit": "paired training seed"
+  },
+  "bands": [
+    3,
+    10,
+    20,
+    30,
+    40,
+    50,
+    60
+  ],
+  "dev": "development",
+  "fixed": "comparison",
+  "primary": "M0",
+  "modes": [
+    "M0",
+    "M1",
+    "M2"
+  ],
+  "reserve_mib": 4096,
+  "saving_margin_mib": 768,
+  "steps": 1000000,
+  "training_seeds": [
+    1729,
+    2718,
+    3141,
+    5772,
+    7919
+  ]
+}

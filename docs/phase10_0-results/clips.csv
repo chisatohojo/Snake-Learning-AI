@@ -1,0 +1,32 @@
+condition,example,trial,seed,transition,base,order,left,right,steps
+Order comparison,開発,A,1000000,100000,replays/Wide-A-m0-1000000-0100000.json,replays/Order-A-m0-1000000-0100000.json,0,0,400
+Order comparison,開発,A,1000000,300000,replays/Wide-A-m0-1000000-0300000.json,replays/Order-A-m0-1000000-0300000.json,2,2,430
+Order comparison,開発,A,1000000,500000,replays/Wide-A-m0-1000000-0500000.json,replays/Order-A-m0-1000000-0500000.json,21,19,420
+Order comparison,開発,A,1000000,700000,replays/Wide-A-m0-1000000-0700000.json,replays/Order-A-m0-1000000-0700000.json,32,18,527
+Order comparison,開発,A,1000000,1000000,replays/Wide-A-m0-1000000-1000000.json,replays/Order-A-m0-1000000-1000000.json,26,38,659
+Order comparison,開発,B,1000000,100000,replays/Wide-B-m0-1000000-0100000.json,replays/Order-B-m0-1000000-0100000.json,0,0,400
+Order comparison,開発,B,1000000,300000,replays/Wide-B-m0-1000000-0300000.json,replays/Order-B-m0-1000000-0300000.json,10,2,765
+Order comparison,開発,B,1000000,500000,replays/Wide-B-m0-1000000-0500000.json,replays/Order-B-m0-1000000-0500000.json,17,11,300
+Order comparison,開発,B,1000000,700000,replays/Wide-B-m0-1000000-0700000.json,replays/Order-B-m0-1000000-0700000.json,32,34,542
+Order comparison,開発,B,1000000,1000000,replays/Wide-B-m0-1000000-1000000.json,replays/Order-B-m0-1000000-1000000.json,46,36,869
+Order comparison,開発,C,1000000,100000,replays/Wide-C-m0-1000000-0100000.json,replays/Order-C-m0-1000000-0100000.json,0,0,400
+Order comparison,開発,C,1000000,300000,replays/Wide-C-m0-1000000-0300000.json,replays/Order-C-m0-1000000-0300000.json,5,9,451
+Order comparison,開発,C,1000000,500000,replays/Wide-C-m0-1000000-0500000.json,replays/Order-C-m0-1000000-0500000.json,13,14,573
+Order comparison,開発,C,1000000,700000,replays/Wide-C-m0-1000000-0700000.json,replays/Order-C-m0-1000000-0700000.json,12,25,320
+Order comparison,開発,C,1000000,1000000,replays/Wide-C-m0-1000000-1000000.json,replays/Order-C-m0-1000000-1000000.json,31,37,772
+Order comparison,開発,D,1000000,100000,replays/Wide-D-m0-1000000-0100000.json,replays/Order-D-m0-1000000-0100000.json,0,1,404
+Order comparison,開発,D,1000000,300000,replays/Wide-D-m0-1000000-0300000.json,replays/Order-D-m0-1000000-0300000.json,11,10,406
+Order comparison,開発,D,1000000,500000,replays/Wide-D-m0-1000000-0500000.json,replays/Order-D-m0-1000000-0500000.json,21,20,454
+Order comparison,開発,D,1000000,700000,replays/Wide-D-m0-1000000-0700000.json,replays/Order-D-m0-1000000-0700000.json,19,24,424
+Order comparison,開発,D,1000000,1000000,replays/Wide-D-m0-1000000-1000000.json,replays/Order-D-m0-1000000-1000000.json,28,35,665
+Order comparison,開発,E,1000000,100000,replays/Wide-E-m0-1000000-0100000.json,replays/Order-E-m0-1000000-0100000.json,1,0,404
+Order comparison,開発,E,1000000,300000,replays/Wide-E-m0-1000000-0300000.json,replays/Order-E-m0-1000000-0300000.json,1,2,404
+Order comparison,開発,E,1000000,500000,replays/Wide-E-m0-1000000-0500000.json,replays/Order-E-m0-1000000-0500000.json,21,19,311
+Order comparison,開発,E,1000000,700000,replays/Wide-E-m0-1000000-0700000.json,replays/Order-E-m0-1000000-0700000.json,21,31,494
+Order comparison,開発,E,1000000,1000000,replays/Wide-E-m0-1000000-1000000.json,replays/Order-E-m0-1000000-1000000.json,43,41,691
+Order comparison,Base 最高得点,D,2000074,1000000,replays/Wide-D-m0-2000074-1000000.json,replays/Order-D-m0-2000074-1000000.json,58,30,1306
+Order comparison,Base 長身体の全方向衝突,E,2000032,1000000,replays/Wide-E-m0-2000032-1000000.json,replays/Order-E-m0-2000032-1000000.json,56,34,1133
+Order comparison,Base 餌直後に安全手なし,C,2000043,1000000,replays/Wide-C-m0-2000043-1000000.json,replays/Order-C-m0-2000043-1000000.json,30,40,888
+Order comparison,Order 最高得点,B,2000068,1000000,replays/Wide-B-m0-2000068-1000000.json,replays/Order-B-m0-2000068-1000000.json,47,58,1529
+Order comparison,Order 長身体の全方向衝突,E,2000018,1000000,replays/Wide-E-m0-2000018-1000000.json,replays/Order-E-m0-2000018-1000000.json,39,50,1045
+Order comparison,Order 餌直後に安全手なし,C,2000056,1000000,replays/Wide-C-m0-2000056-1000000.json,replays/Order-C-m0-2000056-1000000.json,35,33,726

@@ -1,0 +1,57 @@
+[
+  {
+    "name": "Order-A",
+    "seconds": 1314.7891949986224,
+    "speed": 760.5782005236572,
+    "updates": 247501,
+    "save_seconds": 14.339135599962901,
+    "rss_mib": 1678.39453125,
+    "vram_mib": 1777.5,
+    "min_commit_mib": 7258.90625,
+    "initial_max_abs": 7.450580596923828e-09
+  },
+  {
+    "name": "Order-B",
+    "seconds": 1315.7504730001092,
+    "speed": 760.0225274628626,
+    "updates": 247501,
+    "save_seconds": 14.916111499769613,
+    "rss_mib": 1006.6015625,
+    "vram_mib": 1779.5,
+    "min_commit_mib": 7322.52734375,
+    "initial_max_abs": 7.450580596923828e-09
+  },
+  {
+    "name": "Order-C",
+    "seconds": 1315.5627414978808,
+    "speed": 760.1309830813652,
+    "updates": 247501,
+    "save_seconds": 14.486718199972529,
+    "rss_mib": 562.0,
+    "vram_mib": 1779.5,
+    "min_commit_mib": 7343.421875,
+    "initial_max_abs": 7.450580596923828e-09
+  },
+  {
+    "name": "Order-D",
+    "seconds": 1315.9267584994086,
+    "speed": 759.920712563312,
+    "updates": 247501,
+    "save_seconds": 14.615504699992016,
+    "rss_mib": 563.15625,
+    "vram_mib": 1779.5,
+    "min_commit_mib": 7349.35546875,
+    "initial_max_abs": 7.450580596923828e-09
+  },
+  {
+    "name": "Order-E",
+    "seconds": 1317.4232857994502,
+    "speed": 759.0574804461356,
+    "updates": 247501,
+    "save_seconds": 14.715600599593017,
+    "rss_mib": 562.28515625,
+    "vram_mib": 1779.5,
+    "min_commit_mib": 7165.39453125,
+    "initial_max_abs": 7.450580596923828e-09
+  }
+]
