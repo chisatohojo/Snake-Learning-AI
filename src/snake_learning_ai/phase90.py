@@ -1,7 +1,9 @@
 """Read-only Phase 4.2 sources. Continue the same DDQN identity to an external stop."""
 import argparse
 from contextlib import contextmanager
+from dataclasses import dataclass
 import hashlib
+from typing import Callable
 from pathlib import Path
 import shutil
 from time import perf_counter, time
@@ -69,11 +71,11 @@ def fingerprint(path):
 
 
 @contextmanager
-def recovered(name, path, step):
+def recovered(name, path, step, run=None):
     trainer = CNNTrainer("DDQN", SEEDS[name[-1]], config_for("C"), "cuda")
     try:
         trainer.restore(path)
-        validate_count(trainer.steps, trainer.updates)
+        (run or DEFAULT).validate(trainer.steps, trainer.updates)
         adam = trainer.optimizer.state
         if (step != trainer.steps or epsilon(step, trainer.config) != 0.05
                 or len(adam) != len(list(trainer.online.parameters()))
@@ -114,42 +116,68 @@ def diagnose(trainer, bank, start, previous, losses):
     return stats
 
 
-def pilot(p, bank):
-    folder = ROOT/"pilot"
+@dataclass(frozen=True)
+class Extension:
+    root: Path
+    start: int
+    end: int
+    source: Callable
+    weights: Callable
+    agent: Callable
+    plan: Callable
+    margin: int = 384
+
+    @property
+    def extra(self):
+        return self.end-self.start
+
+    def validate(self, step, updates):
+        if not self.start <= step <= self.end or updates != 1+(step-10000)//4:
+            raise ValueError(f"Invalid continuation counters {step}/{updates}")
+
+
+DEFAULT = Extension(ROOT, START, END, source, weights, agent, plan)
+
+
+def pilot(p, bank, run=DEFAULT):
+    folder = run.root/"pilot"
     folder.mkdir(exist_ok=True)
     p.stage("pilot", method="Wide DDQN / CUDA", detail="元の設定・モデル・完全保存の照合")
-    design = plan(bank)
+    design = run.plan(bank)
     checks = {}
     for name in NAMES:
         p.update(trial=name, seed=SEEDS[name[-1]])
-        with recovered(name, source(name), START) as t:
+        with recovered(name, run.source(name), run.start, run) as t:
             path = folder/"roundtrip.pt"
             t.save(path)
-            same_state(load_state(source(name)), load_state(path))
+            same_state(load_state(run.source(name)), load_state(path))
             with torch.random.fork_rng(devices=[]):
-                model = agent(name, "cpu", START)
+                model = run.agent(name, "cpu", run.start)
             torch.testing.assert_close(model.online.state_dict(), t.online.state_dict(),
                                        check_device=False, rtol=0, atol=0)
             torch.testing.assert_close(t.online.state_dict(), t.target.state_dict(), rtol=0, atol=0)
             checks[name] = dict(steps=t.steps, updates=t.updates, episode_seed=t.episode_seed,
                                 actions=len(t.actions), completed=t.completed_episodes,
-                                model=fingerprint(weights(name, START)))
+                                model=fingerprint(run.weights(name, run.start)))
             print(name, checks[name], flush=True)
+            del model
+        del t
     write_json(folder/"recovery.json", checks)
     name = NAMES[0]
     p.stage("pilot", trial=name, seed=SEEDS["A"], detail="復元後の速度・診断非干渉・メモリ検証")
     samples = []
     for diagnostic in (False, True):
-        with recovered(name, source(name), START) as t:
-            t.advance(START+500)
+        with recovered(name, run.source(name), run.start, run) as t:
+            t.advance(run.start+500)
             previous = {k: x.clone() for k, x in t.online.state_dict().items()}
             begin = perf_counter()
             for j in range(8):
-                if memory()["commit_free_mib"] < RESERVE+384:
-                    raise MemoryError("Low commit during pilot")
+                if memory()["commit_free_mib"] < RESERVE+run.margin:
+                    p.wait("パイロット中の空き低下", "メモリ解放後に pilot を再開")
+                    return
                 episodes, metrics = t.advance(t.steps+500)
                 if diagnostic and j == 3:
-                    write_json(folder/"probe.json", diagnose(t, bank, START+500, previous, metrics))
+                    write_json(folder/"probe.json", diagnose(t, bank, run.start+500, previous, metrics))
                 samples.append(resources("cuda"))
             elapsed = perf_counter()-begin
             dest = folder/f"pilot-{int(diagnostic)}.pt"
@@ -159,65 +187,71 @@ def pilot(p, bank):
             else:
                 same_state(load_state(dest), load_state(folder/"pilot-0.pt"))
                 speed = min(speed, 4000/elapsed)
-    result = dict(speed=speed, train_estimate_s=TOTAL/speed, disk_gib=shutil.disk_usage(ROOT).free/2**30,
+        del t
+    result = dict(speed=speed, train_estimate_s=run.extra*len(NAMES)/speed,
+                  disk_gib=shutil.disk_usage(run.root).free/2**30,
                   min_commit_mib=min(r["commit_free_mib"] for r in samples),
                   **{k: max(r[k] for r in samples) for k in ("rss_mib", "vram_used_mib", "peak_reserved_mib")})
-    write_json(ROOT/"design.json", design)
+    write_json(run.root/"design.json", design)
     write_json(folder/"resources.json", samples)
-    write_json(ROOT/"pilot.json", result)
+    write_json(run.root/"pilot.json", result)
     print(result, flush=True)
-    p.wait("全5試行の完全復元・パイロット検証済み", "追加1,000万遷移へ")
+    p.wait("全5試行の完全復元・パイロット検証済み", f"追加{run.extra*len(NAMES):,}遷移へ")
 
 
 class AddedProgress:
     """Absolute trainer counter, incremental budget for the Phase 9.0 dashboard."""
 
-    def __init__(self, p, index, t):
+    def __init__(self, p, index, t, run=DEFAULT):
+        self.start = run.start
         self.p = p
-        p.training(NAMES[index], t.seed, completed_steps=index*EXTRA, steps=t.steps-START,
-                   budget=EXTRA, updates=t.updates, method=f"Wide DDQN · 累計 {t.steps:,}",
+        p.training(NAMES[index], t.seed, completed_steps=index*run.extra, steps=t.steps-run.start,
+                   budget=run.extra, updates=t.updates, method=f"Wide DDQN · 累計 {t.steps:,}",
                    done_trials=index, unit="追加遷移", cumulative=t.steps)
 
     def tick(self, steps, updates):
-        self.p.tick(steps-START, updates)
+        self.p.tick(steps-self.start, updates)
         self.p.update(cumulative=steps, method=f"Wide DDQN · 累計 {steps:,}")
 
 
-def save_block(t, folder, episodes, metrics, seconds, minimum, p):
-    validate_count(t.steps, t.updates)
-    p.stage("saving", detail=f"追加 {t.steps-START:,} / 累計 {t.steps:,} · 完全保存")
+def save_block(t, folder, episodes, metrics, seconds, minimum, p, run=DEFAULT):
+    run.validate(t.steps, t.updates)
+    p.stage("saving", detail=f"追加 {t.steps-run.start:,} / 累計 {t.steps:,} · 完全保存")
     log = dict(trial=folder.name, seed=t.seed, transition=t.steps, updates=t.updates,
                completed_episodes=t.completed_episodes, train_seconds=seconds,
                steps_per_second=4*len(metrics)/seconds, min_commit_free_mib=minimum,
                batch_count=len(metrics), **dict(zip(("loss", "mean_q", "norm"), np.mean(metrics, axis=0).tolist())),
-               **resources("cuda"))
+               disk_free_gib=shutil.disk_usage(folder).free/2**30, **resources("cuda"))
     write_json(folder/f"step-{t.steps}.episodes", episodes)
     write_json(folder/f"step-{t.steps}.json", log)
     verified_checkpoint(t, folder/"checkpoints", log)
     p.update(checkpoint=str(folder/"checkpoints"/f"step-{t.steps}.pt"))
 
 
-def train_trial(p, bank, index, name):
-    folder = ROOT/name
+def train_trial(p, bank, index, name, run=DEFAULT):
+    folder = run.root/name
     folder.mkdir(exist_ok=True)
     saves = sorted((folder/"checkpoints").glob("step-*.json"))
-    path = saves[-1].with_suffix(".pt") if saves else source(name)
-    begin = read(saves[-1])["transition"] if saves else START
+    path = saves[-1].with_suffix(".pt") if saves else run.source(name)
+    begin = read(saves[-1])["transition"] if saves else run.start
     p.stage("saving", trial=name, seed=SEEDS[name[-1]], detail=f"{name} 累計 {begin:,} から復元",
-            checkpoint=str(path), trial_steps=begin-START, trial_total=EXTRA,
-            transitions=index*EXTRA+begin-START, done_trials=index)
-    with recovered(name, path, begin) as t:
+            checkpoint=str(path), trial_steps=begin-run.start, trial_total=run.extra,
+            transitions=index*run.extra+begin-run.start, done_trials=index)
+    with recovered(name, path, begin, run) as t:
         while True:
-            if t.steps > START and t.steps % PERIOD == 0:
-                offset = (index*20+(t.steps-START)//PERIOD-1)*50
-                with torch.random.fork_rng(devices=[0]):
-                    develop(p, name, folder, t.steps, offset, agent)
-            if t.steps == END:
-                break
-            if memory()["commit_free_mib"] < RESERVE+384:
+            if memory()["commit_free_mib"] < RESERVE+run.margin:
                 p.wait("コミット残量低下・保存済み", "空き確保後に train で再開")
                 return False
-            counter = AddedProgress(p, index, t)
+            if t.steps > run.start and t.steps % PERIOD == 0:
+                offset = (index*(run.extra//PERIOD)+(t.steps-run.start)//PERIOD-1)*50
+                with torch.random.fork_rng(devices=[0]):
+                    develop(p, name, folder, t.steps, offset, run.agent)
+            if t.steps == run.end:
+                break
+            if memory()["commit_free_mib"] < RESERVE+run.margin:
+                p.wait("コミット残量低下・保存済み", "空き確保後に train で再開")
+                return False
+            counter = AddedProgress(p, index, t, run)
             previous = t.steps//INTERVAL*INTERVAL
             end = previous+INTERVAL
             episodes, metrics = [], []
@@ -233,16 +267,17 @@ def train_trial(p, bank, index, name):
                 elapsed += perf_counter()-before
                 episodes.extend(rows)
                 metrics.extend(batch)
-                minimum = min(minimum, memory()["commit_free_mib"])
-                if minimum < RESERVE+256 and t.steps < end:
-                    save_block(t, folder, episodes, metrics, elapsed, minimum, p)
+                free = memory()["commit_free_mib"]
+                minimum = min(minimum, free)
+                if free < RESERVE+run.margin and t.steps < end:
+                    save_block(t, folder, episodes, metrics, elapsed, minimum, p, run)
                     p.wait("コミット残量低下・途中保存済み", "空き確保後に train で再開")
                     return False
             if len(metrics) != INTERVAL//4:
                 raise ValueError("Missing update metrics")
             if end % PERIOD == 0:
                 p.stage("aggregation", detail=f"{name} / {end:,} · Q値・活性化・勾配診断")
-                old_weights = load_state(weights(name, end-PERIOD))["online"]
+                old_weights = load_state(run.weights(name, end-PERIOD))["online"]
                 previous_weights = {k: v.to("cuda") for k, v in old_weights.items()}
                 history = [read(folder/f"step-{j}.json") for j in range(end-PERIOD+INTERVAL, end, INTERVAL)]
                 stats = diagnose(t, bank, end-PERIOD, previous_weights,
@@ -250,24 +285,30 @@ def train_trial(p, bank, index, name):
                 write_json(folder/f"probe-{end}.json", stats)
                 save_model(folder/"models", name, end, t.seed, t.config, t.online)
                 print(name, end, t.updates, round(INTERVAL/elapsed), flush=True)
-            save_block(t, folder, episodes, metrics, elapsed, minimum, p)
+            save_block(t, folder, episodes, metrics, elapsed, minimum, p, run)
         write_json(folder/"finished.json", dict(steps=t.steps, updates=t.updates, end=time()))
         p.update(done_trials=index+1)
     return True
 
 
-def train(p, bank):
-    marker = ROOT/"training.json"
+def train(p, bank, run=DEFAULT):
+    marker = run.root/"training.json"
     if not marker.exists():
         write_json(marker, dict(start=time()))
     for i, name in enumerate(NAMES):
-        completed = ROOT/name/"finished.json"
+        completed = run.root/name/"finished.json"
         if not completed.exists():
-            if not train_trial(p, bank, i, name):
+            if memory()["commit_free_mib"] < RESERVE+run.margin+512:
+                p.wait("次の試行の起動余裕を確保中", "メモリ解放後に train で再開")
+                return
+            if not train_trial(p, bank, i, name, run):
                 return
             torch.cuda.empty_cache()
-        validate_count(END, read(completed)["updates"])
-    p.stage("trained", transitions=TOTAL, done_trials=5, evaluated=5000)
+        if read(completed)["steps"] != run.end:
+            raise ValueError("Unexpected stopping point")
+        run.validate(run.end, read(completed)["updates"])
+    p.stage("trained", transitions=run.extra*len(NAMES), done_trials=len(NAMES),
+            evaluated=len(NAMES)*(run.extra//PERIOD)*50)
     p.wait("追加学習と開発評価完了", "復元再計算・固定評価・検証へ")
 
 

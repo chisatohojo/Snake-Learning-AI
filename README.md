@@ -6,6 +6,14 @@
 
 学習・評価・操作は本リポジトリの内部シミュレータ `SnakeGrid-v0` で完結します。外部ゲームへの応用、画面キャプチャー、外部入力制御は研究対象外です。Phase 8.0 の RGB 画像学習は実施しません。内部描画、RGB フレーム出力、O3 観測と既存テストは維持します。
 
+## Phase 9.0.1〜9.0.2　500 万遷移と衝突前の分岐
+
+[継続学習の結果](docs/PHASE9_0_1_REPORT.md) · [反実仮想分析](docs/PHASE9_0_2_REPORT.md) · [5 時点の比較](docs/phase9_0_1-results/comparison.csv) · [分岐グラフ](docs/phase9_0_1-results/branches.png) · [並列リプレイ](docs/phase9_0_1-results/viewer.html)
+
+Wide-A〜E に各 100 万遷移を追加しました。固定評価の NN 単独平均は 400 万の 38.620 点から 500 万の 36.054 点へ下がりました。500 万での衝突 489 件中、直前に別の手を選んで 10 手以上延命できたのは 186 件です。分岐では最初の一手のみを変更し、以降は同じモデルで最長 100 手追跡しました。
+
+公開版 HTML を保存して開くと、共通の開発盤面で 100 万刻みの 5 時点、A〜E、M0〜M2 を比較できます。分岐例のボタンから衝突までの手数と代替手を選び、「並列再生」で静的な到達領域と実際の展開を確認できます。全試行・全方式の 10 万刻みの記録は `outputs/phase9_0_1/video/viewer.html` にあります。
+
 ## Phase 9.0　広域 CNN-DDQN を 400 万遷移まで継続
 
 [実験レポート](docs/PHASE9_0_REPORT.md) · [学習曲線](docs/phase9_0-results/learning.png) · [固定比較](docs/phase9_0-results/comparison.csv) · [体長別分析](docs/phase9_0-results/length.png) · [リプレイ](docs/phase9_0-results/viewer.html)

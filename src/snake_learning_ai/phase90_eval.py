@@ -22,30 +22,34 @@ BANDS = (3, 10, 20, 30, 40, 50, 60, 70, 80, 100, 150, 200, 300)
 MILLION = 1_000_000
 
 
-def restore(p):
+def restore(p, run=None):
+    from .phase90 import DEFAULT
+    run = run or DEFAULT
+    end = run.end
     start = time()
     results = {}
     for name in NAMES:
-        folder = ROOT/name
+        folder = run.root/name
         paths = sorted((folder/"checkpoints").glob("step-*.pt"))
-        if [f.stem for f in paths] != [f"step-{END-INTERVAL}", f"step-{END}"]:
+        if [f.stem for f in paths] != [f"step-{end-INTERVAL}", f"step-{end}"]:
             raise ValueError("Checkpoint rotation mismatch")
-        p.stage("test", trial=name, seed=SEEDS[name[-1]], detail=f"{name} / 399万から400万まで復元再計算")
-        with recovered(name, paths[0], END-INTERVAL) as t:
+        p.stage("test", trial=name, seed=SEEDS[name[-1]], detail=f"{name} / {(end-INTERVAL)//10000}万から{end//10000}万まで復元再計算")
+        with recovered(name, paths[0], end-INTERVAL, run) as t:
             for _ in range(INTERVAL//500):
-                if memory()["commit_free_mib"] < RESERVE+256:
+                if memory()["commit_free_mib"] < RESERVE+run.margin:
                     p.wait("コミット残量低下", "空き確保後に restore を再開")
                     return
                 t.advance(t.steps+500)
-            validate_count(t.steps, t.updates)
-            check = ROOT/"recomputed.pt"
+            run.validate(t.steps, t.updates)
+            check = run.root/"recomputed.pt"
             t.save(check)
             same_state(load_state(paths[1]), load_state(check))
-            torch.testing.assert_close(t.online.state_dict(), load_state(weights(name, END))["online"],
+            torch.testing.assert_close(t.online.state_dict(), load_state(run.weights(name, end))["online"],
                                        check_device=False, rtol=0, atol=0)
             results[name] = dict(steps=t.steps, updates=t.updates, exact=True)
             print(name, results[name], flush=True)
-    write_json(ROOT/"restored.json", results)
+        del t
+    write_json(run.root/"restored.json", results)
     p.wait(f"全試行で完全一致・{time()-start:.1f} 秒", "固定評価へ")
 
 

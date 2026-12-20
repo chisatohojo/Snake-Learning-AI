@@ -60,7 +60,7 @@ def viewer(folder):
             if metadata:
                 stream.write(",")
             stream.write(json.dumps(clip, separators=(",", ":"), allow_nan=False))
-            metadata.append({k: v for k, v in clip.items() if k not in ("frames", "windows")})
+            metadata.append({k: v for k, v in clip.items() if k not in ("frames", "windows", "counterfactual")})
         yield add
         stream.write("]"+end)
     write_csv(folder/"clips.csv", metadata)

@@ -1,0 +1,16 @@
+trial,flag,hits,total,persistent
+Wide-A,zero,0,10,False
+Wide-A,constant_q,0,10,False
+Wide-A,single_action,0,10,False
+Wide-B,zero,0,10,False
+Wide-B,constant_q,0,10,False
+Wide-B,single_action,0,10,False
+Wide-C,zero,0,10,False
+Wide-C,constant_q,0,10,False
+Wide-C,single_action,0,10,False
+Wide-D,zero,0,10,False
+Wide-D,constant_q,0,10,False
+Wide-D,single_action,0,10,False
+Wide-E,zero,0,10,False
+Wide-E,constant_q,0,10,False
+Wide-E,single_action,0,10,False

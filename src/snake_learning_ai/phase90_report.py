@@ -8,8 +8,7 @@ from .comparison import write_table
 from .phase3 import load_state, read
 from .phase43 import MODES
 from .phase62_report import outcomes
-from .phase90 import (END, FIXED, INTERVAL, NAMES, PERIOD, PUBLIC, ROOT, SEEDS, START,
-                      validate_count, weights)
+from .phase90 import DEFAULT, FIXED, INTERVAL, NAMES, PERIOD, PUBLIC, SEEDS
 from .phase90_eval import BANDS
 from .protocol import load_protocol
 from .training_report import style, write_csv
@@ -18,7 +17,8 @@ LENGTHS = (30, 40, 50, 60, 70, 80, 100, 150, 200, 300, 400)
 COLORS = ("#136085", "#b05514", "#00846b", "#88409c", "#b52f55")
 
 
-def training(name):
+def training(name, run=DEFAULT):
+    ROOT, START, END = run.root, run.start, run.end
     folder = ROOT/name
     base = read(ROOT/"pilot"/"recovery.json")[name]
     index = base["completed"]
@@ -27,7 +27,7 @@ def training(name):
     allowed = load_protocol().seeds("training")
     for step in range(START+INTERVAL, END+1, INTERVAL):
         record = read(folder/f"step-{step}.json")
-        validate_count(step, record["updates"])
+        run.validate(step, record["updates"])
         if ((record["transition"], record["trial"], record["seed"], record["batch_count"]) !=
                 (step, name, SEEDS[name[-1]], INTERVAL//4) or
                 not np.isfinite([record[k] for k in ("loss", "mean_q", "norm")]).all()):
@@ -58,7 +58,8 @@ def training(name):
                            **{f"exec_{j}": v for j, v in enumerate(d["executed"])},
                            **{f"greedy_{j}": v for j, v in enumerate(a["greedy"])}))
     state = load_state(folder/"checkpoints"/f"step-{END}.pt")
-    if cursor+len(state["actions"]) != END or state["steps"] != END or state["updates"] != 997501:
+    run.validate(state["steps"], state["updates"])
+    if cursor+len(state["actions"]) != END or state["steps"] != END:
         raise ValueError("Unaccounted final episode")
     elapsed = sum(r["train_seconds"] for r in logs)
     return probes, dict(trial=name, transitions=END-START, updates=state["updates"], seconds=elapsed,
@@ -67,7 +68,8 @@ def training(name):
                         min_commit=min(r["min_commit_free_mib"] for r in logs))
 
 
-def development(name):
+def development(name, run=DEFAULT):
+    START, END, weights = run.start, run.end, run.weights
     seeds = load_protocol().seeds("development")
     for step in range(PERIOD, END+1, PERIOD):
         path = weights(name, step)
@@ -113,15 +115,16 @@ def change(a, b, trial):
                 **{k+"_delta": b[k]-a[k] if None not in (a[k], b[k]) else None for k in keys})
 
 
-def publish(p):
+def publish(p, run=DEFAULT, public=PUBLIC, fixed=FIXED):
+    ROOT, PUBLIC, FIXED = run.root, public, fixed
     p.stage("aggregation", detail="遷移数・更新数・学習エピソードの連続性と評価母数を確認")
     PUBLIC.mkdir(exist_ok=True, parents=True)
     probes, resources, dev = [], [], []
     for name in NAMES:
-        data, usage = training(name)
+        data, usage = training(name, run)
         probes.extend(data)
         resources.append(usage)
-        dev.extend(development(name))
+        dev.extend(development(name, run))
     rows = read(ROOT/"episodes.json")
     cells, trials, reach, bands, pairs, intervals = [], [], [], [], [], []
     for mode in MODES:
@@ -157,18 +160,20 @@ def publish(p):
     for stem, data in (("development", dev), ("probes", probes), ("resources", resources), ("paired", pairs),
                        ("reach", reach), ("collisions", bands), ("trials", trials), ("intervals", intervals)):
         write_csv(PUBLIC/f"{stem}.csv", data)
-    p.stage("aggregation", detail="400万までの学習曲線と長さ別の到達・衝突、安定性を可視化")
-    figures(dev, probes, cells, bands, pairs)
-    p.wait("全4時点の比較完了", "リプレイ生成・テスト・Git 反映")
+    p.stage("aggregation", detail=f"{run.end//10000}万までの学習曲線と長さ別の到達・衝突、安定性を可視化")
+    figures(dev, probes, cells, bands, pairs, run, PUBLIC, FIXED)
+    p.wait(f"全{len(fixed)}時点の比較完了", "リプレイ生成・テスト・Git 反映")
 
 
-def figures(dev, probes, cells, bands, pairs):
+def figures(dev, probes, cells, bands, pairs, run=DEFAULT, public=PUBLIC, fixed=FIXED):
+    PUBLIC, FIXED = public, fixed
+    ticks = [n/1e6 for n in fixed]
     fig = Figure(figsize=(12, 7), layout="constrained")
     left, right = fig.subplots(2, 1, sharex=True)
     style(left, "Development M0 · 50 boards per trial")
     style(right, "Development M0 · mean ± SD across five training seeds")
-    y = np.array([r["score"] for r in dev]).reshape(5, 40)
-    x = np.arange(1, 41)/10
+    y = np.array([r["score"] for r in dev]).reshape(len(NAMES), run.end//PERIOD)
+    x = np.arange(1, y.shape[1]+1)/10
     for label, series, color in zip(NAMES, y, COLORS):
         left.plot(x, series, ".-", lw=1.3, label=label, color=color)
     left.legend(ncol=5, fontsize=8)
@@ -176,7 +181,7 @@ def figures(dev, probes, cells, bands, pairs):
     right.fill_between(x, y.mean(0)-y.std(0), y.mean(0)+y.std(0), color=COLORS[0], alpha=.15)
     right.set_xlabel("Cumulative transitions (millions)")
     for ax in (left, right):
-        ax.axvline(2, color="#677688", ls="--")
+        ax.axvline(run.start/1e6, color="#677688", ls="--")
         ax.axhline(50, color="#b08235", ls=":")
         ax.set_ylabel("Mean score")
     fig.savefig(PUBLIC/"learning.png", dpi=150)
@@ -189,8 +194,8 @@ def figures(dev, probes, cells, bands, pairs):
         style(ax, label)
         for mode, color in zip(MODES, COLORS):
             values = [r[key] for r in cells if r["mode"] == mode]
-            ax.plot(range(1, 5), values, "o-", color=color, label=mode, lw=2)
-        ax.set(xticks=range(1, 5), xlabel="Transitions (millions)")
+            ax.plot(ticks, values, "o-", color=color, label=mode, lw=2)
+        ax.set(xticks=ticks, xlabel="Transitions (millions)")
     axes[0].legend(ncol=3)
     fig.savefig(PUBLIC/"fixed.png", dpi=150)
 
@@ -221,7 +226,9 @@ def figures(dev, probes, cells, bands, pairs):
         style(ax, title)
         for j, (step, color) in enumerate(zip(FIXED[1:], COLORS)):
             values = [r[key] for r in pairs if r["mode"] == "M0" and r["end"] == step]
-            ax.bar(np.arange(5)+(j-1)*.25, values, width=.24, color=color, label=f"{j+1}M → {j+2}M")
+            width = .75/(len(fixed)-1)
+            shift = (j-(len(fixed)-2)/2)*width
+            ax.bar(np.arange(5)+shift, values, width=width*.96, color=color, label=f"{j+1}M → {j+2}M")
         ax.axhline(0, color="#345", lw=.8)
         ax.set(xticks=np.arange(5), xticklabels=list(SEEDS))
         ax.legend(ncol=3, fontsize=8)

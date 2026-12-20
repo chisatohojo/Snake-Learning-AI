@@ -38,10 +38,37 @@ hr{border:0;border-top:1px solid #dce6e9;margin:16px 0}
 #planes canvas{border-radius:4px;image-rendering:pixelated}
 #vector{margin-top:9px;font-variant-numeric:tabular-nums;font-size:14px}
 @media(max-width:800px){article{grid-template-columns:1fr}main{width:min(550px,96vw)}section{padding:13px}}
+#forkLinks:not([hidden]),#fork{margin-bottom:16px}
+#forkLinks button{font-size:13px;color:#125444}
+#fork article{grid-template-columns:1fr 1fr}
+#fork article>div{min-width:0}
+#fork canvas{max-width:380px;margin:0 auto 8px}
+#forkSeek{width:100%;accent-color:#126453;margin:16px 0}
+#forkGain{background:#edf4f4;padding:10px;border-radius:8px;margin-top:10px;font-weight:bold}
+#forkPlay{background:#126453;color:white}
+[hidden]{display:none!important}
 </style>
 <main>
 <header><div><small>SNAKE LAB　/　REPLAY</small><h1>行動リプレイ</h1></div><select id="clip" aria-label="試行の選択"></select></header>
 <div class="controls" id="compare"></div>
+<div id="forkLinks" class="controls" hidden></div>
+<section id="fork" hidden>
+<small>COUNTERFACTUAL　/　M0</small>
+<h2>最初の一手だけを変更</h2>
+<div class="controls">
+<select id="lag" aria-label="衝突行動までの手数"></select>
+<select id="alt" aria-label="代替行動"></select>
+<button id="forkPlay">並列再生</button>
+<button id="forkReset">分岐点へ</button>
+<output id="forkTime"></output></div>
+<input type="range" id="forkSeek" aria-label="分岐からの手数" min="0" value="0">
+<article>
+<div><h2 id="actualTitle"></h2><canvas id="actualBoard" width="480" height="480"></canvas><p id="actualStats"></p></div>
+<div><h2 id="otherTitle"></h2><canvas id="otherBoard" width="480" height="480"></canvas><p id="otherStats"></p></div>
+</article>
+<p id="forkGain"></p>
+<p class="hint">水色は頭から届く空きマス、橙色は身体で隔てられた空きマス。尻尾は終点として判定します。静的な色分けはこの先の安全を保証しません。終了側の盤面は停止し、分岐から最長100手まで追跡します。</p>
+</section>
 <article><section>
 <canvas id="board" width="640" height="640" aria-label="行動直前の盤面"></canvas>
 <input id="seek" type="range" min="0" value="0" aria-label="手数">
@@ -304,7 +331,9 @@ function wideControls(){
  heading.textContent=clip.trial+" · "+clip.transition/10000+"万 · "+clip.example
  target.append(heading)
  const stages=list.filter(c=>c.trial===clip.trial&&c.category===clip.category).sort((a,b)=>a.transition-b.transition)
- for(const n of [1,2,3,4])link(n*100+"万",stages.find(c=>c.transition===n*1000000))
+ for(const n of [1,2,3,4,5])if(pool.some(c=>c.transition===n*1000000)){
+   link(n*100+"万",stages.find(c=>c.transition===n*1000000))
+ }
  const menu=document.createElement("select")
  menu.id="modelStep";menu.setAttribute("aria-label","学習遷移数")
  stages.forEach((c,i)=>menu.add(new Option(c.transition.toLocaleString()+" 遷移",i,false,c===clip)))
@@ -425,6 +454,78 @@ function show(i){
  chart.strokeStyle="#be562b";chart.beginPath();chart.moveTo(x(index),0);chart.lineTo(x(index),100);chart.stroke()
 }
 function stop(){clearInterval(timer);timer=null;el("play").textContent="再生"}
+let forkTimer, forkPoint
+const turns=["直進","左折","右折"]
+function stopFork(){
+ clearInterval(forkTimer);forkTimer=null;el("forkPlay").textContent="並列再生"
+}
+function drawFork(id,r,t){
+ const i=Math.min(t,r.frames.length-1), f=r.frames[i], mask=atob(f.mask)
+ const c=el(id+"Board").getContext("2d")
+ function tile(j,color,inset=1){
+   c.fillStyle=color;c.fillRect(j%20*24+inset,Math.floor(j/20)*24+inset,24-inset*2,24-inset*2)
+ }
+ c.fillStyle="#f6f9fa";c.fillRect(0,0,480,480)
+ for(let j=0;j<400;j++)tile(j,(mask.charCodeAt(j>>3)&(128>>(j%8)))?"#cce7ec":"#ffcd94")
+ f.body.forEach(j=>tile(j,"#127766"))
+ tile(f.body.at(-1),"#ffcf42",5)
+ tile(f.head,"#123749");c.fillStyle="white";c.font="bold 20px sans-serif";c.textAlign="center"
+ c.fillText("↑→↓←"[f.direction],f.head%20*24+12,Math.floor(f.head/20)*24+19)
+ if(f.apple!=null){
+   c.fillStyle="#c32736";c.beginPath();c.arc(f.apple%20*24+12,Math.floor(f.apple/20)*24+12,9,0,2*Math.PI);c.fill()
+ }
+ el(id+"Title").textContent=(id==="actual"?"実際":"代替")+"　"+turns[r.action]+"　Q "+r.q.toFixed(3)+"（"+r.rank+"位）"
+ const end=i===r.actions.length?(reasons[r.end]||"100手観測上限"):"次は"+turns[r.actions[i]]
+ el(id+"Stats").textContent=[end,(f.body.length-3)+"点","体長 "+f.body.length,"到達 "+f.free+"マス","尻尾 "+(f.tail?"可":"不可")].join(" · ")
+}
+function forkShow(t){
+ const a=forkPoint.options[forkPoint.raw], b=forkPoint.options[+el("alt").value]
+ const bar=el("forkSeek")
+ bar.max=Math.max(a.actions.length,b.actions.length);bar.value=t
+ el("forkTime").textContent=bar.value+" / "+bar.max+" 手"
+ drawFork("actual",a,+bar.value);drawFork("other",b,+bar.value)
+ const signed=n=>(n>0?"+":"")+n
+ el("forkGain").textContent="追跡終了時の差　生存 "+signed(b.delta)+"手　餌 "+signed(b.gain)+"個"+(b.end==="horizon"?"　（100手で追跡終了、生存差は下限）":"")
+ if(t>=+bar.max)stopFork()
+}
+function forkStart(){
+ stopFork();jump(forkPoint.index);forkShow(0)
+}
+function forkChoose(){
+ const data=clip.counterfactual
+ forkPoint=data.points.find(p=>p.lag===+el("lag").value)
+ const menu=el("alt");menu.replaceChildren()
+ for(const r of forkPoint.options)if(r.action!==forkPoint.raw){
+   menu.add(new Option("代替 · "+turns[r.action]+"（"+r.rank+"位）",r.action))
+ }
+ if(forkPoint.lag===data.lag)menu.value=data.action
+ forkStart()
+}
+function forks(){
+ stopFork()
+ el("fork").hidden=!clip.counterfactual
+ if(!clip.counterfactual)return
+ const menu=el("lag");menu.replaceChildren()
+ for(const p of clip.counterfactual.points)menu.add(new Option(p.lag?p.lag+" 手前":"衝突行動の直前",p.lag))
+ menu.value=clip.counterfactual.lag;forkChoose()
+}
+el("lag").onchange=forkChoose
+el("alt").onchange=el("forkReset").onclick=forkStart
+el("forkSeek").oninput=e=>{stopFork();forkShow(+e.target.value)}
+el("forkPlay").onclick=()=>{
+ if(forkTimer)return stopFork()
+ stop()
+ const bar=el("forkSeek")
+ if(bar.value===bar.max)forkShow(0)
+ el("forkPlay").textContent="一時停止"
+ forkTimer=setInterval(()=>forkShow(+bar.value+1),1000/+el("fps").value)
+}
+clips.forEach((c,i)=>{
+ if(!c.counterfactual)return
+ const b=document.createElement("button")
+ b.textContent=c.example+" ↗";b.onclick=()=>{el("clip").value=i;select()}
+ el("forkLinks").hidden=false;el("forkLinks").append(b)
+})
 function jump(i){stop();show(i)}
 function select(at){
  clip=clips[Number(el("clip").value)]
@@ -499,6 +600,7 @@ function select(at){
    btn.textContent=lag+" 手前";btn.disabled=clip.steps<lag;btn.onclick=()=>jump(clip.steps-lag);el("jumps").append(btn)
  }
  jump(typeof at==="number"?at:(clip.focus??(clip.category==="stage"?0:clip.steps-1)))
+ forks()
 }
 clips.forEach((c,i)=>el("clip").add(new Option([c.example,c.trial,names[c.category],
  c.group||c.family?c.transition.toLocaleString()+" 手":c.series?.startsWith("mask-")?"":c.transition/10000+"万",c.score+"点"].filter(Boolean).join("　"),i)))
@@ -507,6 +609,7 @@ el("prev").onclick=()=>jump(index-1);el("next").onclick=()=>jump(index+1)
 el("seek").oninput=e=>jump(+e.target.value)
 el("fps").onchange=stop
 el("play").onclick=()=>{
+ stopFork()
  if(timer)return stop()
  if(index===clip.steps-1)show(0)
  el("play").textContent="停止"
