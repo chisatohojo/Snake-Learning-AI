@@ -6,6 +6,12 @@
 
 学習・評価・操作は本リポジトリの内部シミュレータ `SnakeGrid-v0` で完結します。外部ゲームへの応用、画面キャプチャー、外部入力制御は研究対象外です。Phase 8.0 の RGB 画像学習は実施しません。内部描画、RGB フレーム出力、O3 観測と既存テストは維持します。
 
+## Phase 9.0.4　即時衝突を除いても危険を予測できるか
+
+[診断レポート](docs/PHASE9_0_4_REPORT.md) · [予測精度](docs/phase9_0_4-results/metrics.csv) · [盤面内の比較](docs/phase9_0_4-results/pairs.csv) · [3 行動の並列再生](docs/phase9_0_4-results/viewer.html)
+
+P2 の重みを固定し、開発用 250 エピソードの全期間から 6,186 盤面を抽出しました。未選択手から即時衝突を除くと、ROC-AUC は 10 手で 0.660、50 手で 0.585 でした。同じ盤面で安全な方向を選ぶ正解率は、Q 値順位を一貫して上回りませんでした。HTML を保存して開くと、予測が当たる例と外れる例を同じ初期状態から再生できます。
+
 ## Phase 9.0.3　衝突予測を補助学習にした DDQN
 
 [実験レポート](docs/PHASE9_0_3_REPORT.md) · [性能比較](docs/phase9_0_3-results/comparison.csv) · [学習曲線](docs/phase9_0_3-results/learning.png) · [予測の校正](docs/phase9_0_3-results/calibration.png) · [リプレイ](docs/phase9_0_3-results/viewer.html)

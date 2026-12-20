@@ -1,0 +1,1548 @@
+{
+  "base": "7e0546a71588e33759801845d9fbddfcc8ec0cd5",
+  "split": "development",
+  "seeds": {
+    "A": 1729,
+    "B": 2718,
+    "C": 3141,
+    "D": 5772,
+    "E": 7919
+  },
+  "schedule": [
+    {
+      "name": "Wide-A",
+      "seed": 1000000,
+      "start": 18,
+      "points": 16
+    },
+    {
+      "name": "Wide-A",
+      "seed": 1000001,
+      "start": 8,
+      "points": 43
+    },
+    {
+      "name": "Wide-A",
+      "seed": 1000002,
+      "start": 15,
+      "points": 12
+    },
+    {
+      "name": "Wide-A",
+      "seed": 1000003,
+      "start": 11,
+      "points": 40
+    },
+    {
+      "name": "Wide-A",
+      "seed": 1000004,
+      "start": 9,
+      "points": 9
+    },
+    {
+      "name": "Wide-A",
+      "seed": 1000005,
+      "start": 5,
+      "points": 23
+    },
+    {
+      "name": "Wide-A",
+      "seed": 1000006,
+      "start": 15,
+      "points": 24
+    },
+    {
+      "name": "Wide-A",
+      "seed": 1000007,
+      "start": 9,
+      "points": 14
+    },
+    {
+      "name": "Wide-A",
+      "seed": 1000008,
+      "start": 1,
+      "points": 7
+    },
+    {
+      "name": "Wide-A",
+      "seed": 1000009,
+      "start": 7,
+      "points": 26
+    },
+    {
+      "name": "Wide-A",
+      "seed": 1000010,
+      "start": 6,
+      "points": 20
+    },
+    {
+      "name": "Wide-A",
+      "seed": 1000011,
+      "start": 18,
+      "points": 40
+    },
+    {
+      "name": "Wide-A",
+      "seed": 1000012,
+      "start": 9,
+      "points": 14
+    },
+    {
+      "name": "Wide-A",
+      "seed": 1000013,
+      "start": 17,
+      "points": 24
+    },
+    {
+      "name": "Wide-A",
+      "seed": 1000014,
+      "start": 16,
+      "points": 24
+    },
+    {
+      "name": "Wide-A",
+      "seed": 1000015,
+      "start": 8,
+      "points": 17
+    },
+    {
+      "name": "Wide-A",
+      "seed": 1000016,
+      "start": 9,
+      "points": 20
+    },
+    {
+      "name": "Wide-A",
+      "seed": 1000017,
+      "start": 10,
+      "points": 31
+    },
+    {
+      "name": "Wide-A",
+      "seed": 1000018,
+      "start": 1,
+      "points": 11
+    },
+    {
+      "name": "Wide-A",
+      "seed": 1000019,
+      "start": 8,
+      "points": 31
+    },
+    {
+      "name": "Wide-A",
+      "seed": 1000020,
+      "start": 4,
+      "points": 24
+    },
+    {
+      "name": "Wide-A",
+      "seed": 1000021,
+      "start": 0,
+      "points": 28
+    },
+    {
+      "name": "Wide-A",
+      "seed": 1000022,
+      "start": 5,
+      "points": 28
+    },
+    {
+      "name": "Wide-A",
+      "seed": 1000023,
+      "start": 4,
+      "points": 34
+    },
+    {
+      "name": "Wide-A",
+      "seed": 1000024,
+      "start": 17,
+      "points": 18
+    },
+    {
+      "name": "Wide-A",
+      "seed": 1000025,
+      "start": 2,
+      "points": 19
+    },
+    {
+      "name": "Wide-A",
+      "seed": 1000026,
+      "start": 11,
+      "points": 32
+    },
+    {
+      "name": "Wide-A",
+      "seed": 1000027,
+      "start": 5,
+      "points": 15
+    },
+    {
+      "name": "Wide-A",
+      "seed": 1000028,
+      "start": 9,
+      "points": 28
+    },
+    {
+      "name": "Wide-A",
+      "seed": 1000029,
+      "start": 9,
+      "points": 15
+    },
+    {
+      "name": "Wide-A",
+      "seed": 1000030,
+      "start": 14,
+      "points": 45
+    },
+    {
+      "name": "Wide-A",
+      "seed": 1000031,
+      "start": 4,
+      "points": 6
+    },
+    {
+      "name": "Wide-A",
+      "seed": 1000032,
+      "start": 17,
+      "points": 20
+    },
+    {
+      "name": "Wide-A",
+      "seed": 1000033,
+      "start": 17,
+      "points": 20
+    },
+    {
+      "name": "Wide-A",
+      "seed": 1000034,
+      "start": 18,
+      "points": 31
+    },
+    {
+      "name": "Wide-A",
+      "seed": 1000035,
+      "start": 11,
+      "points": 29
+    },
+    {
+      "name": "Wide-A",
+      "seed": 1000036,
+      "start": 15,
+      "points": 21
+    },
+    {
+      "name": "Wide-A",
+      "seed": 1000037,
+      "start": 17,
+      "points": 26
+    },
+    {
+      "name": "Wide-A",
+      "seed": 1000038,
+      "start": 16,
+      "points": 19
+    },
+    {
+      "name": "Wide-A",
+      "seed": 1000039,
+      "start": 9,
+      "points": 18
+    },
+    {
+      "name": "Wide-A",
+      "seed": 1000040,
+      "start": 8,
+      "points": 12
+    },
+    {
+      "name": "Wide-A",
+      "seed": 1000041,
+      "start": 3,
+      "points": 18
+    },
+    {
+      "name": "Wide-A",
+      "seed": 1000042,
+      "start": 0,
+      "points": 27
+    },
+    {
+      "name": "Wide-A",
+      "seed": 1000043,
+      "start": 11,
+      "points": 20
+    },
+    {
+      "name": "Wide-A",
+      "seed": 1000044,
+      "start": 19,
+      "points": 7
+    },
+    {
+      "name": "Wide-A",
+      "seed": 1000045,
+      "start": 3,
+      "points": 22
+    },
+    {
+      "name": "Wide-A",
+      "seed": 1000046,
+      "start": 18,
+      "points": 49
+    },
+    {
+      "name": "Wide-A",
+      "seed": 1000047,
+      "start": 17,
+      "points": 6
+    },
+    {
+      "name": "Wide-A",
+      "seed": 1000048,
+      "start": 8,
+      "points": 26
+    },
+    {
+      "name": "Wide-A",
+      "seed": 1000049,
+      "start": 7,
+      "points": 22
+    },
+    {
+      "name": "Wide-B",
+      "seed": 1000000,
+      "start": 8,
+      "points": 20
+    },
+    {
+      "name": "Wide-B",
+      "seed": 1000001,
+      "start": 1,
+      "points": 50
+    },
+    {
+      "name": "Wide-B",
+      "seed": 1000002,
+      "start": 7,
+      "points": 26
+    },
+    {
+      "name": "Wide-B",
+      "seed": 1000003,
+      "start": 7,
+      "points": 20
+    },
+    {
+      "name": "Wide-B",
+      "seed": 1000004,
+      "start": 14,
+      "points": 30
+    },
+    {
+      "name": "Wide-B",
+      "seed": 1000005,
+      "start": 4,
+      "points": 9
+    },
+    {
+      "name": "Wide-B",
+      "seed": 1000006,
+      "start": 19,
+      "points": 17
+    },
+    {
+      "name": "Wide-B",
+      "seed": 1000007,
+      "start": 16,
+      "points": 30
+    },
+    {
+      "name": "Wide-B",
+      "seed": 1000008,
+      "start": 1,
+      "points": 11
+    },
+    {
+      "name": "Wide-B",
+      "seed": 1000009,
+      "start": 13,
+      "points": 9
+    },
+    {
+      "name": "Wide-B",
+      "seed": 1000010,
+      "start": 3,
+      "points": 19
+    },
+    {
+      "name": "Wide-B",
+      "seed": 1000011,
+      "start": 16,
+      "points": 24
+    },
+    {
+      "name": "Wide-B",
+      "seed": 1000012,
+      "start": 16,
+      "points": 23
+    },
+    {
+      "name": "Wide-B",
+      "seed": 1000013,
+      "start": 7,
+      "points": 20
+    },
+    {
+      "name": "Wide-B",
+      "seed": 1000014,
+      "start": 15,
+      "points": 28
+    },
+    {
+      "name": "Wide-B",
+      "seed": 1000015,
+      "start": 12,
+      "points": 36
+    },
+    {
+      "name": "Wide-B",
+      "seed": 1000016,
+      "start": 12,
+      "points": 33
+    },
+    {
+      "name": "Wide-B",
+      "seed": 1000017,
+      "start": 4,
+      "points": 26
+    },
+    {
+      "name": "Wide-B",
+      "seed": 1000018,
+      "start": 3,
+      "points": 25
+    },
+    {
+      "name": "Wide-B",
+      "seed": 1000019,
+      "start": 17,
+      "points": 35
+    },
+    {
+      "name": "Wide-B",
+      "seed": 1000020,
+      "start": 18,
+      "points": 14
+    },
+    {
+      "name": "Wide-B",
+      "seed": 1000021,
+      "start": 18,
+      "points": 39
+    },
+    {
+      "name": "Wide-B",
+      "seed": 1000022,
+      "start": 17,
+      "points": 26
+    },
+    {
+      "name": "Wide-B",
+      "seed": 1000023,
+      "start": 13,
+      "points": 22
+    },
+    {
+      "name": "Wide-B",
+      "seed": 1000024,
+      "start": 16,
+      "points": 25
+    },
+    {
+      "name": "Wide-B",
+      "seed": 1000025,
+      "start": 8,
+      "points": 32
+    },
+    {
+      "name": "Wide-B",
+      "seed": 1000026,
+      "start": 5,
+      "points": 17
+    },
+    {
+      "name": "Wide-B",
+      "seed": 1000027,
+      "start": 10,
+      "points": 27
+    },
+    {
+      "name": "Wide-B",
+      "seed": 1000028,
+      "start": 5,
+      "points": 25
+    },
+    {
+      "name": "Wide-B",
+      "seed": 1000029,
+      "start": 1,
+      "points": 29
+    },
+    {
+      "name": "Wide-B",
+      "seed": 1000030,
+      "start": 6,
+      "points": 15
+    },
+    {
+      "name": "Wide-B",
+      "seed": 1000031,
+      "start": 9,
+      "points": 27
+    },
+    {
+      "name": "Wide-B",
+      "seed": 1000032,
+      "start": 11,
+      "points": 17
+    },
+    {
+      "name": "Wide-B",
+      "seed": 1000033,
+      "start": 9,
+      "points": 16
+    },
+    {
+      "name": "Wide-B",
+      "seed": 1000034,
+      "start": 19,
+      "points": 35
+    },
+    {
+      "name": "Wide-B",
+      "seed": 1000035,
+      "start": 7,
+      "points": 16
+    },
+    {
+      "name": "Wide-B",
+      "seed": 1000036,
+      "start": 16,
+      "points": 40
+    },
+    {
+      "name": "Wide-B",
+      "seed": 1000037,
+      "start": 2,
+      "points": 28
+    },
+    {
+      "name": "Wide-B",
+      "seed": 1000038,
+      "start": 5,
+      "points": 29
+    },
+    {
+      "name": "Wide-B",
+      "seed": 1000039,
+      "start": 12,
+      "points": 26
+    },
+    {
+      "name": "Wide-B",
+      "seed": 1000040,
+      "start": 12,
+      "points": 45
+    },
+    {
+      "name": "Wide-B",
+      "seed": 1000041,
+      "start": 19,
+      "points": 11
+    },
+    {
+      "name": "Wide-B",
+      "seed": 1000042,
+      "start": 2,
+      "points": 30
+    },
+    {
+      "name": "Wide-B",
+      "seed": 1000043,
+      "start": 9,
+      "points": 21
+    },
+    {
+      "name": "Wide-B",
+      "seed": 1000044,
+      "start": 13,
+      "points": 15
+    },
+    {
+      "name": "Wide-B",
+      "seed": 1000045,
+      "start": 15,
+      "points": 18
+    },
+    {
+      "name": "Wide-B",
+      "seed": 1000046,
+      "start": 4,
+      "points": 28
+    },
+    {
+      "name": "Wide-B",
+      "seed": 1000047,
+      "start": 6,
+      "points": 28
+    },
+    {
+      "name": "Wide-B",
+      "seed": 1000048,
+      "start": 2,
+      "points": 26
+    },
+    {
+      "name": "Wide-B",
+      "seed": 1000049,
+      "start": 0,
+      "points": 26
+    },
+    {
+      "name": "Wide-C",
+      "seed": 1000000,
+      "start": 6,
+      "points": 19
+    },
+    {
+      "name": "Wide-C",
+      "seed": 1000001,
+      "start": 10,
+      "points": 26
+    },
+    {
+      "name": "Wide-C",
+      "seed": 1000002,
+      "start": 19,
+      "points": 24
+    },
+    {
+      "name": "Wide-C",
+      "seed": 1000003,
+      "start": 15,
+      "points": 3
+    },
+    {
+      "name": "Wide-C",
+      "seed": 1000004,
+      "start": 13,
+      "points": 27
+    },
+    {
+      "name": "Wide-C",
+      "seed": 1000005,
+      "start": 11,
+      "points": 33
+    },
+    {
+      "name": "Wide-C",
+      "seed": 1000006,
+      "start": 9,
+      "points": 30
+    },
+    {
+      "name": "Wide-C",
+      "seed": 1000007,
+      "start": 0,
+      "points": 18
+    },
+    {
+      "name": "Wide-C",
+      "seed": 1000008,
+      "start": 11,
+      "points": 26
+    },
+    {
+      "name": "Wide-C",
+      "seed": 1000009,
+      "start": 15,
+      "points": 19
+    },
+    {
+      "name": "Wide-C",
+      "seed": 1000010,
+      "start": 10,
+      "points": 28
+    },
+    {
+      "name": "Wide-C",
+      "seed": 1000011,
+      "start": 5,
+      "points": 14
+    },
+    {
+      "name": "Wide-C",
+      "seed": 1000012,
+      "start": 8,
+      "points": 21
+    },
+    {
+      "name": "Wide-C",
+      "seed": 1000013,
+      "start": 10,
+      "points": 31
+    },
+    {
+      "name": "Wide-C",
+      "seed": 1000014,
+      "start": 15,
+      "points": 31
+    },
+    {
+      "name": "Wide-C",
+      "seed": 1000015,
+      "start": 9,
+      "points": 14
+    },
+    {
+      "name": "Wide-C",
+      "seed": 1000016,
+      "start": 6,
+      "points": 32
+    },
+    {
+      "name": "Wide-C",
+      "seed": 1000017,
+      "start": 1,
+      "points": 20
+    },
+    {
+      "name": "Wide-C",
+      "seed": 1000018,
+      "start": 1,
+      "points": 8
+    },
+    {
+      "name": "Wide-C",
+      "seed": 1000019,
+      "start": 8,
+      "points": 11
+    },
+    {
+      "name": "Wide-C",
+      "seed": 1000020,
+      "start": 18,
+      "points": 29
+    },
+    {
+      "name": "Wide-C",
+      "seed": 1000021,
+      "start": 10,
+      "points": 25
+    },
+    {
+      "name": "Wide-C",
+      "seed": 1000022,
+      "start": 19,
+      "points": 14
+    },
+    {
+      "name": "Wide-C",
+      "seed": 1000023,
+      "start": 18,
+      "points": 18
+    },
+    {
+      "name": "Wide-C",
+      "seed": 1000024,
+      "start": 14,
+      "points": 26
+    },
+    {
+      "name": "Wide-C",
+      "seed": 1000025,
+      "start": 7,
+      "points": 30
+    },
+    {
+      "name": "Wide-C",
+      "seed": 1000026,
+      "start": 13,
+      "points": 22
+    },
+    {
+      "name": "Wide-C",
+      "seed": 1000027,
+      "start": 1,
+      "points": 26
+    },
+    {
+      "name": "Wide-C",
+      "seed": 1000028,
+      "start": 15,
+      "points": 34
+    },
+    {
+      "name": "Wide-C",
+      "seed": 1000029,
+      "start": 9,
+      "points": 15
+    },
+    {
+      "name": "Wide-C",
+      "seed": 1000030,
+      "start": 1,
+      "points": 37
+    },
+    {
+      "name": "Wide-C",
+      "seed": 1000031,
+      "start": 4,
+      "points": 15
+    },
+    {
+      "name": "Wide-C",
+      "seed": 1000032,
+      "start": 13,
+      "points": 33
+    },
+    {
+      "name": "Wide-C",
+      "seed": 1000033,
+      "start": 11,
+      "points": 28
+    },
+    {
+      "name": "Wide-C",
+      "seed": 1000034,
+      "start": 8,
+      "points": 23
+    },
+    {
+      "name": "Wide-C",
+      "seed": 1000035,
+      "start": 9,
+      "points": 38
+    },
+    {
+      "name": "Wide-C",
+      "seed": 1000036,
+      "start": 19,
+      "points": 24
+    },
+    {
+      "name": "Wide-C",
+      "seed": 1000037,
+      "start": 6,
+      "points": 14
+    },
+    {
+      "name": "Wide-C",
+      "seed": 1000038,
+      "start": 6,
+      "points": 10
+    },
+    {
+      "name": "Wide-C",
+      "seed": 1000039,
+      "start": 17,
+      "points": 33
+    },
+    {
+      "name": "Wide-C",
+      "seed": 1000040,
+      "start": 7,
+      "points": 25
+    },
+    {
+      "name": "Wide-C",
+      "seed": 1000041,
+      "start": 11,
+      "points": 21
+    },
+    {
+      "name": "Wide-C",
+      "seed": 1000042,
+      "start": 3,
+      "points": 3
+    },
+    {
+      "name": "Wide-C",
+      "seed": 1000043,
+      "start": 9,
+      "points": 23
+    },
+    {
+      "name": "Wide-C",
+      "seed": 1000044,
+      "start": 0,
+      "points": 21
+    },
+    {
+      "name": "Wide-C",
+      "seed": 1000045,
+      "start": 10,
+      "points": 25
+    },
+    {
+      "name": "Wide-C",
+      "seed": 1000046,
+      "start": 13,
+      "points": 30
+    },
+    {
+      "name": "Wide-C",
+      "seed": 1000047,
+      "start": 4,
+      "points": 10
+    },
+    {
+      "name": "Wide-C",
+      "seed": 1000048,
+      "start": 16,
+      "points": 24
+    },
+    {
+      "name": "Wide-C",
+      "seed": 1000049,
+      "start": 6,
+      "points": 24
+    },
+    {
+      "name": "Wide-D",
+      "seed": 1000000,
+      "start": 16,
+      "points": 20
+    },
+    {
+      "name": "Wide-D",
+      "seed": 1000001,
+      "start": 1,
+      "points": 29
+    },
+    {
+      "name": "Wide-D",
+      "seed": 1000002,
+      "start": 10,
+      "points": 32
+    },
+    {
+      "name": "Wide-D",
+      "seed": 1000003,
+      "start": 13,
+      "points": 15
+    },
+    {
+      "name": "Wide-D",
+      "seed": 1000004,
+      "start": 1,
+      "points": 30
+    },
+    {
+      "name": "Wide-D",
+      "seed": 1000005,
+      "start": 17,
+      "points": 30
+    },
+    {
+      "name": "Wide-D",
+      "seed": 1000006,
+      "start": 4,
+      "points": 9
+    },
+    {
+      "name": "Wide-D",
+      "seed": 1000007,
+      "start": 19,
+      "points": 33
+    },
+    {
+      "name": "Wide-D",
+      "seed": 1000008,
+      "start": 17,
+      "points": 14
+    },
+    {
+      "name": "Wide-D",
+      "seed": 1000009,
+      "start": 9,
+      "points": 2
+    },
+    {
+      "name": "Wide-D",
+      "seed": 1000010,
+      "start": 8,
+      "points": 19
+    },
+    {
+      "name": "Wide-D",
+      "seed": 1000011,
+      "start": 17,
+      "points": 21
+    },
+    {
+      "name": "Wide-D",
+      "seed": 1000012,
+      "start": 10,
+      "points": 20
+    },
+    {
+      "name": "Wide-D",
+      "seed": 1000013,
+      "start": 1,
+      "points": 29
+    },
+    {
+      "name": "Wide-D",
+      "seed": 1000014,
+      "start": 10,
+      "points": 28
+    },
+    {
+      "name": "Wide-D",
+      "seed": 1000015,
+      "start": 6,
+      "points": 30
+    },
+    {
+      "name": "Wide-D",
+      "seed": 1000016,
+      "start": 4,
+      "points": 28
+    },
+    {
+      "name": "Wide-D",
+      "seed": 1000017,
+      "start": 13,
+      "points": 44
+    },
+    {
+      "name": "Wide-D",
+      "seed": 1000018,
+      "start": 3,
+      "points": 6
+    },
+    {
+      "name": "Wide-D",
+      "seed": 1000019,
+      "start": 18,
+      "points": 18
+    },
+    {
+      "name": "Wide-D",
+      "seed": 1000020,
+      "start": 4,
+      "points": 32
+    },
+    {
+      "name": "Wide-D",
+      "seed": 1000021,
+      "start": 3,
+      "points": 24
+    },
+    {
+      "name": "Wide-D",
+      "seed": 1000022,
+      "start": 1,
+      "points": 31
+    },
+    {
+      "name": "Wide-D",
+      "seed": 1000023,
+      "start": 0,
+      "points": 21
+    },
+    {
+      "name": "Wide-D",
+      "seed": 1000024,
+      "start": 14,
+      "points": 32
+    },
+    {
+      "name": "Wide-D",
+      "seed": 1000025,
+      "start": 11,
+      "points": 17
+    },
+    {
+      "name": "Wide-D",
+      "seed": 1000026,
+      "start": 16,
+      "points": 16
+    },
+    {
+      "name": "Wide-D",
+      "seed": 1000027,
+      "start": 7,
+      "points": 16
+    },
+    {
+      "name": "Wide-D",
+      "seed": 1000028,
+      "start": 12,
+      "points": 31
+    },
+    {
+      "name": "Wide-D",
+      "seed": 1000029,
+      "start": 8,
+      "points": 13
+    },
+    {
+      "name": "Wide-D",
+      "seed": 1000030,
+      "start": 12,
+      "points": 30
+    },
+    {
+      "name": "Wide-D",
+      "seed": 1000031,
+      "start": 17,
+      "points": 18
+    },
+    {
+      "name": "Wide-D",
+      "seed": 1000032,
+      "start": 17,
+      "points": 16
+    },
+    {
+      "name": "Wide-D",
+      "seed": 1000033,
+      "start": 14,
+      "points": 25
+    },
+    {
+      "name": "Wide-D",
+      "seed": 1000034,
+      "start": 3,
+      "points": 26
+    },
+    {
+      "name": "Wide-D",
+      "seed": 1000035,
+      "start": 17,
+      "points": 34
+    },
+    {
+      "name": "Wide-D",
+      "seed": 1000036,
+      "start": 18,
+      "points": 22
+    },
+    {
+      "name": "Wide-D",
+      "seed": 1000037,
+      "start": 9,
+      "points": 30
+    },
+    {
+      "name": "Wide-D",
+      "seed": 1000038,
+      "start": 8,
+      "points": 38
+    },
+    {
+      "name": "Wide-D",
+      "seed": 1000039,
+      "start": 11,
+      "points": 9
+    },
+    {
+      "name": "Wide-D",
+      "seed": 1000040,
+      "start": 17,
+      "points": 19
+    },
+    {
+      "name": "Wide-D",
+      "seed": 1000041,
+      "start": 9,
+      "points": 23
+    },
+    {
+      "name": "Wide-D",
+      "seed": 1000042,
+      "start": 6,
+      "points": 25
+    },
+    {
+      "name": "Wide-D",
+      "seed": 1000043,
+      "start": 0,
+      "points": 34
+    },
+    {
+      "name": "Wide-D",
+      "seed": 1000044,
+      "start": 9,
+      "points": 18
+    },
+    {
+      "name": "Wide-D",
+      "seed": 1000045,
+      "start": 3,
+      "points": 18
+    },
+    {
+      "name": "Wide-D",
+      "seed": 1000046,
+      "start": 15,
+      "points": 31
+    },
+    {
+      "name": "Wide-D",
+      "seed": 1000047,
+      "start": 2,
+      "points": 21
+    },
+    {
+      "name": "Wide-D",
+      "seed": 1000048,
+      "start": 14,
+      "points": 17
+    },
+    {
+      "name": "Wide-D",
+      "seed": 1000049,
+      "start": 4,
+      "points": 27
+    },
+    {
+      "name": "Wide-E",
+      "seed": 1000000,
+      "start": 1,
+      "points": 12
+    },
+    {
+      "name": "Wide-E",
+      "seed": 1000001,
+      "start": 7,
+      "points": 43
+    },
+    {
+      "name": "Wide-E",
+      "seed": 1000002,
+      "start": 4,
+      "points": 26
+    },
+    {
+      "name": "Wide-E",
+      "seed": 1000003,
+      "start": 10,
+      "points": 36
+    },
+    {
+      "name": "Wide-E",
+      "seed": 1000004,
+      "start": 10,
+      "points": 12
+    },
+    {
+      "name": "Wide-E",
+      "seed": 1000005,
+      "start": 6,
+      "points": 7
+    },
+    {
+      "name": "Wide-E",
+      "seed": 1000006,
+      "start": 5,
+      "points": 34
+    },
+    {
+      "name": "Wide-E",
+      "seed": 1000007,
+      "start": 15,
+      "points": 46
+    },
+    {
+      "name": "Wide-E",
+      "seed": 1000008,
+      "start": 0,
+      "points": 42
+    },
+    {
+      "name": "Wide-E",
+      "seed": 1000009,
+      "start": 4,
+      "points": 23
+    },
+    {
+      "name": "Wide-E",
+      "seed": 1000010,
+      "start": 7,
+      "points": 30
+    },
+    {
+      "name": "Wide-E",
+      "seed": 1000011,
+      "start": 0,
+      "points": 22
+    },
+    {
+      "name": "Wide-E",
+      "seed": 1000012,
+      "start": 7,
+      "points": 15
+    },
+    {
+      "name": "Wide-E",
+      "seed": 1000013,
+      "start": 11,
+      "points": 39
+    },
+    {
+      "name": "Wide-E",
+      "seed": 1000014,
+      "start": 7,
+      "points": 17
+    },
+    {
+      "name": "Wide-E",
+      "seed": 1000015,
+      "start": 19,
+      "points": 32
+    },
+    {
+      "name": "Wide-E",
+      "seed": 1000016,
+      "start": 4,
+      "points": 17
+    },
+    {
+      "name": "Wide-E",
+      "seed": 1000017,
+      "start": 15,
+      "points": 38
+    },
+    {
+      "name": "Wide-E",
+      "seed": 1000018,
+      "start": 14,
+      "points": 38
+    },
+    {
+      "name": "Wide-E",
+      "seed": 1000019,
+      "start": 5,
+      "points": 30
+    },
+    {
+      "name": "Wide-E",
+      "seed": 1000020,
+      "start": 4,
+      "points": 16
+    },
+    {
+      "name": "Wide-E",
+      "seed": 1000021,
+      "start": 19,
+      "points": 29
+    },
+    {
+      "name": "Wide-E",
+      "seed": 1000022,
+      "start": 17,
+      "points": 28
+    },
+    {
+      "name": "Wide-E",
+      "seed": 1000023,
+      "start": 11,
+      "points": 32
+    },
+    {
+      "name": "Wide-E",
+      "seed": 1000024,
+      "start": 13,
+      "points": 53
+    },
+    {
+      "name": "Wide-E",
+      "seed": 1000025,
+      "start": 11,
+      "points": 26
+    },
+    {
+      "name": "Wide-E",
+      "seed": 1000026,
+      "start": 7,
+      "points": 57
+    },
+    {
+      "name": "Wide-E",
+      "seed": 1000027,
+      "start": 1,
+      "points": 27
+    },
+    {
+      "name": "Wide-E",
+      "seed": 1000028,
+      "start": 12,
+      "points": 30
+    },
+    {
+      "name": "Wide-E",
+      "seed": 1000029,
+      "start": 5,
+      "points": 57
+    },
+    {
+      "name": "Wide-E",
+      "seed": 1000030,
+      "start": 10,
+      "points": 18
+    },
+    {
+      "name": "Wide-E",
+      "seed": 1000031,
+      "start": 8,
+      "points": 31
+    },
+    {
+      "name": "Wide-E",
+      "seed": 1000032,
+      "start": 11,
+      "points": 43
+    },
+    {
+      "name": "Wide-E",
+      "seed": 1000033,
+      "start": 16,
+      "points": 30
+    },
+    {
+      "name": "Wide-E",
+      "seed": 1000034,
+      "start": 12,
+      "points": 25
+    },
+    {
+      "name": "Wide-E",
+      "seed": 1000035,
+      "start": 7,
+      "points": 22
+    },
+    {
+      "name": "Wide-E",
+      "seed": 1000036,
+      "start": 0,
+      "points": 36
+    },
+    {
+      "name": "Wide-E",
+      "seed": 1000037,
+      "start": 14,
+      "points": 29
+    },
+    {
+      "name": "Wide-E",
+      "seed": 1000038,
+      "start": 10,
+      "points": 25
+    },
+    {
+      "name": "Wide-E",
+      "seed": 1000039,
+      "start": 5,
+      "points": 23
+    },
+    {
+      "name": "Wide-E",
+      "seed": 1000040,
+      "start": 6,
+      "points": 44
+    },
+    {
+      "name": "Wide-E",
+      "seed": 1000041,
+      "start": 1,
+      "points": 27
+    },
+    {
+      "name": "Wide-E",
+      "seed": 1000042,
+      "start": 0,
+      "points": 34
+    },
+    {
+      "name": "Wide-E",
+      "seed": 1000043,
+      "start": 13,
+      "points": 15
+    },
+    {
+      "name": "Wide-E",
+      "seed": 1000044,
+      "start": 17,
+      "points": 27
+    },
+    {
+      "name": "Wide-E",
+      "seed": 1000045,
+      "start": 4,
+      "points": 25
+    },
+    {
+      "name": "Wide-E",
+      "seed": 1000046,
+      "start": 17,
+      "points": 11
+    },
+    {
+      "name": "Wide-E",
+      "seed": 1000047,
+      "start": 19,
+      "points": 40
+    },
+    {
+      "name": "Wide-E",
+      "seed": 1000048,
+      "start": 18,
+      "points": 44
+    },
+    {
+      "name": "Wide-E",
+      "seed": 1000049,
+      "start": 9,
+      "points": 42
+    }
+  ],
+  "salt": 904,
+  "interval": 20,
+  "limit": 50,
+  "threshold": 0.5,
+  "quantile": 0.2,
+  "gap": "top two of all three Qs; per cohort and training seed, eligible states",
+  "eligible": "at least two non-immediate actions",
+  "ties": "0.5 pairs, index for argmax/argmin",
+  "hashes": {
+    "outputs/phase9_0_3/Wide-A/models/model-5000000.pt": "4afa92bbb3334d9ab81b9eecbcec95df4813708614e55a8f89ebc40a6936f948",
+    "outputs/phase9_0_3/Wide-A/development-5000000/episodes.json": "8b690cdc7934773f322115ac0d21d9c98e6dfc2eec54f0a02c6370de6e30a69d",
+    "outputs/phase9_0_3/branches/Wide-A.jsonl.gz": "56bc528f8e1cb22f2d5d60342bae3e19e2d24262a0ba5ce363edf57907818cb8",
+    "outputs/phase9_0_3/diagnostics/Wide-A.npz": "b597f1643864a818952904821c136c2fe410acfc48eb177c055fd803260e2183",
+    "outputs/phase9_0_3/Wide-B/models/model-5000000.pt": "4e645534bfda0713edb32200bef3920493d8e16fe11b05b47ef47fe8bf6422a6",
+    "outputs/phase9_0_3/Wide-B/development-5000000/episodes.json": "f2a531345ad82a91921d372554a0a8be6423ac68963e46acc8be748c37a034d8",
+    "outputs/phase9_0_3/branches/Wide-B.jsonl.gz": "5440f47fcc6f4cb7f2240218499d3b74bdedd4724a523ec7000755dbc5a34c04",
+    "outputs/phase9_0_3/diagnostics/Wide-B.npz": "729f5c2996fcd77318ee99232fe4ac508ce224b889300804407608289262287e",
+    "outputs/phase9_0_3/Wide-C/models/model-5000000.pt": "e202d24302150c630e3698fa36bd05edcae39d8ccd51779bd4a28939b89b8a33",
+    "outputs/phase9_0_3/Wide-C/development-5000000/episodes.json": "92caa680558ee7098d79e92dbc452da85d14ba5ca1e65fbddacaee2f1f9e1772",
+    "outputs/phase9_0_3/branches/Wide-C.jsonl.gz": "70e055a30f36f8f19efd3984081bf570b463c39138cd673303c9beae7eec1cd8",
+    "outputs/phase9_0_3/diagnostics/Wide-C.npz": "9de0b1fd31b93dedd55be191734326ef463f3c28a1ebfcaf47aa0cd0296e0393",
+    "outputs/phase9_0_3/Wide-D/models/model-5000000.pt": "a832d20a56759bc8b1fce687d0ea1e4efdac2b273d9800db8574890afa55e204",
+    "outputs/phase9_0_3/Wide-D/development-5000000/episodes.json": "7f380b77a0a773096d7b6648512daf66d4dadec33a2ed47637aabd58bf548220",
+    "outputs/phase9_0_3/branches/Wide-D.jsonl.gz": "57f9edaf0300b7f869a736cadfcb1d9ada5e11b1096c61c55d79c6aaf5de848c",
+    "outputs/phase9_0_3/diagnostics/Wide-D.npz": "92bd0a09ce9576ae6f1a3dd00633a8fc2d8f52cc2d272aa096f7f9172a3b05f6",
+    "outputs/phase9_0_3/Wide-E/models/model-5000000.pt": "8bd7a2dbed37deff4dd6a09c894171f1e4d587a6ef94152c2ca3b2f6febcf25f",
+    "outputs/phase9_0_3/Wide-E/development-5000000/episodes.json": "c8688f87cba101b47ab7c246e5cc87cd81f3b69278a08413dd7eb982832c3241",
+    "outputs/phase9_0_3/branches/Wide-E.jsonl.gz": "ef0dfc61d82f6cc412d4bd105c20d2e0550a8d773d2f5706792d695cb25f8429",
+    "outputs/phase9_0_3/diagnostics/Wide-E.npz": "5b2f3cc9e7f79789e6c1d790448a40872b67ce9a33a43c17807f5648ca92f975"
+  },
+  "horizons": [
+    10,
+    50
+  ],
+  "calibration_bins": 10
+}

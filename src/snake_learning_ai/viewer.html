@@ -41,6 +41,8 @@ hr{border:0;border-top:1px solid #dce6e9;margin:16px 0}
 #forkLinks:not([hidden]),#fork{margin-bottom:16px}
 #forkLinks button{font-size:13px;color:#125444}
 #fork article{grid-template-columns:1fr 1fr}
+#fork article.triple{grid-template-columns:repeat(3,1fr)}
+#fork article.triple h2{font-size:14px}
 #fork article>div{min-width:0}
 #fork canvas{max-width:380px;margin:0 auto 8px}
 #forkSeek{width:100%;accent-color:#126453;margin:16px 0}
@@ -66,14 +68,15 @@ hr{border:0;border-top:1px solid #dce6e9;margin:16px 0}
 <button id="forkReset">分岐点へ</button>
 <output id="forkTime"></output></div>
 <input type="range" id="forkSeek" aria-label="分岐からの手数" min="0" value="0">
-<article>
+<article id="forkBoards">
 <div><h2 id="actualTitle"></h2><canvas id="actualBoard" width="480" height="480"></canvas><p id="actualStats"></p></div>
 <div><h2 id="otherTitle"></h2><canvas id="otherBoard" width="480" height="480"></canvas><p id="otherStats"></p></div>
+<div id="third" hidden><h2 id="thirdTitle"></h2><canvas id="thirdBoard" width="480" height="480"></canvas><p id="thirdStats"></p></div>
 </article>
 <p id="forkGain"></p>
 <table id="forkTable" hidden></table>
 <p class="hint" id="hindsight" hidden></p>
-<p class="hint">水色は頭から届く空きマス、橙色は身体で隔てられた空きマス。尻尾は終点として判定します。静的な色分けはこの先の安全を保証しません。終了側の盤面は停止し、分岐から最長100手まで追跡します。</p>
+<p class="hint">水色は頭から届く空きマス、橙色は身体で隔てられた空きマス。尻尾は終点として判定します。静的な色分けはこの先の安全を保証しません。終了側の盤面は停止し、分岐から最長<span id="cap">100</span>手まで追跡します。</p>
 </section>
 <article><section>
 <canvas id="board" width="640" height="640" aria-label="行動直前の盤面"></canvas>
@@ -487,7 +490,7 @@ function forkTable(){
  const title="<tr><th>初手</th><th>Q</th><th>予測10手</th><th>予測50手</th><th>実測10手 / 50手</th><th>生存</th><th>餌</th></tr>"
  el("forkTable").innerHTML=title+rows.map((r,a)=>"<tr class='"+(a===forkPoint.raw?"active":"")+"'><td>"+turns[a]+"</td><td>"+r.q.toFixed(3)+"</td>"+riskCell(f,0,a)+riskCell(f,1,a)+"<td>"+r.actual_hits.map(hit=>hit==null?"欠測":hit?"衝突":"なし").join(" / ")+"</td><td>"+r.survival+"</td><td>"+r.food+"</td></tr>").join("")
  const longest=Math.max(...rows.map(r=>r.survival))
- el("hindsight").textContent="緑は実行手。100手以内の実測で最長生存した初手は "+rows.filter(r=>r.survival===longest).map(r=>turns[r.action]).join("・")+"。これは事後比較で、推論には使用しません。"
+ el("hindsight").textContent="緑は実行手。"+(clip.audit?50:100)+"手以内の実測で最長生存した初手は "+rows.filter(r=>r.survival===longest).map(r=>turns[r.action]).join("・")+"。これは事後比較で、推論には使用しません。"
 }
 let forkTimer, forkPoint
 const turns=["直進","左折","右折"]
@@ -510,17 +513,20 @@ function drawFork(id,r,t){
    c.fillStyle="#c32736";c.beginPath();c.arc(f.apple%20*24+12,Math.floor(f.apple/20)*24+12,9,0,2*Math.PI);c.fill()
  }
  el(id+"Title").textContent=(id==="actual"?"実際":"代替")+"　"+turns[r.action]+"　Q "+r.q.toFixed(3)+"（"+r.rank+"位）"
- const end=i===r.actions.length?(reasons[r.end]||"100手観測上限"):"次は"+turns[r.actions[i]]
+ const end=i===r.actions.length?(reasons[r.end]||(clip.audit?50:100)+"手観測上限"):"次は"+turns[r.actions[i]]
  el(id+"Stats").textContent=[end,(f.body.length-3)+"点","体長 "+f.body.length,"到達 "+f.free+"マス","尻尾 "+(f.tail?"可":"不可")].join(" · ")
 }
 function forkShow(t){
  const a=forkPoint.options[forkPoint.raw], b=forkPoint.options[+el("alt").value]
  const bar=el("forkSeek")
- bar.max=Math.max(a.actions.length,b.actions.length);bar.value=t
+ const third=forkPoint.options.find(r=>r!==a&&r!==b)
+ bar.max=Math.max(a.actions.length,b.actions.length,clip.audit?third.actions.length:0);bar.value=t
+ if(clip.audit)drawFork("third",third,+bar.value)
  el("forkTime").textContent=bar.value+" / "+bar.max+" 手"
  drawFork("actual",a,+bar.value);drawFork("other",b,+bar.value)
  const signed=n=>(n>0?"+":"")+n
  el("forkGain").textContent="追跡終了時の差　生存 "+signed(b.delta)+"手　餌 "+signed(b.gain)+"個"+(b.end==="horizon"?"　（100手で追跡終了、生存差は下限）":"")
+ if(clip.audit)el("forkGain").textContent=clip.note
  if(t>=+bar.max)stopFork()
 }
 function forkStart(){
@@ -541,6 +547,10 @@ function forks(){
  stopFork()
  el("fork").hidden=!clip.counterfactual
  if(!clip.counterfactual)return
+ el("third").hidden=!clip.audit
+ el("lag").hidden=el("alt").hidden=!!clip.audit
+ el("forkBoards").classList.toggle("triple",!!clip.audit)
+ el("cap").textContent=clip.audit?50:100
  const menu=el("lag");menu.replaceChildren()
  for(const p of clip.counterfactual.points)menu.add(new Option(p.lag?p.lag+" 手前":"衝突行動の直前",p.lag))
  menu.value=clip.counterfactual.lag;forkChoose()
@@ -567,7 +577,8 @@ function select(at){
  clip=clips[Number(el("clip").value)]
  el("compare").replaceChildren()
  el("ancestry").hidden=true
- if(clip.series==="evolution")evolutionControls()
+ if(clip.audit)el("compare").textContent=clip.trial+" · 開発 seed "+clip.seed+" · "+(clip.counterfactual.points[0].index+1)+"手目から分岐"
+ else if(clip.series==="evolution")evolutionControls()
  else if(clip.group==="wide")wideControls()
  else if(clip.group)activationControls()
  else if(clip.series){

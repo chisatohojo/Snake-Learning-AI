@@ -1,0 +1,7 @@
+trial,category,transition,seed,score,steps,end,file,series,example,focus,group,reward,activation,training_seed,revisits,period,condition,audit,note
+Wide-D,M0,5000000,1000014,27,554,self_collision,replays/Wide-D-wide-M0-1000014-5000000.json,activation-wide,即時のみ正解,0,wide,R0,ReLU,5772,0,,P2,True,即時のみ正解　注目する手は直進。10手予測 100.0%。1手目に衝突。 1手目のみ変更し、以後は元のM0。
+Wide-E,M0,5000000,1000026,45,1128,self_collision,replays/Wide-E-wide-M0-1000026-5000000.json,activation-wide,数手先の衝突を検出,0,wide,R0,ReLU,7919,0,,P2,True,数手先の衝突を検出　注目する手は直進。10手予測 100.0%。5手目に衝突。 1手目のみ変更し、以後は元のM0。
+Wide-B,M0,5000000,1000047,28,559,self_collision,replays/Wide-B-wide-M0-1000047-5000000.json,activation-wide,安全手の誤警報,0,wide,R0,ReLU,2718,0,,P2,True,安全手の誤警報　注目する手は直進。10手予測 100.0%。追跡中に衝突なし。 1手目のみ変更し、以後は元のM0。
+Wide-B,M0,5000000,1000047,28,559,self_collision,replays/Wide-B-wide-M0-1000047-5000000.json,activation-wide,Qと危険度の矛盾,0,wide,R0,ReLU,2718,0,,P2,True,Qと危険度の矛盾　注目する手は左折。10手予測 19.7%。追跡中に衝突なし。 1手目のみ変更し、以後は元のM0。
+Wide-E,M0,5000000,1000043,19,295,self_collision,replays/Wide-E-wide-M0-1000043-5000000.json,activation-wide,低リスク手で改善,0,wide,R0,ReLU,7919,0,,P2,True,低リスク手で改善　注目する手は直進。10手予測 2.1%。追跡中に衝突なし。 1手目のみ変更し、以後は元のM0。
+Wide-C,M0,5000000,1000004,30,551,self_collision,replays/Wide-C-wide-M0-1000004-5000000.json,activation-wide,低リスク手で悪化,0,wide,R0,ReLU,3141,0,,P2,True,低リスク手で悪化　注目する手は直進。10手予測 1.9%。3手目に衝突。 1手目のみ変更し、以後は元のM0。

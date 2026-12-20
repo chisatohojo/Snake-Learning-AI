@@ -10,6 +10,21 @@ from .phase903_eval import stream, target
 from .training_report import write_csv
 
 
+def rank_auc(y, p):
+    """Rank-only metrics, grouping exact ties, also valid for unbounded scores."""
+    n, positives = len(y), int(y.sum())
+    roc = ap = None
+    if 0 < positives < n:
+        idx = np.argsort(-p, kind="stable")
+        ends = np.flatnonzero(np.r_[p[idx][1:] != p[idx][:-1], True])
+        hits = y[idx].cumsum()[ends]
+        recall = np.r_[0., hits/positives]
+        fpr = np.r_[0., (ends+1-hits)/(n-positives)]
+        roc = float(np.dot(np.diff(fpr), (recall[1:]+recall[:-1])*.5))
+        ap = float(np.dot(np.diff(recall), hits/(ends+1)))
+    return roc, ap
+
+
 def metrics(y, p):
     y = np.asarray(y, dtype=np.int64)
     p = np.asarray(p, dtype=float)
@@ -21,15 +36,7 @@ def metrics(y, p):
     predicted = int(call.sum())
     tp = int(y[call].sum())
     fp, fn = predicted-tp, positives-tp
-    roc = ap = None
-    if 0 < positives < n:
-        idx = np.argsort(-p, kind="stable")
-        ends = np.flatnonzero(np.r_[p[idx][1:] != p[idx][:-1], True])
-        hits = y[idx].cumsum()[ends]
-        recall = np.r_[0., hits/positives]
-        fpr = np.r_[0., (ends+1-hits)/(n-positives)]
-        roc = float(np.dot(np.diff(fpr), (recall[1:]+recall[:-1])*.5))
-        ap = float(np.dot(np.diff(recall), hits/(ends+1)))
+    roc, ap = rank_auc(y, p)
     return dict(n=n, positives=positives, rate=positives/n if n else None,
                 predicted=predicted, tp=tp, fp=fp, fn=fn, tn=n-fp-positives,
                 precision=tp/predicted if predicted else None,

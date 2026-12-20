@@ -1,0 +1,46 @@
+[
+  {
+    "source": "impact",
+    "horizon": 10,
+    "immediate_fraction": 0.6337144964957581,
+    "immediate_auc": 0.9052194171701821,
+    "later_auc": 0.6453688964176015,
+    "combined": 0.8100399383404834,
+    "oracle_auc": 0.8168572482478791,
+    "immediate_excess": 0.25679341892230645,
+    "later_excess": 0.05324651941817717
+  },
+  {
+    "source": "impact",
+    "horizon": 50,
+    "immediate_fraction": 0.46009641135511514,
+    "immediate_auc": 0.8814873040892333,
+    "later_auc": 0.6011419912570233,
+    "combined": 0.7301278636313503,
+    "oracle_auc": 0.7300482056775576,
+    "immediate_excess": 0.17552093958899376,
+    "later_excess": 0.05460692404235644
+  },
+  {
+    "source": "normal",
+    "horizon": 10,
+    "immediate_fraction": 0.8566895822316235,
+    "immediate_auc": 0.9577311647367334,
+    "later_auc": 0.6601736695171249,
+    "combined": 0.9150880757866997,
+    "oracle_auc": 0.9283447911158118,
+    "immediate_excess": 0.39213352029270654,
+    "later_excess": 0.022954555493993035
+  },
+  {
+    "source": "normal",
+    "horizon": 50,
+    "immediate_fraction": 0.5969049373618276,
+    "immediate_auc": 0.953940283332117,
+    "later_auc": 0.5851249529024332,
+    "combined": 0.8052726446106452,
+    "oracle_auc": 0.7984524686809138,
+    "immediate_excess": 0.2709591963883676,
+    "later_excess": 0.03431344822227777
+  }
+]

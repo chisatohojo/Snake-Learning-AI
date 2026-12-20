@@ -1,0 +1,52 @@
+[
+  {
+    "source": "impact",
+    "name": "Wide-A",
+    "cutoff": 0.02180900573730469
+  },
+  {
+    "source": "impact",
+    "name": "Wide-B",
+    "cutoff": 0.02484903335571289
+  },
+  {
+    "source": "impact",
+    "name": "Wide-C",
+    "cutoff": 0.02232522964477539
+  },
+  {
+    "source": "impact",
+    "name": "Wide-D",
+    "cutoff": 0.021697998046875
+  },
+  {
+    "source": "impact",
+    "name": "Wide-E",
+    "cutoff": 0.026707839965820313
+  },
+  {
+    "source": "normal",
+    "name": "Wide-A",
+    "cutoff": 0.014127349853515625
+  },
+  {
+    "source": "normal",
+    "name": "Wide-B",
+    "cutoff": 0.01690330505371094
+  },
+  {
+    "source": "normal",
+    "name": "Wide-C",
+    "cutoff": 0.016742229461669922
+  },
+  {
+    "source": "normal",
+    "name": "Wide-D",
+    "cutoff": 0.015468406677246095
+  },
+  {
+    "source": "normal",
+    "name": "Wide-E",
+    "cutoff": 0.01946258544921875
+  }
+]
