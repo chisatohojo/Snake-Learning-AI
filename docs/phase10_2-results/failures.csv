@@ -1,0 +1,11 @@
+name,inactive,single,nonfinite,max_grad
+AS1-A,False,False,False,0.37851567016243937
+AS2-A,False,False,False,0.35975207605361936
+AS1-B,False,False,False,0.5770061387747526
+AS2-B,False,False,False,0.6081640749067068
+AS1-C,False,False,False,0.47087891182601455
+AS2-C,False,False,False,0.578261802843213
+AS1-D,False,False,False,0.543047157984972
+AS2-D,False,False,False,0.5002027364403009
+AS1-E,False,False,False,0.5509178594648838
+AS2-E,False,False,False,0.515764129024744

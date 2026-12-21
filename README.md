@@ -6,6 +6,12 @@
 
 学習・評価・操作は本リポジトリの内部シミュレータ `SnakeGrid-v0` で完結します。外部ゲームへの応用、画面キャプチャー、外部入力制御は研究対象外です。Phase 8.0 の RGB 画像学習は実施しません。内部描画、RGB フレーム出力、O3 観測と既存テストは維持します。
 
+## Phase 10.2　Afterstate 型 Double DQN 正式比較
+
+[実験報告](docs/PHASE10_2_REPORT.md) · [固定評価](docs/phase10_2-results/summary.csv) · [学習曲線](docs/phase10_2-results/learning.png) · [見送りの反実仮想](docs/phase10_2-results/branch_summary.csv) · [並列再生](docs/phase10_2-results/viewer.html)
+
+各100万実遷移、5組の学習seedで、固定平均はAS1が39.410点、身体順序を加えたAS2が39.288点。両方式とも従来DDQN（Base 32.014点、Order 30.788点）より長く生存しました。候補生成は身体順序と既知報酬を使います。ビューアはHTMLを保存してブラウザーで開くと、同一seedの比較や、餌を見送った場合と初手で取得した場合を並列再生できます。
+
 ## Phase 10.1　Afterstate 型 Double DQN パイロット
 
 [検証レポート](docs/PHASE10_1_REPORT.md) · [開発曲線](docs/phase10_1-results/pilot.png) · [処理時間](docs/phase10_1-results/timing.png) · [現在盤面と移動後 3 候補のリプレイ](docs/phase10_1-results/viewer.html)

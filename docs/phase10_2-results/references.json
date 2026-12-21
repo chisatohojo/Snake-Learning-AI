@@ -1,0 +1,74 @@
+[
+  {
+    "category": "Longer DDQN",
+    "name": "2M-M0",
+    "n": 500,
+    "score": 36.714,
+    "median": 37.0,
+    "maximum": 61,
+    "survival": 628.158
+  },
+  {
+    "category": "Longer DDQN",
+    "name": "3M-M0",
+    "n": 500,
+    "score": 37.658,
+    "median": 38.0,
+    "maximum": 69,
+    "survival": 642.722
+  },
+  {
+    "category": "Longer DDQN",
+    "name": "4M-M0",
+    "n": 500,
+    "score": 38.62,
+    "median": 39.0,
+    "maximum": 67,
+    "survival": 661.612
+  },
+  {
+    "category": "Longer DDQN",
+    "name": "5M-M0",
+    "n": 500,
+    "score": 36.054,
+    "median": 36.5,
+    "maximum": 70,
+    "survival": 628.086
+  },
+  {
+    "category": "Rule",
+    "name": "B2 Greedy",
+    "n": 100,
+    "score": 27.63,
+    "median": 26.5,
+    "maximum": 62,
+    "survival": 420.81
+  },
+  {
+    "category": "Rule",
+    "name": "B3 BFS",
+    "n": 100,
+    "score": 59.84,
+    "median": 61.0,
+    "maximum": 101,
+    "survival": 957.67
+  },
+  {
+    "category": "Rule",
+    "name": "B4 Safe BFS",
+    "n": 100,
+    "score": 219.01,
+    "median": 232.0,
+    "maximum": 287,
+    "survival": 9537.6
+  },
+  {
+    "category": "Rule",
+    "name": "B5 Hamiltonian Cycle",
+    "n": 100,
+    "score": 397.0,
+    "median": 397.0,
+    "maximum": 397,
+    "survival": 39716.02
+  }
+]

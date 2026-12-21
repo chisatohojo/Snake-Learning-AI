@@ -1,0 +1,72 @@
+[
+  {
+    "name": "AS1-A",
+    "inactive": false,
+    "single": false,
+    "nonfinite": false,
+    "max_grad": 0.37851567016243937
+  },
+  {
+    "name": "AS2-A",
+    "inactive": false,
+    "single": false,
+    "nonfinite": false,
+    "max_grad": 0.35975207605361936
+  },
+  {
+    "name": "AS1-B",
+    "inactive": false,
+    "single": false,
+    "nonfinite": false,
+    "max_grad": 0.5770061387747526
+  },
+  {
+    "name": "AS2-B",
+    "inactive": false,
+    "single": false,
+    "nonfinite": false,
+    "max_grad": 0.6081640749067068
+  },
+  {
+    "name": "AS1-C",
+    "inactive": false,
+    "single": false,
+    "nonfinite": false,
+    "max_grad": 0.47087891182601455
+  },
+  {
+    "name": "AS2-C",
+    "inactive": false,
+    "single": false,
+    "nonfinite": false,
+    "max_grad": 0.578261802843213
+  },
+  {
+    "name": "AS1-D",
+    "inactive": false,
+    "single": false,
+    "nonfinite": false,
+    "max_grad": 0.543047157984972
+  },
+  {
+    "name": "AS2-D",
+    "inactive": false,
+    "single": false,
+    "nonfinite": false,
+    "max_grad": 0.5002027364403009
+  },
+  {
+    "name": "AS1-E",
+    "inactive": false,
+    "single": false,
+    "nonfinite": false,
+    "max_grad": 0.5509178594648838
+  },
+  {
+    "name": "AS2-E",
+    "inactive": false,
+    "single": false,
+    "nonfinite": false,
+    "max_grad": 0.515764129024744
+  }
+]

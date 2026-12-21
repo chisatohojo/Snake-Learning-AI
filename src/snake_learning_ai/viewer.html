@@ -69,6 +69,11 @@ hr{border:0;border-top:1px solid #dce6e9;margin:16px 0}
 #afterSeek{width:100%;accent-color:#126453}
 #after b{color:#116957}
 #afterPlay{background:#126453;color:white}
+#after.paired article{grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+#after.paired article section{font-size:13px;padding:10px}
+#after.paired article b{font-size:15px}
+#after.paired article .asTrack{grid-column:1/-1;color:#173b46;margin:4px 0 0}
+@media(max-width:780px){#after.paired article{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:680px){#after article{grid-template-columns:1fr}}
 @media(max-width:650px){#orderPair article{grid-template-columns:1fr}}
 </style>
@@ -639,6 +644,72 @@ clips.forEach((c,i)=>{
  b.textContent=c.example+" ↗";b.onclick=()=>{el("clip").value=i;select()}
  el("forkLinks").hidden=false;el("forkLinks").append(b)
 })
+function dualShow(i){
+ index=Math.min(Math.max(i,0),clip.steps-1)
+ el("afterSeek").value=index
+ el("afterIndex").textContent=(index+1)+" / "+clip.steps+" 手"
+ clip.frames.forEach((track,k)=>{
+  const j=Math.min(index,track.frames.length-1),f=track.frames[j]
+  const flags=[f.tail?"尾に到達可":"尾経路なし",f.lost?"退路喪失":"",f.skip?"見送り":"",f.repeat?"循環":"",
+   j===track.frames.length-1?(reasons[track.end]||"追跡上限"):""].filter(Boolean)
+  el("track"+k).textContent=track.label+"　"+(f.body.length-3)+" 点・体長 "+f.body.length+"　"+flags.join(" / ")+"　"+(j+1)+" 手目"
+  ;[f,...f.branches].forEach((b,n)=>{
+   const id="dual"+k+n,chosen=n===f.action+1
+   const body=(!n||b.r===-1)?f.body:[b.head,...(b.r===1?f.body:f.body.slice(0,-1))]
+   drawSpace(id,{body,head:body[0],apple:b.food,direction:b.direction},true,el("asNumbers").checked)
+   el(id+"Board").parentNode.classList.toggle("chosen",chosen)
+   el(id+"Title").textContent=(n?turns[n-1]:"現在")+(chosen?" ◀ 選択":"")
+   el(id+"Info").innerHTML=n?"<b>Q "+b.q.toFixed(5)+"</b>報酬 "+b.r+" ・ "+(reasons[b.reason]||(b.r===1?"抽選前":"移動"))+
+    "<br>U "+(b.u===null?"—":b.u.toFixed(5))+"<br>割引後 "+b.future.toFixed(5):
+    "<b>"+turns[f.action]+"</b>この記録の結果 "+(clip.example.startsWith("見送り")?"追加 ":"")+track.score+" 点"
+  })
+ })
+}
+function dualSelect(){
+ asStop()
+ el("after").hidden=false
+ el("after").classList.add("paired")
+ el("board").closest("article").hidden=true
+ el("asSummary").textContent=clip.example+"　"+clip.trial+" ・ "+clip.transition/10000+" 万 ・ seed "+clip.seed
+ const menu=el("asModel"),steps=el("asStep")
+ menu.replaceChildren(...["A","B","C","D","E"].map(m=>new Option("学習 "+m,m)))
+ menu.value=clip.trial.slice(-1)
+ steps.replaceChildren(...clips.filter(c=>c.example==="開発"&&c.trial===menu.value).map(c=>new Option(c.transition?c.transition/10000+" 万":"初期",c.transition)))
+ steps.value=clip.transition
+ menu.onchange=steps.onchange=()=>{
+  el("clip").value=clips.findIndex(c=>c.example==="開発"&&c.trial===menu.value&&c.transition===+steps.value)
+  select()
+ }
+ el("asBoards").replaceChildren()
+ clip.frames.forEach((track,k)=>{
+  const title=document.createElement("strong")
+  title.className="asTrack";title.id="track"+k;el("asBoards").append(title)
+  for(let j=0;j<4;j++){
+   const box=document.createElement("section"),id="dual"+k+j
+   box.innerHTML='<h2 id="'+id+'Title"></h2><canvas width="480" height="480" id="'+id+'Board"></canvas><p id="'+id+'Info"></p>'
+   el("asBoards").append(box)
+  }
+ })
+ if(!el("asLoop"))el("asDiff").insertAdjacentHTML("afterend",'<button id="asLoop"></button>')
+ for(const [id,key,label] of [["asFood","skip","見送り"],["asDiff","lost","退路喪失"],["asLoop","repeat","循環"]]){
+  const at=Array.from({length:clip.steps},(_,j)=>j).filter(j=>clip.frames.some(t=>t.frames[j]?.[key]))
+  el(id).textContent=label+" ("+at.length+")";el(id).disabled=!at.length
+  el(id).onclick=()=>jump(at.find(j=>j>index)??at[0])
+ }
+ el("afterSeek").max=clip.steps-1
+ el("afterSeek").oninput=e=>jump(+e.target.value)
+ el("asPrev").onclick=()=>jump(index-1)
+ el("asNext").onclick=()=>jump(index+1)
+ el("asNumbers").onchange=()=>dualShow(index)
+ el("asSpeed").onchange=asStop
+ el("afterPlay").onclick=()=>{
+  if(timer)return asStop()
+  if(index===clip.steps-1)dualShow(0)
+  el("afterPlay").textContent="停止"
+  timer=setInterval(()=>{dualShow(index+1);if(index===clip.steps-1)asStop()},1000/+el("asSpeed").value)
+ }
+ dualShow(0)
+}
 function asStop(){
  clearInterval(timer);timer=null;el("afterPlay").textContent="再生"
 }
@@ -751,12 +822,14 @@ function pairSelect(){
  pairShow(0)
 }
 function jump(i){
+ if(clip.condition==="AS pair"){asStop();dualShow(i);return}
  if(clip.condition==="Afterstate"){asStop();asShow(i);return}
  if(clip.condition==="Order comparison"){pairStop();pairShow(i);return}
  stop();show(i)
 }
 function select(at){
  clip=clips[Number(el("clip").value)]
+ if(clip.condition==="AS pair")return dualSelect()
  if(clip.condition==="Afterstate")return asSelect()
  if(clip.condition==="Order comparison")return pairSelect()
  el("compare").replaceChildren()

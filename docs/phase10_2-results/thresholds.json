@@ -1,0 +1,142 @@
+[
+  {
+    "group": "Base",
+    "threshold": 5,
+    "first": 300000
+  },
+  {
+    "group": "Base",
+    "threshold": 10,
+    "first": 400000
+  },
+  {
+    "group": "Base",
+    "threshold": 20,
+    "first": 600000
+  },
+  {
+    "group": "Base",
+    "threshold": 30,
+    "first": 800000
+  },
+  {
+    "group": "Base",
+    "threshold": 40,
+    "first": null
+  },
+  {
+    "group": "Base",
+    "threshold": 50,
+    "first": null
+  },
+  {
+    "group": "Base",
+    "threshold": 60,
+    "first": null
+  },
+  {
+    "group": "Order",
+    "threshold": 5,
+    "first": 300000
+  },
+  {
+    "group": "Order",
+    "threshold": 10,
+    "first": 400000
+  },
+  {
+    "group": "Order",
+    "threshold": 20,
+    "first": 600000
+  },
+  {
+    "group": "Order",
+    "threshold": 30,
+    "first": 1000000
+  },
+  {
+    "group": "Order",
+    "threshold": 40,
+    "first": null
+  },
+  {
+    "group": "Order",
+    "threshold": 50,
+    "first": null
+  },
+  {
+    "group": "Order",
+    "threshold": 60,
+    "first": null
+  },
+  {
+    "group": "AS1",
+    "threshold": 5,
+    "first": 100000
+  },
+  {
+    "group": "AS1",
+    "threshold": 10,
+    "first": 200000
+  },
+  {
+    "group": "AS1",
+    "threshold": 20,
+    "first": 600000
+  },
+  {
+    "group": "AS1",
+    "threshold": 30,
+    "first": 700000
+  },
+  {
+    "group": "AS1",
+    "threshold": 40,
+    "first": 1000000
+  },
+  {
+    "group": "AS1",
+    "threshold": 50,
+    "first": null
+  },
+  {
+    "group": "AS1",
+    "threshold": 60,
+    "first": null
+  },
+  {
+    "group": "AS2",
+    "threshold": 5,
+    "first": 100000
+  },
+  {
+    "group": "AS2",
+    "threshold": 10,
+    "first": 200000
+  },
+  {
+    "group": "AS2",
+    "threshold": 20,
+    "first": 500000
+  },
+  {
+    "group": "AS2",
+    "threshold": 30,
+    "first": 600000
+  },
+  {
+    "group": "AS2",
+    "threshold": 40,
+    "first": 900000
+  },
+  {
+    "group": "AS2",
+    "threshold": 50,
+    "first": null
+  },
+  {
+    "group": "AS2",
+    "threshold": 60,
+    "first": null
+  }
+]
