@@ -1,0 +1,15 @@
+condition,trial,transition,seed,file,steps,end,score
+Afterstate,AS1,0,1000000,replays/AS1-0.json,400,no_food_limit,0
+Afterstate,AS1,10000,1000000,replays/AS1-10000.json,400,no_food_limit,0
+Afterstate,AS1,20000,1000000,replays/AS1-20000.json,400,no_food_limit,0
+Afterstate,AS1,50000,1000000,replays/AS1-50000.json,400,no_food_limit,0
+Afterstate,AS1,100000,1000000,replays/AS1-100000.json,366,self_collision,17
+Afterstate,AS1,150000,1000000,replays/AS1-150000.json,424,no_food_limit,2
+Afterstate,AS1,200000,1000000,replays/AS1-200000.json,210,self_collision,15
+Afterstate,AS2,0,1000000,replays/AS2-0.json,400,no_food_limit,0
+Afterstate,AS2,10000,1000000,replays/AS2-10000.json,400,no_food_limit,0
+Afterstate,AS2,20000,1000000,replays/AS2-20000.json,400,no_food_limit,0
+Afterstate,AS2,50000,1000000,replays/AS2-50000.json,404,no_food_limit,1
+Afterstate,AS2,100000,1000000,replays/AS2-100000.json,286,self_collision,14
+Afterstate,AS2,150000,1000000,replays/AS2-150000.json,422,self_collision,20
+Afterstate,AS2,200000,1000000,replays/AS2-200000.json,183,self_collision,14

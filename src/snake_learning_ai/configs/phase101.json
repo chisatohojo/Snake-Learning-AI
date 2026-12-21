@@ -1,0 +1,33 @@
+{
+  "base": "0ba48c46c4ad9211c38dbdbbc653b18045122bbb",
+  "methods": {
+    "AS1": 7,
+    "AS2": 8
+  },
+  "seed": 90101,
+  "limit": 200000,
+  "models": [
+    0,
+    10000,
+    20000,
+    50000,
+    100000,
+    150000,
+    200000
+  ],
+  "split": "development",
+  "checkpoint": 10000,
+  "action_order": [
+    "straight",
+    "left",
+    "right"
+  ],
+  "algorithm": "DDQN",
+  "reward": "R0",
+  "reserve_mib": 4096,
+  "margin_mib": 768,
+  "reference": "U=0",
+  "probe_interval": 20,
+  "trace_seed": 1000000,
+  "profile_iterations": 60
+}

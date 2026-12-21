@@ -61,11 +61,34 @@ hr{border:0;border-top:1px solid #dce6e9;margin:16px 0}
 #orderPair p{padding-top:7px}
 #orderPair strong{color:#963811}
 #orderPair .controls{margin:10px 0}
+#after article{grid-template-columns:repeat(2,minmax(0,1fr));margin:14px 0}
+#after section{font-variant-numeric:tabular-nums;padding:14px}
+#after section.chosen{box-shadow:inset 0 0 0 3px #158574;background:#f5fffb}
+#after canvas{max-width:318px;margin:0 auto 9px}
+#after h2{display:flex;justify-content:space-between}
+#afterSeek{width:100%;accent-color:#126453}
+#after b{color:#116957}
+#afterPlay{background:#126453;color:white}
+@media(max-width:680px){#after article{grid-template-columns:1fr}}
 @media(max-width:650px){#orderPair article{grid-template-columns:1fr}}
 </style>
 <main>
 <header><div><small>SNAKE LAB　/　REPLAY</small><h1>行動リプレイ</h1></div><select id="clip" aria-label="試行の選択"></select></header>
 <div class="controls" id="compare"></div>
+<div id="after" hidden>
+<section>
+<div class="controls">
+<select id="asModel" aria-label="方式"></select><select id="asStep" aria-label="学習時点"></select>
+<button id="asPrev">◀</button><button id="afterPlay">再生</button><button id="asNext">▶</button>
+<select id="asSpeed" aria-label="毎秒の手数"><option>2</option><option selected>10</option><option>30</option><option>60</option></select>
+<button id="asFood">餌取得候補へ</button><button id="asDiff">即時報酬との相違へ</button>
+<label><input id="asNumbers" type="checkbox" checked> 順序</label>
+</div>
+<input type="range" min="0" id="afterSeek" aria-label="手数"><div class="between"><b id="asSummary"></b><output id="afterIndex"></output></div>
+</section>
+<article id="asBoards"></article>
+<p class="hint">判断時の情報だけで 3 候補を表示します。餌取得時は成長直後で次の餌は未抽選。衝突時は移動せず、終端では U を使いません。数字は頭から尾への解放順の分子で、AS2 の入力は表示値÷400。AS1 では診断用です。黄色は尻尾です。</p>
+</div>
 <div id="orderPair" hidden>
 <article>
 <section><h2>O2-Base　7 面</h2><canvas id="baseBoard" width="480" height="480"></canvas><div id="baseResult"></div></section>
@@ -533,13 +556,13 @@ function drawFork(id,r,t){
  if(clip.escape)el(id+"Stats").textContent+=" · 空き領域 "+f.components+" 区画 · 分断 "+f.blocked+" マス"
 }
 function drawSpace(id,f,gradient,numbers){
- const mask=atob(f.mask)
+ const mask=f.mask?atob(f.mask):null
  const c=el(id+"Board").getContext("2d")
  function tile(j,color,inset=1){
    c.fillStyle=color;c.fillRect(j%20*24+inset,Math.floor(j/20)*24+inset,24-inset*2,24-inset*2)
  }
  c.fillStyle="#f6f9fa";c.fillRect(0,0,480,480)
- for(let j=0;j<400;j++)tile(j,(mask.charCodeAt(j>>3)&(128>>(j%8)))?"#cce7ec":"#ffcd94")
+ for(let j=0;j<400;j++)tile(j,!mask?"#e1ebef":(mask.charCodeAt(j>>3)&(128>>(j%8)))?"#cce7ec":"#ffcd94")
  f.body.forEach((j,k)=>{
    const tail=k===f.body.length-1
    tile(j,gradient?(tail?"#ffcf42":"hsl(173,58%,"+(22+44*k/f.body.length)+"%)"):"#127766",gradient?1:0)
@@ -616,6 +639,70 @@ clips.forEach((c,i)=>{
  b.textContent=c.example+" ↗";b.onclick=()=>{el("clip").value=i;select()}
  el("forkLinks").hidden=false;el("forkLinks").append(b)
 })
+function asStop(){
+ clearInterval(timer);timer=null;el("afterPlay").textContent="再生"
+}
+function asShow(i){
+ index=Math.min(Math.max(i,0),clip.steps-1)
+ el("afterSeek").value=index
+ el("afterIndex").textContent=(index+1)+" / "+clip.steps+" 手"
+ const f=clip.frames[index]
+ const immediate=f.branches.map(b=>b.r)
+ const raw=immediate.indexOf(Math.max(...immediate))
+ el("asSummary").textContent=clip.trial+" · seed "+clip.seed+" · "+(f.body.length-3)+" 点 · 体長 "+f.body.length+" · 選択 "+turns[f.action]
+ ;[f,...f.branches].forEach((b,j)=>{
+  const id="as"+j,selected=j===f.action+1
+  drawSpace(id,{...b,head:b.body[0],apple:b.food},true,el("asNumbers").checked)
+  el(id+"Board").parentNode.classList.toggle("chosen",selected)
+  el(id+"Title").innerHTML=(j?turns[j-1]:"現在の盤面")+(selected?"<b>選択</b>":"")
+  const result=j?(reasons[b.reason]||(b.r===1?"餌取得・抽選前":"移動")):""
+  el(id+"Detail").innerHTML=j?
+    "<b>"+result+"　Q "+b.q.toFixed(5)+"</b><br>報酬 "+b.r+"　U "+(b.u===null?"—":b.u.toFixed(5))+"　割引後 "+b.future.toFixed(5):
+    "U=0 での選択　"+turns[raw]+"<br>"+(raw===f.action?"即時報酬と一致":"将来価値で行動変更")+(index===clip.steps-1?" · "+reasons[clip.end]:"")
+ })
+}
+function asSelect(){
+ asStop()
+ el("after").hidden=false
+ el("board").closest("article").hidden=true
+ el("clip").hidden=true
+ el("asBoards").replaceChildren()
+ for(let j=0;j<4;j++){
+  const section=document.createElement("section"),id="as"+j
+  section.innerHTML='<h2 id="'+id+'Title"></h2><canvas width="480" height="480" id="'+id+'Board"></canvas><p id="'+id+'Detail"></p>'
+  el("asBoards").append(section)
+ }
+ const menu=el("asModel"),steps=el("asStep")
+ menu.replaceChildren(...["AS1","AS2"].map(m=>new Option(m,m)))
+ menu.value=clip.trial
+ steps.replaceChildren(...clips.filter(c=>c.trial===clip.trial).map(c=>new Option(c.transition?c.transition/10000+" 万":"初期",c.transition)))
+ steps.value=clip.transition
+ menu.onchange=steps.onchange=()=>{
+  el("clip").value=clips.findIndex(c=>c.trial===menu.value&&c.transition===+steps.value)
+  select()
+ }
+ el("afterSeek").max=clip.steps-1
+ el("afterSeek").oninput=e=>jump(+e.target.value)
+ el("asPrev").onclick=()=>jump(index-1)
+ el("asNext").onclick=()=>jump(index+1)
+ el("asNumbers").onchange=()=>asShow(index)
+ el("asSpeed").onchange=asStop
+ for(const [id,fn] of [["asFood",f=>f.branches.some(b=>b.r===1)],["asDiff",f=>{
+  const r=f.branches.map(b=>b.r)
+  return f.action!==r.indexOf(Math.max(...r))
+ }]]){
+  const at=clip.frames.flatMap((f,i)=>fn(f)?[i]:[])
+  el(id).disabled=!at.length
+  el(id).onclick=()=>jump(at.find(i=>i>index)??at[0])
+ }
+ el("afterPlay").onclick=()=>{
+  if(timer)return asStop()
+  if(index===clip.steps-1)asShow(0)
+  el("afterPlay").textContent="停止"
+  timer=setInterval(()=>{asShow(index+1);if(index===clip.steps-1)asStop()},1000/+el("asSpeed").value)
+ }
+ asShow(0)
+}
 function pairStop(){
  clearInterval(timer);timer=null;el("pairPlay").textContent="並列再生"
 }
@@ -664,11 +751,13 @@ function pairSelect(){
  pairShow(0)
 }
 function jump(i){
+ if(clip.condition==="Afterstate"){asStop();asShow(i);return}
  if(clip.condition==="Order comparison"){pairStop();pairShow(i);return}
  stop();show(i)
 }
 function select(at){
  clip=clips[Number(el("clip").value)]
+ if(clip.condition==="Afterstate")return asSelect()
  if(clip.condition==="Order comparison")return pairSelect()
  el("compare").replaceChildren()
  el("ancestry").hidden=true

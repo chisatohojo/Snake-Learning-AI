@@ -1,0 +1,214 @@
+{
+  "plan": {
+    "base": "0ba48c46c4ad9211c38dbdbbc653b18045122bbb",
+    "methods": {
+      "AS1": 7,
+      "AS2": 8
+    },
+    "seed": 90101,
+    "limit": 200000,
+    "models": [
+      0,
+      10000,
+      20000,
+      50000,
+      100000,
+      150000,
+      200000
+    ],
+    "split": "development",
+    "checkpoint": 10000,
+    "action_order": [
+      "straight",
+      "left",
+      "right"
+    ],
+    "algorithm": "DDQN",
+    "reward": "R0",
+    "reserve_mib": 4096,
+    "margin_mib": 768,
+    "reference": "U=0",
+    "probe_interval": 20,
+    "trace_seed": 1000000,
+    "profile_iterations": 60
+  },
+  "settings": [
+    {
+      "protocol": "snake-grid-evaluation-v1",
+      "observation": "Afterstate",
+      "architecture": {
+        "convolutions": [
+          [
+            7,
+            32,
+            3,
+            1,
+            1
+          ],
+          [
+            32,
+            32,
+            3,
+            2,
+            1
+          ],
+          [
+            32,
+            32,
+            3,
+            1,
+            2,
+            2
+          ],
+          [
+            32,
+            64,
+            3,
+            2,
+            1
+          ]
+        ],
+        "linear": [
+          1600,
+          128,
+          1
+        ]
+      },
+      "seeds": {
+        "pilot": 90101
+      },
+      "learning_rate": 0.0003,
+      "gamma": 0.99,
+      "batch_size": 64,
+      "capacity": 200000,
+      "learning_starts": 10000,
+      "update_interval": 4,
+      "target_interval": 5000,
+      "epsilon_start": 1.0,
+      "epsilon_end": 0.05,
+      "decay_steps": 500000,
+      "max_grad_norm": 10.0,
+      "steps": 200000,
+      "checkpoint_interval": 10000,
+      "development_interval": 100000,
+      "torch_threads": 1,
+      "channels_last": true,
+      "parity": true,
+      "method": "AS1",
+      "replay_schema": "z-links-v1"
+    },
+    {
+      "protocol": "snake-grid-evaluation-v1",
+      "observation": "Afterstate",
+      "architecture": {
+        "convolutions": [
+          [
+            8,
+            32,
+            3,
+            1,
+            1
+          ],
+          [
+            32,
+            32,
+            3,
+            2,
+            1
+          ],
+          [
+            32,
+            32,
+            3,
+            1,
+            2,
+            2
+          ],
+          [
+            32,
+            64,
+            3,
+            2,
+            1
+          ]
+        ],
+        "linear": [
+          1600,
+          128,
+          1
+        ]
+      },
+      "seeds": {
+        "pilot": 90101
+      },
+      "learning_rate": 0.0003,
+      "gamma": 0.99,
+      "batch_size": 64,
+      "capacity": 200000,
+      "learning_starts": 10000,
+      "update_interval": 4,
+      "target_interval": 5000,
+      "epsilon_start": 1.0,
+      "epsilon_end": 0.05,
+      "decay_steps": 500000,
+      "max_grad_norm": 10.0,
+      "steps": 200000,
+      "checkpoint_interval": 10000,
+      "development_interval": 100000,
+      "torch_threads": 1,
+      "channels_last": true,
+      "parity": true,
+      "method": "AS2",
+      "replay_schema": "z-links-v1"
+    }
+  ],
+  "protocol": {
+    "protocol_id": "snake-grid-evaluation-v1",
+    "environment_id": "SnakeGrid-v0",
+    "board": {
+      "width": 20,
+      "height": 20,
+      "max_steps_without_food": 400
+    },
+    "initial_length": 3,
+    "render_mode": null,
+    "rewards": {
+      "food": 1.0,
+      "collision": -1.0,
+      "move": 0.0
+    },
+    "seed_ranges_inclusive": {
+      "training": [
+        0,
+        999999
+      ],
+      "development": [
+        1000000,
+        1000049
+      ],
+      "comparison": [
+        2000000,
+        2000099
+      ],
+      "final": [
+        3000000,
+        3000499
+      ]
+    },
+    "baseline_ids": [
+      "B0",
+      "B1",
+      "B2",
+      "B3",
+      "B4",
+      "B5"
+    ]
+  },
+  "device": "NVIDIA GeForce RTX 3050",
+  "torch": "2.9.1+cu126",
+  "initial": {
+    "AS1": 0.0,
+    "AS2": 0.0,
+    "between": 0.0
+  }
+}
