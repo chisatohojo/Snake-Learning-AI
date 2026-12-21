@@ -1,0 +1,22 @@
+condition,trial,transition,seed,example,branch,steps,score
+AS pair,A,1000000,1000000,開発,False,962,52
+AS pair,A,1500000,1000000,開発,False,743,39
+AS pair,A,2000000,1000000,開発,False,962,52
+AS pair,B,1000000,1000000,開発,False,847,50
+AS pair,B,1500000,1000000,開発,False,941,55
+AS pair,B,2000000,1000000,開発,False,941,55
+AS pair,C,1000000,1000000,開発,False,1104,55
+AS pair,C,1500000,1000000,開発,False,958,52
+AS pair,C,2000000,1000000,開発,False,1104,55
+AS pair,D,1000000,1000000,開発,False,973,52
+AS pair,D,1500000,1000000,開発,False,1313,54
+AS pair,D,2000000,1000000,開発,False,1313,54
+AS pair,E,1000000,1000000,開発,False,970,53
+AS pair,E,1500000,1000000,開発,False,774,44
+AS pair,E,2000000,1000000,開発,False,970,53
+AS pair,D,1000000,2000051,100万 最高得点,False,1488,70
+AS pair,B,1000000,2000004,衝突5手前・50手以上延命,True,74,1
+AS pair,D,1000000,2000051,衝突5手前・別の安全手でも延命なし,True,6,0
+AS pair,E,2000000,2000081,200万 最高得点,False,1800,75
+AS pair,E,2000000,2000041,衝突5手前・50手以上延命,True,100,1
+AS pair,C,2000000,2000050,衝突5手前・別の安全手でも延命なし,True,6,0

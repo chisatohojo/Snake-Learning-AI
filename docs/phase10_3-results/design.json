@@ -1,0 +1,491 @@
+{
+  "plan": {
+    "base": "25ea2af98bbe193591139a8b23cba2939cbf487b",
+    "seeds": {
+      "AS1-A": 1729,
+      "AS1-B": 2718,
+      "AS1-C": 3141,
+      "AS1-D": 5772,
+      "AS1-E": 7919
+    },
+    "start": 1000000,
+    "stop": 2000000,
+    "additional": 5000000,
+    "checkpoint_interval": 10000,
+    "model_interval": 100000,
+    "development": [
+      1000000,
+      1000049
+    ],
+    "fixed": [
+      2000000,
+      2000099
+    ],
+    "selection": "all final models, greedy first argmax, no masks",
+    "bootstrap": {
+      "seed": 103010,
+      "draws": 50000,
+      "unit": "paired training seed"
+    },
+    "reach": [
+      30,
+      40,
+      50,
+      60,
+      70,
+      80,
+      90,
+      100,
+      150,
+      200,
+      250,
+      300,
+      350,
+      400
+    ],
+    "thresholds": [
+      40,
+      45,
+      50,
+      55,
+      60,
+      70
+    ],
+    "lags": [
+      0,
+      1,
+      3,
+      5,
+      10,
+      20,
+      30,
+      50
+    ],
+    "horizon": 100,
+    "skip_sample": "inherit phase102.json including RNG, trial indices, bands and cap",
+    "reserve_mib": 4096,
+    "early_mib": 1536,
+    "recovery_mib": 768,
+    "save_mib": 768,
+    "recovery_samples": 3,
+    "sample_seconds": 5
+  },
+  "protocol": {
+    "protocol_id": "snake-grid-evaluation-v1",
+    "environment_id": "SnakeGrid-v0",
+    "board": {
+      "width": 20,
+      "height": 20,
+      "max_steps_without_food": 400
+    },
+    "initial_length": 3,
+    "render_mode": null,
+    "rewards": {
+      "food": 1.0,
+      "collision": -1.0,
+      "move": 0.0
+    },
+    "seed_ranges_inclusive": {
+      "training": [
+        0,
+        999999
+      ],
+      "development": [
+        1000000,
+        1000049
+      ],
+      "comparison": [
+        2000000,
+        2000099
+      ],
+      "final": [
+        3000000,
+        3000499
+      ]
+    },
+    "baseline_ids": [
+      "B0",
+      "B1",
+      "B2",
+      "B3",
+      "B4",
+      "B5"
+    ]
+  },
+  "sources": {
+    "AS1-A": {
+      "path": "outputs\\phase10_2\\AS1-A\\checkpoints\\step-1000000.pt",
+      "sha256": "e432ec693348cf5bd86cfd436f6991611b1c258dc503dbbf630a5b4f491cbb18",
+      "config": {
+        "protocol": "snake-grid-evaluation-v1",
+        "observation": "Afterstate",
+        "architecture": {
+          "convolutions": [
+            [
+              7,
+              32,
+              3,
+              1,
+              1
+            ],
+            [
+              32,
+              32,
+              3,
+              2,
+              1
+            ],
+            [
+              32,
+              32,
+              3,
+              1,
+              2,
+              2
+            ],
+            [
+              32,
+              64,
+              3,
+              2,
+              1
+            ]
+          ],
+          "linear": [
+            1600,
+            128,
+            1
+          ]
+        },
+        "seeds": {
+          "A": 1729,
+          "B": 2718,
+          "C": 3141,
+          "D": 5772,
+          "E": 7919
+        },
+        "learning_rate": 0.0003,
+        "gamma": 0.99,
+        "batch_size": 64,
+        "capacity": 200000,
+        "learning_starts": 10000,
+        "update_interval": 4,
+        "target_interval": 5000,
+        "epsilon_start": 1.0,
+        "epsilon_end": 0.05,
+        "decay_steps": 500000,
+        "max_grad_norm": 10.0,
+        "steps": 1000000,
+        "checkpoint_interval": 10000,
+        "development_interval": 100000,
+        "torch_threads": 1,
+        "channels_last": true,
+        "parity": true,
+        "method": "AS1",
+        "replay_schema": "z-links-v1"
+      },
+      "model_sha256": "85a29aa25d7ad55f5391ee1aeb9b1ed7f53bf351b97168e0380ef1cddf5a5596"
+    },
+    "AS1-B": {
+      "path": "outputs\\phase10_2\\AS1-B\\checkpoints\\step-1000000.pt",
+      "sha256": "411604904ca2a1b53fa61f1aad158112f9719ba27ceac38c6834bec7f0fce6e7",
+      "config": {
+        "protocol": "snake-grid-evaluation-v1",
+        "observation": "Afterstate",
+        "architecture": {
+          "convolutions": [
+            [
+              7,
+              32,
+              3,
+              1,
+              1
+            ],
+            [
+              32,
+              32,
+              3,
+              2,
+              1
+            ],
+            [
+              32,
+              32,
+              3,
+              1,
+              2,
+              2
+            ],
+            [
+              32,
+              64,
+              3,
+              2,
+              1
+            ]
+          ],
+          "linear": [
+            1600,
+            128,
+            1
+          ]
+        },
+        "seeds": {
+          "A": 1729,
+          "B": 2718,
+          "C": 3141,
+          "D": 5772,
+          "E": 7919
+        },
+        "learning_rate": 0.0003,
+        "gamma": 0.99,
+        "batch_size": 64,
+        "capacity": 200000,
+        "learning_starts": 10000,
+        "update_interval": 4,
+        "target_interval": 5000,
+        "epsilon_start": 1.0,
+        "epsilon_end": 0.05,
+        "decay_steps": 500000,
+        "max_grad_norm": 10.0,
+        "steps": 1000000,
+        "checkpoint_interval": 10000,
+        "development_interval": 100000,
+        "torch_threads": 1,
+        "channels_last": true,
+        "parity": true,
+        "method": "AS1",
+        "replay_schema": "z-links-v1"
+      },
+      "model_sha256": "20a8a0ad9fcec7a62286d9db29a5328192702fcc57035585781f4f13d94fd475"
+    },
+    "AS1-C": {
+      "path": "outputs\\phase10_2\\AS1-C\\checkpoints\\step-1000000.pt",
+      "sha256": "bfff050f2ff8cb0ed64a1c1612cd58418701bd1e924b11530ed55747f34c589f",
+      "config": {
+        "protocol": "snake-grid-evaluation-v1",
+        "observation": "Afterstate",
+        "architecture": {
+          "convolutions": [
+            [
+              7,
+              32,
+              3,
+              1,
+              1
+            ],
+            [
+              32,
+              32,
+              3,
+              2,
+              1
+            ],
+            [
+              32,
+              32,
+              3,
+              1,
+              2,
+              2
+            ],
+            [
+              32,
+              64,
+              3,
+              2,
+              1
+            ]
+          ],
+          "linear": [
+            1600,
+            128,
+            1
+          ]
+        },
+        "seeds": {
+          "A": 1729,
+          "B": 2718,
+          "C": 3141,
+          "D": 5772,
+          "E": 7919
+        },
+        "learning_rate": 0.0003,
+        "gamma": 0.99,
+        "batch_size": 64,
+        "capacity": 200000,
+        "learning_starts": 10000,
+        "update_interval": 4,
+        "target_interval": 5000,
+        "epsilon_start": 1.0,
+        "epsilon_end": 0.05,
+        "decay_steps": 500000,
+        "max_grad_norm": 10.0,
+        "steps": 1000000,
+        "checkpoint_interval": 10000,
+        "development_interval": 100000,
+        "torch_threads": 1,
+        "channels_last": true,
+        "parity": true,
+        "method": "AS1",
+        "replay_schema": "z-links-v1"
+      },
+      "model_sha256": "de1da3048924c8c55925065f494c9532268f263f6d65e6a9a9818b341c929d3f"
+    },
+    "AS1-D": {
+      "path": "outputs\\phase10_2\\AS1-D\\checkpoints\\step-1000000.pt",
+      "sha256": "845612e6e516ca9810ae64881afbbd009a1ea638f3dd3c8789dcc9403608960c",
+      "config": {
+        "protocol": "snake-grid-evaluation-v1",
+        "observation": "Afterstate",
+        "architecture": {
+          "convolutions": [
+            [
+              7,
+              32,
+              3,
+              1,
+              1
+            ],
+            [
+              32,
+              32,
+              3,
+              2,
+              1
+            ],
+            [
+              32,
+              32,
+              3,
+              1,
+              2,
+              2
+            ],
+            [
+              32,
+              64,
+              3,
+              2,
+              1
+            ]
+          ],
+          "linear": [
+            1600,
+            128,
+            1
+          ]
+        },
+        "seeds": {
+          "A": 1729,
+          "B": 2718,
+          "C": 3141,
+          "D": 5772,
+          "E": 7919
+        },
+        "learning_rate": 0.0003,
+        "gamma": 0.99,
+        "batch_size": 64,
+        "capacity": 200000,
+        "learning_starts": 10000,
+        "update_interval": 4,
+        "target_interval": 5000,
+        "epsilon_start": 1.0,
+        "epsilon_end": 0.05,
+        "decay_steps": 500000,
+        "max_grad_norm": 10.0,
+        "steps": 1000000,
+        "checkpoint_interval": 10000,
+        "development_interval": 100000,
+        "torch_threads": 1,
+        "channels_last": true,
+        "parity": true,
+        "method": "AS1",
+        "replay_schema": "z-links-v1"
+      },
+      "model_sha256": "aebe6c021c5e49f913efbbaa1c8695bde0e678b111f0aeeb9e79c7d00caad803"
+    },
+    "AS1-E": {
+      "path": "outputs\\phase10_2\\AS1-E\\checkpoints\\step-1000000.pt",
+      "sha256": "626a848bf382cdfaa4e28cdbe8a7eae51b5abd4741286d2a40cf8b44f5d8984c",
+      "config": {
+        "protocol": "snake-grid-evaluation-v1",
+        "observation": "Afterstate",
+        "architecture": {
+          "convolutions": [
+            [
+              7,
+              32,
+              3,
+              1,
+              1
+            ],
+            [
+              32,
+              32,
+              3,
+              2,
+              1
+            ],
+            [
+              32,
+              32,
+              3,
+              1,
+              2,
+              2
+            ],
+            [
+              32,
+              64,
+              3,
+              2,
+              1
+            ]
+          ],
+          "linear": [
+            1600,
+            128,
+            1
+          ]
+        },
+        "seeds": {
+          "A": 1729,
+          "B": 2718,
+          "C": 3141,
+          "D": 5772,
+          "E": 7919
+        },
+        "learning_rate": 0.0003,
+        "gamma": 0.99,
+        "batch_size": 64,
+        "capacity": 200000,
+        "learning_starts": 10000,
+        "update_interval": 4,
+        "target_interval": 5000,
+        "epsilon_start": 1.0,
+        "epsilon_end": 0.05,
+        "decay_steps": 500000,
+        "max_grad_norm": 10.0,
+        "steps": 1000000,
+        "checkpoint_interval": 10000,
+        "development_interval": 100000,
+        "torch_threads": 1,
+        "channels_last": true,
+        "parity": true,
+        "method": "AS1",
+        "replay_schema": "z-links-v1"
+      },
+      "model_sha256": "8d42182e404f9737fb1b4e7e94a77ac2a8395d4980e41bbf4c825d5334f47ff2"
+    }
+  },
+  "device": "NVIDIA GeForce RTX 3050",
+  "torch": "2.9.1+cu126",
+  "counterfactual": {
+    "split": "comparison",
+    "horizon": 100,
+    "sample_seed": 102011,
+    "method": "first occurrence per ordered snake/direction/apple per episode, uniform without replacement within method x training seed x length band, force first bite only",
+    "max_per_stratum": 40
+  }
+}

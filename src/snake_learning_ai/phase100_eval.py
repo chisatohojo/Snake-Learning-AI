@@ -45,12 +45,12 @@ def play(agent, env, seed, mode):
     return dict(row, masks=choices.masks, counts=choices.counts, mode=mode)
 
 
-def exposure(states, end):
+def exposure(states, end, *, bucket=band):
     """Attribute losses to the first disconnected pre-action state, including growth."""
     by_length = defaultdict(Counter)
     hit = end.endswith("_collision")
     for i, state in enumerate(states):
-        counts = by_length[band(state["length"])]
+        counts = by_length[bucket(state["length"])]
         lost = i > 0 and states[i-1]["tail"] and not state["tail"]
         ate = i > 0 and states[i-1]["length"] < state["length"]
         counts.update(steps=1, tail=int(state["tail"]), split=int(state["split"]),

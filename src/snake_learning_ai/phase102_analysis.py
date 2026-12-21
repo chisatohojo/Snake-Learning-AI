@@ -69,21 +69,21 @@ def bite(body, direction, food):
     return None
 
 
-def trace(env,row,spatial):
+def trace(env,row,spatial,*,cycle_origin=False,bucket=band):
     """Event outcomes end at the next bite or episode end, never after a later meal."""
     obs,_ = env.reset(seed=row["seed"])
     game = env.unwrapped._game
-    seen, events, states = set(), [], []
+    seen, events, states = {}, [], []
     first_loop = None
     for i,a in enumerate(row["actions"]):
         k = key(game,obs)
         if k in seen and first_loop is None:
-            first_loop = i
+            first_loop = seen[k] if cycle_origin else i
         b = bite(*k)
         if b is not None:
             events.append(dict(seed=row["seed"],i=i,a=a,b=b,length=len(k[0]),band=band(len(k[0])),
                                unique=k not in seen,taken=a==b))
-        seen.add(k)
+        seen.setdefault(k,i)
         if spatial:
             states.append(space(game,obs))
         obs,r,_,_,info = env.step(a)
@@ -99,6 +99,8 @@ def trace(env,row,spatial):
         last = follow is None
         e.update(delay=None if last else follow-e["i"], collision=last and hit,
                  cycle=last and first_loop is not None)
+        if cycle_origin:
+            e["precycle"] = first_loop is None or e["i"]<first_loop
     assert sum(e["taken"] for e in events)==info["food_eaten"]
     windows = []
     if spatial and hit and not states[-1]["safe"]:
@@ -106,7 +108,7 @@ def trace(env,row,spatial):
             if lag < len(states):
                 windows.append(dict(seed=row["seed"],lag=lag,final_length=info["length"],
                                     **states[-1-lag]))
-    return events, windows, exposure(states,info["end_reason"])
+    return events, windows, exposure(states,info["end_reason"],bucket=bucket)
 
 
 def sample(events,name):
@@ -121,7 +123,7 @@ def sample(events,name):
     return chosen
 
 
-def fork(env, source, scorer, forced=None, frames=None):
+def fork(env, source, scorer, forced=None, frames=None, *, spatial=None):
     """Copy the ordered snake, hunger, board and draw generator. Never call step on source."""
     env.reset(seed=0)
     game = env.unwrapped._game = deepcopy(source)
@@ -149,7 +151,10 @@ def fork(env, source, scorer, forced=None, frames=None):
         actions.append(a)
         obs,_,end,cut,_ = env.step(a)
         if not game.end_reason or cut:
-            maintained += int(space(game,obs)["tail"])
+            point = space(game,obs)
+            maintained += int(point["tail"])
+            if spatial is not None:
+                spatial.append(point)
         if end or cut:
             break
     survival = game.survival_steps-source.survival_steps
@@ -159,7 +164,7 @@ def fork(env, source, scorer, forced=None, frames=None):
                 end=game.end_reason or "horizon"),actions
 
 
-def branch(p,name,rows,events,scorer):
+def branch(p,name,rows,events,scorer,*,check=guard):
     chosen = sample(events,name)
     results = []
     protocol = load_protocol()
@@ -168,7 +173,7 @@ def branch(p,name,rows,events,scorer):
             seed = row["seed"]
             if seed not in chosen:
                 continue
-            guard(p)
+            check(p)
             targets = {e["i"]:e for e in chosen[seed]}
             env.reset(seed=seed)
             game = env.unwrapped._game
@@ -190,8 +195,8 @@ def branch(p,name,rows,events,scorer):
     return results
 
 @torch.no_grad()
-def probe(p,name,step,rows):
-    model = load(name,step)
+def probe(p,name,step,rows,*,loader=load,check=guard):
+    model = loader(name,step)
     scorer = Scorer(model,"cuda")
     tensors = []
     hook = model[-2].register_forward_hook(lambda module,args,y: tensors.append(y))
@@ -201,7 +206,7 @@ def probe(p,name,step,rows):
     uu,qq = [],[]
     with OrderObservation(load_protocol().make_env()) as env:
         for row in rows:
-            guard(p)
+            check(p)
             obs,_ = env.reset(seed=row["seed"])
             for i,a in enumerate(row["actions"]):
                 if i%PLAN["probe_interval"]==0:
