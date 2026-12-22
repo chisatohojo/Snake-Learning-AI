@@ -1,0 +1,32 @@
+[
+  {
+    "score": 40,
+    "first": 1000000,
+    "first_moving": 1300000
+  },
+  {
+    "score": 45,
+    "first": 1800000,
+    "first_moving": 2500000
+  },
+  {
+    "score": 50,
+    "first": null,
+    "first_moving": null
+  },
+  {
+    "score": 55,
+    "first": null,
+    "first_moving": null
+  },
+  {
+    "score": 60,
+    "first": null,
+    "first_moving": null
+  },
+  {
+    "score": 70,
+    "first": null,
+    "first_moving": null
+  }
+]

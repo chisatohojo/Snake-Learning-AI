@@ -1,0 +1,2810 @@
+[
+  {
+    "group": "Base-3M",
+    "trial": "all",
+    "start": 30,
+    "end": 40,
+    "denominator": 423,
+    "reached": 275,
+    "rate": 0.6501182033096927
+  },
+  {
+    "group": "Base-3M",
+    "trial": "all",
+    "start": 40,
+    "end": 50,
+    "denominator": 275,
+    "reached": 101,
+    "rate": 0.36727272727272725
+  },
+  {
+    "group": "Base-3M",
+    "trial": "all",
+    "start": 50,
+    "end": 60,
+    "denominator": 101,
+    "reached": 17,
+    "rate": 0.16831683168316833
+  },
+  {
+    "group": "Base-3M",
+    "trial": "all",
+    "start": 60,
+    "end": 70,
+    "denominator": 17,
+    "reached": 1,
+    "rate": 0.058823529411764705
+  },
+  {
+    "group": "Base-3M",
+    "trial": "all",
+    "start": 70,
+    "end": 80,
+    "denominator": 1,
+    "reached": 0,
+    "rate": 0.0
+  },
+  {
+    "group": "Base-3M",
+    "trial": "all",
+    "start": 80,
+    "end": 90,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "Base-3M",
+    "trial": "all",
+    "start": 90,
+    "end": 100,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "Base-3M",
+    "trial": "all",
+    "start": 100,
+    "end": 150,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "Base-3M",
+    "trial": "all",
+    "start": 150,
+    "end": 200,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "Base-3M",
+    "trial": "all",
+    "start": 200,
+    "end": 250,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "Base-3M",
+    "trial": "all",
+    "start": 250,
+    "end": 300,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "Base-3M",
+    "trial": "all",
+    "start": 300,
+    "end": 350,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "Base-3M",
+    "trial": "all",
+    "start": 350,
+    "end": 400,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "Base-3M",
+    "trial": "AS1-A",
+    "start": 30,
+    "end": 40,
+    "denominator": 81,
+    "reached": 56,
+    "rate": 0.691358024691358
+  },
+  {
+    "group": "Base-3M",
+    "trial": "AS1-A",
+    "start": 40,
+    "end": 50,
+    "denominator": 56,
+    "reached": 18,
+    "rate": 0.32142857142857145
+  },
+  {
+    "group": "Base-3M",
+    "trial": "AS1-A",
+    "start": 50,
+    "end": 60,
+    "denominator": 18,
+    "reached": 1,
+    "rate": 0.05555555555555555
+  },
+  {
+    "group": "Base-3M",
+    "trial": "AS1-A",
+    "start": 60,
+    "end": 70,
+    "denominator": 1,
+    "reached": 0,
+    "rate": 0.0
+  },
+  {
+    "group": "Base-3M",
+    "trial": "AS1-A",
+    "start": 70,
+    "end": 80,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "Base-3M",
+    "trial": "AS1-A",
+    "start": 80,
+    "end": 90,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "Base-3M",
+    "trial": "AS1-A",
+    "start": 90,
+    "end": 100,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "Base-3M",
+    "trial": "AS1-A",
+    "start": 100,
+    "end": 150,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "Base-3M",
+    "trial": "AS1-A",
+    "start": 150,
+    "end": 200,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "Base-3M",
+    "trial": "AS1-A",
+    "start": 200,
+    "end": 250,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "Base-3M",
+    "trial": "AS1-A",
+    "start": 250,
+    "end": 300,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "Base-3M",
+    "trial": "AS1-A",
+    "start": 300,
+    "end": 350,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "Base-3M",
+    "trial": "AS1-A",
+    "start": 350,
+    "end": 400,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "Base-3M",
+    "trial": "AS1-B",
+    "start": 30,
+    "end": 40,
+    "denominator": 84,
+    "reached": 52,
+    "rate": 0.6190476190476191
+  },
+  {
+    "group": "Base-3M",
+    "trial": "AS1-B",
+    "start": 40,
+    "end": 50,
+    "denominator": 52,
+    "reached": 19,
+    "rate": 0.36538461538461536
+  },
+  {
+    "group": "Base-3M",
+    "trial": "AS1-B",
+    "start": 50,
+    "end": 60,
+    "denominator": 19,
+    "reached": 5,
+    "rate": 0.2631578947368421
+  },
+  {
+    "group": "Base-3M",
+    "trial": "AS1-B",
+    "start": 60,
+    "end": 70,
+    "denominator": 5,
+    "reached": 1,
+    "rate": 0.2
+  },
+  {
+    "group": "Base-3M",
+    "trial": "AS1-B",
+    "start": 70,
+    "end": 80,
+    "denominator": 1,
+    "reached": 0,
+    "rate": 0.0
+  },
+  {
+    "group": "Base-3M",
+    "trial": "AS1-B",
+    "start": 80,
+    "end": 90,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "Base-3M",
+    "trial": "AS1-B",
+    "start": 90,
+    "end": 100,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "Base-3M",
+    "trial": "AS1-B",
+    "start": 100,
+    "end": 150,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "Base-3M",
+    "trial": "AS1-B",
+    "start": 150,
+    "end": 200,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "Base-3M",
+    "trial": "AS1-B",
+    "start": 200,
+    "end": 250,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "Base-3M",
+    "trial": "AS1-B",
+    "start": 250,
+    "end": 300,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "Base-3M",
+    "trial": "AS1-B",
+    "start": 300,
+    "end": 350,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "Base-3M",
+    "trial": "AS1-B",
+    "start": 350,
+    "end": 400,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "Base-3M",
+    "trial": "AS1-C",
+    "start": 30,
+    "end": 40,
+    "denominator": 90,
+    "reached": 59,
+    "rate": 0.6555555555555556
+  },
+  {
+    "group": "Base-3M",
+    "trial": "AS1-C",
+    "start": 40,
+    "end": 50,
+    "denominator": 59,
+    "reached": 19,
+    "rate": 0.3220338983050847
+  },
+  {
+    "group": "Base-3M",
+    "trial": "AS1-C",
+    "start": 50,
+    "end": 60,
+    "denominator": 19,
+    "reached": 3,
+    "rate": 0.15789473684210525
+  },
+  {
+    "group": "Base-3M",
+    "trial": "AS1-C",
+    "start": 60,
+    "end": 70,
+    "denominator": 3,
+    "reached": 0,
+    "rate": 0.0
+  },
+  {
+    "group": "Base-3M",
+    "trial": "AS1-C",
+    "start": 70,
+    "end": 80,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "Base-3M",
+    "trial": "AS1-C",
+    "start": 80,
+    "end": 90,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "Base-3M",
+    "trial": "AS1-C",
+    "start": 90,
+    "end": 100,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "Base-3M",
+    "trial": "AS1-C",
+    "start": 100,
+    "end": 150,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "Base-3M",
+    "trial": "AS1-C",
+    "start": 150,
+    "end": 200,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "Base-3M",
+    "trial": "AS1-C",
+    "start": 200,
+    "end": 250,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "Base-3M",
+    "trial": "AS1-C",
+    "start": 250,
+    "end": 300,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "Base-3M",
+    "trial": "AS1-C",
+    "start": 300,
+    "end": 350,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "Base-3M",
+    "trial": "AS1-C",
+    "start": 350,
+    "end": 400,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "Base-3M",
+    "trial": "AS1-D",
+    "start": 30,
+    "end": 40,
+    "denominator": 77,
+    "reached": 43,
+    "rate": 0.5584415584415584
+  },
+  {
+    "group": "Base-3M",
+    "trial": "AS1-D",
+    "start": 40,
+    "end": 50,
+    "denominator": 43,
+    "reached": 8,
+    "rate": 0.18604651162790697
+  },
+  {
+    "group": "Base-3M",
+    "trial": "AS1-D",
+    "start": 50,
+    "end": 60,
+    "denominator": 8,
+    "reached": 1,
+    "rate": 0.125
+  },
+  {
+    "group": "Base-3M",
+    "trial": "AS1-D",
+    "start": 60,
+    "end": 70,
+    "denominator": 1,
+    "reached": 0,
+    "rate": 0.0
+  },
+  {
+    "group": "Base-3M",
+    "trial": "AS1-D",
+    "start": 70,
+    "end": 80,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "Base-3M",
+    "trial": "AS1-D",
+    "start": 80,
+    "end": 90,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "Base-3M",
+    "trial": "AS1-D",
+    "start": 90,
+    "end": 100,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "Base-3M",
+    "trial": "AS1-D",
+    "start": 100,
+    "end": 150,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "Base-3M",
+    "trial": "AS1-D",
+    "start": 150,
+    "end": 200,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "Base-3M",
+    "trial": "AS1-D",
+    "start": 200,
+    "end": 250,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "Base-3M",
+    "trial": "AS1-D",
+    "start": 250,
+    "end": 300,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "Base-3M",
+    "trial": "AS1-D",
+    "start": 300,
+    "end": 350,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "Base-3M",
+    "trial": "AS1-D",
+    "start": 350,
+    "end": 400,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "Base-3M",
+    "trial": "AS1-E",
+    "start": 30,
+    "end": 40,
+    "denominator": 91,
+    "reached": 65,
+    "rate": 0.7142857142857143
+  },
+  {
+    "group": "Base-3M",
+    "trial": "AS1-E",
+    "start": 40,
+    "end": 50,
+    "denominator": 65,
+    "reached": 37,
+    "rate": 0.5692307692307692
+  },
+  {
+    "group": "Base-3M",
+    "trial": "AS1-E",
+    "start": 50,
+    "end": 60,
+    "denominator": 37,
+    "reached": 7,
+    "rate": 0.1891891891891892
+  },
+  {
+    "group": "Base-3M",
+    "trial": "AS1-E",
+    "start": 60,
+    "end": 70,
+    "denominator": 7,
+    "reached": 0,
+    "rate": 0.0
+  },
+  {
+    "group": "Base-3M",
+    "trial": "AS1-E",
+    "start": 70,
+    "end": 80,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "Base-3M",
+    "trial": "AS1-E",
+    "start": 80,
+    "end": 90,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "Base-3M",
+    "trial": "AS1-E",
+    "start": 90,
+    "end": 100,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "Base-3M",
+    "trial": "AS1-E",
+    "start": 100,
+    "end": 150,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "Base-3M",
+    "trial": "AS1-E",
+    "start": 150,
+    "end": 200,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "Base-3M",
+    "trial": "AS1-E",
+    "start": 200,
+    "end": 250,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "Base-3M",
+    "trial": "AS1-E",
+    "start": 250,
+    "end": 300,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "Base-3M",
+    "trial": "AS1-E",
+    "start": 300,
+    "end": 350,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "Base-3M",
+    "trial": "AS1-E",
+    "start": 350,
+    "end": 400,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "all",
+    "start": 30,
+    "end": 40,
+    "denominator": 427,
+    "reached": 314,
+    "rate": 0.7353629976580797
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "all",
+    "start": 40,
+    "end": 50,
+    "denominator": 314,
+    "reached": 146,
+    "rate": 0.46496815286624205
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "all",
+    "start": 50,
+    "end": 60,
+    "denominator": 146,
+    "reached": 33,
+    "rate": 0.22602739726027396
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "all",
+    "start": 60,
+    "end": 70,
+    "denominator": 33,
+    "reached": 2,
+    "rate": 0.06060606060606061
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "all",
+    "start": 70,
+    "end": 80,
+    "denominator": 2,
+    "reached": 0,
+    "rate": 0.0
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "all",
+    "start": 80,
+    "end": 90,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "all",
+    "start": 90,
+    "end": 100,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "all",
+    "start": 100,
+    "end": 150,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "all",
+    "start": 150,
+    "end": 200,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "all",
+    "start": 200,
+    "end": 250,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "all",
+    "start": 250,
+    "end": 300,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "all",
+    "start": 300,
+    "end": 350,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "all",
+    "start": 350,
+    "end": 400,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-A",
+    "start": 30,
+    "end": 40,
+    "denominator": 73,
+    "reached": 47,
+    "rate": 0.6438356164383562
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-A",
+    "start": 40,
+    "end": 50,
+    "denominator": 47,
+    "reached": 18,
+    "rate": 0.3829787234042553
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-A",
+    "start": 50,
+    "end": 60,
+    "denominator": 18,
+    "reached": 4,
+    "rate": 0.2222222222222222
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-A",
+    "start": 60,
+    "end": 70,
+    "denominator": 4,
+    "reached": 0,
+    "rate": 0.0
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-A",
+    "start": 70,
+    "end": 80,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-A",
+    "start": 80,
+    "end": 90,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-A",
+    "start": 90,
+    "end": 100,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-A",
+    "start": 100,
+    "end": 150,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-A",
+    "start": 150,
+    "end": 200,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-A",
+    "start": 200,
+    "end": 250,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-A",
+    "start": 250,
+    "end": 300,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-A",
+    "start": 300,
+    "end": 350,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-A",
+    "start": 350,
+    "end": 400,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-B",
+    "start": 30,
+    "end": 40,
+    "denominator": 88,
+    "reached": 64,
+    "rate": 0.7272727272727273
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-B",
+    "start": 40,
+    "end": 50,
+    "denominator": 64,
+    "reached": 32,
+    "rate": 0.5
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-B",
+    "start": 50,
+    "end": 60,
+    "denominator": 32,
+    "reached": 7,
+    "rate": 0.21875
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-B",
+    "start": 60,
+    "end": 70,
+    "denominator": 7,
+    "reached": 0,
+    "rate": 0.0
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-B",
+    "start": 70,
+    "end": 80,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-B",
+    "start": 80,
+    "end": 90,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-B",
+    "start": 90,
+    "end": 100,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-B",
+    "start": 100,
+    "end": 150,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-B",
+    "start": 150,
+    "end": 200,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-B",
+    "start": 200,
+    "end": 250,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-B",
+    "start": 250,
+    "end": 300,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-B",
+    "start": 300,
+    "end": 350,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-B",
+    "start": 350,
+    "end": 400,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-C",
+    "start": 30,
+    "end": 40,
+    "denominator": 93,
+    "reached": 74,
+    "rate": 0.7956989247311828
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-C",
+    "start": 40,
+    "end": 50,
+    "denominator": 74,
+    "reached": 34,
+    "rate": 0.4594594594594595
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-C",
+    "start": 50,
+    "end": 60,
+    "denominator": 34,
+    "reached": 13,
+    "rate": 0.38235294117647056
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-C",
+    "start": 60,
+    "end": 70,
+    "denominator": 13,
+    "reached": 1,
+    "rate": 0.07692307692307693
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-C",
+    "start": 70,
+    "end": 80,
+    "denominator": 1,
+    "reached": 0,
+    "rate": 0.0
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-C",
+    "start": 80,
+    "end": 90,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-C",
+    "start": 90,
+    "end": 100,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-C",
+    "start": 100,
+    "end": 150,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-C",
+    "start": 150,
+    "end": 200,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-C",
+    "start": 200,
+    "end": 250,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-C",
+    "start": 250,
+    "end": 300,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-C",
+    "start": 300,
+    "end": 350,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-C",
+    "start": 350,
+    "end": 400,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-D",
+    "start": 30,
+    "end": 40,
+    "denominator": 82,
+    "reached": 58,
+    "rate": 0.7073170731707317
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-D",
+    "start": 40,
+    "end": 50,
+    "denominator": 58,
+    "reached": 28,
+    "rate": 0.4827586206896552
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-D",
+    "start": 50,
+    "end": 60,
+    "denominator": 28,
+    "reached": 4,
+    "rate": 0.14285714285714285
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-D",
+    "start": 60,
+    "end": 70,
+    "denominator": 4,
+    "reached": 1,
+    "rate": 0.25
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-D",
+    "start": 70,
+    "end": 80,
+    "denominator": 1,
+    "reached": 0,
+    "rate": 0.0
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-D",
+    "start": 80,
+    "end": 90,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-D",
+    "start": 90,
+    "end": 100,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-D",
+    "start": 100,
+    "end": 150,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-D",
+    "start": 150,
+    "end": 200,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-D",
+    "start": 200,
+    "end": 250,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-D",
+    "start": 250,
+    "end": 300,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-D",
+    "start": 300,
+    "end": 350,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-D",
+    "start": 350,
+    "end": 400,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-E",
+    "start": 30,
+    "end": 40,
+    "denominator": 91,
+    "reached": 71,
+    "rate": 0.7802197802197802
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-E",
+    "start": 40,
+    "end": 50,
+    "denominator": 71,
+    "reached": 34,
+    "rate": 0.4788732394366197
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-E",
+    "start": 50,
+    "end": 60,
+    "denominator": 34,
+    "reached": 5,
+    "rate": 0.14705882352941177
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-E",
+    "start": 60,
+    "end": 70,
+    "denominator": 5,
+    "reached": 0,
+    "rate": 0.0
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-E",
+    "start": 70,
+    "end": 80,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-E",
+    "start": 80,
+    "end": 90,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-E",
+    "start": 90,
+    "end": 100,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-E",
+    "start": 100,
+    "end": 150,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-E",
+    "start": 150,
+    "end": 200,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-E",
+    "start": 200,
+    "end": 250,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-E",
+    "start": 250,
+    "end": 300,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-E",
+    "start": 300,
+    "end": 350,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-E",
+    "start": 350,
+    "end": 400,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "all",
+    "start": 30,
+    "end": 40,
+    "denominator": 451,
+    "reached": 364,
+    "rate": 0.8070953436807096
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "all",
+    "start": 40,
+    "end": 50,
+    "denominator": 364,
+    "reached": 199,
+    "rate": 0.5467032967032966
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "all",
+    "start": 50,
+    "end": 60,
+    "denominator": 199,
+    "reached": 65,
+    "rate": 0.32663316582914576
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "all",
+    "start": 60,
+    "end": 70,
+    "denominator": 65,
+    "reached": 15,
+    "rate": 0.23076923076923078
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "all",
+    "start": 70,
+    "end": 80,
+    "denominator": 15,
+    "reached": 0,
+    "rate": 0.0
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "all",
+    "start": 80,
+    "end": 90,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "all",
+    "start": 90,
+    "end": 100,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "all",
+    "start": 100,
+    "end": 150,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "all",
+    "start": 150,
+    "end": 200,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "all",
+    "start": 200,
+    "end": 250,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "all",
+    "start": 250,
+    "end": 300,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "all",
+    "start": 300,
+    "end": 350,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "all",
+    "start": 350,
+    "end": 400,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-A",
+    "start": 30,
+    "end": 40,
+    "denominator": 89,
+    "reached": 62,
+    "rate": 0.6966292134831461
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-A",
+    "start": 40,
+    "end": 50,
+    "denominator": 62,
+    "reached": 28,
+    "rate": 0.45161290322580644
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-A",
+    "start": 50,
+    "end": 60,
+    "denominator": 28,
+    "reached": 7,
+    "rate": 0.25
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-A",
+    "start": 60,
+    "end": 70,
+    "denominator": 7,
+    "reached": 2,
+    "rate": 0.2857142857142857
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-A",
+    "start": 70,
+    "end": 80,
+    "denominator": 2,
+    "reached": 0,
+    "rate": 0.0
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-A",
+    "start": 80,
+    "end": 90,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-A",
+    "start": 90,
+    "end": 100,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-A",
+    "start": 100,
+    "end": 150,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-A",
+    "start": 150,
+    "end": 200,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-A",
+    "start": 200,
+    "end": 250,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-A",
+    "start": 250,
+    "end": 300,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-A",
+    "start": 300,
+    "end": 350,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-A",
+    "start": 350,
+    "end": 400,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-B",
+    "start": 30,
+    "end": 40,
+    "denominator": 87,
+    "reached": 65,
+    "rate": 0.7471264367816092
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-B",
+    "start": 40,
+    "end": 50,
+    "denominator": 65,
+    "reached": 32,
+    "rate": 0.49230769230769234
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-B",
+    "start": 50,
+    "end": 60,
+    "denominator": 32,
+    "reached": 5,
+    "rate": 0.15625
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-B",
+    "start": 60,
+    "end": 70,
+    "denominator": 5,
+    "reached": 0,
+    "rate": 0.0
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-B",
+    "start": 70,
+    "end": 80,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-B",
+    "start": 80,
+    "end": 90,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-B",
+    "start": 90,
+    "end": 100,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-B",
+    "start": 100,
+    "end": 150,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-B",
+    "start": 150,
+    "end": 200,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-B",
+    "start": 200,
+    "end": 250,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-B",
+    "start": 250,
+    "end": 300,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-B",
+    "start": 300,
+    "end": 350,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-B",
+    "start": 350,
+    "end": 400,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-C",
+    "start": 30,
+    "end": 40,
+    "denominator": 94,
+    "reached": 82,
+    "rate": 0.8723404255319149
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-C",
+    "start": 40,
+    "end": 50,
+    "denominator": 82,
+    "reached": 51,
+    "rate": 0.6219512195121951
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-C",
+    "start": 50,
+    "end": 60,
+    "denominator": 51,
+    "reached": 18,
+    "rate": 0.35294117647058826
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-C",
+    "start": 60,
+    "end": 70,
+    "denominator": 18,
+    "reached": 2,
+    "rate": 0.1111111111111111
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-C",
+    "start": 70,
+    "end": 80,
+    "denominator": 2,
+    "reached": 0,
+    "rate": 0.0
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-C",
+    "start": 80,
+    "end": 90,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-C",
+    "start": 90,
+    "end": 100,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-C",
+    "start": 100,
+    "end": 150,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-C",
+    "start": 150,
+    "end": 200,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-C",
+    "start": 200,
+    "end": 250,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-C",
+    "start": 250,
+    "end": 300,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-C",
+    "start": 300,
+    "end": 350,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-C",
+    "start": 350,
+    "end": 400,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-D",
+    "start": 30,
+    "end": 40,
+    "denominator": 91,
+    "reached": 78,
+    "rate": 0.8571428571428571
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-D",
+    "start": 40,
+    "end": 50,
+    "denominator": 78,
+    "reached": 43,
+    "rate": 0.5512820512820513
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-D",
+    "start": 50,
+    "end": 60,
+    "denominator": 43,
+    "reached": 12,
+    "rate": 0.27906976744186046
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-D",
+    "start": 60,
+    "end": 70,
+    "denominator": 12,
+    "reached": 4,
+    "rate": 0.3333333333333333
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-D",
+    "start": 70,
+    "end": 80,
+    "denominator": 4,
+    "reached": 0,
+    "rate": 0.0
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-D",
+    "start": 80,
+    "end": 90,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-D",
+    "start": 90,
+    "end": 100,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-D",
+    "start": 100,
+    "end": 150,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-D",
+    "start": 150,
+    "end": 200,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-D",
+    "start": 200,
+    "end": 250,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-D",
+    "start": 250,
+    "end": 300,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-D",
+    "start": 300,
+    "end": 350,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-D",
+    "start": 350,
+    "end": 400,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-E",
+    "start": 30,
+    "end": 40,
+    "denominator": 90,
+    "reached": 77,
+    "rate": 0.8555555555555555
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-E",
+    "start": 40,
+    "end": 50,
+    "denominator": 77,
+    "reached": 45,
+    "rate": 0.5844155844155844
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-E",
+    "start": 50,
+    "end": 60,
+    "denominator": 45,
+    "reached": 23,
+    "rate": 0.5111111111111111
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-E",
+    "start": 60,
+    "end": 70,
+    "denominator": 23,
+    "reached": 7,
+    "rate": 0.30434782608695654
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-E",
+    "start": 70,
+    "end": 80,
+    "denominator": 7,
+    "reached": 0,
+    "rate": 0.0
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-E",
+    "start": 80,
+    "end": 90,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-E",
+    "start": 90,
+    "end": 100,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-E",
+    "start": 100,
+    "end": 150,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-E",
+    "start": 150,
+    "end": 200,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-E",
+    "start": 200,
+    "end": 250,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-E",
+    "start": 250,
+    "end": 300,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-E",
+    "start": 300,
+    "end": 350,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-E",
+    "start": 350,
+    "end": 400,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "all",
+    "start": 30,
+    "end": 40,
+    "denominator": 472,
+    "reached": 399,
+    "rate": 0.8453389830508474
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "all",
+    "start": 40,
+    "end": 50,
+    "denominator": 399,
+    "reached": 246,
+    "rate": 0.6165413533834586
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "all",
+    "start": 50,
+    "end": 60,
+    "denominator": 246,
+    "reached": 103,
+    "rate": 0.4186991869918699
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "all",
+    "start": 60,
+    "end": 70,
+    "denominator": 103,
+    "reached": 19,
+    "rate": 0.18446601941747573
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "all",
+    "start": 70,
+    "end": 80,
+    "denominator": 19,
+    "reached": 1,
+    "rate": 0.05263157894736842
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "all",
+    "start": 80,
+    "end": 90,
+    "denominator": 1,
+    "reached": 0,
+    "rate": 0.0
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "all",
+    "start": 90,
+    "end": 100,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "all",
+    "start": 100,
+    "end": 150,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "all",
+    "start": 150,
+    "end": 200,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "all",
+    "start": 200,
+    "end": 250,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "all",
+    "start": 250,
+    "end": 300,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "all",
+    "start": 300,
+    "end": 350,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "all",
+    "start": 350,
+    "end": 400,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-A",
+    "start": 30,
+    "end": 40,
+    "denominator": 92,
+    "reached": 79,
+    "rate": 0.8586956521739131
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-A",
+    "start": 40,
+    "end": 50,
+    "denominator": 79,
+    "reached": 38,
+    "rate": 0.4810126582278481
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-A",
+    "start": 50,
+    "end": 60,
+    "denominator": 38,
+    "reached": 14,
+    "rate": 0.3684210526315789
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-A",
+    "start": 60,
+    "end": 70,
+    "denominator": 14,
+    "reached": 2,
+    "rate": 0.14285714285714285
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-A",
+    "start": 70,
+    "end": 80,
+    "denominator": 2,
+    "reached": 0,
+    "rate": 0.0
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-A",
+    "start": 80,
+    "end": 90,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-A",
+    "start": 90,
+    "end": 100,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-A",
+    "start": 100,
+    "end": 150,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-A",
+    "start": 150,
+    "end": 200,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-A",
+    "start": 200,
+    "end": 250,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-A",
+    "start": 250,
+    "end": 300,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-A",
+    "start": 300,
+    "end": 350,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-A",
+    "start": 350,
+    "end": 400,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-B",
+    "start": 30,
+    "end": 40,
+    "denominator": 92,
+    "reached": 80,
+    "rate": 0.8695652173913043
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-B",
+    "start": 40,
+    "end": 50,
+    "denominator": 80,
+    "reached": 51,
+    "rate": 0.6375
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-B",
+    "start": 50,
+    "end": 60,
+    "denominator": 51,
+    "reached": 17,
+    "rate": 0.3333333333333333
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-B",
+    "start": 60,
+    "end": 70,
+    "denominator": 17,
+    "reached": 1,
+    "rate": 0.058823529411764705
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-B",
+    "start": 70,
+    "end": 80,
+    "denominator": 1,
+    "reached": 0,
+    "rate": 0.0
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-B",
+    "start": 80,
+    "end": 90,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-B",
+    "start": 90,
+    "end": 100,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-B",
+    "start": 100,
+    "end": 150,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-B",
+    "start": 150,
+    "end": 200,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-B",
+    "start": 200,
+    "end": 250,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-B",
+    "start": 250,
+    "end": 300,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-B",
+    "start": 300,
+    "end": 350,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-B",
+    "start": 350,
+    "end": 400,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-C",
+    "start": 30,
+    "end": 40,
+    "denominator": 94,
+    "reached": 74,
+    "rate": 0.7872340425531915
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-C",
+    "start": 40,
+    "end": 50,
+    "denominator": 74,
+    "reached": 46,
+    "rate": 0.6216216216216216
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-C",
+    "start": 50,
+    "end": 60,
+    "denominator": 46,
+    "reached": 23,
+    "rate": 0.5
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-C",
+    "start": 60,
+    "end": 70,
+    "denominator": 23,
+    "reached": 3,
+    "rate": 0.13043478260869565
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-C",
+    "start": 70,
+    "end": 80,
+    "denominator": 3,
+    "reached": 0,
+    "rate": 0.0
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-C",
+    "start": 80,
+    "end": 90,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-C",
+    "start": 90,
+    "end": 100,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-C",
+    "start": 100,
+    "end": 150,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-C",
+    "start": 150,
+    "end": 200,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-C",
+    "start": 200,
+    "end": 250,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-C",
+    "start": 250,
+    "end": 300,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-C",
+    "start": 300,
+    "end": 350,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-C",
+    "start": 350,
+    "end": 400,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-D",
+    "start": 30,
+    "end": 40,
+    "denominator": 97,
+    "reached": 80,
+    "rate": 0.8247422680412371
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-D",
+    "start": 40,
+    "end": 50,
+    "denominator": 80,
+    "reached": 51,
+    "rate": 0.6375
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-D",
+    "start": 50,
+    "end": 60,
+    "denominator": 51,
+    "reached": 21,
+    "rate": 0.4117647058823529
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-D",
+    "start": 60,
+    "end": 70,
+    "denominator": 21,
+    "reached": 7,
+    "rate": 0.3333333333333333
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-D",
+    "start": 70,
+    "end": 80,
+    "denominator": 7,
+    "reached": 0,
+    "rate": 0.0
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-D",
+    "start": 80,
+    "end": 90,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-D",
+    "start": 90,
+    "end": 100,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-D",
+    "start": 100,
+    "end": 150,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-D",
+    "start": 150,
+    "end": 200,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-D",
+    "start": 200,
+    "end": 250,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-D",
+    "start": 250,
+    "end": 300,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-D",
+    "start": 300,
+    "end": 350,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-D",
+    "start": 350,
+    "end": 400,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-E",
+    "start": 30,
+    "end": 40,
+    "denominator": 97,
+    "reached": 86,
+    "rate": 0.8865979381443299
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-E",
+    "start": 40,
+    "end": 50,
+    "denominator": 86,
+    "reached": 60,
+    "rate": 0.6976744186046512
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-E",
+    "start": 50,
+    "end": 60,
+    "denominator": 60,
+    "reached": 28,
+    "rate": 0.4666666666666667
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-E",
+    "start": 60,
+    "end": 70,
+    "denominator": 28,
+    "reached": 6,
+    "rate": 0.21428571428571427
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-E",
+    "start": 70,
+    "end": 80,
+    "denominator": 6,
+    "reached": 1,
+    "rate": 0.16666666666666666
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-E",
+    "start": 80,
+    "end": 90,
+    "denominator": 1,
+    "reached": 0,
+    "rate": 0.0
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-E",
+    "start": 90,
+    "end": 100,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-E",
+    "start": 100,
+    "end": 150,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-E",
+    "start": 150,
+    "end": 200,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-E",
+    "start": 200,
+    "end": 250,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-E",
+    "start": 250,
+    "end": 300,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-E",
+    "start": 300,
+    "end": 350,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-E",
+    "start": 350,
+    "end": 400,
+    "denominator": 0,
+    "reached": 0,
+    "rate": null
+  }
+]

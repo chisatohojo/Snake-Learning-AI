@@ -34,7 +34,7 @@ def records(name,group):
     return rows
 
 
-def scan(p,name,group,rows):
+def scan(p,name,group,rows,*,baseline=BASE):
     fixed,events,bands = [],[],[]
     with OrderObservation(load_protocol().make_env()) as env:
         for r in rows:
@@ -43,7 +43,7 @@ def scan(p,name,group,rows):
             events.extend(e)
             bands.extend(dict(name=name,seed=r["seed"],length=k,**v) for k,v in lengths.items())
             flags = {flag:sum(c[flag] for c in lengths.values()) for flag in ("avoidable","forced")}
-            if group==BASE:
+            if group==baseline:
                 loop = repeated(env,r)
             else:
                 loop = r["loop"]

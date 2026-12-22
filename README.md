@@ -6,6 +6,12 @@
 
 学習・評価・操作は本リポジトリの内部シミュレータ `SnakeGrid-v0` で完結します。外部ゲームへの応用、画面キャプチャー、外部入力制御は研究対象外です。Phase 8.0 の RGB 画像学習は実施しません。内部描画、RGB フレーム出力、O3 観測と既存テストは維持します。
 
+## Phase 10.4　AS1を300万実遷移まで継続
+
+[検証レポート](docs/PHASE10_4_REPORT.md) · [学習曲線](docs/phase10_4-results/learning.png) · [固定評価](docs/phase10_4-results/summary.csv) · [無餌循環](docs/phase10_4-results/cycles.png) · [並列リプレイ](docs/phase10_4-results/viewer.html)
+
+200万から全5試行を延長し、固定500件の平均は42.564点から **45.732点** に向上しました。無餌循環は19件から14件に減少し、最大体長は80です。リプレイはHTMLを保存してブラウザーで開くと、同一seedで100万・200万・300万のプレイや、循環が発生・解消した例を比較できます。
+
 ## Phase 10.3　AS1を200万実遷移まで継続
 
 [検証レポート](docs/PHASE10_3_REPORT.md) · [学習曲線](docs/phase10_3-results/learning.png) · [固定評価](docs/phase10_3-results/summary.csv) · [閉じ込めと見送り](docs/phase10_3-results/decisions.png) · [並列リプレイ](docs/phase10_3-results/viewer.html)

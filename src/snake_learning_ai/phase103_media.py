@@ -7,10 +7,10 @@ from .phase103 import (START, STOP, STEPS, NAMES, ROOT, PUBLIC, Scorer, OrderObs
 from .phase103_analysis import FIRST,SECOND
 
 
-def play(name,step,seed):
+def play(name,step,seed,*,loader=load,source=None):
     with OrderObservation(load_protocol().make_env()) as env:
-        row,frames = episode(env,seed,Scorer(load(name,step),"cuda"),capture=True)
-    root = old.ROOT if step<=START else ROOT
+        row,frames = episode(env,seed,Scorer(loader(name,step),"cuda"),capture=True)
+    root = source or (old.ROOT if step<=START else ROOT)
     if seed>=2000000 or (step and step%100000==0):
         file = "fixed.json" if seed>=2000000 else f"dev-{step}.json"
         assert row==next(r for r in read(root/name/file)["rows"] if r["seed"]==seed)
@@ -23,10 +23,10 @@ def play(name,step,seed):
     return dict(label=f"{name} {step//10000}万",frames=frames,end=row["end_reason"],score=row["food_eaten"])
 
 
-def intervention(name,step,point):
-    root = old.ROOT if step==START else ROOT
+def intervention(name,step,point,*,loader=load,source=None):
+    root = source or (old.ROOT if step==START else ROOT)
     row = next(r for r in read(root/name/"fixed.json")["rows"] if r["seed"]==point["seed"])
-    scorer = Scorer(load(name,step),"cuda")
+    scorer = Scorer(loader(name,step),"cuda")
     tracks = []
     with OrderObservation(load_protocol().make_env()) as env,OrderObservation(load_protocol().make_env()) as copy:
         env.reset(seed=row["seed"])

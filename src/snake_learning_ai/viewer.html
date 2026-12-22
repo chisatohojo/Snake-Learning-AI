@@ -650,7 +650,8 @@ function dualShow(i){
  el("afterIndex").textContent=(index+1)+" / "+clip.steps+" 手"
  clip.frames.forEach((track,k)=>{
   const j=Math.min(index,track.frames.length-1),f=track.frames[j]
-  const flags=[f.tail?"尾に到達可":"尾経路なし",f.lost?"退路喪失":"",f.skip?"見送り":"",f.repeat?"循環":"",
+  const flags=[f.tail?"尾に到達可":"尾経路なし",f.lost?"退路喪失":"",f.skip?"見送り":"",
+   f.lap?("循環 "+f.lap+" 周目・周期 "+f.period):f.repeat?"循環":"",
    f.branches.every(b=>b.r===-1)?"全方向衝突":"",
    j===track.frames.length-1?(reasons[track.end]||"追跡上限"):""].filter(Boolean)
   el("track"+k).textContent=track.label+"　"+(f.body.length-3)+" 点・体長 "+f.body.length+"　"+flags.join(" / ")+"　"+(j+1)+" 手目"

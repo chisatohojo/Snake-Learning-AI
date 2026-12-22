@@ -1,0 +1,178 @@
+[
+  {
+    "reference": "AS1-2M",
+    "metric": "score",
+    "delta": 3.1680000000000006,
+    "positive": 4,
+    "low": 0.9760000000000005,
+    "high": 4.688000000000002
+  },
+  {
+    "reference": "AS1-2M",
+    "metric": "survival",
+    "delta": 59.907999999999944,
+    "positive": 4,
+    "low": 17.531999999999947,
+    "high": 91.94399999999993
+  },
+  {
+    "reference": "AS1-2M",
+    "metric": "efficiency",
+    "delta": 0.20825839155225054,
+    "positive": 1,
+    "low": -2.1494145775568105,
+    "high": 3.290124740521461
+  },
+  {
+    "reference": "AS1-2M",
+    "metric": "reach40",
+    "delta": 0.07000000000000002,
+    "positive": 4,
+    "low": -0.013999999999999967,
+    "high": 0.14600000000000002
+  },
+  {
+    "reference": "AS1-2M",
+    "metric": "reach50",
+    "delta": 0.094,
+    "positive": 4,
+    "low": 0.016000000000000004,
+    "high": 0.15799999999999997
+  },
+  {
+    "reference": "AS1-2M",
+    "metric": "reach60",
+    "delta": 0.07600000000000001,
+    "positive": 5,
+    "low": 0.05400000000000001,
+    "high": 0.1
+  },
+  {
+    "reference": "AS1-2M",
+    "metric": "body",
+    "delta": 0.018000000000000016,
+    "positive": 2,
+    "low": -0.007999999999999962,
+    "high": 0.050000000000000044
+  },
+  {
+    "reference": "AS1-2M",
+    "metric": "wall",
+    "delta": -0.008000000000000002,
+    "positive": 2,
+    "low": -0.04,
+    "high": 0.019999999999999997
+  },
+  {
+    "reference": "AS1-2M",
+    "metric": "loop",
+    "delta": -0.01,
+    "positive": 1,
+    "low": -0.024,
+    "high": 0.01
+  },
+  {
+    "reference": "AS1-2M",
+    "metric": "occupancy",
+    "delta": 0.007920000000000033,
+    "positive": 4,
+    "low": 0.0024400000000000532,
+    "high": 0.011720000000000026
+  },
+  {
+    "reference": "AS1-2M",
+    "metric": "forced",
+    "delta": -5.6,
+    "positive": 1,
+    "low": -16.2,
+    "high": 1.0
+  },
+  {
+    "reference": "Base-3M",
+    "metric": "score",
+    "delta": 8.074000000000002,
+    "positive": 5,
+    "low": 6.65,
+    "high": 10.444000000000003
+  },
+  {
+    "reference": "Base-3M",
+    "metric": "survival",
+    "delta": 239.668,
+    "positive": 5,
+    "low": 198.296,
+    "high": 285.044
+  },
+  {
+    "reference": "Base-3M",
+    "metric": "efficiency",
+    "delta": 3.471575469277723,
+    "positive": 5,
+    "low": 1.5444645715589729,
+    "high": 6.4905653512451025
+  },
+  {
+    "reference": "Base-3M",
+    "metric": "reach40",
+    "delta": 0.248,
+    "positive": 5,
+    "low": 0.188,
+    "high": 0.31600000000000006
+  },
+  {
+    "reference": "Base-3M",
+    "metric": "reach50",
+    "delta": 0.29,
+    "positive": 5,
+    "low": 0.22599999999999998,
+    "high": 0.366
+  },
+  {
+    "reference": "Base-3M",
+    "metric": "reach60",
+    "delta": 0.17200000000000001,
+    "positive": 5,
+    "low": 0.138,
+    "high": 0.20400000000000001
+  },
+  {
+    "reference": "Base-3M",
+    "metric": "body",
+    "delta": -0.010000000000000009,
+    "positive": 2,
+    "low": -0.03400000000000003,
+    "high": 0.01200000000000001
+  },
+  {
+    "reference": "Base-3M",
+    "metric": "wall",
+    "delta": -0.014000000000000004,
+    "positive": 1,
+    "low": -0.034,
+    "high": 0.013999999999999995
+  },
+  {
+    "reference": "Base-3M",
+    "metric": "loop",
+    "delta": 0.023999999999999997,
+    "positive": 5,
+    "low": 0.012,
+    "high": 0.041999999999999996
+  },
+  {
+    "reference": "Base-3M",
+    "metric": "occupancy",
+    "delta": 0.02018500000000001,
+    "positive": 5,
+    "low": 0.016625000000000032,
+    "high": 0.026109999999999987
+  },
+  {
+    "reference": "Base-3M",
+    "metric": "forced",
+    "delta": 60.8,
+    "positive": 5,
+    "low": 54.0,
+    "high": 67.8
+  }
+]
