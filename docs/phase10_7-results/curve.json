@@ -1,0 +1,282 @@
+[
+  {
+    "method": "AS1",
+    "step": 100000,
+    "score": 8.824,
+    "survival": 407.66,
+    "moving": null
+  },
+  {
+    "method": "AS1",
+    "step": 200000,
+    "score": 17.688,
+    "survival": 339.072,
+    "moving": null
+  },
+  {
+    "method": "AS1",
+    "step": 300000,
+    "score": 16.844,
+    "survival": 323.42,
+    "moving": 14.452
+  },
+  {
+    "method": "AS1",
+    "step": 400000,
+    "score": 17.756,
+    "survival": 333.74,
+    "moving": 17.429333333333332
+  },
+  {
+    "method": "AS1",
+    "step": 500000,
+    "score": 17.748,
+    "survival": 331.0,
+    "moving": 17.449333333333335
+  },
+  {
+    "method": "AS1",
+    "step": 600000,
+    "score": 29.703999999999997,
+    "survival": 625.82,
+    "moving": 21.736
+  },
+  {
+    "method": "AS1",
+    "step": 700000,
+    "score": 34.64,
+    "survival": 706.624,
+    "moving": 27.364
+  },
+  {
+    "method": "AS1",
+    "step": 800000,
+    "score": 35.548,
+    "survival": 656.14,
+    "moving": 33.297333333333334
+  },
+  {
+    "method": "AS1",
+    "step": 900000,
+    "score": 38.892,
+    "survival": 722.372,
+    "moving": 36.36
+  },
+  {
+    "method": "AS1",
+    "step": 1000000,
+    "score": 41.076,
+    "survival": 770.752,
+    "moving": 38.50533333333333
+  },
+  {
+    "method": "AS1",
+    "step": 1100000,
+    "score": 39.044,
+    "survival": 735.4680000000001,
+    "moving": 39.67066666666667
+  },
+  {
+    "method": "AS1",
+    "step": 1200000,
+    "score": 39.876,
+    "survival": 751.816,
+    "moving": 39.998666666666665
+  },
+  {
+    "method": "AS1",
+    "step": 1300000,
+    "score": 41.664,
+    "survival": 785.288,
+    "moving": 40.19466666666666
+  },
+  {
+    "method": "AS1",
+    "step": 1400000,
+    "score": 40.352,
+    "survival": 746.108,
+    "moving": 40.63066666666666
+  },
+  {
+    "method": "AS1",
+    "step": 1500000,
+    "score": 42.788,
+    "survival": 824.02,
+    "moving": 41.60133333333333
+  },
+  {
+    "method": "AS1",
+    "step": 1600000,
+    "score": 41.152,
+    "survival": 760.352,
+    "moving": 41.43066666666667
+  },
+  {
+    "method": "AS1",
+    "step": 1700000,
+    "score": 41.635999999999996,
+    "survival": 798.744,
+    "moving": 41.858666666666664
+  },
+  {
+    "method": "AS1",
+    "step": 1800000,
+    "score": 45.044000000000004,
+    "survival": 852.676,
+    "moving": 42.61066666666667
+  },
+  {
+    "method": "AS1",
+    "step": 1900000,
+    "score": 43.275999999999996,
+    "survival": 812.984,
+    "moving": 43.318666666666665
+  },
+  {
+    "method": "AS1",
+    "step": 2000000,
+    "score": 45.672000000000004,
+    "survival": 885.952,
+    "moving": 44.664
+  },
+  {
+    "method": "AS2",
+    "step": 100000,
+    "score": 7.78,
+    "survival": 408.336,
+    "moving": null
+  },
+  {
+    "method": "AS2",
+    "step": 200000,
+    "score": 18.768,
+    "survival": 367.86,
+    "moving": null
+  },
+  {
+    "method": "AS2",
+    "step": 300000,
+    "score": 19.684,
+    "survival": 350.428,
+    "moving": 15.410666666666668
+  },
+  {
+    "method": "AS2",
+    "step": 400000,
+    "score": 14.636,
+    "survival": 302.07599999999996,
+    "moving": 17.696
+  },
+  {
+    "method": "AS2",
+    "step": 500000,
+    "score": 20.692,
+    "survival": 396.75600000000003,
+    "moving": 18.337333333333333
+  },
+  {
+    "method": "AS2",
+    "step": 600000,
+    "score": 30.112,
+    "survival": 634.588,
+    "moving": 21.813333333333333
+  },
+  {
+    "method": "AS2",
+    "step": 700000,
+    "score": 35.244,
+    "survival": 695.244,
+    "moving": 28.682666666666666
+  },
+  {
+    "method": "AS2",
+    "step": 800000,
+    "score": 38.604,
+    "survival": 748.504,
+    "moving": 34.653333333333336
+  },
+  {
+    "method": "AS2",
+    "step": 900000,
+    "score": 40.144,
+    "survival": 742.924,
+    "moving": 37.99733333333333
+  },
+  {
+    "method": "AS2",
+    "step": 1000000,
+    "score": 39.692,
+    "survival": 742.396,
+    "moving": 39.48
+  },
+  {
+    "method": "AS2",
+    "step": 1100000,
+    "score": 39.292,
+    "survival": 742.508,
+    "moving": 39.70933333333333
+  },
+  {
+    "method": "AS2",
+    "step": 1200000,
+    "score": 43.808,
+    "survival": 820.6039999999999,
+    "moving": 40.93066666666667
+  },
+  {
+    "method": "AS2",
+    "step": 1300000,
+    "score": 39.34,
+    "survival": 744.768,
+    "moving": 40.81333333333333
+  },
+  {
+    "method": "AS2",
+    "step": 1400000,
+    "score": 43.568,
+    "survival": 808.676,
+    "moving": 42.23866666666667
+  },
+  {
+    "method": "AS2",
+    "step": 1500000,
+    "score": 43.012,
+    "survival": 787.1,
+    "moving": 41.973333333333336
+  },
+  {
+    "method": "AS2",
+    "step": 1600000,
+    "score": 42.884,
+    "survival": 815.508,
+    "moving": 43.154666666666664
+  },
+  {
+    "method": "AS2",
+    "step": 1700000,
+    "score": 43.328,
+    "survival": 799.9,
+    "moving": 43.074666666666666
+  },
+  {
+    "method": "AS2",
+    "step": 1800000,
+    "score": 43.827999999999996,
+    "survival": 796.992,
+    "moving": 43.346666666666664
+  },
+  {
+    "method": "AS2",
+    "step": 1900000,
+    "score": 43.64,
+    "survival": 801.184,
+    "moving": 43.59866666666667
+  },
+  {
+    "method": "AS2",
+    "step": 2000000,
+    "score": 43.972,
+    "survival": 824.2719999999999,
+    "moving": 43.81333333333333
+  }
+]

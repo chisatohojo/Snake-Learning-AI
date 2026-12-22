@@ -106,7 +106,7 @@ def space(body):
     return free, bool(neighbors(reached) & BITS[body[-1]]), free < 400-len(body)
 
 
-def paths(env, seed, scorer, modes=range(4)):
+def paths(env, seed, scorer, modes=range(4), *, observe_base=None):
     """A shared prefix has exactly the same simulator, food RNG and visit history."""
     traces, ends = {}, {}
 
@@ -117,6 +117,8 @@ def paths(env, seed, scorer, modes=range(4)):
             origin = visit(history, body, game.direction, int(obs[2].argmax()), game.steps)
             bs = candidates(obs, game.steps_without_food)
             actions, values = decide(bs, scorer.infer(bs), origin >= 0)
+            if observe_base is not None and 0 in active:
+                observe_base(bs, values)
             fields = (origin, len(body), *space(body))
             groups = defaultdict(list)
             for mode in active:

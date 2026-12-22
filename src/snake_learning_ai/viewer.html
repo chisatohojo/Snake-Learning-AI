@@ -666,7 +666,8 @@ function interventionTrack(track){
   })
   const f={body,direction,food,action,branches,origin,tail,free,lost:previous&&!tail,
    skip:r.includes(1)&&r[action]!==1,trapped:r.every(x=>x===-1),repeat:origin>=0,
-   low:low.some(Boolean),changed:action!==raw,clamped:mid!==raw,escaped:mid!==action,raw,mid}
+   low:low.some(Boolean),changed:action!==raw,clamped:mid!==raw,escaped:mid!==action,raw,mid,
+   sensitivity:track.sensitivity?.[i],orderChange:track.sensitivity?.[i]?.some(a=>a!==raw)}
   previous=tail
   if(r[action]!==-1)body=[branches[action].head,...(r[action]===1?body:body.slice(0,-1))]
   return f
@@ -681,24 +682,29 @@ function interventionTrack(track){
 }
 function modePair(){
  const left=el("asModel"),right=el("asStep")
+ const variants=["F0 標準","F1 下限","F2 循環脱出","F3 併用"]
+ if(!clip.paths)clip.paths=clip.frames
  for(const menu of [left,right]){
-  menu.replaceChildren(...["F0 標準","F1 下限","F2 循環脱出","F3 併用"].map((x,i)=>new Option(x,"F"+i)))
+  menu.replaceChildren(...clip.paths.map(t=>new Option((t.model?t.model+" ":"")+variants[+t.label[1]],t.key||t.label)))
   menu.setAttribute("aria-label",menu===left?"上段の方策":"下段の方策")
  }
- left.value="F0";right.value=clip.right
+ left.value=clip.left||"F0";right.value=clip.right
  const change=at=>{
   asStop()
-  clip.frames=[left,right].map(menu=>interventionTrack(clip.paths.find(t=>t.label===menu.value)))
+  clip.frames=[left,right].map(menu=>{
+    const t=clip.paths.find(x=>(x.key||x.label)===menu.value)
+    return interventionTrack({...t,frames:t.frames??clip.paths[t.ref].frames})
+  })
   const [a,b]=clip.frames
   const signed=v=>v>0?"+"+v:String(v)
-  el("asSummary").textContent=clip.example+" ・ AS1-"+clip.trial+" ・ "+clip.transition/10000+"万 ・ seed "+clip.seed+
+  const trial=clip.cross?"試行 "+clip.trial:"AS1-"+clip.trial+" ・ "+clip.transition/10000+"万"
+  el("asSummary").textContent=clip.example+" ・ "+trial+" ・ seed "+clip.seed+
    "　下段−上段 "+signed(b.score-a.score)+"点 / 生存 "+signed(b.life-a.life)+"手"
   clip.steps=Math.max(...clip.frames.map(t=>t.frames.length))
   dualBoards(at)
  }
- if(!clip.paths)clip.paths=clip.frames
  left.onchange=right.onchange=()=>change(index)
- change(0)
+ change(clip.focus??0)
 }
 function dualShow(i){
  index=Math.min(Math.max(i,0),clip.steps-1)
@@ -712,7 +718,8 @@ function dualShow(i){
    j===track.frames.length-1?(reasons[track.end]||"追跡上限"):""].filter(Boolean)
   if(clip.interventions)flags.push(...[f.cycleStart?"循環開始":"",f.firstRepeat?"初回再訪":"",
    f.clamped?"下限介入":"",f.escaped?"餌取得介入":"",index>j?"終了済み":""].filter(Boolean))
-  el("track"+k).textContent=track.label+"　"+(f.body.length-3)+" 点・体長 "+f.body.length+"　"+flags.join(" / ")+"　"+(j+1)+" 手目"
+  if(f.sensitivity)flags.push("診断のみ　順序ゼロ "+turns[f.sensitivity[0]]+"・反転 "+turns[f.sensitivity[1]])
+  el("track"+k).textContent=(track.model?track.model+" ":"")+track.label+"　"+(f.body.length-3)+" 点・体長 "+f.body.length+"　"+flags.join(" / ")+"　"+(j+1)+" 手目"
   ;[f,...f.branches].forEach((b,n)=>{
    const id="dual"+k+n,chosen=n===f.action+1
    const body=(!n||b.r===-1)?f.body:[b.head,...(b.r===1?f.body:f.body.slice(0,-1))]
@@ -768,6 +775,10 @@ function dualBoards(atStep){
  if(clip.interventions){
   if(!el("asChange"))el("asLow").insertAdjacentHTML("afterend",'<button id="asStart"></button><button id="asVisit"></button><button id="asChange"></button>')
   buttons.push(["asStart","cycleStart","循環開始"],["asVisit","firstRepeat","初回再訪"],["asChange","changed","次の介入"])
+  if(clip.cross){
+   if(!el("asEscape"))el("asChange").insertAdjacentHTML("afterend",'<button id="asEscape"></button><button id="asOrder"></button><small>数字は成長しない場合の最短解放手数</small>')
+   buttons.push(["asEscape","escaped","循環脱出"],["asOrder","orderChange","順序入力で選択差"])
+  }
  }
  for(const [id,key,label] of buttons){
   const at=Array.from({length:clip.steps},(_,j)=>j).filter(j=>clip.frames.some(t=>t.frames[j]?.[key]))

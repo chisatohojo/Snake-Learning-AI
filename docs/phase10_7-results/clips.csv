@@ -1,0 +1,10 @@
+condition,cross,interventions,trial,transition,seed,steps,score,example,left,right,focus
+AS pair,True,True,B,2000000,2000042,1234,62,AS1 のみ全方向衝突,AS1-2-F0,AS2-2-F0,1226
+AS pair,True,True,B,2000000,2000073,1256,61,循環脱出・得点増,AS2-2-F0,AS2-2-F2,0
+AS pair,True,True,C,2000000,2000029,1640,62,AS2-C 100万→200万,AS2-1-F0,AS2-2-F0,0
+AS pair,True,True,E,2000000,2000013,1469,73,AS2 最高得点,AS1-2-F0,AS2-2-F0,0
+AS pair,True,True,E,2000000,2000013,1469,73,AS2 高体長,AS1-2-F0,AS2-2-F0,1399
+AS pair,True,True,E,2000000,2000013,1469,73,順序面を変えると選択が変わる例,AS1-2-F0,AS2-2-F0,1463
+AS pair,True,True,E,2000000,2000056,1336,58,AS2-E 100万→200万,AS2-1-F0,AS2-2-F0,0
+AS pair,True,True,E,2000000,2000081,1800,75,AS1 最高得点,AS1-2-F0,AS2-2-F0,0
+AS pair,True,True,E,2000000,2000087,1579,65,AS2 のみ全方向衝突,AS1-2-F0,AS2-2-F0,1571

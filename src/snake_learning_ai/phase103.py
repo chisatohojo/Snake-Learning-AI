@@ -1,4 +1,4 @@
-"""Continue AS1 only. Training identity and the external stopping point are independent."""
+"""Continue one Afterstate family. Training identity and external stop are independent."""
 import argparse
 from contextlib import contextmanager
 import gc
@@ -96,7 +96,16 @@ def partial_result(part,seeds):
 class Extension:
     """A fixed 1M extension. Only paths, plan and stop counters vary between phases."""
 
-    def __init__(self, root, plan, previous):
+    def __init__(self, root, plan, previous, *, method="AS1"):
+        if method not in old.CHANNELS or plan.get("method","AS1") != method:
+            raise ValueError("Extension method mismatch")
+        self.method = method
+        self.channels = old.CHANNELS[method]
+        self.parameters = {"AS1":244097, "AS2":244385}[method]
+        if plan["seeds"] != {method+"-"+k:v for k,v in old.SEEDS.items()}:
+            raise ValueError("Invalid family or training seeds")
+        if previous is not old and previous.PLAN["seeds"] != plan["seeds"]:
+            raise ValueError("Source family mismatch")
         self.root, self.plan, self.previous = root, plan, previous
         self.source = previous.ROOT
         self.origin = old.LIMIT if previous is old else previous.STOP
@@ -107,8 +116,15 @@ class Extension:
         self.steps = range(self.start+self.period, self.stop+1, self.period)
         assert self.start == self.origin and self.budget == 1_000_000
         assert self.period == 100_000 and plan["checkpoint_interval"] == 10_000
-        assert all(plan[k] == PLAN[k] for k in ("seeds","save_mib","early_mib","reserve_mib",
+        assert all(plan[k] == PLAN[k] for k in ("save_mib","early_mib","reserve_mib",
                    "recovery_mib","recovery_samples","sample_seconds","additional"))
+
+    def validate(self,name,config,network):
+        if name not in self.names or config!=old.config(name) or config["method"]!=self.method:
+            raise ValueError("Afterstate identity mismatch")
+        if (network[0].in_channels!=self.channels or
+                sum(x.numel() for x in network.parameters())!=self.parameters):
+            raise ValueError("Afterstate architecture mismatch")
 
     def checkpoint(self,name,step):
         if name not in self.names or not self.start<=step<=self.stop:
@@ -120,7 +136,9 @@ class Extension:
         if name not in self.names:
             raise ValueError(name)
         if step<=self.start:
-            return self.previous.load(name,step)
+            model = self.previous.load(name,step)
+            self.validate(name,old.config(name),model)
+            return model
         if step not in self.steps:
             raise ValueError(step)
         saved = load_state(self.root/name/"models"/f"model-{step:07d}.pt")
@@ -128,6 +146,7 @@ class Extension:
             name,self.names[name],step,old.config(name))
         model = old.cnn_network(saved["config"])
         model.load_state_dict(saved["online"])
+        self.validate(name,saved["config"],model)
         return model.cuda().eval().requires_grad_(False)
 
 
@@ -135,7 +154,7 @@ class Extension:
         prior = read(self.source/"design.json")
         protocol = load_protocol()
         assert prior["protocol"]==protocol.settings and prior["plan"]==self.previous.PLAN
-        assert self.names=={"AS1-"+k:v for k,v in old.SEEDS.items()}
+        assert self.names=={self.method+"-"+k:v for k,v in old.SEEDS.items()}
         assert self.budget*len(self.names)==self.plan["additional"] and self.origin==self.start
         for key,split in (("development","development"),("fixed","comparison")):
             s = protocol.seeds(split)
@@ -157,10 +176,15 @@ class Extension:
 
     @contextmanager
     def restore(self,p,name,step):
+        path = self.checkpoint(name,step)
         guard(p,1024)
         t = old.trainer(name)
         try:
-            t.restore(self.checkpoint(name,step))
+            t.restore(path)
+            self.validate(name,t.config,t.online)
+            self.validate(name,t.config,t.target)
+            if t.channels!=self.channels or t.seed!=self.names[name]:
+                raise ValueError("Restored trainer mismatch")
             assert t.steps==step and t.attempts==1+(step-10000)//4
             assert t.attempts==t.updates+t.skipped and t.config==old.config(name)
             yield t
@@ -177,7 +201,8 @@ class Extension:
 
 
     def preflight(self,p):
-        p.stage("test",total_trials=5,total_transitions=self.plan["additional"],total_evaluations=3000,
+        p.stage("test",total_trials=5,total_transitions=self.plan["additional"],
+                total_evaluations=self.plan.get("evaluations",3000),method=self.method+" DDQN",
                 detail="元設定・復元元と評価条件を照合")
         spec = self.design()
         path = self.root/"design.json"
@@ -196,7 +221,7 @@ class Extension:
                 former = read(self.source/name/"finished.json")
                 assert all(former[k]==v for k,v in t.checkpoint_extra().items())
                 assert former["updates"]==t.updates==1+(self.start-10000)//4
-                assert sum(x.numel() for x in t.online.parameters())==244097
+                assert sum(x.numel() for x in t.online.parameters())==self.parameters
                 torch.testing.assert_close(t.online.state_dict(),load_state(self.source/name/"models"/f"model-{self.start:07d}.pt")["online"],
                                            check_device=False,atol=0,rtol=0)
                 g = t.env.unwrapped._game
@@ -280,7 +305,7 @@ class Extension:
         checkpoints = folder/"checkpoints"
         previous = sorted(checkpoints.glob("step-*.json"))
         step = read(previous[-1])["step"] if previous else self.start
-        p.stage("test",trial=name,seed=self.names[name],method="AS1 DDQN",checkpoint=str(self.checkpoint(name,step)),
+        p.stage("test",trial=name,seed=self.names[name],method=self.method+" DDQN",checkpoint=str(self.checkpoint(name,step)),
                 detail=f"完全復元 {step:,}",**self.counters(i,step))
         earlier = sum(read(self.root/n/"finished.json")["seconds"] for n in list(self.names)[:i])
         total = 0.
@@ -309,7 +334,8 @@ class Extension:
                     c = self.counters(i,t.steps)
                     speed = (chunk+1)*250/elapsed
                     avg = c["transitions"]/(earlier+total+elapsed)
-                    eta = (self.plan["additional"]-c["transitions"])*(1/avg+.00015)
+                    eta = ((self.plan["additional"]-c["transitions"])*(1/avg+.00015)
+                           + self.plan.get("post_train_eta_s",0))
                     inf,teach = 3*t.greedy.calls,192*t.updates
                     latest = p.state.get("latest_score")
                     label = "—" if latest is None else f"{latest:.2f}"

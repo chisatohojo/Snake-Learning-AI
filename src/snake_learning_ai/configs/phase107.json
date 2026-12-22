@@ -1,0 +1,18 @@
+{
+  "base": "558de129f92b4d815204bbaf1633b2a318c6a5d0",
+  "method": "AS2",
+  "seeds": {"AS2-A":1729,"AS2-B":2718,"AS2-C":3141,"AS2-D":5772,"AS2-E":7919},
+  "start": 1000000, "stop": 2000000, "additional": 5000000,
+  "checkpoint_interval": 10000, "model_interval": 100000,
+  "development": [1000000,1000049], "fixed": [2000000,2000099], "evaluations":6500,
+  "train_policy":"F0", "development_policy":"F0",
+  "fixed_protocol":"phase10_6 F0 F1 F2 F3, per-episode intervention through termination",
+  "primary":["AS2 2M F0 - AS1 2M F0","AS2 2M F0 - AS2 1M F0"],
+  "bootstrap":{"seed":107010,"draws":50000,"unit":"paired training seed"},
+  "thresholds":[30,35,40,45,50],
+  "reach":[30,40,50,60,70,80,90,100],
+  "order_probe":"AS2 fixed F0 all decisions, raw/zero/reversed after generating real candidates, nonterminal U",
+  "dynamic":"F0 all 4 model groups at every tenth decision starting at 0, 50 moves, current body release approximation",
+  "reserve_mib":4096, "early_mib":1536, "recovery_mib":768, "save_mib":768,
+  "recovery_samples":3, "sample_seconds":5, "post_train_eta_s":1500
+}

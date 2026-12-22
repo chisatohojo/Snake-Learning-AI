@@ -1,0 +1,240 @@
+[
+  {
+    "contrast": "AS1 F0 2M-1M",
+    "delta": 3.154,
+    "lo": 0.8859999999999998,
+    "hi": 4.720000000000001,
+    "positive": 4
+  },
+  {
+    "contrast": "AS2 F0 2M-1M",
+    "delta": 3.9879999999999995,
+    "lo": -0.12200000000000033,
+    "hi": 7.547999999999999,
+    "positive": 4
+  },
+  {
+    "contrast": "AS2-AS1 1M F0",
+    "delta": -0.12200000000000003,
+    "lo": -3.7079999999999997,
+    "hi": 3.0460000000000003,
+    "positive": 3
+  },
+  {
+    "contrast": "AS2-AS1 2M F0",
+    "delta": 0.712,
+    "lo": -0.924,
+    "hi": 2.468,
+    "positive": 3
+  },
+  {
+    "contrast": "AS1 F1 2M-1M",
+    "delta": 3.12,
+    "lo": 0.8859999999999998,
+    "hi": 4.686,
+    "positive": 4
+  },
+  {
+    "contrast": "AS2 F1 2M-1M",
+    "delta": 3.9919999999999995,
+    "lo": -0.12400000000000029,
+    "hi": 7.552,
+    "positive": 4
+  },
+  {
+    "contrast": "AS2-AS1 1M F1",
+    "delta": -0.15000000000000008,
+    "lo": -3.7360000000000007,
+    "hi": 3.054,
+    "positive": 3
+  },
+  {
+    "contrast": "AS1 1M F1-F0",
+    "delta": 0.034,
+    "lo": 0.0,
+    "hi": 0.10200000000000001,
+    "positive": 1
+  },
+  {
+    "contrast": "AS2 1M F1-F0",
+    "delta": 0.006,
+    "lo": 0.0,
+    "hi": 0.014000000000000002,
+    "positive": 2
+  },
+  {
+    "contrast": "AS2-AS1 1M F1-F0",
+    "delta": -0.028,
+    "lo": -0.096,
+    "hi": 0.012,
+    "positive": 1
+  },
+  {
+    "contrast": "AS2-AS1 2M F1",
+    "delta": 0.722,
+    "lo": -0.9200000000000002,
+    "hi": 2.476,
+    "positive": 3
+  },
+  {
+    "contrast": "AS1 2M F1-F0",
+    "delta": 0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "positive": 0
+  },
+  {
+    "contrast": "AS2 2M F1-F0",
+    "delta": 0.01,
+    "lo": 0.0,
+    "hi": 0.026000000000000002,
+    "positive": 2
+  },
+  {
+    "contrast": "AS2-AS1 2M F1-F0",
+    "delta": 0.01,
+    "lo": 0.0,
+    "hi": 0.026000000000000002,
+    "positive": 2
+  },
+  {
+    "contrast": "AS1 F2 2M-1M",
+    "delta": 3.816,
+    "lo": 1.512,
+    "hi": 5.612,
+    "positive": 4
+  },
+  {
+    "contrast": "AS2 F2 2M-1M",
+    "delta": 4.36,
+    "lo": 3.134,
+    "hi": 5.636000000000001,
+    "positive": 5
+  },
+  {
+    "contrast": "AS2-AS1 1M F2",
+    "delta": 0.5,
+    "lo": -1.4260000000000002,
+    "hi": 2.1079999999999997,
+    "positive": 3
+  },
+  {
+    "contrast": "AS1 1M F2-F0",
+    "delta": 0.7959999999999999,
+    "lo": 0.296,
+    "hi": 1.2959999999999998,
+    "positive": 4
+  },
+  {
+    "contrast": "AS2 1M F2-F0",
+    "delta": 1.418,
+    "lo": 0.242,
+    "hi": 3.034,
+    "positive": 4
+  },
+  {
+    "contrast": "AS2-AS1 1M F2-F0",
+    "delta": 0.622,
+    "lo": -0.938,
+    "hi": 2.282,
+    "positive": 3
+  },
+  {
+    "contrast": "AS2-AS1 2M F2",
+    "delta": 1.044,
+    "lo": -0.9039999999999999,
+    "hi": 2.912,
+    "positive": 3
+  },
+  {
+    "contrast": "AS1 2M F2-F0",
+    "delta": 1.458,
+    "lo": 0.712,
+    "hi": 1.954,
+    "positive": 4
+  },
+  {
+    "contrast": "AS2 2M F2-F0",
+    "delta": 1.79,
+    "lo": 0.314,
+    "hi": 4.290000000000001,
+    "positive": 4
+  },
+  {
+    "contrast": "AS2-AS1 2M F2-F0",
+    "delta": 0.332,
+    "lo": -1.206,
+    "hi": 2.54,
+    "positive": 2
+  },
+  {
+    "contrast": "AS1 F3 2M-1M",
+    "delta": 3.782,
+    "lo": 1.512,
+    "hi": 5.577999999999999,
+    "positive": 4
+  },
+  {
+    "contrast": "AS2 F3 2M-1M",
+    "delta": 4.366,
+    "lo": 3.144,
+    "hi": 5.632,
+    "positive": 5
+  },
+  {
+    "contrast": "AS2-AS1 1M F3",
+    "delta": 0.472,
+    "lo": -1.4540000000000002,
+    "hi": 2.116,
+    "positive": 3
+  },
+  {
+    "contrast": "AS1 1M F3-F0",
+    "delta": 0.83,
+    "lo": 0.364,
+    "hi": 1.2959999999999998,
+    "positive": 5
+  },
+  {
+    "contrast": "AS2 1M F3-F0",
+    "delta": 1.424,
+    "lo": 0.25,
+    "hi": 3.036,
+    "positive": 4
+  },
+  {
+    "contrast": "AS2-AS1 1M F3-F0",
+    "delta": 0.5940000000000001,
+    "lo": -0.93,
+    "hi": 2.254,
+    "positive": 3
+  },
+  {
+    "contrast": "AS2-AS1 2M F3",
+    "delta": 1.056,
+    "lo": -0.8899999999999999,
+    "hi": 2.9259999999999997,
+    "positive": 3
+  },
+  {
+    "contrast": "AS1 2M F3-F0",
+    "delta": 1.458,
+    "lo": 0.712,
+    "hi": 1.954,
+    "positive": 4
+  },
+  {
+    "contrast": "AS2 2M F3-F0",
+    "delta": 1.802,
+    "lo": 0.324,
+    "hi": 4.296,
+    "positive": 4
+  },
+  {
+    "contrast": "AS2-AS1 2M F3-F0",
+    "delta": 0.344,
+    "lo": -1.198,
+    "hi": 2.5479999999999996,
+    "positive": 2
+  }
+]

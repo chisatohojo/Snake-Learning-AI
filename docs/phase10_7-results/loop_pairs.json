@@ -1,0 +1,386 @@
+[
+  {
+    "m": 1,
+    "letter": "all",
+    "category": "neither",
+    "n": 463,
+    "delta": 1.144708423326134,
+    "contribution": 1.06
+  },
+  {
+    "m": 1,
+    "letter": "all",
+    "category": "AS1_only",
+    "n": 12,
+    "delta": 40,
+    "contribution": 0.96
+  },
+  {
+    "m": 1,
+    "letter": "all",
+    "category": "AS2_only",
+    "n": 25,
+    "delta": -42.84,
+    "contribution": -2.142
+  },
+  {
+    "m": 1,
+    "letter": "all",
+    "category": "both",
+    "n": 0,
+    "delta": null,
+    "contribution": 0.0
+  },
+  {
+    "m": 1,
+    "letter": "A",
+    "category": "neither",
+    "n": 93,
+    "delta": 2.6774193548387095,
+    "contribution": 2.49
+  },
+  {
+    "m": 1,
+    "letter": "A",
+    "category": "AS1_only",
+    "n": 6,
+    "delta": 34.833333333333336,
+    "contribution": 2.09
+  },
+  {
+    "m": 1,
+    "letter": "A",
+    "category": "AS2_only",
+    "n": 1,
+    "delta": -50,
+    "contribution": -0.5
+  },
+  {
+    "m": 1,
+    "letter": "A",
+    "category": "both",
+    "n": 0,
+    "delta": null,
+    "contribution": 0.0
+  },
+  {
+    "m": 1,
+    "letter": "B",
+    "category": "neither",
+    "n": 96,
+    "delta": 2.0729166666666665,
+    "contribution": 1.99
+  },
+  {
+    "m": 1,
+    "letter": "B",
+    "category": "AS1_only",
+    "n": 3,
+    "delta": 44,
+    "contribution": 1.32
+  },
+  {
+    "m": 1,
+    "letter": "B",
+    "category": "AS2_only",
+    "n": 1,
+    "delta": -35,
+    "contribution": -0.35
+  },
+  {
+    "m": 1,
+    "letter": "B",
+    "category": "both",
+    "n": 0,
+    "delta": null,
+    "contribution": 0.0
+  },
+  {
+    "m": 1,
+    "letter": "C",
+    "category": "neither",
+    "n": 84,
+    "delta": -2.0238095238095237,
+    "contribution": -1.7
+  },
+  {
+    "m": 1,
+    "letter": "C",
+    "category": "AS1_only",
+    "n": 2,
+    "delta": 49.5,
+    "contribution": 0.99
+  },
+  {
+    "m": 1,
+    "letter": "C",
+    "category": "AS2_only",
+    "n": 14,
+    "delta": -44.285714285714285,
+    "contribution": -6.2
+  },
+  {
+    "m": 1,
+    "letter": "C",
+    "category": "both",
+    "n": 0,
+    "delta": null,
+    "contribution": 0.0
+  },
+  {
+    "m": 1,
+    "letter": "D",
+    "category": "neither",
+    "n": 97,
+    "delta": 1.556701030927835,
+    "contribution": 1.51
+  },
+  {
+    "m": 1,
+    "letter": "D",
+    "category": "AS1_only",
+    "n": 1,
+    "delta": 40,
+    "contribution": 0.4
+  },
+  {
+    "m": 1,
+    "letter": "D",
+    "category": "AS2_only",
+    "n": 2,
+    "delta": -38,
+    "contribution": -0.76
+  },
+  {
+    "m": 1,
+    "letter": "D",
+    "category": "both",
+    "n": 0,
+    "delta": null,
+    "contribution": 0.0
+  },
+  {
+    "m": 1,
+    "letter": "E",
+    "category": "neither",
+    "n": 93,
+    "delta": 1.086021505376344,
+    "contribution": 1.01
+  },
+  {
+    "m": 1,
+    "letter": "E",
+    "category": "AS1_only",
+    "n": 0,
+    "delta": null,
+    "contribution": 0.0
+  },
+  {
+    "m": 1,
+    "letter": "E",
+    "category": "AS2_only",
+    "n": 7,
+    "delta": -41.42857142857143,
+    "contribution": -2.9
+  },
+  {
+    "m": 1,
+    "letter": "E",
+    "category": "both",
+    "n": 0,
+    "delta": null,
+    "contribution": 0.0
+  },
+  {
+    "m": 2,
+    "letter": "all",
+    "category": "neither",
+    "n": 460,
+    "delta": 1.0130434782608695,
+    "contribution": 0.932
+  },
+  {
+    "m": 2,
+    "letter": "all",
+    "category": "AS1_only",
+    "n": 19,
+    "delta": 41.10526315789474,
+    "contribution": 1.562
+  },
+  {
+    "m": 2,
+    "letter": "all",
+    "category": "AS2_only",
+    "n": 21,
+    "delta": -42.42857142857143,
+    "contribution": -1.782
+  },
+  {
+    "m": 2,
+    "letter": "all",
+    "category": "both",
+    "n": 0,
+    "delta": null,
+    "contribution": 0.0
+  },
+  {
+    "m": 2,
+    "letter": "A",
+    "category": "neither",
+    "n": 94,
+    "delta": 2.106382978723404,
+    "contribution": 1.98
+  },
+  {
+    "m": 2,
+    "letter": "A",
+    "category": "AS1_only",
+    "n": 4,
+    "delta": 36,
+    "contribution": 1.44
+  },
+  {
+    "m": 2,
+    "letter": "A",
+    "category": "AS2_only",
+    "n": 2,
+    "delta": -41,
+    "contribution": -0.82
+  },
+  {
+    "m": 2,
+    "letter": "A",
+    "category": "both",
+    "n": 0,
+    "delta": null,
+    "contribution": 0.0
+  },
+  {
+    "m": 2,
+    "letter": "B",
+    "category": "neither",
+    "n": 76,
+    "delta": 4.157894736842105,
+    "contribution": 3.16
+  },
+  {
+    "m": 2,
+    "letter": "B",
+    "category": "AS1_only",
+    "n": 8,
+    "delta": 43.25,
+    "contribution": 3.46
+  },
+  {
+    "m": 2,
+    "letter": "B",
+    "category": "AS2_only",
+    "n": 16,
+    "delta": -41.625,
+    "contribution": -6.66
+  },
+  {
+    "m": 2,
+    "letter": "B",
+    "category": "both",
+    "n": 0,
+    "delta": null,
+    "contribution": 0.0
+  },
+  {
+    "m": 2,
+    "letter": "C",
+    "category": "neither",
+    "n": 99,
+    "delta": -1.7676767676767677,
+    "contribution": -1.75
+  },
+  {
+    "m": 2,
+    "letter": "C",
+    "category": "AS1_only",
+    "n": 0,
+    "delta": null,
+    "contribution": 0.0
+  },
+  {
+    "m": 2,
+    "letter": "C",
+    "category": "AS2_only",
+    "n": 1,
+    "delta": -53,
+    "contribution": -0.53
+  },
+  {
+    "m": 2,
+    "letter": "C",
+    "category": "both",
+    "n": 0,
+    "delta": null,
+    "contribution": 0.0
+  },
+  {
+    "m": 2,
+    "letter": "D",
+    "category": "neither",
+    "n": 95,
+    "delta": -0.2631578947368421,
+    "contribution": -0.25
+  },
+  {
+    "m": 2,
+    "letter": "D",
+    "category": "AS1_only",
+    "n": 3,
+    "delta": 39,
+    "contribution": 1.17
+  },
+  {
+    "m": 2,
+    "letter": "D",
+    "category": "AS2_only",
+    "n": 2,
+    "delta": -45,
+    "contribution": -0.9
+  },
+  {
+    "m": 2,
+    "letter": "D",
+    "category": "both",
+    "n": 0,
+    "delta": null,
+    "contribution": 0.0
+  },
+  {
+    "m": 2,
+    "letter": "E",
+    "category": "neither",
+    "n": 96,
+    "delta": 1.5833333333333333,
+    "contribution": 1.52
+  },
+  {
+    "m": 2,
+    "letter": "E",
+    "category": "AS1_only",
+    "n": 4,
+    "delta": 43.5,
+    "contribution": 1.74
+  },
+  {
+    "m": 2,
+    "letter": "E",
+    "category": "AS2_only",
+    "n": 0,
+    "delta": null,
+    "contribution": 0.0
+  },
+  {
+    "m": 2,
+    "letter": "E",
+    "category": "both",
+    "n": 0,
+    "delta": null,
+    "contribution": 0.0
+  }
+]

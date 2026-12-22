@@ -6,6 +6,12 @@
 
 学習・評価・操作は本リポジトリの内部シミュレータ `SnakeGrid-v0` で完結します。外部ゲームへの応用、画面キャプチャー、外部入力制御は研究対象外です。Phase 8.0 の RGB 画像学習は実施しません。内部描画、RGB フレーム出力、O3 観測と既存テストは維持します。
 
+## Phase 10.7　身体順序を使うAS2の200万実遷移
+
+[検証レポート](docs/PHASE10_7_REPORT.md) · [開発評価](docs/phase10_7-results/learning.png) · [固定評価](docs/phase10_7-results/summary.csv) · [対応差](docs/phase10_7-results/intervals.csv) · [並列リプレイ](docs/phase10_7-results/viewer.html)
+
+200万実遷移の固定評価で、補助なしの平均はAS1が42.564点、AS2が43.276点でした。AS2に推論時の循環脱出を加えると45.066点、将来価値の下限制約も併用すると45.078点です。各条件は5試行×100環境seed。リプレイはHTMLを保存してブラウザーで開き、同一seedで上下の方式、学習時点、介入を選べます。盤面の数字は成長しない場合の最短解放手数です。
+
 ## Phase 10.6　保存済みAS1の推論時介入
 
 [検証レポート](docs/PHASE10_6_REPORT.md) · [固定評価](docs/phase10_6-results/summary.csv) · [得点分解](docs/phase10_6-results/components.png) · [並列リプレイ](docs/phase10_6-results/viewer.html)
