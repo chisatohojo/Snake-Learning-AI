@@ -1,0 +1,37 @@
+[
+  {
+    "name": "AS1-A",
+    "inactive": false,
+    "single": false,
+    "failed": false,
+    "nonfinite": false
+  },
+  {
+    "name": "AS1-B",
+    "inactive": false,
+    "single": false,
+    "failed": false,
+    "nonfinite": false
+  },
+  {
+    "name": "AS1-C",
+    "inactive": false,
+    "single": false,
+    "failed": false,
+    "nonfinite": false
+  },
+  {
+    "name": "AS1-D",
+    "inactive": false,
+    "single": false,
+    "failed": false,
+    "nonfinite": false
+  },
+  {
+    "name": "AS1-E",
+    "inactive": false,
+    "single": false,
+    "failed": false,
+    "nonfinite": false
+  }
+]

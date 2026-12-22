@@ -10,6 +10,7 @@ ROOT = Path("outputs/phase10_4")
 PUBLIC = Path("docs/phase10_4-results")
 PLAN = read(Path(__file__).with_name("configs")/"phase104.json")
 RUN = phase103.Extension(ROOT, PLAN, phase103)
+load = RUN.load
 NAMES, START, STOP, STEPS = RUN.names, RUN.start, RUN.stop, RUN.steps
 
 

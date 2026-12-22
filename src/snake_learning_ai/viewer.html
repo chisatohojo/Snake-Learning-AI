@@ -64,6 +64,8 @@ hr{border:0;border-top:1px solid #dce6e9;margin:16px 0}
 #after article{grid-template-columns:repeat(2,minmax(0,1fr));margin:14px 0}
 #after section{font-variant-numeric:tabular-nums;padding:14px}
 #after section.chosen{box-shadow:inset 0 0 0 3px #158574;background:#f5fffb}
+#after section.below{background:#fff0eb;outline:2px solid #c94a28;outline-offset:-5px}
+#after section.below strong{color:#962c14}
 #after canvas{max-width:318px;margin:0 auto 9px}
 #after h2{display:flex;justify-content:space-between}
 #afterSeek{width:100%;accent-color:#126453}
@@ -659,8 +661,10 @@ function dualShow(i){
    const id="dual"+k+n,chosen=n===f.action+1
    const body=(!n||b.r===-1)?f.body:[b.head,...(b.r===1?f.body:f.body.slice(0,-1))]
    drawSpace(id,{body,head:body[0],apple:b.food,direction:b.direction},true,el("asNumbers").checked)
+   const below=n&&b.u!=null&&b.u < -1
    el(id+"Board").parentNode.classList.toggle("chosen",chosen)
-   el(id+"Title").textContent=(n?turns[n-1]:"現在")+(chosen?" ◀ 選択":"")
+   el(id+"Board").parentNode.classList.toggle("below",!!below)
+   el(id+"Title").textContent=(n?turns[n-1]:"現在")+(chosen?" ◀ 選択":"")+(below?" ・ U下限割れ":"")
    el(id+"Info").innerHTML=n?"<b>Q "+b.q.toFixed(5)+"</b>報酬 "+b.r+" ・ "+(reasons[b.reason]||(b.r===1?"抽選前":"移動"))+
     "<br>U "+(b.u===null?"—":b.u.toFixed(5))+"<br>割引後 "+b.future.toFixed(5):
     "<b>"+turns[f.action]+"</b>この記録の結果 "+(clip.branch||clip.example.startsWith("見送り")?"追加 ":"")+track.score+" 点"
@@ -692,8 +696,8 @@ function dualSelect(){
    el("asBoards").append(box)
   }
  })
- if(!el("asLoop"))el("asDiff").insertAdjacentHTML("afterend",'<button id="asLoop"></button><button id="asTrap"></button>')
- for(const [id,key,label] of [["asFood","skip","見送り"],["asDiff","lost","退路喪失"],["asLoop","repeat","循環"],["asTrap","trapped","全方向衝突"]]){
+ if(!el("asLoop"))el("asDiff").insertAdjacentHTML("afterend",'<button id="asLoop"></button><button id="asTrap"></button><button id="asLow"></button>')
+ for(const [id,key,label] of [["asFood","skip","見送り"],["asDiff","lost","退路喪失"],["asLoop","repeat","循環"],["asTrap","trapped","全方向衝突"],["asLow","low","U下限割れ"]]){
   const at=Array.from({length:clip.steps},(_,j)=>j).filter(j=>clip.frames.some(t=>t.frames[j]?.[key]))
   el(id).textContent=label+" ("+at.length+")";el(id).disabled=!at.length
   el(id).onclick=()=>jump(at.find(j=>j>index)??at[0])

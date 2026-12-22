@@ -23,19 +23,19 @@ def source(step):
     return phase102.ROOT if step <= phase102.LIMIT else phase103.ROOT if step <= phase103.STOP else ROOT
 
 
-def base_traces(p, name):
+def base_traces(p, name, step=STOP):
     """Recover the missing Base paths and verify them against archived M0 digests."""
     wide = "Wide-" + name[-1]
-    saved = read(WIDE/"fixed"/f"{wide}-{STOP}.json")
+    saved = read(WIDE/"fixed"/f"{wide}-{step}.json")
     refs = [r for r in saved if r["evaluation"]=="M0"]
     assert [r["seed"] for r in refs] == list(load_protocol().seeds("comparison"))
-    model = agent(wide,"cuda",STOP)
+    model = agent(wide,"cuda",step)
     with model.wrapper(model.protocol.make_env()) as env:
         rows = []
         for ref in refs:
             guard(p,256)
             row = play(model,env,ref["seed"],"M0")
-            assert summarize_trace(row,STOP)==ref
+            assert summarize_trace(row,step)==ref
             rows.append(dict(ref,actions=row["actions"]))
         return rows
 

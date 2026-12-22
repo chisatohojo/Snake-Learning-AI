@@ -39,11 +39,11 @@ def match(before,after):
                    delta=r["food_eaten"]-l["food_eaten"])
 
 
-def sensitivity(fixed,details):
+def sensitivity(fixed,details,budgets=BUDGETS):
     stats,paired,changes = [],[],[]
     for trial in ("all",*NAMES):
         by_group = {}
-        for group in BUDGETS:
+        for group in budgets:
             rows = [r for r in fixed if r["group"]==group and trial in ("all",r["policy"])]
             by_group[group] = rows
             loops = [r for r in details if r["group"]==group and trial in ("all",r["trial"])]
@@ -58,7 +58,7 @@ def sensitivity(fixed,details):
                               opportunities=sum(r["opportunities"] for r in loops),
                               **{"mean_"+k:average(r[k] for r in loops) for k in
                                  ("period","length","start","area","duration","mean_q","mean_u")}))
-        for left,right in combinations(BUDGETS,2):
+        for left,right in combinations(budgets,2):
             matched = list(match(by_group[left],by_group[right]))
             if trial=="all":
                 paired.extend(dict(before=left,after=right,**r) for r in matched)
@@ -73,31 +73,33 @@ def sensitivity(fixed,details):
     return stats,paired,changes
 
 
-def cycles(fixed):
+def cycles(fixed,*,budgets=BUDGETS,root=ROOT,public=PUBLIC,emit=table,colors=COLORS):
     details,phases = [],[]
-    for group in BUDGETS:
+    for group in budgets:
         for name in NAMES:
-            data = read(ROOT/name/(group+"-cycles.json"))
+            data = read(root/name/(group+"-cycles.json"))
             details.extend(data["cycles"])
             phases.extend(data["phases"])
-    stats,paired,changes = sensitivity(fixed,details)
+    for r in phases:
+        r["bite_gap"] = r["q"]-r[f"q{r['bite']}"] if r["bite"] is not None else None
+    stats,paired,changes = sensitivity(fixed,details,budgets)
     for key,rows in (("cycles",details),("cycle_values",phases),("cycle_summary",stats),
                      ("matched",paired),("cycle_changes",changes)):
-        table(key,rows)
+        emit(key,rows)
     fig = Figure(figsize=(12,5),layout="constrained")
     x,y = fig.subplots(1,2)
     style(x,"Episodes with a loop  /  100 per training seed")
     style(y,"Fixed averages  /  sensitivity to excluding loops")
-    for i,(group,c) in enumerate(zip(BUDGETS,COLORS[1:])):
+    for i,(group,c) in enumerate(zip(budgets,colors[1:])):
         part = [r for r in stats if r["group"]==group]
-        x.bar([j+.25*(i-1) for j in range(5)],[r["loops"] for r in part[1:]],.24,color=c,label=group)
+        x.bar([j+.21*(i-(len(budgets)-1)/2) for j in range(5)],[r["loops"] for r in part[1:]],.20,color=c,label=group)
     x.set_xticks(range(5),list("ABCDE"))
     x.legend(frameon=False)
     for k,label,c in zip(("score","nonloop_score","loop_score"),("All (primary)","No loop","Loop only"),COLORS[1:]):
-        y.plot(list(BUDGETS),[r[k] for r in stats if r["trial"]=="all"],"o-",color=c,label=label)
+        y.plot(list(budgets),[r[k] for r in stats if r["trial"]=="all"],"o-",color=c,label=label)
     y.set_ylabel("Food eaten")
     y.legend(frameon=False)
-    fig.savefig(PUBLIC/"cycles.png",dpi=145)
+    fig.savefig(public/"cycles.png",dpi=145)
 
 
 def publish(p):

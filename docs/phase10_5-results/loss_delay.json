@@ -1,0 +1,2882 @@
+[
+  {
+    "group": "AS1-1M",
+    "trial": "all",
+    "band": "all",
+    "losses": 1050,
+    "collisions": 1050,
+    "censored": 0,
+    "mean": 160.45238095238096,
+    "median": 34.0
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "all",
+    "band": 3,
+    "losses": 11,
+    "collisions": 11,
+    "censored": 0,
+    "mean": 727.5454545454545,
+    "median": 679
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "all",
+    "band": 10,
+    "losses": 29,
+    "collisions": 29,
+    "censored": 0,
+    "mean": 448.86206896551727,
+    "median": 498
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "all",
+    "band": 20,
+    "losses": 116,
+    "collisions": 116,
+    "censored": 0,
+    "mean": 232.1206896551724,
+    "median": 88.0
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "all",
+    "band": 30,
+    "losses": 268,
+    "collisions": 268,
+    "censored": 0,
+    "mean": 183.88805970149255,
+    "median": 73.0
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "all",
+    "band": 40,
+    "losses": 362,
+    "collisions": 362,
+    "censored": 0,
+    "mean": 137.68508287292818,
+    "median": 31.0
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "all",
+    "band": 50,
+    "losses": 211,
+    "collisions": 211,
+    "censored": 0,
+    "mean": 89.91943127962085,
+    "median": 21
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "all",
+    "band": 60,
+    "losses": 50,
+    "collisions": 50,
+    "censored": 0,
+    "mean": 47.5,
+    "median": 18.0
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "all",
+    "band": 70,
+    "losses": 3,
+    "collisions": 3,
+    "censored": 0,
+    "mean": 19,
+    "median": 24
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "all",
+    "band": 80,
+    "losses": 0,
+    "collisions": 0,
+    "censored": 0,
+    "mean": null,
+    "median": null
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "all",
+    "band": 90,
+    "losses": 0,
+    "collisions": 0,
+    "censored": 0,
+    "mean": null,
+    "median": null
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "all",
+    "band": 100,
+    "losses": 0,
+    "collisions": 0,
+    "censored": 0,
+    "mean": null,
+    "median": null
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-A",
+    "band": "all",
+    "losses": 199,
+    "collisions": 199,
+    "censored": 0,
+    "mean": 149.42211055276383,
+    "median": 24
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-A",
+    "band": 3,
+    "losses": 6,
+    "collisions": 6,
+    "censored": 0,
+    "mean": 705.5,
+    "median": 661.0
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-A",
+    "band": 10,
+    "losses": 8,
+    "collisions": 8,
+    "censored": 0,
+    "mean": 378.5,
+    "median": 489.5
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-A",
+    "band": 20,
+    "losses": 33,
+    "collisions": 33,
+    "censored": 0,
+    "mean": 153.0909090909091,
+    "median": 8
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-A",
+    "band": 30,
+    "losses": 56,
+    "collisions": 56,
+    "censored": 0,
+    "mean": 146.48214285714286,
+    "median": 32.5
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-A",
+    "band": 40,
+    "losses": 61,
+    "collisions": 61,
+    "censored": 0,
+    "mean": 120.04918032786885,
+    "median": 26
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-A",
+    "band": 50,
+    "losses": 27,
+    "collisions": 27,
+    "censored": 0,
+    "mean": 57.111111111111114,
+    "median": 21
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-A",
+    "band": 60,
+    "losses": 8,
+    "collisions": 8,
+    "censored": 0,
+    "mean": 44.25,
+    "median": 20.0
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-A",
+    "band": 70,
+    "losses": 0,
+    "collisions": 0,
+    "censored": 0,
+    "mean": null,
+    "median": null
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-A",
+    "band": 80,
+    "losses": 0,
+    "collisions": 0,
+    "censored": 0,
+    "mean": null,
+    "median": null
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-A",
+    "band": 90,
+    "losses": 0,
+    "collisions": 0,
+    "censored": 0,
+    "mean": null,
+    "median": null
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-A",
+    "band": 100,
+    "losses": 0,
+    "collisions": 0,
+    "censored": 0,
+    "mean": null,
+    "median": null
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-B",
+    "band": "all",
+    "losses": 182,
+    "collisions": 182,
+    "censored": 0,
+    "mean": 134.45604395604394,
+    "median": 17.0
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-B",
+    "band": 3,
+    "losses": 0,
+    "collisions": 0,
+    "censored": 0,
+    "mean": null,
+    "median": null
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-B",
+    "band": 10,
+    "losses": 3,
+    "collisions": 3,
+    "censored": 0,
+    "mean": 666.6666666666666,
+    "median": 659
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-B",
+    "band": 20,
+    "losses": 19,
+    "collisions": 19,
+    "censored": 0,
+    "mean": 203.05263157894737,
+    "median": 88
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-B",
+    "band": 30,
+    "losses": 46,
+    "collisions": 46,
+    "censored": 0,
+    "mean": 184.2826086956522,
+    "median": 12.5
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-B",
+    "band": 40,
+    "losses": 65,
+    "collisions": 65,
+    "censored": 0,
+    "mean": 108.18461538461538,
+    "median": 22
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-B",
+    "band": 50,
+    "losses": 41,
+    "collisions": 41,
+    "censored": 0,
+    "mean": 72.90243902439025,
+    "median": 17
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-B",
+    "band": 60,
+    "losses": 8,
+    "collisions": 8,
+    "censored": 0,
+    "mean": 14.375,
+    "median": 10.0
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-B",
+    "band": 70,
+    "losses": 0,
+    "collisions": 0,
+    "censored": 0,
+    "mean": null,
+    "median": null
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-B",
+    "band": 80,
+    "losses": 0,
+    "collisions": 0,
+    "censored": 0,
+    "mean": null,
+    "median": null
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-B",
+    "band": 90,
+    "losses": 0,
+    "collisions": 0,
+    "censored": 0,
+    "mean": null,
+    "median": null
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-B",
+    "band": 100,
+    "losses": 0,
+    "collisions": 0,
+    "censored": 0,
+    "mean": null,
+    "median": null
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-C",
+    "band": "all",
+    "losses": 245,
+    "collisions": 245,
+    "censored": 0,
+    "mean": 199.73061224489797,
+    "median": 77
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-C",
+    "band": 3,
+    "losses": 2,
+    "collisions": 2,
+    "censored": 0,
+    "mean": 696,
+    "median": 696.0
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-C",
+    "band": 10,
+    "losses": 9,
+    "collisions": 9,
+    "censored": 0,
+    "mean": 393.44444444444446,
+    "median": 498
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-C",
+    "band": 20,
+    "losses": 18,
+    "collisions": 18,
+    "censored": 0,
+    "mean": 472.94444444444446,
+    "median": 428.0
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-C",
+    "band": 30,
+    "losses": 55,
+    "collisions": 55,
+    "censored": 0,
+    "mean": 228.27272727272728,
+    "median": 150
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-C",
+    "band": 40,
+    "losses": 95,
+    "collisions": 95,
+    "censored": 0,
+    "mean": 160.29473684210527,
+    "median": 39
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-C",
+    "band": 50,
+    "losses": 42,
+    "collisions": 42,
+    "censored": 0,
+    "mean": 151.3095238095238,
+    "median": 27.5
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-C",
+    "band": 60,
+    "losses": 22,
+    "collisions": 22,
+    "censored": 0,
+    "mean": 59.86363636363637,
+    "median": 26.0
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-C",
+    "band": 70,
+    "losses": 2,
+    "collisions": 2,
+    "censored": 0,
+    "mean": 16.5,
+    "median": 16.5
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-C",
+    "band": 80,
+    "losses": 0,
+    "collisions": 0,
+    "censored": 0,
+    "mean": null,
+    "median": null
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-C",
+    "band": 90,
+    "losses": 0,
+    "collisions": 0,
+    "censored": 0,
+    "mean": null,
+    "median": null
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-C",
+    "band": 100,
+    "losses": 0,
+    "collisions": 0,
+    "censored": 0,
+    "mean": null,
+    "median": null
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-D",
+    "band": "all",
+    "losses": 220,
+    "collisions": 220,
+    "censored": 0,
+    "mean": 176.2590909090909,
+    "median": 39.0
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-D",
+    "band": 3,
+    "losses": 3,
+    "collisions": 3,
+    "censored": 0,
+    "mean": 792.6666666666666,
+    "median": 679
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-D",
+    "band": 10,
+    "losses": 6,
+    "collisions": 6,
+    "censored": 0,
+    "mean": 552.6666666666666,
+    "median": 522.5
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-D",
+    "band": 20,
+    "losses": 31,
+    "collisions": 31,
+    "censored": 0,
+    "mean": 220.90322580645162,
+    "median": 60
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-D",
+    "band": 30,
+    "losses": 55,
+    "collisions": 55,
+    "censored": 0,
+    "mean": 173.6909090909091,
+    "median": 36
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-D",
+    "band": 40,
+    "losses": 71,
+    "collisions": 71,
+    "censored": 0,
+    "mean": 167.46478873239437,
+    "median": 76
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-D",
+    "band": 50,
+    "losses": 49,
+    "collisions": 49,
+    "censored": 0,
+    "mean": 89.93877551020408,
+    "median": 30
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-D",
+    "band": 60,
+    "losses": 4,
+    "collisions": 4,
+    "censored": 0,
+    "mean": 90.25,
+    "median": 26.0
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-D",
+    "band": 70,
+    "losses": 1,
+    "collisions": 1,
+    "censored": 0,
+    "mean": 24,
+    "median": 24
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-D",
+    "band": 80,
+    "losses": 0,
+    "collisions": 0,
+    "censored": 0,
+    "mean": null,
+    "median": null
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-D",
+    "band": 90,
+    "losses": 0,
+    "collisions": 0,
+    "censored": 0,
+    "mean": null,
+    "median": null
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-D",
+    "band": 100,
+    "losses": 0,
+    "collisions": 0,
+    "censored": 0,
+    "mean": null,
+    "median": null
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-E",
+    "band": "all",
+    "losses": 204,
+    "collisions": 204,
+    "censored": 0,
+    "mean": 130.18627450980392,
+    "median": 25.5
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-E",
+    "band": 3,
+    "losses": 0,
+    "collisions": 0,
+    "censored": 0,
+    "mean": null,
+    "median": null
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-E",
+    "band": 10,
+    "losses": 3,
+    "collisions": 3,
+    "censored": 0,
+    "mean": 377.3333333333333,
+    "median": 2
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-E",
+    "band": 20,
+    "losses": 15,
+    "collisions": 15,
+    "censored": 0,
+    "mean": 177,
+    "median": 88
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-E",
+    "band": 30,
+    "losses": 56,
+    "collisions": 56,
+    "censored": 0,
+    "mean": 187.39285714285714,
+    "median": 97.0
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-E",
+    "band": 40,
+    "losses": 70,
+    "collisions": 70,
+    "censored": 0,
+    "mean": 119.55714285714286,
+    "median": 25.5
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-E",
+    "band": 50,
+    "losses": 52,
+    "collisions": 52,
+    "censored": 0,
+    "mean": 70.76923076923077,
+    "median": 18.0
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-E",
+    "band": 60,
+    "losses": 8,
+    "collisions": 8,
+    "censored": 0,
+    "mean": 28.5,
+    "median": 17.5
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-E",
+    "band": 70,
+    "losses": 0,
+    "collisions": 0,
+    "censored": 0,
+    "mean": null,
+    "median": null
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-E",
+    "band": 80,
+    "losses": 0,
+    "collisions": 0,
+    "censored": 0,
+    "mean": null,
+    "median": null
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-E",
+    "band": 90,
+    "losses": 0,
+    "collisions": 0,
+    "censored": 0,
+    "mean": null,
+    "median": null
+  },
+  {
+    "group": "AS1-1M",
+    "trial": "AS1-E",
+    "band": 100,
+    "losses": 0,
+    "collisions": 0,
+    "censored": 0,
+    "mean": null,
+    "median": null
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "all",
+    "band": "all",
+    "losses": 1176,
+    "collisions": 1176,
+    "censored": 0,
+    "mean": 195.16071428571428,
+    "median": 84.0
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "all",
+    "band": 3,
+    "losses": 2,
+    "collisions": 2,
+    "censored": 0,
+    "mean": 870.5,
+    "median": 870.5
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "all",
+    "band": 10,
+    "losses": 24,
+    "collisions": 24,
+    "censored": 0,
+    "mean": 502.625,
+    "median": 651.0
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "all",
+    "band": 20,
+    "losses": 101,
+    "collisions": 101,
+    "censored": 0,
+    "mean": 373.35643564356434,
+    "median": 334
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "all",
+    "band": 30,
+    "losses": 259,
+    "collisions": 259,
+    "censored": 0,
+    "mean": 263.1042471042471,
+    "median": 201
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "all",
+    "band": 40,
+    "losses": 396,
+    "collisions": 396,
+    "censored": 0,
+    "mean": 165.0681818181818,
+    "median": 60.0
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "all",
+    "band": 50,
+    "losses": 284,
+    "collisions": 284,
+    "censored": 0,
+    "mean": 126.16901408450704,
+    "median": 42.5
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "all",
+    "band": 60,
+    "losses": 92,
+    "collisions": 92,
+    "censored": 0,
+    "mean": 84.52173913043478,
+    "median": 33.0
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "all",
+    "band": 70,
+    "losses": 18,
+    "collisions": 18,
+    "censored": 0,
+    "mean": 48.72222222222222,
+    "median": 22.5
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "all",
+    "band": 80,
+    "losses": 0,
+    "collisions": 0,
+    "censored": 0,
+    "mean": null,
+    "median": null
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "all",
+    "band": 90,
+    "losses": 0,
+    "collisions": 0,
+    "censored": 0,
+    "mean": null,
+    "median": null
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "all",
+    "band": 100,
+    "losses": 0,
+    "collisions": 0,
+    "censored": 0,
+    "mean": null,
+    "median": null
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-A",
+    "band": "all",
+    "losses": 193,
+    "collisions": 193,
+    "censored": 0,
+    "mean": 151.24352331606218,
+    "median": 24
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-A",
+    "band": 3,
+    "losses": 2,
+    "collisions": 2,
+    "censored": 0,
+    "mean": 870.5,
+    "median": 870.5
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-A",
+    "band": 10,
+    "losses": 3,
+    "collisions": 3,
+    "censored": 0,
+    "mean": 468.6666666666667,
+    "median": 390
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-A",
+    "band": 20,
+    "losses": 25,
+    "collisions": 25,
+    "censored": 0,
+    "mean": 308.44,
+    "median": 283
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-A",
+    "band": 30,
+    "losses": 58,
+    "collisions": 58,
+    "censored": 0,
+    "mean": 151.8793103448276,
+    "median": 29.0
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-A",
+    "band": 40,
+    "losses": 62,
+    "collisions": 62,
+    "censored": 0,
+    "mean": 102.88709677419355,
+    "median": 18.5
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-A",
+    "band": 50,
+    "losses": 32,
+    "collisions": 32,
+    "censored": 0,
+    "mean": 89.65625,
+    "median": 20.0
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-A",
+    "band": 60,
+    "losses": 9,
+    "collisions": 9,
+    "censored": 0,
+    "mean": 28.444444444444443,
+    "median": 13
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-A",
+    "band": 70,
+    "losses": 2,
+    "collisions": 2,
+    "censored": 0,
+    "mean": 9.5,
+    "median": 9.5
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-A",
+    "band": 80,
+    "losses": 0,
+    "collisions": 0,
+    "censored": 0,
+    "mean": null,
+    "median": null
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-A",
+    "band": 90,
+    "losses": 0,
+    "collisions": 0,
+    "censored": 0,
+    "mean": null,
+    "median": null
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-A",
+    "band": 100,
+    "losses": 0,
+    "collisions": 0,
+    "censored": 0,
+    "mean": null,
+    "median": null
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-B",
+    "band": "all",
+    "losses": 180,
+    "collisions": 180,
+    "censored": 0,
+    "mean": 136.20555555555555,
+    "median": 24.5
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-B",
+    "band": 3,
+    "losses": 0,
+    "collisions": 0,
+    "censored": 0,
+    "mean": null,
+    "median": null
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-B",
+    "band": 10,
+    "losses": 4,
+    "collisions": 4,
+    "censored": 0,
+    "mean": 518.75,
+    "median": 676.5
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-B",
+    "band": 20,
+    "losses": 18,
+    "collisions": 18,
+    "censored": 0,
+    "mean": 283.8888888888889,
+    "median": 269.5
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-B",
+    "band": 30,
+    "losses": 46,
+    "collisions": 46,
+    "censored": 0,
+    "mean": 163.06521739130434,
+    "median": 118.0
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-B",
+    "band": 40,
+    "losses": 68,
+    "collisions": 68,
+    "censored": 0,
+    "mean": 115.30882352941177,
+    "median": 27.0
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-B",
+    "band": 50,
+    "losses": 39,
+    "collisions": 39,
+    "censored": 0,
+    "mean": 48.743589743589745,
+    "median": 17
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-B",
+    "band": 60,
+    "losses": 5,
+    "collisions": 5,
+    "censored": 0,
+    "mean": 17.8,
+    "median": 15
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-B",
+    "band": 70,
+    "losses": 0,
+    "collisions": 0,
+    "censored": 0,
+    "mean": null,
+    "median": null
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-B",
+    "band": 80,
+    "losses": 0,
+    "collisions": 0,
+    "censored": 0,
+    "mean": null,
+    "median": null
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-B",
+    "band": 90,
+    "losses": 0,
+    "collisions": 0,
+    "censored": 0,
+    "mean": null,
+    "median": null
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-B",
+    "band": 100,
+    "losses": 0,
+    "collisions": 0,
+    "censored": 0,
+    "mean": null,
+    "median": null
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-C",
+    "band": "all",
+    "losses": 254,
+    "collisions": 254,
+    "censored": 0,
+    "mean": 200.46850393700788,
+    "median": 100.5
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-C",
+    "band": 3,
+    "losses": 0,
+    "collisions": 0,
+    "censored": 0,
+    "mean": null,
+    "median": null
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-C",
+    "band": 10,
+    "losses": 4,
+    "collisions": 4,
+    "censored": 0,
+    "mean": 195.75,
+    "median": 6.5
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-C",
+    "band": 20,
+    "losses": 15,
+    "collisions": 15,
+    "censored": 0,
+    "mean": 437.26666666666665,
+    "median": 509
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-C",
+    "band": 30,
+    "losses": 50,
+    "collisions": 50,
+    "censored": 0,
+    "mean": 315.38,
+    "median": 327.0
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-C",
+    "band": 40,
+    "losses": 73,
+    "collisions": 73,
+    "censored": 0,
+    "mean": 191.6986301369863,
+    "median": 40
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-C",
+    "band": 50,
+    "losses": 83,
+    "collisions": 83,
+    "censored": 0,
+    "mean": 139.34939759036143,
+    "median": 104
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-C",
+    "band": 60,
+    "losses": 27,
+    "collisions": 27,
+    "censored": 0,
+    "mean": 82.70370370370371,
+    "median": 29
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-C",
+    "band": 70,
+    "losses": 2,
+    "collisions": 2,
+    "censored": 0,
+    "mean": 7.5,
+    "median": 7.5
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-C",
+    "band": 80,
+    "losses": 0,
+    "collisions": 0,
+    "censored": 0,
+    "mean": null,
+    "median": null
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-C",
+    "band": 90,
+    "losses": 0,
+    "collisions": 0,
+    "censored": 0,
+    "mean": null,
+    "median": null
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-C",
+    "band": 100,
+    "losses": 0,
+    "collisions": 0,
+    "censored": 0,
+    "mean": null,
+    "median": null
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-D",
+    "band": "all",
+    "losses": 278,
+    "collisions": 278,
+    "censored": 0,
+    "mean": 217.73381294964028,
+    "median": 117.5
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-D",
+    "band": 3,
+    "losses": 0,
+    "collisions": 0,
+    "censored": 0,
+    "mean": null,
+    "median": null
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-D",
+    "band": 10,
+    "losses": 7,
+    "collisions": 7,
+    "censored": 0,
+    "mean": 608.7142857142857,
+    "median": 655
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-D",
+    "band": 20,
+    "losses": 22,
+    "collisions": 22,
+    "censored": 0,
+    "mean": 407.1363636363636,
+    "median": 414.5
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-D",
+    "band": 30,
+    "losses": 48,
+    "collisions": 48,
+    "censored": 0,
+    "mean": 349.0833333333333,
+    "median": 298.5
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-D",
+    "band": 40,
+    "losses": 103,
+    "collisions": 103,
+    "censored": 0,
+    "mean": 162.81553398058253,
+    "median": 102
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-D",
+    "band": 50,
+    "losses": 70,
+    "collisions": 70,
+    "censored": 0,
+    "mean": 149.82857142857142,
+    "median": 52.0
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-D",
+    "band": 60,
+    "losses": 24,
+    "collisions": 24,
+    "censored": 0,
+    "mean": 133.58333333333334,
+    "median": 75.5
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-D",
+    "band": 70,
+    "losses": 4,
+    "collisions": 4,
+    "censored": 0,
+    "mean": 23,
+    "median": 22.5
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-D",
+    "band": 80,
+    "losses": 0,
+    "collisions": 0,
+    "censored": 0,
+    "mean": null,
+    "median": null
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-D",
+    "band": 90,
+    "losses": 0,
+    "collisions": 0,
+    "censored": 0,
+    "mean": null,
+    "median": null
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-D",
+    "band": 100,
+    "losses": 0,
+    "collisions": 0,
+    "censored": 0,
+    "mean": null,
+    "median": null
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-E",
+    "band": "all",
+    "losses": 271,
+    "collisions": 271,
+    "censored": 0,
+    "mean": 237.4649446494465,
+    "median": 136
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-E",
+    "band": 3,
+    "losses": 0,
+    "collisions": 0,
+    "censored": 0,
+    "mean": null,
+    "median": null
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-E",
+    "band": 10,
+    "losses": 6,
+    "collisions": 6,
+    "censored": 0,
+    "mean": 589.6666666666666,
+    "median": 715.0
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-E",
+    "band": 20,
+    "losses": 21,
+    "collisions": 21,
+    "censored": 0,
+    "mean": 446.2857142857143,
+    "median": 343
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-E",
+    "band": 30,
+    "losses": 57,
+    "collisions": 57,
+    "censored": 0,
+    "mean": 338.7543859649123,
+    "median": 299
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-E",
+    "band": 40,
+    "losses": 90,
+    "collisions": 90,
+    "censored": 0,
+    "mean": 226.4777777777778,
+    "median": 101.5
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-E",
+    "band": 50,
+    "losses": 60,
+    "collisions": 60,
+    "censored": 0,
+    "mean": 150.13333333333333,
+    "median": 86.5
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-E",
+    "band": 60,
+    "losses": 27,
+    "collisions": 27,
+    "censored": 0,
+    "mean": 73.77777777777777,
+    "median": 34
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-E",
+    "band": 70,
+    "losses": 10,
+    "collisions": 10,
+    "censored": 0,
+    "mean": 75.1,
+    "median": 37.5
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-E",
+    "band": 80,
+    "losses": 0,
+    "collisions": 0,
+    "censored": 0,
+    "mean": null,
+    "median": null
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-E",
+    "band": 90,
+    "losses": 0,
+    "collisions": 0,
+    "censored": 0,
+    "mean": null,
+    "median": null
+  },
+  {
+    "group": "AS1-2M",
+    "trial": "AS1-E",
+    "band": 100,
+    "losses": 0,
+    "collisions": 0,
+    "censored": 0,
+    "mean": null,
+    "median": null
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "all",
+    "band": "all",
+    "losses": 1240,
+    "collisions": 1240,
+    "censored": 0,
+    "mean": 207.5,
+    "median": 97.5
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "all",
+    "band": 3,
+    "losses": 0,
+    "collisions": 0,
+    "censored": 0,
+    "mean": null,
+    "median": null
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "all",
+    "band": 10,
+    "losses": 22,
+    "collisions": 22,
+    "censored": 0,
+    "mean": 711,
+    "median": 590.0
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "all",
+    "band": 20,
+    "losses": 91,
+    "collisions": 91,
+    "censored": 0,
+    "mean": 449.57142857142856,
+    "median": 463
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "all",
+    "band": 30,
+    "losses": 230,
+    "collisions": 230,
+    "censored": 0,
+    "mean": 271.0173913043478,
+    "median": 184.0
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "all",
+    "band": 40,
+    "losses": 391,
+    "collisions": 391,
+    "censored": 0,
+    "mean": 187.51150895140665,
+    "median": 92
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "all",
+    "band": 50,
+    "losses": 319,
+    "collisions": 319,
+    "censored": 0,
+    "mean": 144.68965517241378,
+    "median": 62
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "all",
+    "band": 60,
+    "losses": 153,
+    "collisions": 153,
+    "censored": 0,
+    "mean": 108.98692810457516,
+    "median": 31
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "all",
+    "band": 70,
+    "losses": 33,
+    "collisions": 33,
+    "censored": 0,
+    "mean": 67.87878787878788,
+    "median": 41
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "all",
+    "band": 80,
+    "losses": 1,
+    "collisions": 1,
+    "censored": 0,
+    "mean": 25,
+    "median": 25
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "all",
+    "band": 90,
+    "losses": 0,
+    "collisions": 0,
+    "censored": 0,
+    "mean": null,
+    "median": null
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "all",
+    "band": 100,
+    "losses": 0,
+    "collisions": 0,
+    "censored": 0,
+    "mean": null,
+    "median": null
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-A",
+    "band": "all",
+    "losses": 234,
+    "collisions": 234,
+    "censored": 0,
+    "mean": 174.93589743589743,
+    "median": 77.5
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-A",
+    "band": 3,
+    "losses": 0,
+    "collisions": 0,
+    "censored": 0,
+    "mean": null,
+    "median": null
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-A",
+    "band": 10,
+    "losses": 4,
+    "collisions": 4,
+    "censored": 0,
+    "mean": 743.5,
+    "median": 597.5
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-A",
+    "band": 20,
+    "losses": 24,
+    "collisions": 24,
+    "censored": 0,
+    "mean": 350.5416666666667,
+    "median": 452.0
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-A",
+    "band": 30,
+    "losses": 42,
+    "collisions": 42,
+    "censored": 0,
+    "mean": 248,
+    "median": 208.0
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-A",
+    "band": 40,
+    "losses": 82,
+    "collisions": 82,
+    "censored": 0,
+    "mean": 123.8170731707317,
+    "median": 32.5
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-A",
+    "band": 50,
+    "losses": 61,
+    "collisions": 61,
+    "censored": 0,
+    "mean": 123.78688524590164,
+    "median": 66
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-A",
+    "band": 60,
+    "losses": 18,
+    "collisions": 18,
+    "censored": 0,
+    "mean": 73.61111111111111,
+    "median": 22.0
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-A",
+    "band": 70,
+    "losses": 3,
+    "collisions": 3,
+    "censored": 0,
+    "mean": 34.333333333333336,
+    "median": 33
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-A",
+    "band": 80,
+    "losses": 0,
+    "collisions": 0,
+    "censored": 0,
+    "mean": null,
+    "median": null
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-A",
+    "band": 90,
+    "losses": 0,
+    "collisions": 0,
+    "censored": 0,
+    "mean": null,
+    "median": null
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-A",
+    "band": 100,
+    "losses": 0,
+    "collisions": 0,
+    "censored": 0,
+    "mean": null,
+    "median": null
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-B",
+    "band": "all",
+    "losses": 238,
+    "collisions": 238,
+    "censored": 0,
+    "mean": 191.00420168067228,
+    "median": 88.5
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-B",
+    "band": 3,
+    "losses": 0,
+    "collisions": 0,
+    "censored": 0,
+    "mean": null,
+    "median": null
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-B",
+    "band": 10,
+    "losses": 8,
+    "collisions": 8,
+    "censored": 0,
+    "mean": 540.25,
+    "median": 525.0
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-B",
+    "band": 20,
+    "losses": 26,
+    "collisions": 26,
+    "censored": 0,
+    "mean": 480.4230769230769,
+    "median": 517.5
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-B",
+    "band": 30,
+    "losses": 33,
+    "collisions": 33,
+    "censored": 0,
+    "mean": 265.1212121212121,
+    "median": 185
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-B",
+    "band": 40,
+    "losses": 70,
+    "collisions": 70,
+    "censored": 0,
+    "mean": 134.57142857142858,
+    "median": 35.0
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-B",
+    "band": 50,
+    "losses": 71,
+    "collisions": 71,
+    "censored": 0,
+    "mean": 120.74647887323944,
+    "median": 70
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-B",
+    "band": 60,
+    "losses": 25,
+    "collisions": 25,
+    "censored": 0,
+    "mean": 69.36,
+    "median": 28
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-B",
+    "band": 70,
+    "losses": 5,
+    "collisions": 5,
+    "censored": 0,
+    "mean": 34,
+    "median": 41
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-B",
+    "band": 80,
+    "losses": 0,
+    "collisions": 0,
+    "censored": 0,
+    "mean": null,
+    "median": null
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-B",
+    "band": 90,
+    "losses": 0,
+    "collisions": 0,
+    "censored": 0,
+    "mean": null,
+    "median": null
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-B",
+    "band": 100,
+    "losses": 0,
+    "collisions": 0,
+    "censored": 0,
+    "mean": null,
+    "median": null
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-C",
+    "band": "all",
+    "losses": 243,
+    "collisions": 243,
+    "censored": 0,
+    "mean": 199.9917695473251,
+    "median": 92
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-C",
+    "band": 3,
+    "losses": 0,
+    "collisions": 0,
+    "censored": 0,
+    "mean": null,
+    "median": null
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-C",
+    "band": 10,
+    "losses": 2,
+    "collisions": 2,
+    "censored": 0,
+    "mean": 730.5,
+    "median": 730.5
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-C",
+    "band": 20,
+    "losses": 16,
+    "collisions": 16,
+    "censored": 0,
+    "mean": 453,
+    "median": 467.0
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-C",
+    "band": 30,
+    "losses": 53,
+    "collisions": 53,
+    "censored": 0,
+    "mean": 262.33962264150944,
+    "median": 134
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-C",
+    "band": 40,
+    "losses": 79,
+    "collisions": 79,
+    "censored": 0,
+    "mean": 192.8987341772152,
+    "median": 135
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-C",
+    "band": 50,
+    "losses": 59,
+    "collisions": 59,
+    "censored": 0,
+    "mean": 128.72881355932202,
+    "median": 62
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-C",
+    "band": 60,
+    "losses": 25,
+    "collisions": 25,
+    "censored": 0,
+    "mean": 90.24,
+    "median": 20
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-C",
+    "band": 70,
+    "losses": 9,
+    "collisions": 9,
+    "censored": 0,
+    "mean": 99.44444444444444,
+    "median": 47
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-C",
+    "band": 80,
+    "losses": 0,
+    "collisions": 0,
+    "censored": 0,
+    "mean": null,
+    "median": null
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-C",
+    "band": 90,
+    "losses": 0,
+    "collisions": 0,
+    "censored": 0,
+    "mean": null,
+    "median": null
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-C",
+    "band": 100,
+    "losses": 0,
+    "collisions": 0,
+    "censored": 0,
+    "mean": null,
+    "median": null
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-D",
+    "band": "all",
+    "losses": 247,
+    "collisions": 247,
+    "censored": 0,
+    "mean": 206.7004048582996,
+    "median": 92
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-D",
+    "band": 3,
+    "losses": 0,
+    "collisions": 0,
+    "censored": 0,
+    "mean": null,
+    "median": null
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-D",
+    "band": 10,
+    "losses": 2,
+    "collisions": 2,
+    "censored": 0,
+    "mean": 1140,
+    "median": 1140.0
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-D",
+    "band": 20,
+    "losses": 9,
+    "collisions": 9,
+    "censored": 0,
+    "mean": 328.44444444444446,
+    "median": 254
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-D",
+    "band": 30,
+    "losses": 52,
+    "collisions": 52,
+    "censored": 0,
+    "mean": 212.94230769230768,
+    "median": 100.0
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-D",
+    "band": 40,
+    "losses": 77,
+    "collisions": 77,
+    "censored": 0,
+    "mean": 247.1038961038961,
+    "median": 109
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-D",
+    "band": 50,
+    "losses": 62,
+    "collisions": 62,
+    "censored": 0,
+    "mean": 174.1290322580645,
+    "median": 67.0
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-D",
+    "band": 60,
+    "losses": 35,
+    "collisions": 35,
+    "censored": 0,
+    "mean": 128.31428571428572,
+    "median": 88
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-D",
+    "band": 70,
+    "losses": 10,
+    "collisions": 10,
+    "censored": 0,
+    "mean": 43.2,
+    "median": 25.0
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-D",
+    "band": 80,
+    "losses": 0,
+    "collisions": 0,
+    "censored": 0,
+    "mean": null,
+    "median": null
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-D",
+    "band": 90,
+    "losses": 0,
+    "collisions": 0,
+    "censored": 0,
+    "mean": null,
+    "median": null
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-D",
+    "band": 100,
+    "losses": 0,
+    "collisions": 0,
+    "censored": 0,
+    "mean": null,
+    "median": null
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-E",
+    "band": "all",
+    "losses": 278,
+    "collisions": 278,
+    "censored": 0,
+    "mean": 256.30575539568343,
+    "median": 124.5
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-E",
+    "band": 3,
+    "losses": 0,
+    "collisions": 0,
+    "censored": 0,
+    "mean": null,
+    "median": null
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-E",
+    "band": 10,
+    "losses": 6,
+    "collisions": 6,
+    "censored": 0,
+    "mean": 767.5,
+    "median": 621.0
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-E",
+    "band": 20,
+    "losses": 16,
+    "collisions": 16,
+    "censored": 0,
+    "mean": 612.6875,
+    "median": 680.5
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-E",
+    "band": 30,
+    "losses": 50,
+    "collisions": 50,
+    "censored": 0,
+    "mean": 363.84,
+    "median": 372.0
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-E",
+    "band": 40,
+    "losses": 83,
+    "collisions": 83,
+    "censored": 0,
+    "mean": 234.67469879518072,
+    "median": 108
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-E",
+    "band": 50,
+    "losses": 66,
+    "collisions": 66,
+    "censored": 0,
+    "mean": 176.37878787878788,
+    "median": 52.5
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-E",
+    "band": 60,
+    "losses": 50,
+    "collisions": 50,
+    "censored": 0,
+    "mean": 137.38,
+    "median": 36.5
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-E",
+    "band": 70,
+    "losses": 6,
+    "collisions": 6,
+    "censored": 0,
+    "mean": 106.66666666666667,
+    "median": 18.0
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-E",
+    "band": 80,
+    "losses": 1,
+    "collisions": 1,
+    "censored": 0,
+    "mean": 25,
+    "median": 25
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-E",
+    "band": 90,
+    "losses": 0,
+    "collisions": 0,
+    "censored": 0,
+    "mean": null,
+    "median": null
+  },
+  {
+    "group": "AS1-3M",
+    "trial": "AS1-E",
+    "band": 100,
+    "losses": 0,
+    "collisions": 0,
+    "censored": 0,
+    "mean": null,
+    "median": null
+  },
+  {
+    "group": "AS1-4M",
+    "trial": "all",
+    "band": "all",
+    "losses": 1322,
+    "collisions": 1322,
+    "censored": 0,
+    "mean": 242.9122541603631,
+    "median": 133.5
+  },
+  {
+    "group": "AS1-4M",
+    "trial": "all",
+    "band": 3,
+    "losses": 4,
+    "collisions": 4,
+    "censored": 0,
+    "mean": 614.5,
+    "median": 767.0
+  },
+  {
+    "group": "AS1-4M",
+    "trial": "all",
+    "band": 10,
+    "losses": 21,
+    "collisions": 21,
+    "censored": 0,
+    "mean": 642.4285714285714,
+    "median": 638
+  },
+  {
+    "group": "AS1-4M",
+    "trial": "all",
+    "band": 20,
+    "losses": 108,
+    "collisions": 108,
+    "censored": 0,
+    "mean": 482.98148148148147,
+    "median": 462.0
+  },
+  {
+    "group": "AS1-4M",
+    "trial": "all",
+    "band": 30,
+    "losses": 208,
+    "collisions": 208,
+    "censored": 0,
+    "mean": 318.94711538461536,
+    "median": 222.0
+  },
+  {
+    "group": "AS1-4M",
+    "trial": "all",
+    "band": 40,
+    "losses": 427,
+    "collisions": 427,
+    "censored": 0,
+    "mean": 238.08899297423886,
+    "median": 136
+  },
+  {
+    "group": "AS1-4M",
+    "trial": "all",
+    "band": 50,
+    "losses": 313,
+    "collisions": 313,
+    "censored": 0,
+    "mean": 187.00638977635782,
+    "median": 90
+  },
+  {
+    "group": "AS1-4M",
+    "trial": "all",
+    "band": 60,
+    "losses": 179,
+    "collisions": 179,
+    "censored": 0,
+    "mean": 126.96648044692738,
+    "median": 42
+  },
+  {
+    "group": "AS1-4M",
+    "trial": "all",
+    "band": 70,
+    "losses": 59,
+    "collisions": 59,
+    "censored": 0,
+    "mean": 62.559322033898304,
+    "median": 21
+  },
+  {
+    "group": "AS1-4M",
+    "trial": "all",
+    "band": 80,
+    "losses": 3,
+    "collisions": 3,
+    "censored": 0,
+    "mean": 21,
+    "median": 11
+  },
+  {
+    "group": "AS1-4M",
+    "trial": "all",
+    "band": 90,
+    "losses": 0,
+    "collisions": 0,
+    "censored": 0,
+    "mean": null,
+    "median": null
+  },
+  {
+    "group": "AS1-4M",
+    "trial": "all",
+    "band": 100,
+    "losses": 0,
+    "collisions": 0,
+    "censored": 0,
+    "mean": null,
+    "median": null
+  },
+  {
+    "group": "AS1-4M",
+    "trial": "AS1-A",
+    "band": "all",
+    "losses": 271,
+    "collisions": 271,
+    "censored": 0,
+    "mean": 243.36162361623616,
+    "median": 147
+  },
+  {
+    "group": "AS1-4M",
+    "trial": "AS1-A",
+    "band": 3,
+    "losses": 1,
+    "collisions": 1,
+    "censored": 0,
+    "mean": 1,
+    "median": 1
+  },
+  {
+    "group": "AS1-4M",
+    "trial": "AS1-A",
+    "band": 10,
+    "losses": 4,
+    "collisions": 4,
+    "censored": 0,
+    "mean": 459.5,
+    "median": 515.5
+  },
+  {
+    "group": "AS1-4M",
+    "trial": "AS1-A",
+    "band": 20,
+    "losses": 19,
+    "collisions": 19,
+    "censored": 0,
+    "mean": 545.4736842105264,
+    "median": 565
+  },
+  {
+    "group": "AS1-4M",
+    "trial": "AS1-A",
+    "band": 30,
+    "losses": 38,
+    "collisions": 38,
+    "censored": 0,
+    "mean": 327.9736842105263,
+    "median": 244.0
+  },
+  {
+    "group": "AS1-4M",
+    "trial": "AS1-A",
+    "band": 40,
+    "losses": 106,
+    "collisions": 106,
+    "censored": 0,
+    "mean": 237.28301886792454,
+    "median": 148.0
+  },
+  {
+    "group": "AS1-4M",
+    "trial": "AS1-A",
+    "band": 50,
+    "losses": 58,
+    "collisions": 58,
+    "censored": 0,
+    "mean": 200.93103448275863,
+    "median": 113.0
+  },
+  {
+    "group": "AS1-4M",
+    "trial": "AS1-A",
+    "band": 60,
+    "losses": 37,
+    "collisions": 37,
+    "censored": 0,
+    "mean": 117.21621621621621,
+    "median": 78
+  },
+  {
+    "group": "AS1-4M",
+    "trial": "AS1-A",
+    "band": 70,
+    "losses": 8,
+    "collisions": 8,
+    "censored": 0,
+    "mean": 17.75,
+    "median": 11.5
+  },
+  {
+    "group": "AS1-4M",
+    "trial": "AS1-A",
+    "band": 80,
+    "losses": 0,
+    "collisions": 0,
+    "censored": 0,
+    "mean": null,
+    "median": null
+  },
+  {
+    "group": "AS1-4M",
+    "trial": "AS1-A",
+    "band": 90,
+    "losses": 0,
+    "collisions": 0,
+    "censored": 0,
+    "mean": null,
+    "median": null
+  },
+  {
+    "group": "AS1-4M",
+    "trial": "AS1-A",
+    "band": 100,
+    "losses": 0,
+    "collisions": 0,
+    "censored": 0,
+    "mean": null,
+    "median": null
+  },
+  {
+    "group": "AS1-4M",
+    "trial": "AS1-B",
+    "band": "all",
+    "losses": 237,
+    "collisions": 237,
+    "censored": 0,
+    "mean": 228.51054852320675,
+    "median": 124
+  },
+  {
+    "group": "AS1-4M",
+    "trial": "AS1-B",
+    "band": 3,
+    "losses": 2,
+    "collisions": 2,
+    "censored": 0,
+    "mean": 917,
+    "median": 917.0
+  },
+  {
+    "group": "AS1-4M",
+    "trial": "AS1-B",
+    "band": 10,
+    "losses": 4,
+    "collisions": 4,
+    "censored": 0,
+    "mean": 521.75,
+    "median": 526.0
+  },
+  {
+    "group": "AS1-4M",
+    "trial": "AS1-B",
+    "band": 20,
+    "losses": 16,
+    "collisions": 16,
+    "censored": 0,
+    "mean": 465.625,
+    "median": 461.5
+  },
+  {
+    "group": "AS1-4M",
+    "trial": "AS1-B",
+    "band": 30,
+    "losses": 32,
+    "collisions": 32,
+    "censored": 0,
+    "mean": 352.84375,
+    "median": 356.0
+  },
+  {
+    "group": "AS1-4M",
+    "trial": "AS1-B",
+    "band": 40,
+    "losses": 77,
+    "collisions": 77,
+    "censored": 0,
+    "mean": 276.7922077922078,
+    "median": 253
+  },
+  {
+    "group": "AS1-4M",
+    "trial": "AS1-B",
+    "band": 50,
+    "losses": 62,
+    "collisions": 62,
+    "censored": 0,
+    "mean": 112.14516129032258,
+    "median": 67.0
+  },
+  {
+    "group": "AS1-4M",
+    "trial": "AS1-B",
+    "band": 60,
+    "losses": 28,
+    "collisions": 28,
+    "censored": 0,
+    "mean": 72.42857142857143,
+    "median": 18.5
+  },
+  {
+    "group": "AS1-4M",
+    "trial": "AS1-B",
+    "band": 70,
+    "losses": 15,
+    "collisions": 15,
+    "censored": 0,
+    "mean": 79.86666666666666,
+    "median": 89
+  },
+  {
+    "group": "AS1-4M",
+    "trial": "AS1-B",
+    "band": 80,
+    "losses": 1,
+    "collisions": 1,
+    "censored": 0,
+    "mean": 3,
+    "median": 3
+  },
+  {
+    "group": "AS1-4M",
+    "trial": "AS1-B",
+    "band": 90,
+    "losses": 0,
+    "collisions": 0,
+    "censored": 0,
+    "mean": null,
+    "median": null
+  },
+  {
+    "group": "AS1-4M",
+    "trial": "AS1-B",
+    "band": 100,
+    "losses": 0,
+    "collisions": 0,
+    "censored": 0,
+    "mean": null,
+    "median": null
+  },
+  {
+    "group": "AS1-4M",
+    "trial": "AS1-C",
+    "band": "all",
+    "losses": 312,
+    "collisions": 312,
+    "censored": 0,
+    "mean": 293.93910256410254,
+    "median": 183.5
+  },
+  {
+    "group": "AS1-4M",
+    "trial": "AS1-C",
+    "band": 3,
+    "losses": 0,
+    "collisions": 0,
+    "censored": 0,
+    "mean": null,
+    "median": null
+  },
+  {
+    "group": "AS1-4M",
+    "trial": "AS1-C",
+    "band": 10,
+    "losses": 5,
+    "collisions": 5,
+    "censored": 0,
+    "mean": 1187.2,
+    "median": 1289
+  },
+  {
+    "group": "AS1-4M",
+    "trial": "AS1-C",
+    "band": 20,
+    "losses": 30,
+    "collisions": 30,
+    "censored": 0,
+    "mean": 498.23333333333335,
+    "median": 453.5
+  },
+  {
+    "group": "AS1-4M",
+    "trial": "AS1-C",
+    "band": 30,
+    "losses": 57,
+    "collisions": 57,
+    "censored": 0,
+    "mean": 370.3333333333333,
+    "median": 267
+  },
+  {
+    "group": "AS1-4M",
+    "trial": "AS1-C",
+    "band": 40,
+    "losses": 86,
+    "collisions": 86,
+    "censored": 0,
+    "mean": 232.12790697674419,
+    "median": 92.5
+  },
+  {
+    "group": "AS1-4M",
+    "trial": "AS1-C",
+    "band": 50,
+    "losses": 68,
+    "collisions": 68,
+    "censored": 0,
+    "mean": 280.80882352941177,
+    "median": 223.0
+  },
+  {
+    "group": "AS1-4M",
+    "trial": "AS1-C",
+    "band": 60,
+    "losses": 51,
+    "collisions": 51,
+    "censored": 0,
+    "mean": 188.9607843137255,
+    "median": 165
+  },
+  {
+    "group": "AS1-4M",
+    "trial": "AS1-C",
+    "band": 70,
+    "losses": 14,
+    "collisions": 14,
+    "censored": 0,
+    "mean": 72.21428571428571,
+    "median": 28.0
+  },
+  {
+    "group": "AS1-4M",
+    "trial": "AS1-C",
+    "band": 80,
+    "losses": 1,
+    "collisions": 1,
+    "censored": 0,
+    "mean": 11,
+    "median": 11
+  },
+  {
+    "group": "AS1-4M",
+    "trial": "AS1-C",
+    "band": 90,
+    "losses": 0,
+    "collisions": 0,
+    "censored": 0,
+    "mean": null,
+    "median": null
+  },
+  {
+    "group": "AS1-4M",
+    "trial": "AS1-C",
+    "band": 100,
+    "losses": 0,
+    "collisions": 0,
+    "censored": 0,
+    "mean": null,
+    "median": null
+  },
+  {
+    "group": "AS1-4M",
+    "trial": "AS1-D",
+    "band": "all",
+    "losses": 252,
+    "collisions": 252,
+    "censored": 0,
+    "mean": 203.42857142857142,
+    "median": 89.0
+  },
+  {
+    "group": "AS1-4M",
+    "trial": "AS1-D",
+    "band": 3,
+    "losses": 0,
+    "collisions": 0,
+    "censored": 0,
+    "mean": null,
+    "median": null
+  },
+  {
+    "group": "AS1-4M",
+    "trial": "AS1-D",
+    "band": 10,
+    "losses": 4,
+    "collisions": 4,
+    "censored": 0,
+    "mean": 546.75,
+    "median": 530.5
+  },
+  {
+    "group": "AS1-4M",
+    "trial": "AS1-D",
+    "band": 20,
+    "losses": 26,
+    "collisions": 26,
+    "censored": 0,
+    "mean": 490.2307692307692,
+    "median": 513.0
+  },
+  {
+    "group": "AS1-4M",
+    "trial": "AS1-D",
+    "band": 30,
+    "losses": 45,
+    "collisions": 45,
+    "censored": 0,
+    "mean": 254,
+    "median": 158
+  },
+  {
+    "group": "AS1-4M",
+    "trial": "AS1-D",
+    "band": 40,
+    "losses": 80,
+    "collisions": 80,
+    "censored": 0,
+    "mean": 179.725,
+    "median": 95.0
+  },
+  {
+    "group": "AS1-4M",
+    "trial": "AS1-D",
+    "band": 50,
+    "losses": 57,
+    "collisions": 57,
+    "censored": 0,
+    "mean": 138.28070175438597,
+    "median": 39
+  },
+  {
+    "group": "AS1-4M",
+    "trial": "AS1-D",
+    "band": 60,
+    "losses": 25,
+    "collisions": 25,
+    "censored": 0,
+    "mean": 75.8,
+    "median": 24
+  },
+  {
+    "group": "AS1-4M",
+    "trial": "AS1-D",
+    "band": 70,
+    "losses": 15,
+    "collisions": 15,
+    "censored": 0,
+    "mean": 49.733333333333334,
+    "median": 21
+  },
+  {
+    "group": "AS1-4M",
+    "trial": "AS1-D",
+    "band": 80,
+    "losses": 0,
+    "collisions": 0,
+    "censored": 0,
+    "mean": null,
+    "median": null
+  },
+  {
+    "group": "AS1-4M",
+    "trial": "AS1-D",
+    "band": 90,
+    "losses": 0,
+    "collisions": 0,
+    "censored": 0,
+    "mean": null,
+    "median": null
+  },
+  {
+    "group": "AS1-4M",
+    "trial": "AS1-D",
+    "band": 100,
+    "losses": 0,
+    "collisions": 0,
+    "censored": 0,
+    "mean": null,
+    "median": null
+  },
+  {
+    "group": "AS1-4M",
+    "trial": "AS1-E",
+    "band": "all",
+    "losses": 250,
+    "collisions": 250,
+    "censored": 0,
+    "mean": 232.196,
+    "median": 128.0
+  },
+  {
+    "group": "AS1-4M",
+    "trial": "AS1-E",
+    "band": 3,
+    "losses": 1,
+    "collisions": 1,
+    "censored": 0,
+    "mean": 623,
+    "median": 623
+  },
+  {
+    "group": "AS1-4M",
+    "trial": "AS1-E",
+    "band": 10,
+    "losses": 4,
+    "collisions": 4,
+    "censored": 0,
+    "mean": 360.75,
+    "median": 298.0
+  },
+  {
+    "group": "AS1-4M",
+    "trial": "AS1-E",
+    "band": 20,
+    "losses": 17,
+    "collisions": 17,
+    "censored": 0,
+    "mean": 391.47058823529414,
+    "median": 269
+  },
+  {
+    "group": "AS1-4M",
+    "trial": "AS1-E",
+    "band": 30,
+    "losses": 36,
+    "collisions": 36,
+    "censored": 0,
+    "mean": 279.1111111111111,
+    "median": 183.0
+  },
+  {
+    "group": "AS1-4M",
+    "trial": "AS1-E",
+    "band": 40,
+    "losses": 78,
+    "collisions": 78,
+    "censored": 0,
+    "mean": 267.4102564102564,
+    "median": 222.0
+  },
+  {
+    "group": "AS1-4M",
+    "trial": "AS1-E",
+    "band": 50,
+    "losses": 68,
+    "collisions": 68,
+    "censored": 0,
+    "mean": 190.4264705882353,
+    "median": 90.0
+  },
+  {
+    "group": "AS1-4M",
+    "trial": "AS1-E",
+    "band": 60,
+    "losses": 38,
+    "collisions": 38,
+    "censored": 0,
+    "mean": 127.10526315789474,
+    "median": 26.5
+  },
+  {
+    "group": "AS1-4M",
+    "trial": "AS1-E",
+    "band": 70,
+    "losses": 7,
+    "collisions": 7,
+    "censored": 0,
+    "mean": 84.85714285714286,
+    "median": 6
+  },
+  {
+    "group": "AS1-4M",
+    "trial": "AS1-E",
+    "band": 80,
+    "losses": 1,
+    "collisions": 1,
+    "censored": 0,
+    "mean": 49,
+    "median": 49
+  },
+  {
+    "group": "AS1-4M",
+    "trial": "AS1-E",
+    "band": 90,
+    "losses": 0,
+    "collisions": 0,
+    "censored": 0,
+    "mean": null,
+    "median": null
+  },
+  {
+    "group": "AS1-4M",
+    "trial": "AS1-E",
+    "band": 100,
+    "losses": 0,
+    "collisions": 0,
+    "censored": 0,
+    "mean": null,
+    "median": null
+  }
+]

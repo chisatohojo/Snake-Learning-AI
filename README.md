@@ -6,6 +6,12 @@
 
 学習・評価・操作は本リポジトリの内部シミュレータ `SnakeGrid-v0` で完結します。外部ゲームへの応用、画面キャプチャー、外部入力制御は研究対象外です。Phase 8.0 の RGB 画像学習は実施しません。内部描画、RGB フレーム出力、O3 観測と既存テストは維持します。
 
+## Phase 10.5　AS1の400万実遷移と衝突直前の価値推定
+
+[検証レポート](docs/PHASE10_5_REPORT.md) · [学習曲線](docs/phase10_5-results/learning.png) · [固定評価](docs/phase10_5-results/summary.csv) · [下限逸脱の診断](docs/phase10_5-results/bounds.png) · [並列リプレイ](docs/phase10_5-results/viewer.html)
+
+AS1の固定平均は300万の45.732点から400万の45.696点へほぼ横ばいでした。体長60以上は103件から123件、最高体長は84（81点）です。公開版HTMLを保存してブラウザーで開くと、全5試行の時点比較と衝突直前の実際の選択・安全な別行動を再生できます。「U下限割れ」は予測値が理論下限を下回った候補に移動します。診断は学習・正式評価の行動決定から分離しています。
+
 ## Phase 10.4　AS1を300万実遷移まで継続
 
 [検証レポート](docs/PHASE10_4_REPORT.md) · [学習曲線](docs/phase10_4-results/learning.png) · [固定評価](docs/phase10_4-results/summary.csv) · [無餌循環](docs/phase10_4-results/cycles.png) · [並列リプレイ](docs/phase10_4-results/viewer.html)

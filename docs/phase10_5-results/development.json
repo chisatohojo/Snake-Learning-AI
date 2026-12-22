@@ -1,0 +1,1602 @@
+[
+  {
+    "group": "AS1",
+    "name": "AS1-A",
+    "step": 100000,
+    "n": 50,
+    "score": 4.58,
+    "survival": 417.48
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-A",
+    "step": 200000,
+    "n": 50,
+    "score": 18.94,
+    "survival": 325.54
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-A",
+    "step": 300000,
+    "n": 50,
+    "score": 13.84,
+    "survival": 263.02
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-A",
+    "step": 400000,
+    "n": 50,
+    "score": 18.06,
+    "survival": 353.38
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-A",
+    "step": 500000,
+    "n": 50,
+    "score": 15.92,
+    "survival": 310.78
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-A",
+    "step": 600000,
+    "n": 50,
+    "score": 32.44,
+    "survival": 707.7
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-A",
+    "step": 700000,
+    "n": 50,
+    "score": 32.92,
+    "survival": 657.08
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-A",
+    "step": 800000,
+    "n": 50,
+    "score": 32.66,
+    "survival": 626.78
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-A",
+    "step": 900000,
+    "n": 50,
+    "score": 37.7,
+    "survival": 732.4
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-A",
+    "step": 1000000,
+    "n": 50,
+    "score": 34.32,
+    "survival": 663.74
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-B",
+    "step": 100000,
+    "n": 50,
+    "score": 15.56,
+    "survival": 424.1
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-B",
+    "step": 200000,
+    "n": 50,
+    "score": 18.62,
+    "survival": 387.2
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-B",
+    "step": 300000,
+    "n": 50,
+    "score": 24.66,
+    "survival": 427.2
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-B",
+    "step": 400000,
+    "n": 50,
+    "score": 18.12,
+    "survival": 361.9
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-B",
+    "step": 500000,
+    "n": 50,
+    "score": 18.64,
+    "survival": 325.26
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-B",
+    "step": 600000,
+    "n": 50,
+    "score": 29.4,
+    "survival": 552.36
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-B",
+    "step": 700000,
+    "n": 50,
+    "score": 35.04,
+    "survival": 730.98
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-B",
+    "step": 800000,
+    "n": 50,
+    "score": 37.4,
+    "survival": 687.14
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-B",
+    "step": 900000,
+    "n": 50,
+    "score": 37.38,
+    "survival": 662.9
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-B",
+    "step": 1000000,
+    "n": 50,
+    "score": 43.72,
+    "survival": 793.14
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-C",
+    "step": 100000,
+    "n": 50,
+    "score": 8.98,
+    "survival": 390.56
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-C",
+    "step": 200000,
+    "n": 50,
+    "score": 17.08,
+    "survival": 326.14
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-C",
+    "step": 300000,
+    "n": 50,
+    "score": 12.72,
+    "survival": 277.8
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-C",
+    "step": 400000,
+    "n": 50,
+    "score": 18,
+    "survival": 305.58
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-C",
+    "step": 500000,
+    "n": 50,
+    "score": 17.66,
+    "survival": 331.1
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-C",
+    "step": 600000,
+    "n": 50,
+    "score": 30.54,
+    "survival": 679.72
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-C",
+    "step": 700000,
+    "n": 50,
+    "score": 37.18,
+    "survival": 745.8
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-C",
+    "step": 800000,
+    "n": 50,
+    "score": 33.56,
+    "survival": 635.26
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-C",
+    "step": 900000,
+    "n": 50,
+    "score": 41.14,
+    "survival": 783.42
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-C",
+    "step": 1000000,
+    "n": 50,
+    "score": 42.72,
+    "survival": 827.62
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-D",
+    "step": 100000,
+    "n": 50,
+    "score": 6.4,
+    "survival": 401.3
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-D",
+    "step": 200000,
+    "n": 50,
+    "score": 17.52,
+    "survival": 312.94
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-D",
+    "step": 300000,
+    "n": 50,
+    "score": 18.26,
+    "survival": 367.94
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-D",
+    "step": 400000,
+    "n": 50,
+    "score": 15.6,
+    "survival": 322.34
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-D",
+    "step": 500000,
+    "n": 50,
+    "score": 16.16,
+    "survival": 312.46
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-D",
+    "step": 600000,
+    "n": 50,
+    "score": 28.74,
+    "survival": 587.82
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-D",
+    "step": 700000,
+    "n": 50,
+    "score": 35.02,
+    "survival": 766.16
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-D",
+    "step": 800000,
+    "n": 50,
+    "score": 35.34,
+    "survival": 613.98
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-D",
+    "step": 900000,
+    "n": 50,
+    "score": 39.52,
+    "survival": 725.08
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-D",
+    "step": 1000000,
+    "n": 50,
+    "score": 41.78,
+    "survival": 783.56
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-E",
+    "step": 100000,
+    "n": 50,
+    "score": 8.6,
+    "survival": 404.86
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-E",
+    "step": 200000,
+    "n": 50,
+    "score": 16.28,
+    "survival": 343.54
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-E",
+    "step": 300000,
+    "n": 50,
+    "score": 14.74,
+    "survival": 281.14
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-E",
+    "step": 400000,
+    "n": 50,
+    "score": 19,
+    "survival": 325.5
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-E",
+    "step": 500000,
+    "n": 50,
+    "score": 20.36,
+    "survival": 375.4
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-E",
+    "step": 600000,
+    "n": 50,
+    "score": 27.4,
+    "survival": 601.5
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-E",
+    "step": 700000,
+    "n": 50,
+    "score": 33.04,
+    "survival": 633.1
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-E",
+    "step": 800000,
+    "n": 50,
+    "score": 38.78,
+    "survival": 717.54
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-E",
+    "step": 900000,
+    "n": 50,
+    "score": 38.72,
+    "survival": 708.06
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-E",
+    "step": 1000000,
+    "n": 50,
+    "score": 42.84,
+    "survival": 785.7
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-A",
+    "step": 1100000,
+    "n": 50,
+    "score": 37.14,
+    "survival": 709.26
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-A",
+    "step": 1200000,
+    "n": 50,
+    "score": 38.78,
+    "survival": 785.26
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-A",
+    "step": 1300000,
+    "n": 50,
+    "score": 40.44,
+    "survival": 818.18
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-A",
+    "step": 1400000,
+    "n": 50,
+    "score": 37.66,
+    "survival": 735.66
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-A",
+    "step": 1500000,
+    "n": 50,
+    "score": 41.3,
+    "survival": 831.34
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-A",
+    "step": 1600000,
+    "n": 50,
+    "score": 41.18,
+    "survival": 790.38
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-A",
+    "step": 1700000,
+    "n": 50,
+    "score": 41.22,
+    "survival": 805.22
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-A",
+    "step": 1800000,
+    "n": 50,
+    "score": 40.86,
+    "survival": 769.32
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-A",
+    "step": 1900000,
+    "n": 50,
+    "score": 38.86,
+    "survival": 697.22
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-A",
+    "step": 2000000,
+    "n": 50,
+    "score": 45.74,
+    "survival": 881.68
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-B",
+    "step": 1100000,
+    "n": 50,
+    "score": 38.9,
+    "survival": 681.96
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-B",
+    "step": 1200000,
+    "n": 50,
+    "score": 40.58,
+    "survival": 683.52
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-B",
+    "step": 1300000,
+    "n": 50,
+    "score": 42.82,
+    "survival": 749.18
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-B",
+    "step": 1400000,
+    "n": 50,
+    "score": 40.62,
+    "survival": 705.1
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-B",
+    "step": 1500000,
+    "n": 50,
+    "score": 42.68,
+    "survival": 780.42
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-B",
+    "step": 1600000,
+    "n": 50,
+    "score": 39.14,
+    "survival": 712.74
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-B",
+    "step": 1700000,
+    "n": 50,
+    "score": 41.42,
+    "survival": 761.16
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-B",
+    "step": 1800000,
+    "n": 50,
+    "score": 44.9,
+    "survival": 878.28
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-B",
+    "step": 1900000,
+    "n": 50,
+    "score": 41.52,
+    "survival": 752.2
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-B",
+    "step": 2000000,
+    "n": 50,
+    "score": 40.96,
+    "survival": 763.9
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-C",
+    "step": 1100000,
+    "n": 50,
+    "score": 41.76,
+    "survival": 782.82
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-C",
+    "step": 1200000,
+    "n": 50,
+    "score": 38.64,
+    "survival": 752.8
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-C",
+    "step": 1300000,
+    "n": 50,
+    "score": 40.18,
+    "survival": 759.84
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-C",
+    "step": 1400000,
+    "n": 50,
+    "score": 42.74,
+    "survival": 798.32
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-C",
+    "step": 1500000,
+    "n": 50,
+    "score": 44.56,
+    "survival": 860.02
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-C",
+    "step": 1600000,
+    "n": 50,
+    "score": 40.36,
+    "survival": 755.66
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-C",
+    "step": 1700000,
+    "n": 50,
+    "score": 38.66,
+    "survival": 771.58
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-C",
+    "step": 1800000,
+    "n": 50,
+    "score": 44.74,
+    "survival": 784.16
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-C",
+    "step": 1900000,
+    "n": 50,
+    "score": 43.62,
+    "survival": 833.46
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-C",
+    "step": 2000000,
+    "n": 50,
+    "score": 48.4,
+    "survival": 946.6
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-D",
+    "step": 1100000,
+    "n": 50,
+    "score": 43.66,
+    "survival": 806.82
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-D",
+    "step": 1200000,
+    "n": 50,
+    "score": 42.68,
+    "survival": 785.78
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-D",
+    "step": 1300000,
+    "n": 50,
+    "score": 41.36,
+    "survival": 779.88
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-D",
+    "step": 1400000,
+    "n": 50,
+    "score": 37.46,
+    "survival": 700.54
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-D",
+    "step": 1500000,
+    "n": 50,
+    "score": 42.42,
+    "survival": 834.02
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-D",
+    "step": 1600000,
+    "n": 50,
+    "score": 41.6,
+    "survival": 733.48
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-D",
+    "step": 1700000,
+    "n": 50,
+    "score": 43.98,
+    "survival": 842.9
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-D",
+    "step": 1800000,
+    "n": 50,
+    "score": 44.02,
+    "survival": 827.68
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-D",
+    "step": 1900000,
+    "n": 50,
+    "score": 44.3,
+    "survival": 827.24
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-D",
+    "step": 2000000,
+    "n": 50,
+    "score": 43.92,
+    "survival": 851.38
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-E",
+    "step": 1100000,
+    "n": 50,
+    "score": 33.76,
+    "survival": 696.48
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-E",
+    "step": 1200000,
+    "n": 50,
+    "score": 38.7,
+    "survival": 751.72
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-E",
+    "step": 1300000,
+    "n": 50,
+    "score": 43.52,
+    "survival": 819.36
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-E",
+    "step": 1400000,
+    "n": 50,
+    "score": 43.28,
+    "survival": 790.92
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-E",
+    "step": 1500000,
+    "n": 50,
+    "score": 42.98,
+    "survival": 814.3
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-E",
+    "step": 1600000,
+    "n": 50,
+    "score": 43.48,
+    "survival": 809.5
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-E",
+    "step": 1700000,
+    "n": 50,
+    "score": 42.9,
+    "survival": 812.86
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-E",
+    "step": 1800000,
+    "n": 50,
+    "score": 50.7,
+    "survival": 1003.94
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-E",
+    "step": 1900000,
+    "n": 50,
+    "score": 48.08,
+    "survival": 954.8
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-E",
+    "step": 2000000,
+    "n": 50,
+    "score": 49.34,
+    "survival": 986.2
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-A",
+    "step": 2100000,
+    "n": 50,
+    "score": 40.74,
+    "survival": 727.44
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-A",
+    "step": 2200000,
+    "n": 50,
+    "score": 41.02,
+    "survival": 767.14
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-A",
+    "step": 2300000,
+    "n": 50,
+    "score": 44.32,
+    "survival": 858.94
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-A",
+    "step": 2400000,
+    "n": 50,
+    "score": 43.84,
+    "survival": 821.44
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-A",
+    "step": 2500000,
+    "n": 50,
+    "score": 44.84,
+    "survival": 887.94
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-A",
+    "step": 2600000,
+    "n": 50,
+    "score": 46.66,
+    "survival": 893.52
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-A",
+    "step": 2700000,
+    "n": 50,
+    "score": 40.58,
+    "survival": 770.16
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-A",
+    "step": 2800000,
+    "n": 50,
+    "score": 43.92,
+    "survival": 832.66
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-A",
+    "step": 2900000,
+    "n": 50,
+    "score": 43.7,
+    "survival": 841
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-A",
+    "step": 3000000,
+    "n": 50,
+    "score": 44.2,
+    "survival": 842.46
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-B",
+    "step": 2100000,
+    "n": 50,
+    "score": 41.46,
+    "survival": 747.34
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-B",
+    "step": 2200000,
+    "n": 50,
+    "score": 42.76,
+    "survival": 788.48
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-B",
+    "step": 2300000,
+    "n": 50,
+    "score": 43.82,
+    "survival": 812.9
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-B",
+    "step": 2400000,
+    "n": 50,
+    "score": 45.7,
+    "survival": 853.72
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-B",
+    "step": 2500000,
+    "n": 50,
+    "score": 42.42,
+    "survival": 793.44
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-B",
+    "step": 2600000,
+    "n": 50,
+    "score": 40.82,
+    "survival": 777.08
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-B",
+    "step": 2700000,
+    "n": 50,
+    "score": 46.32,
+    "survival": 840.16
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-B",
+    "step": 2800000,
+    "n": 50,
+    "score": 45.92,
+    "survival": 835.62
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-B",
+    "step": 2900000,
+    "n": 50,
+    "score": 44.76,
+    "survival": 823.44
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-B",
+    "step": 3000000,
+    "n": 50,
+    "score": 47.44,
+    "survival": 874.64
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-C",
+    "step": 2100000,
+    "n": 50,
+    "score": 44.46,
+    "survival": 824.9
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-C",
+    "step": 2200000,
+    "n": 50,
+    "score": 45.16,
+    "survival": 838.08
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-C",
+    "step": 2300000,
+    "n": 50,
+    "score": 45.62,
+    "survival": 881.56
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-C",
+    "step": 2400000,
+    "n": 50,
+    "score": 45.5,
+    "survival": 834.56
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-C",
+    "step": 2500000,
+    "n": 50,
+    "score": 45.9,
+    "survival": 821.08
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-C",
+    "step": 2600000,
+    "n": 50,
+    "score": 48.54,
+    "survival": 881.6
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-C",
+    "step": 2700000,
+    "n": 50,
+    "score": 47.54,
+    "survival": 881.12
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-C",
+    "step": 2800000,
+    "n": 50,
+    "score": 47.18,
+    "survival": 911.3
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-C",
+    "step": 2900000,
+    "n": 50,
+    "score": 47.56,
+    "survival": 923.5
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-C",
+    "step": 3000000,
+    "n": 50,
+    "score": 47.26,
+    "survival": 909.82
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-D",
+    "step": 2100000,
+    "n": 50,
+    "score": 47.18,
+    "survival": 934.7
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-D",
+    "step": 2200000,
+    "n": 50,
+    "score": 46.3,
+    "survival": 878.68
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-D",
+    "step": 2300000,
+    "n": 50,
+    "score": 42.66,
+    "survival": 786.62
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-D",
+    "step": 2400000,
+    "n": 50,
+    "score": 42.22,
+    "survival": 794.5
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-D",
+    "step": 2500000,
+    "n": 50,
+    "score": 48,
+    "survival": 904.22
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-D",
+    "step": 2600000,
+    "n": 50,
+    "score": 47.66,
+    "survival": 912.2
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-D",
+    "step": 2700000,
+    "n": 50,
+    "score": 43.48,
+    "survival": 820.48
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-D",
+    "step": 2800000,
+    "n": 50,
+    "score": 42.72,
+    "survival": 778.24
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-D",
+    "step": 2900000,
+    "n": 50,
+    "score": 46.32,
+    "survival": 853.36
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-D",
+    "step": 3000000,
+    "n": 50,
+    "score": 44.24,
+    "survival": 796.02
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-E",
+    "step": 2100000,
+    "n": 50,
+    "score": 44.52,
+    "survival": 824.76
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-E",
+    "step": 2200000,
+    "n": 50,
+    "score": 48.1,
+    "survival": 924.78
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-E",
+    "step": 2300000,
+    "n": 50,
+    "score": 47,
+    "survival": 841.84
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-E",
+    "step": 2400000,
+    "n": 50,
+    "score": 46.36,
+    "survival": 896.96
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-E",
+    "step": 2500000,
+    "n": 50,
+    "score": 46.82,
+    "survival": 857.7
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-E",
+    "step": 2600000,
+    "n": 50,
+    "score": 44.68,
+    "survival": 808.44
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-E",
+    "step": 2700000,
+    "n": 50,
+    "score": 46.02,
+    "survival": 835.36
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-E",
+    "step": 2800000,
+    "n": 50,
+    "score": 48.72,
+    "survival": 920.2
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-E",
+    "step": 2900000,
+    "n": 50,
+    "score": 50.18,
+    "survival": 964.3
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-E",
+    "step": 3000000,
+    "n": 50,
+    "score": 52.34,
+    "survival": 1055.42
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-A",
+    "step": 3100000,
+    "n": 50,
+    "score": 42.54,
+    "survival": 791.74
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-A",
+    "step": 3200000,
+    "n": 50,
+    "score": 41.96,
+    "survival": 804.44
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-A",
+    "step": 3300000,
+    "n": 50,
+    "score": 45.94,
+    "survival": 862.22
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-A",
+    "step": 3400000,
+    "n": 50,
+    "score": 43.14,
+    "survival": 847.8
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-A",
+    "step": 3500000,
+    "n": 50,
+    "score": 40.72,
+    "survival": 734.32
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-A",
+    "step": 3600000,
+    "n": 50,
+    "score": 43.14,
+    "survival": 829.3
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-A",
+    "step": 3700000,
+    "n": 50,
+    "score": 43.78,
+    "survival": 828.82
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-A",
+    "step": 3800000,
+    "n": 50,
+    "score": 46.88,
+    "survival": 867.94
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-A",
+    "step": 3900000,
+    "n": 50,
+    "score": 48.4,
+    "survival": 908.78
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-A",
+    "step": 4000000,
+    "n": 50,
+    "score": 49.34,
+    "survival": 996.4
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-B",
+    "step": 3100000,
+    "n": 50,
+    "score": 44.36,
+    "survival": 806.24
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-B",
+    "step": 3200000,
+    "n": 50,
+    "score": 47.04,
+    "survival": 866.98
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-B",
+    "step": 3300000,
+    "n": 50,
+    "score": 47.28,
+    "survival": 854.16
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-B",
+    "step": 3400000,
+    "n": 50,
+    "score": 41.84,
+    "survival": 724.2
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-B",
+    "step": 3500000,
+    "n": 50,
+    "score": 40.8,
+    "survival": 776.5
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-B",
+    "step": 3600000,
+    "n": 50,
+    "score": 48.3,
+    "survival": 895.68
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-B",
+    "step": 3700000,
+    "n": 50,
+    "score": 43.92,
+    "survival": 826.96
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-B",
+    "step": 3800000,
+    "n": 50,
+    "score": 46.42,
+    "survival": 885.44
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-B",
+    "step": 3900000,
+    "n": 50,
+    "score": 47.48,
+    "survival": 882.1
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-B",
+    "step": 4000000,
+    "n": 50,
+    "score": 41.92,
+    "survival": 831.58
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-C",
+    "step": 3100000,
+    "n": 50,
+    "score": 46.26,
+    "survival": 852.44
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-C",
+    "step": 3200000,
+    "n": 50,
+    "score": 48.78,
+    "survival": 912.28
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-C",
+    "step": 3300000,
+    "n": 50,
+    "score": 51.12,
+    "survival": 993.72
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-C",
+    "step": 3400000,
+    "n": 50,
+    "score": 46.04,
+    "survival": 893.76
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-C",
+    "step": 3500000,
+    "n": 50,
+    "score": 47.3,
+    "survival": 921.6
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-C",
+    "step": 3600000,
+    "n": 50,
+    "score": 46.18,
+    "survival": 867.66
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-C",
+    "step": 3700000,
+    "n": 50,
+    "score": 47.88,
+    "survival": 922.16
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-C",
+    "step": 3800000,
+    "n": 50,
+    "score": 47.5,
+    "survival": 881.84
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-C",
+    "step": 3900000,
+    "n": 50,
+    "score": 44.6,
+    "survival": 889.34
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-C",
+    "step": 4000000,
+    "n": 50,
+    "score": 45.44,
+    "survival": 881.44
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-D",
+    "step": 3100000,
+    "n": 50,
+    "score": 44.32,
+    "survival": 826
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-D",
+    "step": 3200000,
+    "n": 50,
+    "score": 45.88,
+    "survival": 820
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-D",
+    "step": 3300000,
+    "n": 50,
+    "score": 43.72,
+    "survival": 816.24
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-D",
+    "step": 3400000,
+    "n": 50,
+    "score": 48.94,
+    "survival": 957.46
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-D",
+    "step": 3500000,
+    "n": 50,
+    "score": 44.04,
+    "survival": 795.06
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-D",
+    "step": 3600000,
+    "n": 50,
+    "score": 44.02,
+    "survival": 825.94
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-D",
+    "step": 3700000,
+    "n": 50,
+    "score": 48.36,
+    "survival": 881.24
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-D",
+    "step": 3800000,
+    "n": 50,
+    "score": 45.9,
+    "survival": 855.4
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-D",
+    "step": 3900000,
+    "n": 50,
+    "score": 50.62,
+    "survival": 968.1
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-D",
+    "step": 4000000,
+    "n": 50,
+    "score": 48.4,
+    "survival": 881.88
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-E",
+    "step": 3100000,
+    "n": 50,
+    "score": 44.9,
+    "survival": 871.18
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-E",
+    "step": 3200000,
+    "n": 50,
+    "score": 44.3,
+    "survival": 822.82
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-E",
+    "step": 3300000,
+    "n": 50,
+    "score": 50.66,
+    "survival": 954.58
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-E",
+    "step": 3400000,
+    "n": 50,
+    "score": 46.9,
+    "survival": 894.28
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-E",
+    "step": 3500000,
+    "n": 50,
+    "score": 46.1,
+    "survival": 873.78
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-E",
+    "step": 3600000,
+    "n": 50,
+    "score": 45.02,
+    "survival": 848.62
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-E",
+    "step": 3700000,
+    "n": 50,
+    "score": 48.32,
+    "survival": 924.4
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-E",
+    "step": 3800000,
+    "n": 50,
+    "score": 49.58,
+    "survival": 940.7
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-E",
+    "step": 3900000,
+    "n": 50,
+    "score": 46.72,
+    "survival": 882.3
+  },
+  {
+    "group": "AS1",
+    "name": "AS1-E",
+    "step": 4000000,
+    "n": 50,
+    "score": 51,
+    "survival": 976.78
+  }
+]
