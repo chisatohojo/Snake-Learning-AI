@@ -1,0 +1,65 @@
+[
+  {
+    "example": "\u885d\u7a81\u56de\u907f\u30fb\u9577\u671f\u751f\u5b58",
+    "m": 3,
+    "trial": "AS1-E",
+    "seed": 2000099,
+    "mode": "F1"
+  },
+  {
+    "example": "\u56de\u907f\u76f4\u5f8c\u306b\u9589\u3058\u8fbc\u3081",
+    "m": 4,
+    "trial": "AS1-A",
+    "seed": 2000000,
+    "mode": "F1"
+  },
+  {
+    "example": "\u5faa\u74b0\u8131\u51fa\u30fb\u5f97\u70b9\u5897",
+    "m": 4,
+    "trial": "AS1-B",
+    "seed": 2000079,
+    "mode": "F2"
+  },
+  {
+    "example": "\u8131\u51fa\u5f8c\u306e\u518d\u5faa\u74b0",
+    "m": null,
+    "trial": null,
+    "seed": null,
+    "mode": null
+  },
+  {
+    "example": "\u6700\u9ad8\u5f97\u70b9",
+    "m": 4,
+    "trial": "AS1-C",
+    "seed": 2000093,
+    "mode": "F0"
+  },
+  {
+    "example": "\u4ecb\u5165\u3067\u5f97\u70b9\u4f4e\u4e0b",
+    "m": null,
+    "trial": null,
+    "seed": null,
+    "mode": null
+  },
+  {
+    "example": "\u4ecb\u5165\u3067\u751f\u5b58\u77ed\u7e2e",
+    "m": 4,
+    "trial": "AS1-B",
+    "seed": 2000065,
+    "mode": "F2"
+  },
+  {
+    "example": "AS1-B\u306e\u5faa\u74b0\u8131\u51fa",
+    "m": 4,
+    "trial": "AS1-B",
+    "seed": 2000079,
+    "mode": "F3"
+  },
+  {
+    "example": "\u4e0b\u9650\u9069\u7528\u3067\u540c\u70b9",
+    "m": 4,
+    "trial": "AS1-A",
+    "seed": 2000004,
+    "mode": "F1"
+  }
+]

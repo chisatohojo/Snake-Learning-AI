@@ -1,0 +1,8 @@
+condition,interventions,trial,transition,seed,steps,score,example,right
+AS pair,True,E,3000000,2000099,1236,59,衝突回避・長期生存,F1
+AS pair,True,A,4000000,2000000,980,51,回避直後に閉じ込め,F1
+AS pair,True,A,4000000,2000004,1278,56,下限適用で同点,F1
+AS pair,True,B,4000000,2000065,407,16,介入で生存短縮,F2
+AS pair,True,B,4000000,2000079,1827,74,循環脱出・得点増,F2
+AS pair,True,B,4000000,2000079,1827,74,AS1-Bの循環脱出,F3
+AS pair,True,C,4000000,2000093,2046,81,最高得点,F3

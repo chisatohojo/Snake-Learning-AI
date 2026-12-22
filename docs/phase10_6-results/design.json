@@ -1,0 +1,96 @@
+{
+  "base": "cfe548dca7f8f9ad25d56f46fbafca6db1280a4c",
+  "training": false,
+  "trial_seeds": {
+    "AS1-A": 1729,
+    "AS1-B": 2718,
+    "AS1-C": 3141,
+    "AS1-D": 5772,
+    "AS1-E": 7919
+  },
+  "millions": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "environment": [
+    20,
+    20,
+    3,
+    400
+  ],
+  "fixed_inclusive": [
+    2000000,
+    2000099
+  ],
+  "gamma": 0.99,
+  "inference": "float32, first argmax straight/left/right",
+  "F0": "unchanged AS1",
+  "F1": "nonterminal U=max(raw,-1), including timeout. True terminal Q=r",
+  "F2": "ordered body + direction + food repeat within current food interval: take available skipped food",
+  "F3": "F1 then F2",
+  "primary": "4M F1,F2,F3 minus F0, all episodes through termination",
+  "secondary": "1M,2M,3M; compare F3-F1 and F3-F2. Report raw-Q tie preference disagreements only",
+  "bootstrap": {
+    "seed": 106010,
+    "draws": 50000,
+    "unit": "paired training seed",
+    "percentiles": [
+      2.5,
+      97.5
+    ]
+  },
+  "statistics": "equal trial weight; sample SD of trial means; steps/food excludes zero; missing denominator=null",
+  "reach": [
+    30,
+    40,
+    50,
+    60,
+    70,
+    80,
+    90,
+    100
+  ],
+  "score_lt": [
+    10,
+    20,
+    30
+  ],
+  "score_ge": [
+    50,
+    60,
+    70,
+    80,
+    100
+  ],
+  "decomposition": "min(score,50) + excess; descriptive",
+  "space": "pre-action length, static tail endpoint, previous tail path lost, shared exact length min exposure",
+  "events": "zero based. One cycle per food interval with repeat. Escape=eat on repeat; report subsequent recurrence separately",
+  "delay": "remaining noncollision steps including intervention. First changed action vs matched baseline to end",
+  "ties": "created equal Q among previously unequal safe actions, rank by Q then index",
+  "causes": "wall/self/timeout/clear exclusive, forced/avoidable partition collisions",
+  "verification": "two independent model loads; share identical prefixes only within one seed and pass",
+  "models": {
+    "outputs/phase10_2/AS1-A/models/model-1000000.pt": "85a29aa25d7ad55f5391ee1aeb9b1ed7f53bf351b97168e0380ef1cddf5a5596",
+    "outputs/phase10_2/AS1-B/models/model-1000000.pt": "20a8a0ad9fcec7a62286d9db29a5328192702fcc57035585781f4f13d94fd475",
+    "outputs/phase10_2/AS1-C/models/model-1000000.pt": "de1da3048924c8c55925065f494c9532268f263f6d65e6a9a9818b341c929d3f",
+    "outputs/phase10_2/AS1-D/models/model-1000000.pt": "aebe6c021c5e49f913efbbaa1c8695bde0e678b111f0aeeb9e79c7d00caad803",
+    "outputs/phase10_2/AS1-E/models/model-1000000.pt": "8d42182e404f9737fb1b4e7e94a77ac2a8395d4980e41bbf4c825d5334f47ff2",
+    "outputs/phase10_3/AS1-A/models/model-2000000.pt": "f49a86f3e1183bb55902d984203db425cefcde97804eaf577e7a076a71841c9c",
+    "outputs/phase10_3/AS1-B/models/model-2000000.pt": "81d428d48e4845d17a8a471e5d6dc5097d34032c8972ba1099820f25af92177f",
+    "outputs/phase10_3/AS1-C/models/model-2000000.pt": "26fb24f61d782acb05eb13b7d11baf53cfe12267975974e74eca9cc8308b2485",
+    "outputs/phase10_3/AS1-D/models/model-2000000.pt": "00abd50a2afd307ce48aa48cf739b9844cd1ff2f69683ada009584811223bf43",
+    "outputs/phase10_3/AS1-E/models/model-2000000.pt": "23318ba67ee2b6c24686e1cbdf8eb0a82c43978f50233a9b37b8d8670342e10c",
+    "outputs/phase10_4/AS1-A/models/model-3000000.pt": "e03cfdf18cc2a41f85cd19f67d5bd9535cf9c1250dfcdc4e12dca8450999e979",
+    "outputs/phase10_4/AS1-B/models/model-3000000.pt": "10df1456460f30996d93fe57b96c18c521bcf61846629bdde270d09a911a839f",
+    "outputs/phase10_4/AS1-C/models/model-3000000.pt": "f98dffa5c3af50b50a799e55b13a8550de015e92ffeed24b786956d99e92bdbd",
+    "outputs/phase10_4/AS1-D/models/model-3000000.pt": "32b65ea5e6fea4ccbb91b0f267d7178f36f9304e63873ff945a9c3a08860efdd",
+    "outputs/phase10_4/AS1-E/models/model-3000000.pt": "eb7d2c7c08480f56970d48dbe3006cd237e0ee422772a15468074e6f34bcca44",
+    "outputs/phase10_5/AS1-A/models/model-4000000.pt": "1a1cf1180f71a631176d05c99fb916da2f3d7a517e6f9f6147957374e43ed13e",
+    "outputs/phase10_5/AS1-B/models/model-4000000.pt": "4345777c967d7c7ec01cb0e4520093be4b6a8425d4fa8b21c4114931937ad456",
+    "outputs/phase10_5/AS1-C/models/model-4000000.pt": "c6bf796a7bbb11655deb9db505154f32809f0bea5195cb6f248f39a0b5277ba2",
+    "outputs/phase10_5/AS1-D/models/model-4000000.pt": "42667141822c21144ddcdf40ed7839ed7c86d21fa55c067fc5541681948c68ac",
+    "outputs/phase10_5/AS1-E/models/model-4000000.pt": "f217841ab4742541403a872436e2f1bb1fd16f29445641ddc2d039be24717b1c"
+  }
+}
