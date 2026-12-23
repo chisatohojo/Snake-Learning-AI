@@ -1,0 +1,110 @@
+{
+  "base": "cefaaca47a623b92d09fb244c80e93b9a3b3ff6d",
+  "method": "AS2",
+  "seeds": {
+    "AS2-A": 1729,
+    "AS2-B": 2718,
+    "AS2-C": 3141,
+    "AS2-D": 5772,
+    "AS2-E": 7919
+  },
+  "start": 2000000,
+  "stop": 3000000,
+  "additional": 5000000,
+  "checkpoint_interval": 10000,
+  "model_interval": 100000,
+  "development": [
+    1000000,
+    1000049
+  ],
+  "fixed": [
+    2000000,
+    2000099
+  ],
+  "evaluations": 4500,
+  "train_policy": "F0",
+  "development_policy": "F0",
+  "fixed_protocol": "phase10_6 F0 F1 F2 F3, per-episode intervention through termination",
+  "primary": [
+    "AS2 3M F0 - AS1 3M F0",
+    "AS2 3M F0 - AS2 2M F0"
+  ],
+  "bootstrap": {
+    "seed": 108010,
+    "draws": 50000,
+    "unit": "paired training seed",
+    "percentiles": [
+      2.5,
+      97.5
+    ]
+  },
+  "thresholds": [
+    40,
+    45,
+    50,
+    55,
+    60
+  ],
+  "reach": [
+    30,
+    40,
+    50,
+    60,
+    70,
+    80,
+    90,
+    100
+  ],
+  "order_probe": "AS2 fixed F0 all decisions, raw/zero/reversed after generating real candidates, nonterminal U",
+  "dynamic": "F0 every 10th pre-action starting at zero. Earliest release approximation, 10/50 steps",
+  "reserve_mib": 4096,
+  "early_mib": 1536,
+  "recovery_mib": 768,
+  "save_mib": 768,
+  "recovery_samples": 3,
+  "sample_seconds": 5,
+  "post_train_eta_s": 1200,
+  "secondary": [
+    "same comparisons F3",
+    "F1/F2/F3 - F0"
+  ],
+  "fixed_millions": [
+    1,
+    2,
+    3
+  ],
+  "reuse": "AS1 1-3M Phase 10.6, AS2 1-2M Phase 10.7",
+  "new_fixed": 2000,
+  "spatial": "F0 primary. Align exact lengths by min step exposure at each age. Loss at first disconnected frame, censor early timeout. Food steps per acquisition.",
+  "loops": "First repeat per food interval, exact ordered state. Cycle gap = top two raw Q difference over one period. 2M to 3M paired by trial and board seed. Early score <30.",
+  "seed_analysis": "Each trial equal weight, contributions delta/5. Leave-one-out sensitivity only.",
+  "branch": {
+    "policy": "3M F0 all collisions at final length >=60; force one action then F0",
+    "lags": [
+      0,
+      1,
+      3,
+      5,
+      10,
+      20,
+      30,
+      50
+    ],
+    "horizon": 100,
+    "rank": "longest collision-free survival then most food then lowest index; retain factual among all three, report best alternative separately",
+    "flags": "survival > original noncollision steps, >=10/50 more, survives 100. Report timeout and clear separately. Spatial measures on successful post-step states."
+  },
+  "distribution": "score 0, <10/20/30, >=50/60/70/80/90/100, capped at 50 and excess; sample sd of trial means",
+  "hashes": {
+    "outputs/phase10_7/AS2-A/models/model-2000000.pt": "d2637d93ea658374bcd453f3484b5e27778f9cb87951d69a7e6ecaa6aa6bdb21",
+    "outputs/phase10_7/AS2-A/checkpoints/step-2000000.pt": "d09d7db9bd2ef7a793beade7bcda081e1aeb58b131af92e8787e01e1a46d5c48",
+    "outputs/phase10_7/AS2-B/models/model-2000000.pt": "e2a270cd3f1a229bcb01704fb6ab2f552e474cb2b8730f8d8ee7dacecc739f1c",
+    "outputs/phase10_7/AS2-B/checkpoints/step-2000000.pt": "fcc53a90c1565c7471700869807d680d4b915fa9c989847e1e4595e6c0569a56",
+    "outputs/phase10_7/AS2-C/models/model-2000000.pt": "47eac14542f13764f0eea2cc61963ac9bfbad507be91daa561d854e698271051",
+    "outputs/phase10_7/AS2-C/checkpoints/step-2000000.pt": "b11e2c397d9d85a1a63b3688528f3e8821a45a8f7cc0121f45aa6c40dbe07f65",
+    "outputs/phase10_7/AS2-D/models/model-2000000.pt": "45e8647513aa9cbdb2d86736ede855eba750bdaebb767eaabedaa9dea7326766",
+    "outputs/phase10_7/AS2-D/checkpoints/step-2000000.pt": "16292ca4dfa0058d974c2433a392e1bff7bfcef999305bd3d1d9b8c0cdd6bd17",
+    "outputs/phase10_7/AS2-E/models/model-2000000.pt": "2c334b18906257bce39131bc5768e24f598de1faf05068cd04464bde291afd3c",
+    "outputs/phase10_7/AS2-E/checkpoints/step-2000000.pt": "ba2ac0845ddd30cfb24be4fa1c21296970bc903d2596c171906cf12954f33e7d"
+  }
+}

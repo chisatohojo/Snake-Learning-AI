@@ -56,13 +56,13 @@ def examples(rows):
     return out
 
 
-def tracks(env,letter,seed):
+def tracks(env,letter,seed,*,ages=AGES,reader=records,folder=location):
     paths=[]
     for method in METHODS:
         name=method+"-"+letter
-        for m in AGES:
+        for m in ages:
             identical={}
-            for f,(t,end) in records(m,name,seed).items():
+            for f,(t,end) in reader(m,name,seed).items():
                 key=t["action"].tobytes()
                 if key in identical:
                     ref=identical[key]
@@ -71,10 +71,10 @@ def tracks(env,letter,seed):
                     identical[key]=len(paths)
                     row=track(env,seed,f,t,end)
                 if method=="AS2" and f=="F0":
-                    with np.load(location(m,name)/f"{seed}.npz") as z:
+                    with np.load(folder(m,name)/f"{seed}.npz") as z:
                         row["sensitivity"]=z["order"]["action"].tolist()
                 paths.append(dict(**row,model=f"{name} {m}00万",key=f"{method}-{m}-{f}"))
-    return dict(condition="AS pair",cross=True,interventions=True,trial=letter,transition=2000000,
+    return dict(condition="AS pair",cross=True,interventions=True,trial=letter,transition=max(ages)*1000000,
                 seed=seed,frames=paths,steps=max(len(x.get("frames",[])) for x in paths),
                 score=max(x["score"] for x in paths))
 

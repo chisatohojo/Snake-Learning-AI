@@ -10,8 +10,8 @@ from .phase106 import ROOT,PUBLIC,NAMES,BUDGETS,MODES,guard,load_protocol,read,r
 from .phase106_analysis import records
 
 
-def track(env,seed,mode,t,end):
-    obs,_=env.reset(seed=seed)
+def track(env,seed,mode,t,end,*,start_obs=None):
+    obs=env.reset(seed=seed)[0] if start_obs is None else start_obs
     rows=[]
     for i,row in enumerate(t):
         game=env.unwrapped._game
@@ -23,8 +23,8 @@ def track(env,seed,mode,t,end):
                      [round(float(x),7) for x in row["bounded_q"]],int(row["free"]),
                      ((row["u"] < -1)&~row["terminal"]).tolist()])
         obs,r,done,cut,info=env.step(a)
-        assert r==row["reward"][a] and (done or cut)==(i+1==len(t))
-    assert end==info
+        assert r==row["reward"][a] and (done or cut)==(i+1==len(t) and end["end_reason"] is not None)
+    assert all(info[k]==v for k,v in end.items())
     return dict(label=mode,frames=rows,score=end["food_eaten"],life=end["survival_steps"],end=end["end_reason"])
 
 

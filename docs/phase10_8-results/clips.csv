@@ -1,0 +1,10 @@
+condition,cross,interventions,trial,transition,seed,steps,score,forks,example,left,right,focus
+AS pair,True,True,B,3000000,2000033,1221,64,True,AS2-B 循環の変化,AS2-2-F0,AS2-3-F0,0
+AS pair,True,True,B,3000000,2000085,1356,65,True,AS2-B 循環脱出,AS2-3-F0,AS2-3-F2,26
+AS pair,True,True,E,3000000,2000060,1832,74,True,AS2 300万 F0 最高得点,AS1-3-F0,AS2-3-F0,0
+AS pair,True,True,E,3000000,2000060,1832,74,True,AS2 分岐による延命,AS2-3-F0,AS2-3-F0-5-0,1826
+AS pair,True,True,E,3000000,2000060,1832,74,True,AS2-E 成長過程,AS2-2-F0,AS2-3-F0,0
+AS pair,True,True,E,3000000,2000060,1832,74,True,順序面を変えたときの選択差,AS1-3-F0,AS2-3-F0,1830
+AS pair,True,True,E,3000000,2000068,1983,77,True,AS1 300万 F0 最高得点,AS1-3-F0,AS2-3-F0,0
+AS pair,True,True,E,3000000,2000068,1983,77,True,AS1 分岐による延命,AS1-3-F0,AS1-3-F0-30-2,1952
+AS pair,True,True,E,3000000,2000068,1983,77,True,体長70以上,AS1-3-F0,AS2-3-F0,1903

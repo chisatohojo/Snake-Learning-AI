@@ -666,7 +666,8 @@ function interventionTrack(track){
   })
   const f={body,direction,food,action,branches,origin,tail,free,lost:previous&&!tail,
    skip:r.includes(1)&&r[action]!==1,trapped:r.every(x=>x===-1),repeat:origin>=0,
-   low:low.some(Boolean),changed:action!==raw,clamped:mid!==raw,escaped:mid!==action,raw,mid,
+   low:low.some(Boolean),changed:action!==raw,clamped:mid!==raw,escaped:mid!==action&&i!==track.forkAt,raw,mid,
+   fork:i===track.forkAt,
    sensitivity:track.sensitivity?.[i],orderChange:track.sensitivity?.[i]?.some(a=>a!==raw)}
   previous=tail
   if(r[action]!==-1)body=[branches[action].head,...(r[action]===1?body:body.slice(0,-1))]
@@ -693,7 +694,8 @@ function modePair(){
   asStop()
   clip.frames=[left,right].map(menu=>{
     const t=clip.paths.find(x=>(x.key||x.label)===menu.value)
-    return interventionTrack({...t,frames:t.frames??clip.paths[t.ref].frames})
+    const frames=t.suffix?clip.paths[t.ref].frames.slice(0,t.forkAt).concat(t.suffix):t.frames??clip.paths[t.ref].frames
+    return interventionTrack({...t,frames})
   })
   const [a,b]=clip.frames
   const signed=v=>v>0?"+"+v:String(v)
@@ -701,9 +703,10 @@ function modePair(){
   el("asSummary").textContent=clip.example+" ・ "+trial+" ・ seed "+clip.seed+
    "　下段−上段 "+signed(b.score-a.score)+"点 / 生存 "+signed(b.life-a.life)+"手"
   clip.steps=Math.max(...clip.frames.map(t=>t.frames.length))
-  dualBoards(at)
+  if(a.suffix||b.suffix)el("asSummary").textContent+="　反実仮想・初手だけ変更、最長100手"
+  dualBoards(at??b.forkAt??a.forkAt??index)
  }
- left.onchange=right.onchange=()=>change(index)
+ left.onchange=right.onchange=()=>change()
  change(clip.focus??0)
 }
 function dualShow(i){
@@ -717,7 +720,7 @@ function dualShow(i){
    f.branches.every(b=>b.r===-1)?"全方向衝突":"",
    j===track.frames.length-1?(reasons[track.end]||"追跡上限"):""].filter(Boolean)
   if(clip.interventions)flags.push(...[f.cycleStart?"循環開始":"",f.firstRepeat?"初回再訪":"",
-   f.clamped?"下限介入":"",f.escaped?"餌取得介入":"",index>j?"終了済み":""].filter(Boolean))
+   f.clamped?"下限介入":"",f.escaped?"餌取得介入":"",f.fork?"強制した初手":"",index>j?"終了済み":""].filter(Boolean))
   if(f.sensitivity)flags.push("診断のみ　順序ゼロ "+turns[f.sensitivity[0]]+"・反転 "+turns[f.sensitivity[1]])
   el("track"+k).textContent=(track.model?track.model+" ":"")+track.label+"　"+(f.body.length-3)+" 点・体長 "+f.body.length+"　"+flags.join(" / ")+"　"+(j+1)+" 手目"
   ;[f,...f.branches].forEach((b,n)=>{
@@ -778,6 +781,10 @@ function dualBoards(atStep){
   if(clip.cross){
    if(!el("asEscape"))el("asChange").insertAdjacentHTML("afterend",'<button id="asEscape"></button><button id="asOrder"></button><small>数字は成長しない場合の最短解放手数</small>')
    buttons.push(["asEscape","escaped","循環脱出"],["asOrder","orderChange","順序入力で選択差"])
+   if(clip.forks){
+    if(!el("asFork"))el("asOrder").insertAdjacentHTML("afterend",'<button id="asFork"></button>')
+    buttons.push(["asFork","fork","強制した初手"])
+   }
   }
  }
  for(const [id,key,label] of buttons){

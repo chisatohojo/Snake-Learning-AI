@@ -1,0 +1,386 @@
+[
+  {
+    "method": "AS1",
+    "letter": "all",
+    "status": "neither",
+    "n": 468,
+    "delta": 2.5982905982905984,
+    "contribution": 2.432
+  },
+  {
+    "method": "AS1",
+    "letter": "all",
+    "status": "new",
+    "n": 13,
+    "delta": -40.53846153846154,
+    "contribution": -1.054
+  },
+  {
+    "method": "AS1",
+    "letter": "all",
+    "status": "resolved",
+    "n": 18,
+    "delta": 49.72222222222222,
+    "contribution": 1.79
+  },
+  {
+    "method": "AS1",
+    "letter": "all",
+    "status": "both",
+    "n": 1,
+    "delta": 0,
+    "contribution": 0.0
+  },
+  {
+    "method": "AS1",
+    "letter": "A",
+    "status": "neither",
+    "n": 93,
+    "delta": 2.89247311827957,
+    "contribution": 2.69
+  },
+  {
+    "method": "AS1",
+    "letter": "A",
+    "status": "new",
+    "n": 3,
+    "delta": -52.333333333333336,
+    "contribution": -1.57
+  },
+  {
+    "method": "AS1",
+    "letter": "A",
+    "status": "resolved",
+    "n": 4,
+    "delta": 56.5,
+    "contribution": 2.26
+  },
+  {
+    "method": "AS1",
+    "letter": "A",
+    "status": "both",
+    "n": 0,
+    "delta": null,
+    "contribution": 0.0
+  },
+  {
+    "method": "AS1",
+    "letter": "B",
+    "status": "neither",
+    "n": 87,
+    "delta": 4.287356321839081,
+    "contribution": 3.73
+  },
+  {
+    "method": "AS1",
+    "letter": "B",
+    "status": "new",
+    "n": 5,
+    "delta": -36,
+    "contribution": -1.8
+  },
+  {
+    "method": "AS1",
+    "letter": "B",
+    "status": "resolved",
+    "n": 7,
+    "delta": 47.857142857142854,
+    "contribution": 3.35
+  },
+  {
+    "method": "AS1",
+    "letter": "B",
+    "status": "both",
+    "n": 1,
+    "delta": 0,
+    "contribution": 0.0
+  },
+  {
+    "method": "AS1",
+    "letter": "C",
+    "status": "neither",
+    "n": 97,
+    "delta": 0.10309278350515463,
+    "contribution": 0.1
+  },
+  {
+    "method": "AS1",
+    "letter": "C",
+    "status": "new",
+    "n": 3,
+    "delta": -34.666666666666664,
+    "contribution": -1.04
+  },
+  {
+    "method": "AS1",
+    "letter": "C",
+    "status": "resolved",
+    "n": 0,
+    "delta": null,
+    "contribution": 0.0
+  },
+  {
+    "method": "AS1",
+    "letter": "C",
+    "status": "both",
+    "n": 0,
+    "delta": null,
+    "contribution": 0.0
+  },
+  {
+    "method": "AS1",
+    "letter": "D",
+    "status": "neither",
+    "n": 96,
+    "delta": 2.8333333333333335,
+    "contribution": 2.72
+  },
+  {
+    "method": "AS1",
+    "letter": "D",
+    "status": "new",
+    "n": 1,
+    "delta": -29,
+    "contribution": -0.29
+  },
+  {
+    "method": "AS1",
+    "letter": "D",
+    "status": "resolved",
+    "n": 3,
+    "delta": 45.666666666666664,
+    "contribution": 1.37
+  },
+  {
+    "method": "AS1",
+    "letter": "D",
+    "status": "both",
+    "n": 0,
+    "delta": null,
+    "contribution": 0.0
+  },
+  {
+    "method": "AS1",
+    "letter": "E",
+    "status": "neither",
+    "n": 95,
+    "delta": 3.0736842105263156,
+    "contribution": 2.92
+  },
+  {
+    "method": "AS1",
+    "letter": "E",
+    "status": "new",
+    "n": 1,
+    "delta": -57,
+    "contribution": -0.57
+  },
+  {
+    "method": "AS1",
+    "letter": "E",
+    "status": "resolved",
+    "n": 4,
+    "delta": 49.25,
+    "contribution": 1.97
+  },
+  {
+    "method": "AS1",
+    "letter": "E",
+    "status": "both",
+    "n": 0,
+    "delta": null,
+    "contribution": 0.0
+  },
+  {
+    "method": "AS2",
+    "letter": "all",
+    "status": "neither",
+    "n": 468,
+    "delta": 2.4316239316239314,
+    "contribution": 2.276
+  },
+  {
+    "method": "AS2",
+    "letter": "all",
+    "status": "new",
+    "n": 11,
+    "delta": -39.72727272727273,
+    "contribution": -0.874
+  },
+  {
+    "method": "AS2",
+    "letter": "all",
+    "status": "resolved",
+    "n": 20,
+    "delta": 42.7,
+    "contribution": 1.708
+  },
+  {
+    "method": "AS2",
+    "letter": "all",
+    "status": "both",
+    "n": 1,
+    "delta": -6,
+    "contribution": -0.012
+  },
+  {
+    "method": "AS2",
+    "letter": "A",
+    "status": "neither",
+    "n": 95,
+    "delta": 1.9894736842105263,
+    "contribution": 1.89
+  },
+  {
+    "method": "AS2",
+    "letter": "A",
+    "status": "new",
+    "n": 3,
+    "delta": -30.333333333333332,
+    "contribution": -0.91
+  },
+  {
+    "method": "AS2",
+    "letter": "A",
+    "status": "resolved",
+    "n": 2,
+    "delta": 30,
+    "contribution": 0.6
+  },
+  {
+    "method": "AS2",
+    "letter": "A",
+    "status": "both",
+    "n": 0,
+    "delta": null,
+    "contribution": 0.0
+  },
+  {
+    "method": "AS2",
+    "letter": "B",
+    "status": "neither",
+    "n": 77,
+    "delta": -0.44155844155844154,
+    "contribution": -0.34
+  },
+  {
+    "method": "AS2",
+    "letter": "B",
+    "status": "new",
+    "n": 7,
+    "delta": -43.142857142857146,
+    "contribution": -3.02
+  },
+  {
+    "method": "AS2",
+    "letter": "B",
+    "status": "resolved",
+    "n": 15,
+    "delta": 43.93333333333333,
+    "contribution": 6.59
+  },
+  {
+    "method": "AS2",
+    "letter": "B",
+    "status": "both",
+    "n": 1,
+    "delta": -6,
+    "contribution": -0.06
+  },
+  {
+    "method": "AS2",
+    "letter": "C",
+    "status": "neither",
+    "n": 98,
+    "delta": 5.326530612244898,
+    "contribution": 5.22
+  },
+  {
+    "method": "AS2",
+    "letter": "C",
+    "status": "new",
+    "n": 1,
+    "delta": -44,
+    "contribution": -0.44
+  },
+  {
+    "method": "AS2",
+    "letter": "C",
+    "status": "resolved",
+    "n": 1,
+    "delta": 29,
+    "contribution": 0.29
+  },
+  {
+    "method": "AS2",
+    "letter": "C",
+    "status": "both",
+    "n": 0,
+    "delta": null,
+    "contribution": 0.0
+  },
+  {
+    "method": "AS2",
+    "letter": "D",
+    "status": "neither",
+    "n": 98,
+    "delta": 3.2551020408163267,
+    "contribution": 3.19
+  },
+  {
+    "method": "AS2",
+    "letter": "D",
+    "status": "new",
+    "n": 0,
+    "delta": null,
+    "contribution": 0.0
+  },
+  {
+    "method": "AS2",
+    "letter": "D",
+    "status": "resolved",
+    "n": 2,
+    "delta": 53,
+    "contribution": 1.06
+  },
+  {
+    "method": "AS2",
+    "letter": "D",
+    "status": "both",
+    "n": 0,
+    "delta": null,
+    "contribution": 0.0
+  },
+  {
+    "method": "AS2",
+    "letter": "E",
+    "status": "neither",
+    "n": 100,
+    "delta": 1.42,
+    "contribution": 1.42
+  },
+  {
+    "method": "AS2",
+    "letter": "E",
+    "status": "new",
+    "n": 0,
+    "delta": null,
+    "contribution": 0.0
+  },
+  {
+    "method": "AS2",
+    "letter": "E",
+    "status": "resolved",
+    "n": 0,
+    "delta": null,
+    "contribution": 0.0
+  },
+  {
+    "method": "AS2",
+    "letter": "E",
+    "status": "both",
+    "n": 0,
+    "delta": null,
+    "contribution": 0.0
+  }
+]

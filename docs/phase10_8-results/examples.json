@@ -1,0 +1,74 @@
+[
+  {
+    "label": "AS1 300\u4e07 F0 \u6700\u9ad8\u5f97\u70b9",
+    "letter": "E",
+    "seed": 2000068,
+    "left": "AS1-3-F0",
+    "right": "AS2-3-F0",
+    "focus": 0
+  },
+  {
+    "label": "AS1 \u5206\u5c90\u306b\u3088\u308b\u5ef6\u547d",
+    "letter": "E",
+    "seed": 2000068,
+    "left": "AS1-3-F0",
+    "right": "AS1-3-F0-30-2",
+    "focus": 1952
+  },
+  {
+    "label": "AS2 300\u4e07 F0 \u6700\u9ad8\u5f97\u70b9",
+    "letter": "E",
+    "seed": 2000060,
+    "left": "AS1-3-F0",
+    "right": "AS2-3-F0",
+    "focus": 0
+  },
+  {
+    "label": "AS2 \u5206\u5c90\u306b\u3088\u308b\u5ef6\u547d",
+    "letter": "E",
+    "seed": 2000060,
+    "left": "AS2-3-F0",
+    "right": "AS2-3-F0-5-0",
+    "focus": 1826
+  },
+  {
+    "label": "AS2-B \u5faa\u74b0\u306e\u5909\u5316",
+    "letter": "B",
+    "seed": 2000033,
+    "left": "AS2-2-F0",
+    "right": "AS2-3-F0",
+    "focus": 0
+  },
+  {
+    "label": "AS2-E \u6210\u9577\u904e\u7a0b",
+    "letter": "E",
+    "seed": 2000060,
+    "left": "AS2-2-F0",
+    "right": "AS2-3-F0",
+    "focus": 0
+  },
+  {
+    "label": "\u4f53\u957770\u4ee5\u4e0a",
+    "letter": "E",
+    "seed": 2000068,
+    "left": "AS1-3-F0",
+    "right": "AS2-3-F0",
+    "focus": 1903
+  },
+  {
+    "label": "AS2-B \u5faa\u74b0\u8131\u51fa",
+    "letter": "B",
+    "seed": 2000085,
+    "left": "AS2-3-F0",
+    "right": "AS2-3-F2",
+    "focus": 26
+  },
+  {
+    "label": "\u9806\u5e8f\u9762\u3092\u5909\u3048\u305f\u3068\u304d\u306e\u9078\u629e\u5dee",
+    "letter": "E",
+    "seed": 2000060,
+    "left": "AS1-3-F0",
+    "right": "AS2-3-F0",
+    "focus": 1830
+  }
+]

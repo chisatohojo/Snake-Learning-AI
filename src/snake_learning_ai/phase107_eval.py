@@ -64,13 +64,13 @@ class OrderProbe:
         self.rows.append(row)
 
 
-def model_run(p,m,trial,index,verify):
-    folder=location(m,trial)
+def model_run(p,m,trial,index,verify,*,run=RUN,total=4000,post_seconds=260):
+    folder=run.root/f"{m}M"/trial
     folder.mkdir(parents=True,exist_ok=True)
     if m==1:
         refs=read(phase102.ROOT/trial/"fixed.json")["rows"]
         assert [r["seed"] for r in refs]==list(SEEDS)
-    scorer=Scorer(RUN.load(trial,m*1000000),"cuda")
+    scorer=Scorer(run.load(trial,m*1000000),"cuda")
     assert scorer.channels==8
     start=perf_counter()
     with OrderObservation(load_protocol().make_env()) as env:
@@ -99,9 +99,9 @@ def model_run(p,m,trial,index,verify):
                 replace_result(tmp,path)
             speed=4*(i+1)/(perf_counter()-start)
             count=index*400+(i+1)*4
-            p.update(evaluated=2500+min(count,4000),score=ends[0]["food_eaten"],
-                     remaining_s=(8000-count)/speed+260,
-                     detail=f"{'再照合' if verify else '固定評価＋順序診断'} {m}M {trial} {count-4000*int(verify)}/4000 · {speed:.1f} 件/秒")
+            p.update(evaluated=2500+min(count,total),score=ends[0]["food_eaten"],
+                     remaining_s=(2*total-count)/speed+post_seconds,
+                     detail=f"{'再照合' if verify else '固定評価＋順序診断'} {m}M {trial} {count-total*int(verify)}/{total} · {speed:.1f} 件/秒")
     elapsed=perf_counter()-start
     write_json(folder/("reproduced.json" if verify else "evaluated.json"),
                dict(seconds=elapsed,episodes=400,verified=verify,order_norm=float(scorer.model[0].weight[:,7].norm())))

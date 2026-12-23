@@ -101,9 +101,9 @@ def bands():
         yield str(k)+"+",slice(k,None)
 
 
-def spatial_rows(exposure,order,dynamic,norms):
+def spatial_rows(exposure,order,dynamic,norms,ages=AGES):
     space,diagnostic,release=[],[],[]
-    for m in AGES:
+    for m in ages:
         for letter in ["all",*LETTERS]:
             selected=LETTERS if letter=="all" else [letter]
             for mode in MODES:
@@ -138,7 +138,7 @@ def spatial_rows(exposure,order,dynamic,norms):
     return space,diagnostic,release
 
 
-def collect(p):
+def collect(p,*,ages=AGES,output=table,folder=location,reader=records):
     prior=prior_csv()
     data,events,cycles={},[],[]
     exposure=defaultdict(lambda:np.zeros((11,401)))
@@ -146,20 +146,20 @@ def collect(p):
     dynamic=defaultdict(lambda:np.zeros((5,401)))
     norms={}
     config=load_protocol().config
-    old={(x["m"],x["trial"],x["mode"],x["seed"]):x for x in read(phase106.PUBLIC/"fixed.json") if x["m"] in AGES}
-    assert len(old)==4000
-    for m in AGES:
+    old={(x["m"],x["trial"],x["mode"],x["seed"]):x for x in read(phase106.PUBLIC/"fixed.json") if x["m"] in ages}
+    assert len(old)==2000*len(ages)
+    for m in ages:
         for method in METHODS:
             for letter in LETTERS:
                 trial=method+"-"+letter
-                path=location(m,trial)
+                path=folder(m,trial)
                 if method=="AS2":
                     norms[m,trial]=read(path/"evaluated.json")["order_norm"]
                 for i,seed in enumerate(SEEDS):
                     if i%10==0:
                         guard(p,768)
                         p.update(trial=trial,seed=NAMES["AS2-"+letter],detail=f"空間・循環・順序感度 {trial} {m}M {i}/100")
-                    group=records(m,trial,seed)
+                    group=reader(m,trial,seed)
                     for mode,(t,info) in group.items():
                         meta=dict(m=m,trial=trial,train_seed=NAMES["AS2-"+letter],seed=seed,mode=mode,method=method)
                         x=exposure[m,trial,mode]
@@ -178,19 +178,19 @@ def collect(p):
                             if method=="AS2":
                                 with np.load(path/f"{seed}.npz",allow_pickle=False) as z:
                                     sensitivity(t,z["order"],order[m,trial])
-    assert len(data)==8000
-    table("fixed",list(data.values()))
-    table("cycles",cycles)
-    table("interventions",[r for r in events if r["floor_changed"] or r["escape"]])
-    metrics=spatial_rows(exposure,order,dynamic,norms)
+    assert len(data)==4000*len(ages)
+    output("fixed",list(data.values()))
+    output("cycles",cycles)
+    output("interventions",[r for r in events if r["floor_changed"] or r["escape"]])
+    metrics=spatial_rows(exposure,order,dynamic,norms,ages)
     for key,rows in zip(("space","order","release"),metrics):
-        table(key,rows)
+        output(key,rows)
     return data,cycles,metrics
 
 
-def summary(data,cycles):
+def summary(data,cycles,*,ages=AGES,output=table):
     rows=[]
-    for m in AGES:
+    for m in ages:
         for method in METHODS:
             for mode in MODES:
                 for letter in ["all",*LETTERS]:
@@ -210,8 +210,8 @@ def summary(data,cycles):
                         mean_gap=ratio(sum(r["shortfall"] for r in sample),out["low"]),
                         skip_rate=ratio(sums["passes"],sums["chances"]),
                         unique_skip_rate=ratio(sums["unique_passes"],sums["unique_chances"])))
-    table("summary",rows)
-    table("reference",[x for x in read(phase106.PUBLIC/"summary.json") if x["m"] in (3,4) and x["trial"]=="all"])
+    output("summary",rows)
+    output("reference",[x for x in read(phase106.PUBLIC/"summary.json") if x["m"]>max(ages) and x["trial"]=="all"])
     return rows
 
 

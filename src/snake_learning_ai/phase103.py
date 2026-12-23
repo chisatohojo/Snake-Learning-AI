@@ -167,11 +167,16 @@ class Extension:
             assert cfg==expected and cfg["steps"]==old.LIMIT
             assert epsilon(self.start,cfg)==epsilon(self.stop,cfg)==.05
             assert read(self.source/name/"verified.json")["exact"]
-            assert read(self.source/name/"reproduced.json")["exact"]
+            if self.method=="AS2" and self.previous is not old:
+                # Phase 10.7 verifies all four frozen policies, per budget.
+                audit=read(self.source/f"{self.start//1000000}M"/name/"reproduced.json")
+                assert audit["verified"] and audit["episodes"]==400
+            else:
+                assert read(self.source/name/"reproduced.json")["exact"]
             sources[name] = dict(path=str(path),sha256=fingerprint(path),config=cfg,
                                  model_sha256=fingerprint(self.source/name/"models"/f"model-{self.start:07d}.pt"))
         return dict(plan=self.plan,protocol=protocol.settings,sources=sources,device=torch.cuda.get_device_name(),
-                    torch=str(torch.__version__),counterfactual=old.PLAN["counterfactual"])
+                    torch=str(torch.__version__),counterfactual=self.plan.get("branch",old.PLAN["counterfactual"]))
 
 
     @contextmanager
