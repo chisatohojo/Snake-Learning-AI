@@ -589,6 +589,17 @@ function drawSpace(id,f,gradient,numbers){
  if(f.apple!=null){
    c.fillStyle="#c32736";c.beginPath();c.arc(f.apple%20*24+12,Math.floor(f.apple/20)*24+12,9,0,2*Math.PI);c.fill()
  }
+ if(f.parity&&el("asChecker")?.checked){
+  for(let i=0;i<400;i++){
+   c.fillStyle=(i%20+Math.floor(i/20))%2?"#0b16394a":"#ffffff33"
+   c.fillRect(i%20*24,Math.floor(i/20)*24,24,24)
+  }
+ }
+ if(f.plan?.length){
+  c.strokeStyle="#ff9727";c.lineWidth=3;c.beginPath()
+  for(const j of f.plan)c.lineTo(j%20*24+12,Math.floor(j/20)*24+12)
+  c.stroke()
+ }
 }
 function forkShow(t){
  const a=forkPoint.options[forkPoint.raw], b=forkPoint.options[+el("alt").value]
@@ -706,7 +717,7 @@ function interventionTrack(track){
 }
 // Phase 11.1 stores compact per-move observations and shares head histories.
 function forageTrack(t){
- const rule=t.policy==="G4",size=rule?15:55
+ const rule=t.rule??(t.policy==="G4"),size=rule?15:55
  const data=new DataView(Uint8Array.from(atob(t.packed),x=>x.charCodeAt(0)).buffer)
  if(data.byteLength!==size*t.steps)throw Error("invalid replay length")
  const heads=new Uint16Array(t.steps+3),frames=[]
@@ -721,7 +732,8 @@ function forageTrack(t){
   const body=heads.subarray(p,p+length)
   const [raw,mid,base,g0]=rule?[action,action,null,null]:[15,16,17,18].map(k=>data.getUint8(pos+k))
   const previous=frames[i-1],repeat=origin>=0
-  const f={food,body,direction,action,origin,hunger,r,tail,why,raw,mid,base,g0,rule,
+  const f={food,body,direction,action,origin,hunger,r,tail,why,raw,mid,base,g0,rule,policy:t.policy,
+   searchStart:t.start===i,clearNext:r[action]===1&&length===399,
    repeat,trapped:r.every(v=>v<0),skip:r.includes(1)&&r[action]!==1,
    clamped:raw!==mid,escaped:why===2,lost:previous?.tail&&!tail,recovered:previous&&!previous.tail&&tail,
    low:!rule&&r.some((v,a)=>v>=0&&!(v===1&&length===399)&&data.getFloat32(pos+19+a*4,true)<-1),
@@ -750,8 +762,8 @@ function forageTrack(t){
 }
 function forageInfo(id,f,b,n,space){
  const cause=["F3・退路維持","完全制覇","再訪・餌取得優先","退路候補なし","全方向衝突",
-  "餌への経路なし","最短マンハッタン","最短BFS","マンハッタン同距離・Q","BFS同距離・"+(f.rule?"固定順":"Q")][f.why]
- const decision=f.rule?"固定順":f.why===5||f.why===3?"G0へ復帰":""
+  "餌への経路なし","最短マンハッタン","最短BFS","マンハッタン同距離・Q","BFS同距離・"+(f.rule||f.policy==="H01"?"固定順":"Q"),"完全制覇探索"][f.why]
+ const decision=f.rule||f.policy==="H10"?"固定順":f.why===5||f.why===3?"G0へ復帰":""
  const why=cause+([3,5].includes(f.why)?"・"+decision:"")
  const q=f.rule?"NNなし":("Q "+b.q?.toFixed(4)+" → "+b.qe?.toFixed(4))
  const text=n?"<b>"+q+"</b>"+(f.rule?"":b.u===null?"終端":("U "+b.u.toFixed(4)+" → "+b.ue.toFixed(4)))+
@@ -802,6 +814,12 @@ function dualShow(i){
    f.clamped?"下限介入":"",f.escaped?"餌取得介入":"",f.fork?"強制した初手":"",index>j?"終了済み":""].filter(Boolean))
   if(f.sensitivity)flags.push("診断のみ　順序ゼロ "+turns[f.sensitivity[0]]+"・反転 "+turns[f.sensitivity[1]])
   if(clip.forage){
+   if(clip.factorial){
+    let bends=0
+    for(let m=2;m<f.body.length;m++)bends+=Number(f.body[m]+f.body[m-2]!==2*f.body[m-1])
+    flags.push("屈曲 "+bends+" ・ 空き "+(400-f.body.length))
+    if(track.start!=null&&j>=track.start)flags.push(track.solved?"制覇経路 残り"+(track.steps-j)+"手":"探索解なし・G4")
+   }
    if(f.routeChange)flags.push("G0で退路優先")
    if(f.changed)flags.push("G0から変更")
    if(f.switching)flags.push("距離優先に切替")
@@ -811,7 +829,8 @@ function dualShow(i){
    const id="dual"+k+n,chosen=n===f.action+1
    const body=(!n||b.r===-1)?f.body:[b.head,...(b.r===1?f.body:f.body.slice(0,-1))]
    const spatial=clip.routes?staticRoute(body,clip.forage?b.food:null):null
-   drawSpace(id,{...spatial,body,head:body[0],apple:b.food,direction:b.direction},true,el("asNumbers").checked)
+   const plan=!n&&track.solved&&j>=track.start?[...track.frames.slice(j).map(x=>x.body[0]),track.frames.at(-1).food]:null
+   drawSpace(id,{...spatial,body,head:body[0],apple:b.food,direction:b.direction,parity:clip.factorial,plan},true,el("asNumbers").checked)
    const below=n&&(b.low??(b.u!=null&&b.u < -1))
    el(id+"Board").parentNode.classList.toggle("chosen",chosen)
    el(id+"Board").parentNode.classList.toggle("below",!!below)
@@ -875,8 +894,15 @@ function dualBoards(atStep){
     buttons.push(["asRoute","routeChange","退路介入"])
     el("asOrder").hidden=true
     if(clip.forage){
-     if(!el("asHunger"))el("asRoute").insertAdjacentHTML("afterend",'<button id="asHunger"></button><button id="asEat"></button><small>赤紫は餌への静的最短経路。G1は100手からマンハッタン距離、G2は100手からBFS、G3・G4は常時BFS。G4はNNなし。</small>')
-     buttons.push(["asHunger","switching","100手切替"],["asEat","eating","餌取得"])
+     if(clip.factorial){
+      if(!el("asChecker"))el("asRoute").insertAdjacentHTML("afterend",'<button id="asSearch"></button><button id="asClear"></button><button id="asEat"></button><label><input type="checkbox" id="asChecker"> 市松模様</label><small>赤紫は静的最短経路、橙線は制覇経路。H10は同距離のみ、H01は経路なし時のみQを使用。P0〜P5はNNなし。</small>')
+      el("asChecker").onchange=()=>dualShow(index)
+      buttons.push(["asSearch","searchStart","探索開始"],["asClear","clearNext","制覇直前"])
+     }else{
+      if(!el("asHunger"))el("asRoute").insertAdjacentHTML("afterend",'<button id="asHunger"></button><button id="asEat"></button><small>赤紫は餌への静的最短経路。G1は100手からマンハッタン距離、G2は100手からBFS、G3・G4は常時BFS。G4はNNなし。</small>')
+      buttons.push(["asHunger","switching","100手切替"])
+     }
+     buttons.push(["asEat","eating","餌取得"])
      buttons.find(row=>row[0]==="asChange")[2]="G0との差"
     }
    }

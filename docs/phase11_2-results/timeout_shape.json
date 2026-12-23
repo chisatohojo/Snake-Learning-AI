@@ -1,0 +1,86 @@
+[
+  {
+    "mode": "P0",
+    "n": 80,
+    "steps": 32000,
+    "adjacent": 28026,
+    "shape_revisits": 27469,
+    "tail": 32000,
+    "food_route": 637,
+    "preserving": 35417,
+    "adjacent_full": 24,
+    "period_equals_length": 6
+  },
+  {
+    "mode": "P1",
+    "n": 76,
+    "steps": 30400,
+    "adjacent": 27117,
+    "shape_revisits": 26573,
+    "tail": 30400,
+    "food_route": 533,
+    "preserving": 33351,
+    "adjacent_full": 20,
+    "period_equals_length": 3
+  },
+  {
+    "mode": "P2",
+    "n": 84,
+    "steps": 33600,
+    "adjacent": 24455,
+    "shape_revisits": 24979,
+    "tail": 33600,
+    "food_route": 5014,
+    "preserving": 55956,
+    "adjacent_full": 3,
+    "period_equals_length": 16
+  },
+  {
+    "mode": "P3",
+    "n": 78,
+    "steps": 31200,
+    "adjacent": 21927,
+    "shape_revisits": 24027,
+    "tail": 31200,
+    "food_route": 4942,
+    "preserving": 51572,
+    "adjacent_full": 4,
+    "period_equals_length": 14
+  },
+  {
+    "mode": "P4",
+    "n": 95,
+    "steps": 38000,
+    "adjacent": 14936,
+    "shape_revisits": 13749,
+    "tail": 38000,
+    "food_route": 5697,
+    "preserving": 66200,
+    "adjacent_full": 0,
+    "period_equals_length": 0
+  },
+  {
+    "mode": "P5",
+    "n": 95,
+    "steps": 38000,
+    "adjacent": 14943,
+    "shape_revisits": 13329,
+    "tail": 38000,
+    "food_route": 5152,
+    "preserving": 65130,
+    "adjacent_full": 1,
+    "period_equals_length": 1
+  },
+  {
+    "mode": "H11",
+    "n": 500,
+    "steps": 200000,
+    "adjacent": 47641,
+    "shape_revisits": 38314,
+    "tail": 200000,
+    "food_route": 19447,
+    "preserving": 339579,
+    "adjacent_full": 0,
+    "period_equals_length": 0
+  }
+]

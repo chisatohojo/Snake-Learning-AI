@@ -1,0 +1,162 @@
+[
+  {
+    "seed": 1000000,
+    "empty": 10,
+    "calls": 64,
+    "visited": 37124,
+    "success": 0.0,
+    "failure": 0.1488095238095237,
+    "unknown": 0.8511904761904755,
+    "guaranteed": false
+  },
+  {
+    "seed": 1000000,
+    "empty": 9,
+    "calls": 36,
+    "visited": 10050,
+    "success": 0.0,
+    "failure": 0.37499999999999983,
+    "unknown": 0.625,
+    "guaranteed": false
+  },
+  {
+    "seed": 1000000,
+    "empty": 8,
+    "calls": 8,
+    "visited": 8,
+    "success": 0.0,
+    "failure": 0.9999999999999998,
+    "unknown": 0.0,
+    "guaranteed": false
+  },
+  {
+    "seed": 1000001,
+    "empty": 10,
+    "calls": 1,
+    "visited": 2000,
+    "success": 0.0,
+    "failure": 0.0,
+    "unknown": 1.0,
+    "guaranteed": false
+  },
+  {
+    "seed": 1000001,
+    "empty": 9,
+    "calls": 16,
+    "visited": 41,
+    "success": 0.0,
+    "failure": 1.0000000000000002,
+    "unknown": 0.0,
+    "guaranteed": false
+  },
+  {
+    "seed": 1000001,
+    "empty": 8,
+    "calls": 8,
+    "visited": 323,
+    "success": 0.0,
+    "failure": 0.9999999999999998,
+    "unknown": 0.0,
+    "guaranteed": false
+  },
+  {
+    "seed": 1000001,
+    "empty": 7,
+    "calls": 64,
+    "visited": 27302,
+    "success": 0.0,
+    "failure": 0.22499999999999998,
+    "unknown": 0.7749999999999995,
+    "guaranteed": false
+  },
+  {
+    "seed": 1000001,
+    "empty": 6,
+    "calls": 6,
+    "visited": 7,
+    "success": 0.0,
+    "failure": 1.0,
+    "unknown": 0.0,
+    "guaranteed": false
+  },
+  {
+    "seed": 1000002,
+    "empty": 10,
+    "calls": 64,
+    "visited": 33800,
+    "success": 0.0,
+    "failure": 0.0,
+    "unknown": 0.999999999999998,
+    "guaranteed": false
+  },
+  {
+    "seed": 1000002,
+    "empty": 9,
+    "calls": 64,
+    "visited": 33037,
+    "success": 0.0,
+    "failure": 0.0,
+    "unknown": 0.9999999999999983,
+    "guaranteed": false
+  },
+  {
+    "seed": 1000002,
+    "empty": 8,
+    "calls": 1,
+    "visited": 2000,
+    "success": 0.0,
+    "failure": 0.0,
+    "unknown": 1.0,
+    "guaranteed": false
+  },
+  {
+    "seed": 1000002,
+    "empty": 7,
+    "calls": 1,
+    "visited": 2000,
+    "success": 0.0,
+    "failure": 0.0,
+    "unknown": 1.0,
+    "guaranteed": false
+  },
+  {
+    "seed": 1000002,
+    "empty": 6,
+    "calls": 64,
+    "visited": 189,
+    "success": 0.0,
+    "failure": 0.7166666666666672,
+    "unknown": 0.2833333333333334,
+    "guaranteed": false
+  },
+  {
+    "seed": 1000002,
+    "empty": 5,
+    "calls": 8,
+    "visited": 21,
+    "success": 0.0,
+    "failure": 1.0,
+    "unknown": 0.0,
+    "guaranteed": false
+  },
+  {
+    "seed": 1000002,
+    "empty": 4,
+    "calls": 10,
+    "visited": 24,
+    "success": 0.9999999999999999,
+    "failure": 0.0,
+    "unknown": 0.0,
+    "guaranteed": true
+  },
+  {
+    "seed": 1000002,
+    "empty": 3,
+    "calls": 3,
+    "visited": 6,
+    "success": 1.0,
+    "failure": 0.0,
+    "unknown": 0.0,
+    "guaranteed": true
+  }
+]

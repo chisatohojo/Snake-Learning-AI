@@ -1,0 +1,13 @@
+condition,forage,factorial,cross,interventions,routes,trial,seed,transition,steps,score,example,left,right,focus
+AS pair,True,True,True,True,True,A,2000073,4000000,20025,389,G3から改善,H11,H10,0
+AS pair,True,True,True,True,True,D,2000011,4000000,24179,397,G3から悪化,H11,H10,0
+AS pair,True,True,True,True,True,固定順,2000010,4000000,22839,397,固定・追加制覇,P0,E,22438
+AS pair,True,True,True,True,True,固定順,2000014,4000000,25364,397,固定・追加制覇,P0,E,24964
+AS pair,True,True,True,True,True,固定順,2000071,4000000,22695,397,固定・追加制覇,P0,E,22295
+AS pair,True,True,True,True,True,固定順,2000080,4000000,25140,397,固定・追加制覇,P0,E,24739
+AS pair,True,True,True,True,True,固定順,2000099,4000000,24226,397,固定・追加制覇,P0,E,23825
+AS pair,True,True,True,True,True,固定順,2200005,4000000,25199,397,新規・追加制覇,P0,E,24798
+AS pair,True,True,True,True,True,固定順,2200016,4000000,21190,397,新規・追加制覇,P0,E,20790
+AS pair,True,True,True,True,True,固定順,2200046,4000000,26170,397,新規・追加制覇,P0,E,25769
+AS pair,True,True,True,True,True,固定順,2200078,4000000,22242,397,新規・追加制覇,P0,E,21842
+AS pair,True,True,True,True,True,固定順,2200087,4000000,25508,397,新規・追加制覇,P0,E,25107

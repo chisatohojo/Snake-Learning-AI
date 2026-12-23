@@ -1,0 +1,32 @@
+[
+  {
+    "mode": "P0",
+    "n": 100,
+    "average": 377.86,
+    "median": 385.0,
+    "maximum": 397,
+    "minimum": 261,
+    "wins": 15,
+    "timeout": 81,
+    "collisions": 4,
+    "clear_rate": 0.15,
+    "timeout_rate": 0.81,
+    "collision_rate": 0.04,
+    "speed": 33861.71690314539
+  },
+  {
+    "mode": "E",
+    "n": 100,
+    "average": 377.94,
+    "median": 385.0,
+    "maximum": 397,
+    "minimum": 261,
+    "wins": 20,
+    "timeout": 78,
+    "collisions": 2,
+    "clear_rate": 0.2,
+    "timeout_rate": 0.78,
+    "collision_rate": 0.02,
+    "speed": 32667.39224824985
+  }
+]
