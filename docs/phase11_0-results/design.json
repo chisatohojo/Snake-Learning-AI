@@ -1,0 +1,141 @@
+{
+  "base": "8c6de8d0e90e3e44ad40ca23b61d3861339810f8",
+  "training": false,
+  "experimental": "Exploratory: hypothesis and comparisons use the same fixed seeds",
+  "models_at": 4000000,
+  "trial_seeds": {
+    "AS1-A": 1729,
+    "AS1-B": 2718,
+    "AS1-C": 3141,
+    "AS1-D": 5772,
+    "AS1-E": 7919,
+    "AS2-A": 1729,
+    "AS2-B": 2718,
+    "AS2-C": 3141,
+    "AS2-D": 5772,
+    "AS2-E": 7919
+  },
+  "environment": [
+    20,
+    20,
+    3,
+    400
+  ],
+  "fixed": [
+    2000000,
+    2000099
+  ],
+  "modes": [
+    "F0-E0",
+    "F0-E1",
+    "F0-E2",
+    "F0-E3",
+    "F3-E0",
+    "F3-E1",
+    "F3-E2",
+    "F3-E3"
+  ],
+  "episodes": 8000,
+  "verified_references": 2000,
+  "new": 6000,
+  "primary": "Within each family F3-E3 minus F3-E0 through termination, all lengths",
+  "secondary": "F0 and F3 E1/E2/E3 minus E0 and each other, F3 minus F0 changes, AS2 minus AS1 changes",
+  "rule": "phase106.space before and after each deterministic move before food draw; exclude head and body from A",
+  "F0": "raw Q",
+  "F3": "phase106 F1 then F2; lock food on repeat, rank alternatives by bounded Q",
+  "E0": "unchanged",
+  "E1": "intact to lost, not terminal, any safe preserving alternative, maximize Q once",
+  "E2": "E1 and A<L on baseline candidate",
+  "E3": "E2 and not eating",
+  "ties": "straight, left, right",
+  "bootstrap": {
+    "seed": 110010,
+    "draws": 50000,
+    "unit": "paired training seed",
+    "percentiles": [
+      2.5,
+      97.5
+    ]
+  },
+  "reach": [
+    30,
+    40,
+    50,
+    60,
+    70,
+    80,
+    90,
+    100,
+    120,
+    150,
+    200
+  ],
+  "ratio_edges": [
+    0.25,
+    0.5,
+    0.75,
+    1.0,
+    1.5,
+    2.0
+  ],
+  "compare": "first intervention only then original baseline through termination, including repeat history",
+  "matching": "normal vs loss pre-action on E0, exact length, Manhattan distance, number safe. Weight by minimum counts per cell. Same support rule for small vs large first E1 switches.",
+  "spatial": "align exact pre-action length across E0-3 per family and F, minimum step count; match recovery per loss count",
+  "cycles": "ordered body, direction and food repeat since last food; paired by trial and environment seed",
+  "intervention": "survival and food from changed step included, episode delta counted once",
+  "pilot": "AS1-A and AS2-A first 4 development seeds; excluded from formal data",
+  "hashes": {
+    "outputs/phase10_5/AS1-A/models/model-4000000.pt": "1a1cf1180f71a631176d05c99fb916da2f3d7a517e6f9f6147957374e43ed13e",
+    "outputs/phase10_5/AS1-B/models/model-4000000.pt": "4345777c967d7c7ec01cb0e4520093be4b6a8425d4fa8b21c4114931937ad456",
+    "outputs/phase10_5/AS1-C/models/model-4000000.pt": "c6bf796a7bbb11655deb9db505154f32809f0bea5195cb6f248f39a0b5277ba2",
+    "outputs/phase10_5/AS1-D/models/model-4000000.pt": "42667141822c21144ddcdf40ed7839ed7c86d21fa55c067fc5541681948c68ac",
+    "outputs/phase10_5/AS1-E/models/model-4000000.pt": "f217841ab4742541403a872436e2f1bb1fd16f29445641ddc2d039be24717b1c",
+    "outputs/phase10_9/AS2-A/models/model-4000000.pt": "6943a5abc1c71b8969632851dfd69054a33d03c26b2e1e7b376841b78c2e2272",
+    "outputs/phase10_9/AS2-B/models/model-4000000.pt": "cac1ce1cf529d85459c418f8031914bc179e181d74461ab973d213a4f400c9ee",
+    "outputs/phase10_9/AS2-C/models/model-4000000.pt": "b6395c64b089cd71f5f377dfae501ba979e4b2719025c1726908dc85c407980f",
+    "outputs/phase10_9/AS2-D/models/model-4000000.pt": "30d0fad9309ebbd9479318e7b96e1399462e16f8723d45240ced9ad330030952",
+    "outputs/phase10_9/AS2-E/models/model-4000000.pt": "93275858f40cd3d245ca5d7f86ae5eef2b2e76a5dc368b935643d7e7b2f90c21"
+  },
+  "protocol": {
+    "protocol_id": "snake-grid-evaluation-v1",
+    "environment_id": "SnakeGrid-v0",
+    "board": {
+      "width": 20,
+      "height": 20,
+      "max_steps_without_food": 400
+    },
+    "initial_length": 3,
+    "render_mode": null,
+    "rewards": {
+      "food": 1.0,
+      "collision": -1.0,
+      "move": 0.0
+    },
+    "seed_ranges_inclusive": {
+      "training": [
+        0,
+        999999
+      ],
+      "development": [
+        1000000,
+        1000049
+      ],
+      "comparison": [
+        2000000,
+        2000099
+      ],
+      "final": [
+        3000000,
+        3000499
+      ]
+    },
+    "baseline_ids": [
+      "B0",
+      "B1",
+      "B2",
+      "B3",
+      "B4",
+      "B5"
+    ]
+  }
+}

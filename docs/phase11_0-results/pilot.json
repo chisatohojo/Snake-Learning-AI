@@ -1,0 +1,98 @@
+[
+  {
+    "trial": "AS1-A",
+    "seed": 1000000,
+    "seconds": 3.1957128000212833,
+    "rss_mib": 918.91796875,
+    "available_mib": 4571.0625,
+    "commit_mib": 21482.50390625,
+    "commit_free_mib": 10483.60546875,
+    "private_mib": 1864.69140625,
+    "vram_used_mib": 1083.5,
+    "peak_reserved_mib": 72.0
+  },
+  {
+    "trial": "AS1-A",
+    "seed": 1000001,
+    "seconds": 4.457020900095813,
+    "rss_mib": 928.73828125,
+    "available_mib": 4539.64453125,
+    "commit_mib": 21485.83984375,
+    "commit_free_mib": 10480.26953125,
+    "private_mib": 1854.22265625,
+    "vram_used_mib": 1083.5,
+    "peak_reserved_mib": 72.0
+  },
+  {
+    "trial": "AS1-A",
+    "seed": 1000002,
+    "seconds": 2.7670805000234395,
+    "rss_mib": 929.58203125,
+    "available_mib": 4551.828125,
+    "commit_mib": 21464.4765625,
+    "commit_free_mib": 10501.6328125,
+    "private_mib": 1855.015625,
+    "vram_used_mib": 1083.5,
+    "peak_reserved_mib": 72.0
+  },
+  {
+    "trial": "AS1-A",
+    "seed": 1000003,
+    "seconds": 2.6059422000544146,
+    "rss_mib": 930.98046875,
+    "available_mib": 4530.34375,
+    "commit_mib": 21485.3359375,
+    "commit_free_mib": 10480.7734375,
+    "private_mib": 1856.2890625,
+    "vram_used_mib": 1083.5,
+    "peak_reserved_mib": 72.0
+  },
+  {
+    "trial": "AS2-A",
+    "seed": 1000000,
+    "seconds": 4.281812300090678,
+    "rss_mib": 932.96484375,
+    "available_mib": 4528.2734375,
+    "commit_mib": 21487.64453125,
+    "commit_free_mib": 10478.46484375,
+    "private_mib": 1860.45703125,
+    "vram_used_mib": 1085.5,
+    "peak_reserved_mib": 74.0
+  },
+  {
+    "trial": "AS2-A",
+    "seed": 1000001,
+    "seconds": 3.3475534999743104,
+    "rss_mib": 933.40234375,
+    "available_mib": 4503.04296875,
+    "commit_mib": 21498.046875,
+    "commit_free_mib": 10468.0625,
+    "private_mib": 1860.62890625,
+    "vram_used_mib": 1085.5,
+    "peak_reserved_mib": 74.0
+  },
+  {
+    "trial": "AS2-A",
+    "seed": 1000002,
+    "seconds": 2.2893803999759257,
+    "rss_mib": 933.40234375,
+    "available_mib": 4518.2734375,
+    "commit_mib": 21489.5078125,
+    "commit_free_mib": 10476.6015625,
+    "private_mib": 1860.62890625,
+    "vram_used_mib": 1085.5,
+    "peak_reserved_mib": 74.0
+  },
+  {
+    "trial": "AS2-A",
+    "seed": 1000003,
+    "seconds": 3.6190875000320375,
+    "rss_mib": 933.58984375,
+    "available_mib": 4511.7265625,
+    "commit_mib": 21488.50390625,
+    "commit_free_mib": 10477.60546875,
+    "private_mib": 1860.81640625,
+    "vram_used_mib": 1085.5,
+    "peak_reserved_mib": 74.0
+  }
+]

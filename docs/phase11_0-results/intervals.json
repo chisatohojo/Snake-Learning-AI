@@ -1,0 +1,254 @@
+[
+  {
+    "contrast": "AS1 F0 E1-E0",
+    "delta": 66.624,
+    "lo": 52.016,
+    "hi": 84.568,
+    "positive": 5
+  },
+  {
+    "contrast": "AS1 F0 E2-E0",
+    "delta": 27.526,
+    "lo": 24.194,
+    "hi": 30.536,
+    "positive": 5
+  },
+  {
+    "contrast": "AS1 F0 E2-E1",
+    "delta": -39.098,
+    "lo": -55.364,
+    "hi": -24.38,
+    "positive": 0
+  },
+  {
+    "contrast": "AS1 F0 E3-E0",
+    "delta": 23.154,
+    "lo": 20.188,
+    "hi": 25.126,
+    "positive": 5
+  },
+  {
+    "contrast": "AS1 F0 E3-E1",
+    "delta": -43.47,
+    "lo": -59.706,
+    "hi": -29.25,
+    "positive": 0
+  },
+  {
+    "contrast": "AS1 F0 E3-E2",
+    "delta": -4.372,
+    "lo": -6.022,
+    "hi": -2.7220000000000004,
+    "positive": 0
+  },
+  {
+    "contrast": "AS1 F3 E1-E0",
+    "delta": 73.56,
+    "lo": 62.02,
+    "hi": 88.292,
+    "positive": 5
+  },
+  {
+    "contrast": "AS1 F3 E2-E0",
+    "delta": 28.926,
+    "lo": 26.18,
+    "hi": 31.894,
+    "positive": 5
+  },
+  {
+    "contrast": "AS1 F3 E2-E1",
+    "delta": -44.634,
+    "lo": -57.620000000000005,
+    "hi": -33.494,
+    "positive": 0
+  },
+  {
+    "contrast": "AS1 F3 E3-E0",
+    "delta": 24.322,
+    "lo": 22.362000000000002,
+    "hi": 25.948,
+    "positive": 5
+  },
+  {
+    "contrast": "AS1 F3 E3-E1",
+    "delta": -49.238,
+    "lo": -62.74400000000001,
+    "hi": -38.116,
+    "positive": 0
+  },
+  {
+    "contrast": "AS1 F3 E3-E2",
+    "delta": -4.604,
+    "lo": -6.366,
+    "hi": -2.842,
+    "positive": 0
+  },
+  {
+    "contrast": "AS1 F3-F0 effect E1",
+    "delta": 6.936,
+    "lo": 2.616,
+    "hi": 11.93,
+    "positive": 5
+  },
+  {
+    "contrast": "AS1 F3-F0 effect E2",
+    "delta": 1.4,
+    "lo": 0.686,
+    "hi": 2.3659999999999997,
+    "positive": 5
+  },
+  {
+    "contrast": "AS1 F3-F0 effect E3",
+    "delta": 1.168,
+    "lo": 0.47000000000000003,
+    "hi": 2.2659999999999996,
+    "positive": 5
+  },
+  {
+    "contrast": "AS2 F0 E1-E0",
+    "delta": 45.954,
+    "lo": 36.598,
+    "hi": 54.438,
+    "positive": 5
+  },
+  {
+    "contrast": "AS2 F0 E2-E0",
+    "delta": 23.856,
+    "lo": 21.522,
+    "hi": 25.642000000000003,
+    "positive": 5
+  },
+  {
+    "contrast": "AS2 F0 E2-E1",
+    "delta": -22.098,
+    "lo": -29.791999999999994,
+    "hi": -15.02,
+    "positive": 0
+  },
+  {
+    "contrast": "AS2 F0 E3-E0",
+    "delta": 20.146,
+    "lo": 18.282,
+    "hi": 22.009999999999998,
+    "positive": 5
+  },
+  {
+    "contrast": "AS2 F0 E3-E1",
+    "delta": -25.808,
+    "lo": -33.25,
+    "hi": -17.692,
+    "positive": 0
+  },
+  {
+    "contrast": "AS2 F0 E3-E2",
+    "delta": -3.71,
+    "lo": -4.694000000000001,
+    "hi": -2.82,
+    "positive": 0
+  },
+  {
+    "contrast": "AS2 F3 E1-E0",
+    "delta": 49.71,
+    "lo": 39.246,
+    "hi": 59.288,
+    "positive": 5
+  },
+  {
+    "contrast": "AS2 F3 E2-E0",
+    "delta": 24.244,
+    "lo": 21.968,
+    "hi": 25.916000000000004,
+    "positive": 5
+  },
+  {
+    "contrast": "AS2 F3 E2-E1",
+    "delta": -25.466,
+    "lo": -33.906,
+    "hi": -16.814,
+    "positive": 0
+  },
+  {
+    "contrast": "AS2 F3 E3-E0",
+    "delta": 20.498,
+    "lo": 18.657999999999998,
+    "hi": 22.338,
+    "positive": 5
+  },
+  {
+    "contrast": "AS2 F3 E3-E1",
+    "delta": -29.212,
+    "lo": -37.64,
+    "hi": -19.804000000000002,
+    "positive": 0
+  },
+  {
+    "contrast": "AS2 F3 E3-E2",
+    "delta": -3.746,
+    "lo": -4.8020000000000005,
+    "hi": -2.82,
+    "positive": 0
+  },
+  {
+    "contrast": "AS2 F3-F0 effect E1",
+    "delta": 3.756,
+    "lo": 2.142,
+    "hi": 5.394,
+    "positive": 5
+  },
+  {
+    "contrast": "AS2 F3-F0 effect E2",
+    "delta": 0.388,
+    "lo": 0.21600000000000003,
+    "hi": 0.616,
+    "positive": 5
+  },
+  {
+    "contrast": "AS2 F3-F0 effect E3",
+    "delta": 0.352,
+    "lo": 0.188,
+    "hi": 0.608,
+    "positive": 5
+  },
+  {
+    "contrast": "AS2-AS1 F0 effect E1",
+    "delta": -20.669999999999998,
+    "lo": -46.504,
+    "hi": -0.31000000000000016,
+    "positive": 1
+  },
+  {
+    "contrast": "AS2-AS1 F0 effect E2",
+    "delta": -3.67,
+    "lo": -8.898,
+    "hi": 0.7739999999999999,
+    "positive": 1
+  },
+  {
+    "contrast": "AS2-AS1 F0 effect E3",
+    "delta": -3.008,
+    "lo": -6.614,
+    "hi": 1.19,
+    "positive": 1
+  },
+  {
+    "contrast": "AS2-AS1 F3 effect E1",
+    "delta": -23.85,
+    "lo": -48.010000000000005,
+    "hi": -6.828,
+    "positive": 0
+  },
+  {
+    "contrast": "AS2-AS1 F3 effect E2",
+    "delta": -4.682,
+    "lo": -9.684,
+    "hi": -1.002,
+    "positive": 1
+  },
+  {
+    "contrast": "AS2-AS1 F3 effect E3",
+    "delta": -3.8240000000000003,
+    "lo": -7.152000000000001,
+    "hi": -0.7240000000000001,
+    "positive": 1
+  }
+]

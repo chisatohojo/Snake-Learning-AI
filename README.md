@@ -6,6 +6,12 @@
 
 学習・評価・操作は本リポジトリの内部シミュレータ `SnakeGrid-v0` で完結します。外部ゲームへの応用、画面キャプチャー、外部入力制御は研究対象外です。Phase 8.0 の RGB 画像学習は実施しません。内部描画、RGB フレーム出力、O3 観測と既存テストは維持します。
 
+## Phase 11.0　退路を守る介入の効果
+
+400万実遷移のAS1・AS2を固定し、退路を失って体長より狭い空間に入る手のうち、餌を取らない手だけを変更した。主比較のF3-E3はAS1で47.504→71.826点、AS2で46.666→67.164点。常に退路を優先するF3-E1は最高平均121.064点を記録したが、両方式の全件が無餌400手で終了した。固定seedを再利用した探索的評価で、推論時に内部情報を使う。追加学習は行っていない。
+
+[報告書](docs/PHASE11_0_REPORT.md) ・ [集計CSV](docs/phase11_0-results/summary.csv) ・ [同一seedの並列リプレイ](docs/phase11_0-results/viewer.html)（ダウンロード後にブラウザで開く）
+
 ## Phase 10.9　AS2の400万実遷移と退路回復
 
 [検証レポート](docs/PHASE10_9_REPORT.md) · [学習曲線](docs/phase10_9-results/learning.png) · [固定評価](docs/phase10_9-results/summary.csv) · [退路回復](docs/phase10_9-results/recovery.png) · [並列リプレイ](docs/phase10_9-results/viewer.html)

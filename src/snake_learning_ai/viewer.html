@@ -189,6 +189,7 @@ hr{border:0;border-top:1px solid #dce6e9;margin:16px 0}
 <script type="application/json" id="data">__CLIPS__</script>
 <script>
 const el=id=>document.getElementById(id), clips=JSON.parse(el("data").textContent)
+for(const c of clips)if(c.shared!=null)c.frames=clips[c.shared].frames
 const ctx=el("board").getContext("2d"), chart=el("chart").getContext("2d")
 const names={alternative:"回避手あり",forced:"全方向衝突",long:"長期生存",stage:"学習経過",timeout:"打ち切り",M0:"M0 通常",M1:"M1 盤面",M2:"M2 尻尾"}
 const reasons={wall_collision:"壁衝突",self_collision:"自己衝突",no_food_limit:"無餌打ち切り",board_filled:"クリア"}
@@ -570,6 +571,7 @@ function drawSpace(id,f,gradient,numbers){
  }
  c.fillStyle="#f6f9fa";c.fillRect(0,0,480,480)
  for(let j=0;j<400;j++)tile(j,!mask?"#e1ebef":(mask.charCodeAt(j>>3)&(128>>(j%8)))?"#cce7ec":"#ffcd94")
+ if(f.route)for(const cell of f.route)tile(cell,"#74bde4",4)
  f.body.forEach((j,k)=>{
    const tail=k===f.body.length-1
    tile(j,gradient?(tail?"#ffcf42":"hsl(173,58%,"+(22+44*k/f.body.length)+"%)"):"#127766",gradient?1:0)
@@ -647,12 +649,29 @@ clips.forEach((c,i)=>{
  el("forkLinks").hidden=false;el("forkLinks").append(b)
 })
 // Phase 10.6 stores decisions once and reconstructs the visible board on demand.
+// Display-only breadth first search, independent of the recorded decisions.
+function staticRoute(body){
+ const blocked=new Set(body),queue=[body[0]],prev=new Int16Array(400).fill(-1)
+ const bytes=new Uint8Array(50),route=[]
+ let end=-1
+ for(let i=0;i<queue.length;i++){
+  const j=queue[i],x=j%20
+  for(const k of [j-20,j+20,x?j-1:-1,x<19?j+1:-1]){
+   if(k===body.at(-1)&&end<0)end=j
+   if(k<0||k>=400||blocked.has(k)||prev[k]>=0)continue
+   prev[k]=j;queue.push(k);bytes[k>>3]|=128>>(k%8)
+  }
+ }
+ for(let k=end;k>=0&&k!==body[0];k=prev[k])route.push(k)
+ return {mask:btoa(String.fromCharCode(...bytes)),route,area:queue.length-1,tail:end>=0}
+}
 function interventionTrack(track){
  let body=[210,209,208],previous=false
  const frames=track.frames.map((row,i)=>{
   const [food,direction,action,raw,bounded,origin,tail,r,u,q,bq,free,low]=row
   const clamp=["F1","F3"].includes(track.label)
   const mid=clamp?bounded:raw
+  const base=track.policy&&clamp&&origin>=0&&r.includes(1)?r.indexOf(1):mid
   const branches=r.map((reward,a)=>{
    const d=(direction+[0,-1,1][a]+4)%4
    const terminal=reward===-1||(reward===1&&body.length===399)
@@ -666,7 +685,8 @@ function interventionTrack(track){
   })
   const f={body,direction,food,action,branches,origin,tail,free,lost:previous&&!tail,recovered:i>0&&!previous&&tail,
    skip:r.includes(1)&&r[action]!==1,trapped:r.every(x=>x===-1),repeat:origin>=0,
-   low:low.some(Boolean),changed:action!==raw,clamped:mid!==raw,escaped:mid!==action&&i!==track.forkAt,raw,mid,
+   low:low.some(Boolean),changed:action!==raw,clamped:mid!==raw,escaped:mid!==(track.policy?base:action)&&i!==track.forkAt,raw,mid,
+   base,routeChange:!!track.policy&&action!==base,
    fork:i===track.forkAt,
    sensitivity:track.sensitivity?.[i],orderChange:track.sensitivity?.[i]?.some(a=>a!==raw)}
   previous=tail
@@ -686,7 +706,7 @@ function modePair(){
  const variants=["F0 標準","F1 下限","F2 循環脱出","F3 併用"]
  if(!clip.paths)clip.paths=clip.frames
  for(const menu of [left,right]){
-  menu.replaceChildren(...clip.paths.map(t=>new Option((t.model?t.model+" ":"")+variants[+t.label[1]],t.key||t.label)))
+  menu.replaceChildren(...clip.paths.map(t=>new Option((t.model?t.model+" ":"")+(t.policy||variants[+t.label[1]]),t.key||t.label)))
   menu.setAttribute("aria-label",menu===left?"上段の方策":"下段の方策")
  }
  left.value=clip.left||"F0";right.value=clip.right
@@ -722,20 +742,26 @@ function dualShow(i){
   if(clip.interventions)flags.push(...[f.cycleStart?"循環開始":"",f.firstRepeat?"初回再訪":"",
    f.clamped?"下限介入":"",f.escaped?"餌取得介入":"",f.fork?"強制した初手":"",index>j?"終了済み":""].filter(Boolean))
   if(f.sensitivity)flags.push("診断のみ　順序ゼロ "+turns[f.sensitivity[0]]+"・反転 "+turns[f.sensitivity[1]])
-  el("track"+k).textContent=(track.model?track.model+" ":"")+track.label+"　"+(f.body.length-3)+" 点・体長 "+f.body.length+"　"+flags.join(" / ")+"　"+(j+1)+" 手目"
+  if(f.routeChange)flags.push("退路介入・"+["","経路を失う","経路喪失かつ A < L","経路喪失・A < L・餌なし"][+track.policy[4]])
+  el("track"+k).textContent=(track.model?track.model+" ":"")+(track.policy||track.label)+"　"+(f.body.length-3)+" 点・体長 "+f.body.length+"　"+flags.join(" / ")+"　"+(j+1)+" 手目"
   ;[f,...f.branches].forEach((b,n)=>{
    const id="dual"+k+n,chosen=n===f.action+1
    const body=(!n||b.r===-1)?f.body:[b.head,...(b.r===1?f.body:f.body.slice(0,-1))]
-   drawSpace(id,{body,head:body[0],apple:b.food,direction:b.direction},true,el("asNumbers").checked)
+   const spatial=clip.routes?staticRoute(body):null
+   drawSpace(id,{...spatial,body,head:body[0],apple:b.food,direction:b.direction},true,el("asNumbers").checked)
    const below=n&&(b.low??(b.u!=null&&b.u < -1))
    el(id+"Board").parentNode.classList.toggle("chosen",chosen)
    el(id+"Board").parentNode.classList.toggle("below",!!below)
-   el(id+"Title").textContent=(n?turns[n-1]:"現在")+(chosen?" ◀ 選択":"")+(below?" ・ U下限割れ":"")
+   el(id+"Title").textContent=(n?turns[n-1]:"現在")+(clip.routes&&n===f.base+1?" 基準":"")+(chosen?" ◀ 選択":"")+(below?" ・ U下限割れ":"")
    if(clip.interventions){
     el(id+"Info").innerHTML=n?
      "<b>Q "+b.q.toFixed(5)+" → "+b.qe.toFixed(5)+"</b>U "+(b.u===null?"— 終端":b.u.toFixed(5)+" → "+b.ue.toFixed(5))+
      "<br>報酬 "+b.r+" ・ "+(reasons[b.reason]||(b.r===-1?"衝突":b.r===1?"抽選前":"移動")):
      "<b>"+turns[f.action]+" ・ 最終 "+track.score+"点</b>生 → 下限処理後 → 実行<br>"+[f.raw,f.mid,f.action].map(a=>turns[a]).join(" → ")
+    if(clip.routes){
+     if(!n)el(id+"Info").innerHTML="<b>基準 "+turns[f.base]+" → 実行 "+turns[f.action]+"</b>"+(f.routeChange?"退路を維持":f.escaped?"循環脱出を優先":"基準を維持")
+     if(b.r!==-1)el(id+"Info").innerHTML+="<br>A/L "+spatial.area+"/"+body.length+" = "+(spatial.area/body.length).toFixed(3)+" ・ 尾経路"+(spatial.tail?"あり":"なし")
+    }
     return
    }
    el(id+"Info").innerHTML=n?"<b>Q "+b.q.toFixed(5)+"</b>報酬 "+b.r+" ・ "+(reasons[b.reason]||(b.r===1?"抽選前":"移動"))+
@@ -780,6 +806,11 @@ function dualBoards(atStep){
   buttons.push(["asStart","cycleStart","循環開始"],["asVisit","firstRepeat","初回再訪"],["asChange","changed","次の介入"])
   if(clip.cross){
    if(!el("asEscape"))el("asChange").insertAdjacentHTML("afterend",'<button id="asEscape"></button><button id="asOrder"></button><small>数字は成長しない場合の最短解放手数</small>')
+   if(clip.routes){
+    if(!el("asRoute"))el("asEscape").insertAdjacentHTML("afterend",'<button id="asRoute"></button><small>水色は到達可能、青は尾への経路、橙は分断領域</small>')
+    buttons.push(["asRoute","routeChange","退路介入"])
+    el("asOrder").hidden=true
+   }
    buttons.push(["asEscape","escaped","循環脱出"],["asOrder","orderChange","順序入力で選択差"])
    if(clip.forks){
     if(!el("asFork"))el("asOrder").insertAdjacentHTML("afterend",'<button id="asRecovered"></button><button id="asFork"></button>')
