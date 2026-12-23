@@ -1,0 +1,16 @@
+condition,forage,cross,interventions,routes,trial,seed,transition,steps,score,example,left,right,focus
+AS pair,True,True,True,True,D,2000001,4000000,21627,397,全マス制覇 2000001,G3,G4,0
+AS pair,True,True,True,True,D,2000003,4000000,23334,397,全マス制覇 2000003,G3,G4,0
+AS pair,True,True,True,True,D,2000006,4000000,23014,397,全マス制覇 2000006,G3,G4,0
+AS pair,True,True,True,True,D,2000011,4000000,24179,397,全マス制覇 2000011,G3,G4,0
+AS pair,True,True,True,True,D,2000017,4000000,23095,397,全マス制覇 2000017,G3,G4,0
+AS pair,True,True,True,True,D,2000021,4000000,25818,397,全マス制覇 2000021,G3,G4,0
+AS pair,True,True,True,True,D,2000031,4000000,20253,397,全マス制覇 2000031,G3,G4,0
+AS pair,True,True,True,True,D,2000038,4000000,21721,397,全マス制覇 2000038,G3,G4,0
+AS pair,True,True,True,True,D,2000042,4000000,24539,397,全マス制覇 2000042,G3,G4,0
+AS pair,True,True,True,True,D,2000047,4000000,21702,397,全マス制覇 2000047,G3,G4,0
+AS pair,True,True,True,True,D,2000053,4000000,19975,397,全マス制覇 2000053,G3,G4,0
+AS pair,True,True,True,True,D,2000055,4000000,23817,397,全マス制覇 2000055,G3,G4,0
+AS pair,True,True,True,True,D,2000059,4000000,23166,397,全マス制覇 2000059,G3,G4,0
+AS pair,True,True,True,True,D,2000077,4000000,23149,397,全マス制覇 2000077,G3,G4,0
+AS pair,True,True,True,True,D,2000094,4000000,22086,397,全マス制覇 2000094,G3,G4,0

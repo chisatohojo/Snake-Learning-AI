@@ -1,0 +1,68 @@
+[
+  {
+    "split": "fixed",
+    "contrast": "G2-G0",
+    "unit": "training",
+    "n": 5,
+    "delta": 110.398,
+    "sd": 25.13695824876192,
+    "positive": 5,
+    "lower": 91.952,
+    "upper": 129.898
+  },
+  {
+    "split": "fixed",
+    "contrast": "G1-G0",
+    "unit": "training",
+    "n": 5,
+    "delta": 87.988,
+    "sd": 10.294195937517415,
+    "positive": 5,
+    "lower": 81.31799999999998,
+    "upper": 96.97200000000001
+  },
+  {
+    "split": "fixed",
+    "contrast": "G3-G0",
+    "unit": "training",
+    "n": 5,
+    "delta": 125.256,
+    "sd": 22.519021515154694,
+    "positive": 5,
+    "lower": 108.194,
+    "upper": 142.96599999999998
+  },
+  {
+    "split": "fixed",
+    "contrast": "G2-G1",
+    "unit": "training",
+    "n": 5,
+    "delta": 22.41,
+    "sd": 18.805348973098052,
+    "positive": 4,
+    "lower": 8.511999999999999,
+    "upper": 37.408
+  },
+  {
+    "split": "fixed",
+    "contrast": "G3-G4",
+    "unit": "environment",
+    "n": 100,
+    "delta": -130.89,
+    "sd": 34.4348821852364,
+    "positive": 0,
+    "lower": -137.53199999999998,
+    "upper": -124.11800000000001
+  },
+  {
+    "split": "validation",
+    "contrast": "G2-G0",
+    "unit": "training",
+    "n": 5,
+    "delta": 108.892,
+    "sd": 20.0062232817691,
+    "positive": 5,
+    "lower": 91.158,
+    "upper": 122.38400000000001
+  }
+]

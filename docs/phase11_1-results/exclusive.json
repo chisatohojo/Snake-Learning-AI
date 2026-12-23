@@ -1,0 +1,72 @@
+[
+  {
+    "group": "timeout",
+    "category": "adjacent",
+    "n": 200000,
+    "count": 373,
+    "rate": 0.001865
+  },
+  {
+    "group": "timeout",
+    "category": "blocked",
+    "n": 200000,
+    "count": 101308,
+    "rate": 0.50654
+  },
+  {
+    "group": "timeout",
+    "category": "no_shorter",
+    "n": 200000,
+    "count": 1763,
+    "rate": 0.008815
+  },
+  {
+    "group": "timeout",
+    "category": "declined",
+    "n": 200000,
+    "count": 29602,
+    "rate": 0.14801
+  },
+  {
+    "group": "timeout",
+    "category": "progress",
+    "n": 200000,
+    "count": 66954,
+    "rate": 0.33477
+  },
+  {
+    "group": "success",
+    "category": "adjacent",
+    "n": 2584130,
+    "count": 73105,
+    "rate": 0.028289985410950687
+  },
+  {
+    "group": "success",
+    "category": "blocked",
+    "n": 2584130,
+    "count": 686842,
+    "rate": 0.2657923556477422
+  },
+  {
+    "group": "success",
+    "category": "no_shorter",
+    "n": 2584130,
+    "count": 12141,
+    "rate": 0.00469829304253269
+  },
+  {
+    "group": "success",
+    "category": "declined",
+    "n": 2584130,
+    "count": 360670,
+    "rate": 0.13957115160614986
+  },
+  {
+    "group": "success",
+    "category": "progress",
+    "n": 2584130,
+    "count": 1451372,
+    "rate": 0.5616482142926246
+  }
+]

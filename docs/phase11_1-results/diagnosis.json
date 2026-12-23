@@ -1,0 +1,642 @@
+[
+  {
+    "group": "timeout",
+    "indicator": "blocked",
+    "n": 200000,
+    "count": 101308,
+    "rate": 0.50654,
+    "matched_n": 198557,
+    "matched_rate": 0.5041187606077853,
+    "episodes": 499
+  },
+  {
+    "group": "success",
+    "indicator": "blocked",
+    "n": 2584130,
+    "count": 686842,
+    "rate": 0.2657923556477422,
+    "matched_n": 198557,
+    "matched_rate": 0.39229239507048647,
+    "episodes": null
+  },
+  {
+    "group": "timeout",
+    "indicator": "incompatible",
+    "n": 200000,
+    "count": 1986,
+    "rate": 0.00993,
+    "matched_n": 198557,
+    "matched_rate": 0.009939903906686745,
+    "episodes": 497
+  },
+  {
+    "group": "success",
+    "indicator": "incompatible",
+    "n": 2584130,
+    "count": 13568,
+    "rate": 0.005250509842771068,
+    "matched_n": 198557,
+    "matched_rate": 0.00599628809962546,
+    "episodes": null
+  },
+  {
+    "group": "timeout",
+    "indicator": "no_shorter",
+    "n": 200000,
+    "count": 1987,
+    "rate": 0.009935,
+    "matched_n": 198557,
+    "matched_rate": 0.009944940243859446,
+    "episodes": 497
+  },
+  {
+    "group": "success",
+    "indicator": "no_shorter",
+    "n": 2584130,
+    "count": 13658,
+    "rate": 0.005285337811952185,
+    "matched_n": 198557,
+    "matched_rate": 0.006028653008600263,
+    "episodes": null
+  },
+  {
+    "group": "timeout",
+    "indicator": "declined",
+    "n": 200000,
+    "count": 29822,
+    "rate": 0.14911,
+    "matched_n": 198557,
+    "matched_rate": 0.14986970995734222,
+    "episodes": 500
+  },
+  {
+    "group": "success",
+    "indicator": "declined",
+    "n": 2584130,
+    "count": 372108,
+    "rate": 0.14399739951163448,
+    "matched_n": 198557,
+    "matched_rate": 0.15276312027651504,
+    "episodes": null
+  },
+  {
+    "group": "timeout",
+    "indicator": "declined_d1",
+    "n": 200000,
+    "count": 57840,
+    "rate": 0.2892,
+    "matched_n": 198557,
+    "matched_rate": 0.28939027584018695,
+    "episodes": 500
+  },
+  {
+    "group": "success",
+    "indicator": "declined_d1",
+    "n": 2584130,
+    "count": 588582,
+    "rate": 0.22776795285066928,
+    "matched_n": 198557,
+    "matched_rate": 0.26372438213055466,
+    "episodes": null
+  },
+  {
+    "group": "timeout",
+    "indicator": "adjacent",
+    "n": 200000,
+    "count": 373,
+    "rate": 0.001865,
+    "matched_n": 198557,
+    "matched_rate": 0.001872044299621771,
+    "episodes": 192
+  },
+  {
+    "group": "success",
+    "indicator": "adjacent",
+    "n": 2584130,
+    "count": 73105,
+    "rate": 0.028289985410950687,
+    "matched_n": 198557,
+    "matched_rate": 0.016376959877775862,
+    "episodes": null
+  },
+  {
+    "group": "timeout",
+    "indicator": "repeat",
+    "n": 200000,
+    "count": 1070,
+    "rate": 0.00535,
+    "matched_n": 198557,
+    "matched_rate": 0.005388880774790111,
+    "episodes": 3
+  },
+  {
+    "group": "success",
+    "indicator": "repeat",
+    "n": 2584130,
+    "count": 47,
+    "rate": 1.8187939461250015e-05,
+    "matched_n": 198557,
+    "matched_rate": 1.0930603523384245e-05,
+    "episodes": null
+  },
+  {
+    "group": "timeout",
+    "indicator": "intervention",
+    "n": 200000,
+    "count": 7408,
+    "rate": 0.03704,
+    "matched_n": 198557,
+    "matched_rate": 0.03684900305705666,
+    "episodes": 498
+  },
+  {
+    "group": "success",
+    "indicator": "intervention",
+    "n": 2584130,
+    "count": 51731,
+    "rate": 0.020018729707870733,
+    "matched_n": 198557,
+    "matched_rate": 0.030759026604198027,
+    "episodes": null
+  },
+  {
+    "group": "timeout",
+    "indicator": "skip",
+    "n": 200000,
+    "count": 192,
+    "rate": 0.00096,
+    "matched_n": 198557,
+    "matched_rate": 0.0009622048076874651,
+    "episodes": 123
+  },
+  {
+    "group": "success",
+    "indicator": "skip",
+    "n": 2584130,
+    "count": 1195,
+    "rate": 0.00046243803523816527,
+    "matched_n": 198557,
+    "matched_rate": 0.00040093636975995064,
+    "episodes": null
+  },
+  {
+    "group": "timeout",
+    "indicator": "progress",
+    "n": 200000,
+    "count": 69191,
+    "rate": 0.345955,
+    "matched_n": 198557,
+    "matched_rate": 0.3476253796139144,
+    "episodes": 500
+  },
+  {
+    "group": "success",
+    "indicator": "progress",
+    "n": 2584130,
+    "count": 1534802,
+    "rate": 0.5939337417235201,
+    "matched_n": 198557,
+    "matched_rate": 0.4596326528532402,
+    "episodes": null
+  },
+  {
+    "group": "timeout",
+    "indicator": "progress_d1",
+    "n": 200000,
+    "count": 100079,
+    "rate": 0.500395,
+    "matched_n": 198557,
+    "matched_rate": 0.5003990038125072,
+    "episodes": 500
+  },
+  {
+    "group": "success",
+    "indicator": "progress_d1",
+    "n": 2584130,
+    "count": 1700353,
+    "rate": 0.6579982431224435,
+    "matched_n": 198557,
+    "matched_rate": 0.5906584092334437,
+    "episodes": null
+  },
+  {
+    "group": "timeout",
+    "indicator": "joint",
+    "n": 200000,
+    "count": 99014,
+    "rate": 0.49507,
+    "matched_n": 198557,
+    "matched_rate": 0.49750012590842935,
+    "episodes": 500
+  },
+  {
+    "group": "success",
+    "indicator": "joint",
+    "n": 2584130,
+    "count": 1906995,
+    "rate": 0.737964034317159,
+    "matched_n": 198557,
+    "matched_rate": 0.6124278691472633,
+    "episodes": null
+  },
+  {
+    "group": "timeout",
+    "indicator": "tail",
+    "n": 200000,
+    "count": 200000,
+    "rate": 1.0,
+    "matched_n": 198557,
+    "matched_rate": 1.0,
+    "episodes": 500
+  },
+  {
+    "group": "success",
+    "indicator": "tail",
+    "n": 2584130,
+    "count": 2584125,
+    "rate": 0.9999980651128233,
+    "matched_n": 198557,
+    "matched_rate": 1.0,
+    "episodes": null
+  },
+  {
+    "group": "timeout",
+    "indicator": "fragmented",
+    "n": 200000,
+    "count": 198176,
+    "rate": 0.99088,
+    "matched_n": 198557,
+    "matched_rate": 0.9908137209969933,
+    "episodes": 499
+  },
+  {
+    "group": "success",
+    "indicator": "fragmented",
+    "n": 2584130,
+    "count": 2157382,
+    "rate": 0.8348581534210741,
+    "matched_n": 198557,
+    "matched_rate": 0.982987158799923,
+    "episodes": null
+  },
+  {
+    "group": "timeout",
+    "indicator": "adjacent_taken",
+    "n": 200000,
+    "count": 0,
+    "rate": 0.0,
+    "matched_n": 198557,
+    "matched_rate": 0.0,
+    "episodes": 0
+  },
+  {
+    "group": "success",
+    "indicator": "adjacent_taken",
+    "n": 2584130,
+    "count": 60532,
+    "rate": 0.023424518116348637,
+    "matched_n": 198557,
+    "matched_rate": 0.013850370039643796,
+    "episodes": null
+  },
+  {
+    "group": "timeout",
+    "indicator": "adjacent_refused",
+    "n": 200000,
+    "count": 373,
+    "rate": 0.001865,
+    "matched_n": 198557,
+    "matched_rate": 0.001872044299621771,
+    "episodes": 192
+  },
+  {
+    "group": "success",
+    "indicator": "adjacent_refused",
+    "n": 2584130,
+    "count": 12573,
+    "rate": 0.004865467294602052,
+    "matched_n": 198557,
+    "matched_rate": 0.0025265898381320677,
+    "episodes": null
+  },
+  {
+    "group": "timeout",
+    "indicator": "can_advance",
+    "n": 200000,
+    "count": 99013,
+    "rate": 0.495065,
+    "matched_n": 198557,
+    "matched_rate": 0.49749508957125665,
+    "episodes": 500
+  },
+  {
+    "group": "success",
+    "indicator": "can_advance",
+    "n": 2584130,
+    "count": 1906905,
+    "rate": 0.7379292063479779,
+    "matched_n": 198557,
+    "matched_rate": 0.6123955042382885,
+    "episodes": null
+  },
+  {
+    "group": "timeout",
+    "indicator": "can_advance_d1",
+    "n": 200000,
+    "count": 157919,
+    "rate": 0.789595,
+    "matched_n": 198557,
+    "matched_rate": 0.7897892796526942,
+    "episodes": 500
+  },
+  {
+    "group": "success",
+    "indicator": "can_advance_d1",
+    "n": 2584130,
+    "count": 2288930,
+    "rate": 0.8857642610859361,
+    "matched_n": 198557,
+    "matched_rate": 0.8543825224725315,
+    "episodes": null
+  },
+  {
+    "group": "timeout",
+    "indicator": "has_path",
+    "n": 200000,
+    "count": 98692,
+    "rate": 0.49346,
+    "matched_n": 198557,
+    "matched_rate": 0.4958812393922148,
+    "episodes": 500
+  },
+  {
+    "group": "success",
+    "indicator": "has_path",
+    "n": 2584130,
+    "count": 1897288,
+    "rate": 0.7342076443522578,
+    "matched_n": 198557,
+    "matched_rate": 0.6077076049295136,
+    "episodes": null
+  },
+  {
+    "group": "timeout",
+    "indicator": "late",
+    "n": 200000,
+    "count": 150000,
+    "rate": 0.75,
+    "matched_n": 198557,
+    "matched_rate": 0.75,
+    "episodes": 500
+  },
+  {
+    "group": "success",
+    "indicator": "late",
+    "n": 2584130,
+    "count": 430946,
+    "rate": 0.16676637785250742,
+    "matched_n": 198557,
+    "matched_rate": 0.26845884593807307,
+    "episodes": null
+  },
+  {
+    "group": "timeout",
+    "indicator": "changed",
+    "n": 200000,
+    "count": 0,
+    "rate": 0.0,
+    "matched_n": 198557,
+    "matched_rate": 0.0,
+    "episodes": 0
+  },
+  {
+    "group": "success",
+    "indicator": "changed",
+    "n": 2584130,
+    "count": 0,
+    "rate": 0.0,
+    "matched_n": 198557,
+    "matched_rate": 0.0,
+    "episodes": null
+  },
+  {
+    "group": "timeout",
+    "indicator": "tie",
+    "n": 200000,
+    "count": 0,
+    "rate": 0.0,
+    "matched_n": 198557,
+    "matched_rate": 0.0,
+    "episodes": 0
+  },
+  {
+    "group": "success",
+    "indicator": "tie",
+    "n": 2584130,
+    "count": 0,
+    "rate": 0.0,
+    "matched_n": 198557,
+    "matched_rate": 0.0,
+    "episodes": null
+  },
+  {
+    "group": "timeout",
+    "indicator": "fallback",
+    "n": 200000,
+    "count": 0,
+    "rate": 0.0,
+    "matched_n": 198557,
+    "matched_rate": 0.0,
+    "episodes": 0
+  },
+  {
+    "group": "success",
+    "indicator": "fallback",
+    "n": 2584130,
+    "count": 0,
+    "rate": 0.0,
+    "matched_n": 198557,
+    "matched_rate": 0.0,
+    "episodes": null
+  },
+  {
+    "group": "timeout",
+    "indicator": "unreachable",
+    "n": 200000,
+    "count": 0,
+    "rate": 0.0,
+    "matched_n": 198557,
+    "matched_rate": 0.0,
+    "episodes": 0
+  },
+  {
+    "group": "success",
+    "indicator": "unreachable",
+    "n": 2584130,
+    "count": 0,
+    "rate": 0.0,
+    "matched_n": 198557,
+    "matched_rate": 0.0,
+    "episodes": null
+  },
+  {
+    "group": "timeout",
+    "indicator": "diff_rule",
+    "n": 200000,
+    "count": 80228,
+    "rate": 0.40114,
+    "matched_n": 198557,
+    "matched_rate": 0.40182909693438157,
+    "episodes": 500
+  },
+  {
+    "group": "success",
+    "indicator": "diff_rule",
+    "n": 2584130,
+    "count": 1005302,
+    "rate": 0.38902918970794814,
+    "matched_n": 198557,
+    "matched_rate": 0.39613617442037996,
+    "episodes": null
+  },
+  {
+    "group": "timeout",
+    "indicator": "tie_diff",
+    "n": 200000,
+    "count": 0,
+    "rate": 0.0,
+    "matched_n": 198557,
+    "matched_rate": 0.0,
+    "episodes": 0
+  },
+  {
+    "group": "success",
+    "indicator": "tie_diff",
+    "n": 2584130,
+    "count": 0,
+    "rate": 0.0,
+    "matched_n": 198557,
+    "matched_rate": 0.0,
+    "episodes": null
+  },
+  {
+    "group": "timeout",
+    "indicator": "fallback_diff",
+    "n": 200000,
+    "count": 0,
+    "rate": 0.0,
+    "matched_n": 198557,
+    "matched_rate": 0.0,
+    "episodes": 0
+  },
+  {
+    "group": "success",
+    "indicator": "fallback_diff",
+    "n": 2584130,
+    "count": 0,
+    "rate": 0.0,
+    "matched_n": 198557,
+    "matched_rate": 0.0,
+    "episodes": null
+  },
+  {
+    "group": "timeout",
+    "indicator": "escape",
+    "n": 200000,
+    "count": 0,
+    "rate": 0.0,
+    "matched_n": 198557,
+    "matched_rate": 0.0,
+    "episodes": 0
+  },
+  {
+    "group": "success",
+    "indicator": "escape",
+    "n": 2584130,
+    "count": 19,
+    "rate": 7.352571271569155e-06,
+    "matched_n": 198557,
+    "matched_rate": 4.799783567211226e-06,
+    "episodes": null
+  },
+  {
+    "group": "timeout",
+    "indicator": "food",
+    "n": 200000,
+    "count": 0,
+    "rate": 0.0,
+    "matched_n": 198557,
+    "matched_rate": 0.0,
+    "episodes": 0
+  },
+  {
+    "group": "success",
+    "indicator": "food",
+    "n": 2584130,
+    "count": 60532,
+    "rate": 0.023424518116348637,
+    "matched_n": 198557,
+    "matched_rate": 0.013850370039643796,
+    "episodes": null
+  },
+  {
+    "group": "timeout",
+    "indicator": "same_as_straight",
+    "n": 200000,
+    "count": 92330,
+    "rate": 0.46165,
+    "matched_n": 198557,
+    "matched_rate": 0.4616349902043242,
+    "episodes": 500
+  },
+  {
+    "group": "success",
+    "indicator": "same_as_straight",
+    "n": 2584130,
+    "count": 1251435,
+    "rate": 0.4842771068019024,
+    "matched_n": 198557,
+    "matched_rate": 0.4710220790451468,
+    "episodes": null
+  },
+  {
+    "group": "timeout",
+    "indicator": "safe_without_path",
+    "n": 200000,
+    "count": 0,
+    "rate": 0.0,
+    "matched_n": 198557,
+    "matched_rate": 0.0,
+    "episodes": 0
+  },
+  {
+    "group": "success",
+    "indicator": "safe_without_path",
+    "n": 2584130,
+    "count": 3,
+    "rate": 1.160932306037235e-06,
+    "matched_n": 198557,
+    "matched_rate": 0.0,
+    "episodes": null
+  },
+  {
+    "group": "timeout",
+    "indicator": "first_switch",
+    "n": 200000,
+    "count": 500,
+    "rate": 0.0025,
+    "matched_n": 198557,
+    "matched_rate": 0.0025,
+    "episodes": 500
+  },
+  {
+    "group": "success",
+    "indicator": "first_switch",
+    "n": 2584130,
+    "count": 6278,
+    "rate": 0.0024294443391005872,
+    "matched_n": 198557,
+    "matched_rate": 0.0035965593572876813,
+    "episodes": null
+  }
+]

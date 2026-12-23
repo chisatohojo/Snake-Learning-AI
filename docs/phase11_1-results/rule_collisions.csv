@@ -1,0 +1,6 @@
+seed,score,reason,pre_length,hunger,repeat_food,preserving_options,chosen_preserves,forced
+2000010,396,wall_collision,398,399,True,1,False,True
+2000013,396,self_collision,398,398,True,1,False,True
+2000056,386,self_collision,388,391,True,1,False,True
+2000080,396,self_collision,398,399,True,1,False,True
+2000099,396,self_collision,398,399,True,1,False,True

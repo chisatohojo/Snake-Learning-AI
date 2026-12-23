@@ -116,7 +116,7 @@ def test_shared_paths_unchanged_with_progress(tmp_path):
             return np.array([.1,.2,.15],np.float32)
     with OrderObservation(load_protocol().make_env()) as env:
         joined=paths(env,1000001,Dummy())
-        with Progress(tmp_path,"11.0") as p:
+        with Progress(tmp_path,"11.0",outputs=tmp_path) as p:
             for i,k in enumerate(ALL):
                 p.update(evaluated=i)
                 tr,end=paths(env,1000001,Dummy(),(k,))[k]

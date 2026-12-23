@@ -1,0 +1,57 @@
+[
+  {
+    "seed": 2000010,
+    "score": 396,
+    "reason": "wall_collision",
+    "pre_length": 398,
+    "hunger": 399,
+    "repeat_food": true,
+    "preserving_options": 1,
+    "chosen_preserves": false,
+    "forced": true
+  },
+  {
+    "seed": 2000013,
+    "score": 396,
+    "reason": "self_collision",
+    "pre_length": 398,
+    "hunger": 398,
+    "repeat_food": true,
+    "preserving_options": 1,
+    "chosen_preserves": false,
+    "forced": true
+  },
+  {
+    "seed": 2000056,
+    "score": 386,
+    "reason": "self_collision",
+    "pre_length": 388,
+    "hunger": 391,
+    "repeat_food": true,
+    "preserving_options": 1,
+    "chosen_preserves": false,
+    "forced": true
+  },
+  {
+    "seed": 2000080,
+    "score": 396,
+    "reason": "self_collision",
+    "pre_length": 398,
+    "hunger": 399,
+    "repeat_food": true,
+    "preserving_options": 1,
+    "chosen_preserves": false,
+    "forced": true
+  },
+  {
+    "seed": 2000099,
+    "score": 396,
+    "reason": "self_collision",
+    "pre_length": 398,
+    "hunger": 399,
+    "repeat_food": true,
+    "preserving_options": 1,
+    "chosen_preserves": false,
+    "forced": true
+  }
+]

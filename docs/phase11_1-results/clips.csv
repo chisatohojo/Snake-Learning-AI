@@ -1,0 +1,11 @@
+condition,forage,cross,interventions,routes,trial,seed,transition,steps,score,example,left,right,focus,shared
+AS pair,True,True,True,True,D,2000001,4000000,23021,397,最高得点,G3,G4,0,
+AS pair,True,True,True,True,B,2000056,4000000,27144,386,NNあり最高得点,G0,G3,0,
+AS pair,True,True,True,True,A,2000019,4000000,24188,391,G2 平均付近,G0,G2,0,
+AS pair,True,True,True,True,D,2000024,4000000,21895,395,AS1-Dの退路維持,G0,G2,0,
+AS pair,True,True,True,True,D,2000073,4000000,19824,347,BFS優先による悪化,G0,G2,921,
+AS pair,True,True,True,True,E,2000028,4000000,24826,381,餌取得数の大幅改善,G0,G2,117,
+AS pair,True,True,True,True,E,2000028,4000000,24826,381,無餌100手から取得,G0,G2,17,5
+AS pair,True,True,True,True,E,2000020,4000000,25419,391,G3と固定順の差,G4,G3,0,
+AS pair,True,True,True,True,D,2000010,4000000,22839,396,再訪で餌を優先した直後に衝突,G3,G4,22837,
+AS pair,True,True,True,True,D,2000001,4000000,23021,397,完全制覇・全手順,G3,G4,0,0

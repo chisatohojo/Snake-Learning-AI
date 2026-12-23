@@ -1,0 +1,154 @@
+{
+  "base": "ae159a2e0b51a519488d5a3aaf9370c0282d3b6a",
+  "training": false,
+  "environment": [
+    20,
+    20,
+    3,
+    400
+  ],
+  "models_at": 4000000,
+  "names": {
+    "AS1-A": 1729,
+    "AS1-B": 2718,
+    "AS1-C": 3141,
+    "AS1-D": 5772,
+    "AS1-E": 7919
+  },
+  "gamma": 0.99,
+  "fixed": [
+    2000000,
+    2000099
+  ],
+  "validation": [
+    2100000,
+    2100099
+  ],
+  "pilot": [
+    1000000,
+    1000002
+  ],
+  "fixed_count": 2100,
+  "validation_count": 1000,
+  "recheck": "reload and replay all new trajectories",
+  "priority": "clear > F3 repeat food > policy. Ties straight, left, right.",
+  "G0": "AS1 F3-E1: nonterminal U floor -1, repeat food, preserve static tail if currently connected",
+  "G1": "at pre-action hunger >=100, min Manhattan among safe preserving moves then bounded Q, else G0",
+  "G2": "as G1 with static BFS, fallback G0 if no finite path",
+  "G3": "as G2 at every step",
+  "G4": "no NN; BFS, then fixed order. Fallback preserving, safe, straight.",
+  "distance": "post-move ordered body except head blocked incl tail. Old food target, zero for eating",
+  "reasons": [
+    "G0",
+    "clear",
+    "repeat_food",
+    "no_path_safe",
+    "no_safe",
+    "unreachable",
+    "D1",
+    "D2",
+    "D1_tie",
+    "D2_tie"
+  ],
+  "unreachable": 65535,
+  "scores": [
+    50,
+    75,
+    100,
+    125,
+    150,
+    175,
+    200,
+    225,
+    250,
+    275,
+    300,
+    350,
+    397
+  ],
+  "lengths": [
+    3,
+    30,
+    50,
+    75,
+    100,
+    125,
+    150,
+    175,
+    200,
+    225,
+    250,
+    275,
+    300,
+    350
+  ],
+  "diagnosis": "G0 last 400 vs all food successes; exact length minimum exposure; approach by D2 and D1",
+  "exclusive": "repeat episode vs distinct. Steps: adjacent, blocked, no preserving D2 progress, declined, progress",
+  "cycle": "same ordered body, direction, food within a food interval",
+  "primary": "G2-G0",
+  "interpretation": "fixed exploratory, separate validation on new environment seeds",
+  "secondary": [
+    "G1-G0",
+    "G3-G0",
+    "G2-G1",
+    "G3-G4"
+  ],
+  "bootstrap": {
+    "seed": 111010,
+    "draws": 50000,
+    "unit": "paired trial means; G3-G4 paired environment means",
+    "percentiles": [
+      2.5,
+      97.5
+    ]
+  },
+  "hashes": {
+    "outputs/phase10_5/AS1-A/models/model-4000000.pt": "1a1cf1180f71a631176d05c99fb916da2f3d7a517e6f9f6147957374e43ed13e",
+    "outputs/phase10_5/AS1-B/models/model-4000000.pt": "4345777c967d7c7ec01cb0e4520093be4b6a8425d4fa8b21c4114931937ad456",
+    "outputs/phase10_5/AS1-C/models/model-4000000.pt": "c6bf796a7bbb11655deb9db505154f32809f0bea5195cb6f248f39a0b5277ba2",
+    "outputs/phase10_5/AS1-D/models/model-4000000.pt": "42667141822c21144ddcdf40ed7839ed7c86d21fa55c067fc5541681948c68ac",
+    "outputs/phase10_5/AS1-E/models/model-4000000.pt": "f217841ab4742541403a872436e2f1bb1fd16f29445641ddc2d039be24717b1c"
+  },
+  "protocol": {
+    "protocol_id": "snake-grid-evaluation-v1",
+    "environment_id": "SnakeGrid-v0",
+    "board": {
+      "width": 20,
+      "height": 20,
+      "max_steps_without_food": 400
+    },
+    "initial_length": 3,
+    "render_mode": null,
+    "rewards": {
+      "food": 1.0,
+      "collision": -1.0,
+      "move": 0.0
+    },
+    "seed_ranges_inclusive": {
+      "training": [
+        0,
+        999999
+      ],
+      "development": [
+        1000000,
+        1000049
+      ],
+      "comparison": [
+        2000000,
+        2000099
+      ],
+      "final": [
+        3000000,
+        3000499
+      ]
+    },
+    "baseline_ids": [
+      "B0",
+      "B1",
+      "B2",
+      "B3",
+      "B4",
+      "B5"
+    ]
+  }
+}
