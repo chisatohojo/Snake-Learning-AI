@@ -1,0 +1,98 @@
+[
+  {
+    "label": "AS1 400\u4e07 F0 \u6700\u9ad8\u5f97\u70b9",
+    "letter": "C",
+    "seed": 2000093,
+    "left": "AS1-4-F0",
+    "right": "AS2-4-F0",
+    "focus": 0
+  },
+  {
+    "label": "AS1 \u5206\u5c90\u306b\u3088\u308b\u5ef6\u547d",
+    "letter": "C",
+    "seed": 2000093,
+    "left": "AS1-4-F0",
+    "right": "AS1-4-F0-50-1",
+    "focus": 1995
+  },
+  {
+    "label": "AS2 400\u4e07 F0 \u6700\u9ad8\u5f97\u70b9",
+    "letter": "C",
+    "seed": 2000075,
+    "left": "AS1-4-F0",
+    "right": "AS2-4-F0",
+    "focus": 0
+  },
+  {
+    "label": "AS2 \u5206\u5c90\u306b\u3088\u308b\u5ef6\u547d",
+    "letter": "C",
+    "seed": 2000075,
+    "left": "AS2-4-F0",
+    "right": "AS2-4-F0-50-2",
+    "focus": 1606
+  },
+  {
+    "label": "AS2-B \u5faa\u74b0\u306e\u5909\u5316",
+    "letter": "B",
+    "seed": 2000061,
+    "left": "AS2-3-F0",
+    "right": "AS2-4-F0",
+    "focus": 0
+  },
+  {
+    "label": "AS2-E \u6210\u9577\u904e\u7a0b",
+    "letter": "E",
+    "seed": 2000072,
+    "left": "AS2-3-F0",
+    "right": "AS2-4-F0",
+    "focus": 0
+  },
+  {
+    "label": "\u4f53\u957770\u4ee5\u4e0a",
+    "letter": "C",
+    "seed": 2000093,
+    "left": "AS1-4-F0",
+    "right": "AS2-4-F0",
+    "focus": 1966
+  },
+  {
+    "label": "AS2-B \u5faa\u74b0\u8131\u51fa",
+    "letter": "B",
+    "seed": 2000064,
+    "left": "AS2-4-F0",
+    "right": "AS2-4-F2",
+    "focus": 20
+  },
+  {
+    "label": "\u9806\u5e8f\u9762\u3092\u5909\u3048\u305f\u3068\u304d\u306e\u9078\u629e\u5dee",
+    "letter": "C",
+    "seed": 2000075,
+    "left": "AS1-4-F0",
+    "right": "AS2-4-F0",
+    "focus": 1653
+  },
+  {
+    "label": "\u4f53\u957780\u4ee5\u4e0a",
+    "letter": "C",
+    "seed": 2000093,
+    "left": "AS1-4-F0",
+    "right": "AS2-4-F0",
+    "focus": 1966
+  },
+  {
+    "label": "\u9000\u8def\u56de\u5fa9",
+    "letter": "B",
+    "seed": 2000021,
+    "left": "AS1-4-F0",
+    "right": "AS2-4-F0",
+    "focus": 1351
+  },
+  {
+    "label": "\u56de\u5fa9\u524d\u306e\u885d\u7a81",
+    "letter": "C",
+    "seed": 2000093,
+    "left": "AS1-4-F0",
+    "right": "AS2-4-F0",
+    "focus": 2035
+  }
+]

@@ -54,14 +54,14 @@ def examples(rows,branches):
     return out
 
 
-def append_forks(env,clip):
+def append_forks(env,clip,*,root=ROOT,age=3):
     seed=clip["seed"]
     clip["forks"]=True
     for method in METHODS:
         trial=method+"-"+clip["trial"]
-        key=f"{method}-3-F0"
+        key=f"{method}-{age}-F0"
         ref=next(i for i,x in enumerate(clip["frames"]) if x["key"]==key)
-        path=ROOT/"branches"/trial/f"{seed}.npz"
+        path=root/"branches"/trial/f"{seed}.npz"
         if not path.exists():
             continue
         original=clip["frames"][ref]["frames"]
@@ -82,7 +82,7 @@ def append_forks(env,clip):
                 alt=track(env,seed,"F0",t,end,start_obs=obs)
                 env.unwrapped._game=game
                 alt.update(suffix=alt.pop("frames"),ref=ref,forkAt=r["start"],
-                           model=f"{trial} 300万 衝突{r['lag']}手前→"+("直進","左","右")[r["action"]],
+                           model=f"{trial} {age}00万 衝突{r['lag']}手前→"+("直進","左","右")[r["action"]],
                            key=f"{key}-{r['lag']}-{r['action']}")
                 clip["frames"].append(alt)
 

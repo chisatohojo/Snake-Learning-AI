@@ -664,7 +664,7 @@ function interventionTrack(track){
     reason:reward===-1?(i===track.frames.length-1&&action===a?track.end:"collision"):
      (i===track.frames.length-1&&action===a?track.end:null)}
   })
-  const f={body,direction,food,action,branches,origin,tail,free,lost:previous&&!tail,
+  const f={body,direction,food,action,branches,origin,tail,free,lost:previous&&!tail,recovered:i>0&&!previous&&tail,
    skip:r.includes(1)&&r[action]!==1,trapped:r.every(x=>x===-1),repeat:origin>=0,
    low:low.some(Boolean),changed:action!==raw,clamped:mid!==raw,escaped:mid!==action&&i!==track.forkAt,raw,mid,
    fork:i===track.forkAt,
@@ -715,7 +715,7 @@ function dualShow(i){
  el("afterIndex").textContent=(index+1)+" / "+clip.steps+" 手"
  clip.frames.forEach((track,k)=>{
   const j=Math.min(index,track.frames.length-1),f=track.frames[j]
-  const flags=[f.tail?"尾に到達可":"尾経路なし",f.lost?"退路喪失":"",f.skip?"見送り":"",
+  const flags=[f.tail?"尾に到達可":"尾経路なし",f.lost?"退路喪失":"",f.recovered?"退路回復":"",f.skip?"見送り":"",
    f.lap?("循環 "+f.lap+" 周目・周期 "+f.period):f.repeat?"循環":"",
    f.branches.every(b=>b.r===-1)?"全方向衝突":"",
    j===track.frames.length-1?(reasons[track.end]||"追跡上限"):""].filter(Boolean)
@@ -782,8 +782,8 @@ function dualBoards(atStep){
    if(!el("asEscape"))el("asChange").insertAdjacentHTML("afterend",'<button id="asEscape"></button><button id="asOrder"></button><small>数字は成長しない場合の最短解放手数</small>')
    buttons.push(["asEscape","escaped","循環脱出"],["asOrder","orderChange","順序入力で選択差"])
    if(clip.forks){
-    if(!el("asFork"))el("asOrder").insertAdjacentHTML("afterend",'<button id="asFork"></button>')
-    buttons.push(["asFork","fork","強制した初手"])
+    if(!el("asFork"))el("asOrder").insertAdjacentHTML("afterend",'<button id="asRecovered"></button><button id="asFork"></button>')
+    buttons.push(["asRecovered","recovered","退路回復"],["asFork","fork","強制した初手"])
    }
   }
  }

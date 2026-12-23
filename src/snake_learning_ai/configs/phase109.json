@@ -1,0 +1,128 @@
+{
+  "base": "52ea468eb19b79907260d2cb4084aaf70c0862ad",
+  "method": "AS2",
+  "seeds": {
+    "AS2-A": 1729,
+    "AS2-B": 2718,
+    "AS2-C": 3141,
+    "AS2-D": 5772,
+    "AS2-E": 7919
+  },
+  "start": 3000000,
+  "stop": 4000000,
+  "additional": 5000000,
+  "checkpoint_interval": 10000,
+  "model_interval": 100000,
+  "development": [
+    1000000,
+    1000049
+  ],
+  "fixed": [
+    2000000,
+    2000099
+  ],
+  "evaluations": 4500,
+  "train_policy": "F0",
+  "development_policy": "F0",
+  "fixed_protocol": "phase10_6 F0 F1 F2 F3, per-episode intervention through termination",
+  "primary": [
+    "AS2 4M F0 - AS1 4M F0",
+    "AS2 4M F0 - AS2 3M F0"
+  ],
+  "bootstrap": {
+    "seed": 109010,
+    "draws": 50000,
+    "unit": "paired training seed",
+    "percentiles": [
+      2.5,
+      97.5
+    ]
+  },
+  "thresholds": [
+    40,
+    45,
+    50,
+    55,
+    60
+  ],
+  "reach": [
+    30,
+    40,
+    50,
+    60,
+    70,
+    80,
+    90,
+    100,
+    120,
+    150
+  ],
+  "order_probe": "AS2 fixed F0 all decisions, raw/zero/reversed after generating real candidates, nonterminal U",
+  "dynamic": "F0 every 10th pre-action starting at zero. Earliest release approximation, 10/50 steps",
+  "reserve_mib": 4096,
+  "early_mib": 1536,
+  "recovery_mib": 768,
+  "save_mib": 768,
+  "recovery_samples": 3,
+  "sample_seconds": 5,
+  "post_train_eta_s": 1450,
+  "secondary": [
+    "same comparisons F3",
+    "F1/F2/F3 - F0"
+  ],
+  "fixed_millions": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "reuse": "AS1 1-4M Phase 10.6, AS2 1-2M Phase 10.7 and 3M Phase 10.8",
+  "new_fixed": 2000,
+  "spatial": "F0 primary. Align exact lengths by min step exposure at each age. Loss at first disconnected frame, censor early timeout. Food steps per acquisition.",
+  "loops": "First repeat per food interval, exact ordered state. Cycle gap = top two raw Q difference over one period. 3M to 4M paired by trial and board seed. Early score <30.",
+  "seed_analysis": "Each trial equal weight, contributions delta/5. Leave-one-out sensitivity only.",
+  "branch": {
+    "policy": "4M F0 all collisions at final length >=60; force one action then F0",
+    "lags": [
+      0,
+      1,
+      3,
+      5,
+      10,
+      20,
+      30,
+      50
+    ],
+    "horizon": 100,
+    "rank": "longest collision-free survival then most food then lowest index; retain factual among all three, report best alternative separately",
+    "flags": "survival > original noncollision steps, >=10/50 more, survives 100. Report timeout and clear separately. Spatial measures on successful post-step states.",
+    "before_loss": "All 4M F0 events at length >=60. Force each action once then F0 for up to 100. If multiple safe path-preserving alternatives, choose highest original Q then lowest index. No outcome-based selection."
+  },
+  "distribution": "score 0, <10/20/30, >=50/60/70/80/90/100, capped at 50 and excess; sample sd of trial means",
+  "hashes": {
+    "outputs/phase10_8/AS2-A/models/model-3000000.pt": "794723d3538efaef34a59c4b184286bc4195af9227af6432b3114824cedb8c86",
+    "outputs/phase10_8/AS2-A/checkpoints/step-3000000.pt": "be55313cb3cecfd53b4a917ca6d0809771728eff867b313de35ec35fa74d5190",
+    "outputs/phase10_8/AS2-B/models/model-3000000.pt": "170066ad611068d9314141f0a7517c8d86885fa392433547f56a3fd7d921d133",
+    "outputs/phase10_8/AS2-B/checkpoints/step-3000000.pt": "1f895cad5abfa646d6e123054dc7b50963ca4df5d8d992a3d8cd849e5af528c7",
+    "outputs/phase10_8/AS2-C/models/model-3000000.pt": "e7f54615a477cf4d0565023aa78d114f2a4feeff09e92946453c7f9288185be7",
+    "outputs/phase10_8/AS2-C/checkpoints/step-3000000.pt": "ca0b3e0becfa763b616c661474a1c69c898022ae0189531af8fc58dce2545052",
+    "outputs/phase10_8/AS2-D/models/model-3000000.pt": "4bb14b7bede8b66da176d5ab8dbfa6011f72d2ff95987acbcbf0cf75722d3741",
+    "outputs/phase10_8/AS2-D/checkpoints/step-3000000.pt": "173be9a67b8271dfda3c03ddc399341a885b5e3cb80e4ca683e5a08d83a3405a",
+    "outputs/phase10_8/AS2-E/models/model-3000000.pt": "a0dc8b250cbd474be4b7cb0bf978b8578b6411eb126c7e7a7f4a3319dc87770a",
+    "outputs/phase10_8/AS2-E/checkpoints/step-3000000.pt": "5a774f9d565bf3b205b399dc566cc2dd82c3de752326ffd53ba1b41fc384fb71"
+  },
+  "recovery": {
+    "modes": "F0 AS1 and AS2 3M and 4M",
+    "horizons": [
+      1,
+      3,
+      5,
+      10,
+      20,
+      30,
+      50
+    ],
+    "definition": "Static tail path true to false. First return to true wins, otherwise collision, timeout or clear. Count food through the transition into recovery. No duplicate losses until recovery.",
+    "comparison": "Raw and minimum exposure per exact length across 3M/4M F0 groups. Match recovery by event counts; observed recoveries only for latency."
+  }
+}

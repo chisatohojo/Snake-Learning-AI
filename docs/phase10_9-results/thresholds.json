@@ -1,0 +1,62 @@
+[
+  {
+    "method": "AS1",
+    "level": 40,
+    "score": 1000000,
+    "moving": 1300000
+  },
+  {
+    "method": "AS1",
+    "level": 45,
+    "score": 1800000,
+    "moving": 2500000
+  },
+  {
+    "method": "AS1",
+    "level": 50,
+    "score": null,
+    "moving": null
+  },
+  {
+    "method": "AS1",
+    "level": 55,
+    "score": null,
+    "moving": null
+  },
+  {
+    "method": "AS1",
+    "level": 60,
+    "score": null,
+    "moving": null
+  },
+  {
+    "method": "AS2",
+    "level": 40,
+    "score": 900000,
+    "moving": 1200000
+  },
+  {
+    "method": "AS2",
+    "level": 45,
+    "score": 2300000,
+    "moving": 2800000
+  },
+  {
+    "method": "AS2",
+    "level": 50,
+    "score": null,
+    "moving": null
+  },
+  {
+    "method": "AS2",
+    "level": 55,
+    "score": null,
+    "moving": null
+  },
+  {
+    "method": "AS2",
+    "level": 60,
+    "score": null,
+    "moving": null
+  }
+]

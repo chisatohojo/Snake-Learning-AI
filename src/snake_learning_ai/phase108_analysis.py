@@ -30,7 +30,7 @@ def check_archive(data):
     assert audit_previous()==read(ROOT/"prior.json")
 
 
-def conditionals(data,stats,space):
+def conditionals(data,stats,space,*,plan=PLAN,output=table):
     rate=[]
     for r in stats:
         method,m,f,s=[r[k] for k in ("method","m","mode","letter")]
@@ -41,16 +41,20 @@ def conditionals(data,stats,space):
         r["loss_1k"]=next(x["loss_1k"] for x in space if (x["method"],x["m"],x["mode"],x["letter"])==
                           (method,m,f,s) and not x["matched"] and x["band"]=="all")
         prev=r["n"]
-        for length in PLAN["reach"]:
+        for length in plan["reach"]:
+            if f"n{length}" not in r:
+                r[f"n{length}"]=sum(x["length"]>=length for x in group)
+                r[f"reach{length}"]=ratio(r[f"n{length}"],r["n"])
+                r[f"conditional{length}"]=ratio(r[f"n{length}"],prev)
             hits=r[f"n{length}"]
             rate.append(dict(method=method,m=m,mode=f,letter=s,length=length,n=hits,previous=prev,
                              reach=hits/r["n"],conditional=ratio(hits,prev)))
             prev=hits
-    table("conditional",rate)
-    table("summary",stats)
+    output("conditional",rate)
+    output("summary",stats)
 
 
-def paired(data):
+def paired(data,*,plan=PLAN,ages=AGES,output=table):
     pairs,intervals,sensitivity=[],[],[]
     def comparison(a,b):
         method,m,f=a
@@ -63,45 +67,45 @@ def paired(data):
             pairs.append(dict(contrast=label,letter=s,seed=NAMES["AS2-"+s],
                               delta=mean(diff),contribution=mean(diff)/5,
                               up=sum(x>0 for x in diff),down=sum(x<0 for x in diff),equal=diff.count(0)))
-        lo,hi=bootstrap(delta,PLAN["bootstrap"])
+        lo,hi=bootstrap(delta,plan["bootstrap"])
         intervals.append(dict(contrast=label,delta=mean(delta),lo=lo,hi=hi,positive=sum(x>0 for x in delta)))
         for j,s in enumerate(LETTERS):
             sensitivity.append(dict(contrast=label,omitted=s,delta=mean(delta[:j]+delta[j+1:])))
     for f in MODES:
-        for m in AGES:
+        for m in ages:
             comparison(("AS2",m,f),("AS1",m,f))
             for method in METHODS:
                 if m>1:
                     comparison((method,m,f),(method,m-1,f))
                 if f!="F0":
                     comparison((method,m,f),(method,m,"F0"))
-    table("pairs",pairs)
-    table("intervals",intervals)
-    table("leave_one_out",sensitivity)
+    output("pairs",pairs)
+    output("intervals",intervals)
+    output("leave_one_out",sensitivity)
 
 
-def cycle_changes(data,cycles):
+def cycle_changes(data,cycles,*,reader=records,budgets=(2,3),output=table):
     for c in cycles:
-        t=records(c["m"],c["trial"],c["seed"])[c["mode"]][0]
+        t=reader(c["m"],c["trial"],c["seed"])[c["mode"]][0]
         x=t[c["start"]:c["revisit"]]
         gaps=np.diff(np.sort(x["q"],axis=1)[:,1:],axis=1)
         c.update(food_opportunities=int((x["reward"]==1).any(axis=1).sum()),
                  gap_mean=float(gaps.mean()),gap_min=float(gaps.min()),gap_max=float(gaps.max()))
-    table("cycles",cycles)
+    output("cycles",cycles)
     changes=[]
     for method in METHODS:
         for letter in ("all",*LETTERS):
             by=[[],[],[],[]]
             for l in (LETTERS if letter=="all" else letter):
                 for seed in SEEDS:
-                    a,b=(data[method,m,"F0",l,seed] for m in (2,3))
+                    a,b=(data[method,m,"F0",l,seed] for m in budgets)
                     group=int(bool(a["cycles"]))*2+int(bool(b["cycles"]))
                     by[group].append(b["food_eaten"]-a["food_eaten"])
             for label,diff in zip(("neither","new","resolved","both"),by,strict=True):
                 changes.append(dict(method=method,letter=letter,status=label,n=len(diff),
                                     delta=mean(diff) if diff else None,
                                     contribution=sum(diff)/sum(map(len,by))))
-    table("cycle_changes",changes)
+    output("cycle_changes",changes)
 
 
 def source(method,step):
@@ -119,17 +123,17 @@ def describe(group):
                 loop_rate=mean(bool(x["loop"]) for x in group))
 
 
-def development(p):
+def development(p,*,stop=STOP,folder_for=source,output=table):
     dev,curve,thresholds=[],[],[]
     for method in METHODS:
         rows=[]
-        for step in range(100000,STOP+1,100000):
+        for step in range(100000,stop+1,100000):
             guard(p,256)
             trials=[]
             group=[]
             for s in LETTERS:
                 trial=method+"-"+s
-                sample=read(source(method,step)/trial/f"dev-{step}.json")["rows"]
+                sample=read(folder_for(method,step)/trial/f"dev-{step}.json")["rows"]
                 assert [r["seed"] for r in sample]==list(load_protocol().seeds("development"))
                 row=describe(sample)
                 trials.append(row["score"])
@@ -142,36 +146,36 @@ def development(p):
             thresholds.append(dict(method=method,level=level,**{
                 k:next((x["step"] for x in rows if x[k] is not None and x[k]>=level),None)
                 for k in ("score","moving")}))
-    table("development",dev)
-    table("curve",curve)
-    table("thresholds",thresholds)
+    output("development",dev)
+    output("curve",curve)
+    output("thresholds",thresholds)
     return curve
 
 
-def stability():
+def stability(*,start=START,stop=STOP,steps=STEPS,folder_for=source,output=table):
     logs,runtimes,probes=[],[],[]
     for method in METHODS:
         for letter in LETTERS:
             trial=method+"-"+letter
-            folder=source(method,STOP)/trial
+            folder=folder_for(method,stop)/trial
             assert read(folder/"verified.json")["exact"]
             models=list((folder/"models").glob("*.pt"))
             ckpts=list((folder/"checkpoints").glob("*.pt"))
             assert len(models)==10 and len(ckpts)==2
-            probes.extend(read(folder/f"probe-{step}.json") for step in STEPS)
-            trial_rows=[read(folder/f"log-{step}.json") for step in range(START+10000,STOP+1,10000)]
+            probes.extend(read(folder/f"probe-{step}.json") for step in steps)
+            trial_rows=[read(folder/f"log-{step}.json") for step in range(start+10000,stop+1,10000)]
             logs.extend(trial_rows)
             seconds=sum(r["seconds"] for r in trial_rows)
             runtimes.append(dict(trial=trial,method=method,seconds=seconds,speed=1e6/seconds,
-                dev=sum(read(folder/f"dev-{s}.json")["seconds"] for s in STEPS),
+                dev=sum(read(folder/f"dev-{s}.json")["seconds"] for s in steps),
                 save=sum(x["save_s"] or 0 for x in trial_rows),loss=mean(x["loss"] for x in trial_rows),
                 grad=mean(x["grad"] for x in trial_rows),vram=max(x["vram_used_mib"] for x in trial_rows),
                 rss=max(x["rss_mib"] for x in trial_rows),min_commit=min(x["min_commit_mib"] for x in trial_rows),
                 updates=trial_rows[-1]["updates"],model_bytes=sum(x.stat().st_size for x in models),
                 checkpoint_bytes=sum(x.stat().st_size for x in ckpts)))
-    table("training",logs)
-    table("runtime",runtimes)
-    table("stability",probes)
+    output("training",logs)
+    output("runtime",runtimes)
+    output("stability",probes)
     return runtimes
 
 

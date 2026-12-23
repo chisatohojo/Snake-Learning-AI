@@ -25,7 +25,7 @@ def body_of(game):
     return tuple(y*20+x for x,y in game.snake)
 
 
-def simulate(env,obs,seen,scorer,first):
+def simulate(env,obs,seen,scorer,first,*,recovery=False):
     """Run from a private game clone, preserving even the pre-fork repeat history."""
     rows=[]
     areas=[]
@@ -57,6 +57,10 @@ def simulate(env,obs,seen,scorer,first):
              tail_delta=int(tail)-int(t[0]["tail"]) if tails else None,
              tail_rate=mean(tails) if tails else None,kept=all(tails) if tails else None,
              free_mean=mean(areas) if areas else None)
+    if recovery:
+        connected=[row["tail_before"],*tails]
+        row.update(recovery=next((i for i in range(1,len(connected))
+                                  if connected[i] and not connected[i-1]),None))
     return t,info,row
 
 

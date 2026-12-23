@@ -1,0 +1,13 @@
+condition,cross,interventions,trial,transition,seed,steps,score,forks,example,left,right,focus
+AS pair,True,True,B,4000000,2000021,1430,77,True,退路回復,AS1-4-F0,AS2-4-F0,1351
+AS pair,True,True,B,4000000,2000061,1327,66,True,AS2-B 循環の変化,AS2-3-F0,AS2-4-F0,0
+AS pair,True,True,B,4000000,2000064,1218,56,True,AS2-B 循環脱出,AS2-4-F0,AS2-4-F2,20
+AS pair,True,True,C,4000000,2000075,1657,77,True,AS2 400万 F0 最高得点,AS1-4-F0,AS2-4-F0,0
+AS pair,True,True,C,4000000,2000075,1657,77,True,AS2 分岐による延命,AS2-4-F0,AS2-4-F0-50-2,1606
+AS pair,True,True,C,4000000,2000075,1657,77,True,順序面を変えたときの選択差,AS1-4-F0,AS2-4-F0,1653
+AS pair,True,True,C,4000000,2000093,2046,81,True,AS1 400万 F0 最高得点,AS1-4-F0,AS2-4-F0,0
+AS pair,True,True,C,4000000,2000093,2046,81,True,AS1 分岐による延命,AS1-4-F0,AS1-4-F0-50-1,1995
+AS pair,True,True,C,4000000,2000093,2046,81,True,体長70以上,AS1-4-F0,AS2-4-F0,1966
+AS pair,True,True,C,4000000,2000093,2046,81,True,体長80以上,AS1-4-F0,AS2-4-F0,1966
+AS pair,True,True,C,4000000,2000093,2046,81,True,回復前の衝突,AS1-4-F0,AS2-4-F0,2035
+AS pair,True,True,E,4000000,2000072,1609,71,True,AS2-E 成長過程,AS2-3-F0,AS2-4-F0,0
