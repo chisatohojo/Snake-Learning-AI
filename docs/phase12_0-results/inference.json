@@ -1,0 +1,114 @@
+[
+  {
+    "method": "CNN",
+    "device": "cpu",
+    "batch": 1,
+    "us": 167.51125018345192,
+    "decisions_s": 5969.74829394944
+  },
+  {
+    "method": "CNN",
+    "device": "cpu",
+    "batch": 64,
+    "us": 55.95003906364582,
+    "decisions_s": 17873.088504235944
+  },
+  {
+    "method": "CNN",
+    "device": "cuda",
+    "batch": 1,
+    "us": 116.28574982751161,
+    "decisions_s": 8599.505971138467
+  },
+  {
+    "method": "CNN",
+    "device": "cuda",
+    "batch": 64,
+    "us": 7.397011722787283,
+    "decisions_s": 135189.72761924836
+  },
+  {
+    "method": "AS1",
+    "device": "cpu",
+    "batch": 1,
+    "us": 679.1787501424551,
+    "decisions_s": 1472.3664422514012
+  },
+  {
+    "method": "AS1",
+    "device": "cuda",
+    "batch": 1,
+    "us": 269.0292499028146,
+    "decisions_s": 3717.067940981304
+  },
+  {
+    "method": "AS2",
+    "device": "cpu",
+    "batch": 1,
+    "us": 726.6755000455305,
+    "decisions_s": 1376.1300607180842
+  },
+  {
+    "method": "AS2",
+    "device": "cuda",
+    "batch": 1,
+    "us": 284.5892499317415,
+    "decisions_s": 3513.8361699883226
+  },
+  {
+    "method": "I0-A",
+    "device": "cpu",
+    "batch": 1,
+    "us": 305.09700009133667,
+    "decisions_s": 3277.6461246771705
+  },
+  {
+    "method": "I0-A",
+    "device": "cpu",
+    "batch": 64,
+    "us": 78.42457032438688,
+    "decisions_s": 12751.105882553244
+  },
+  {
+    "method": "I0-A",
+    "device": "cuda",
+    "batch": 1,
+    "us": 251.62275007460264,
+    "decisions_s": 3974.203444257381
+  },
+  {
+    "method": "I0-A",
+    "device": "cuda",
+    "batch": 64,
+    "us": 20.014414053548535,
+    "decisions_s": 49963.990818042505
+  },
+  {
+    "method": "I1-A",
+    "device": "cpu",
+    "batch": 1,
+    "us": 301.50849983328953,
+    "decisions_s": 3316.656082839858
+  },
+  {
+    "method": "I1-A",
+    "device": "cpu",
+    "batch": 64,
+    "us": 78.5420312467977,
+    "decisions_s": 12732.036390270614
+  },
+  {
+    "method": "I1-A",
+    "device": "cuda",
+    "batch": 1,
+    "us": 186.32399995112792,
+    "decisions_s": 5366.995128176168
+  },
+  {
+    "method": "I1-A",
+    "device": "cuda",
+    "batch": 64,
+    "us": 14.9703320403205,
+    "decisions_s": 66798.7855784788
+  }
+]

@@ -1,0 +1,322 @@
+[
+  {
+    "seed": 820000,
+    "steps": 24327,
+    "straight": 20858,
+    "tail": 24327,
+    "split_board": 22696,
+    "density": 3442.8506971868037,
+    "high": 6510,
+    "tail_high": 6510
+  },
+  {
+    "seed": 820001,
+    "steps": 24001,
+    "straight": 20832,
+    "tail": 24001,
+    "split_board": 23106,
+    "density": 3150.1841779239467,
+    "high": 6049,
+    "tail_high": 6049
+  },
+  {
+    "seed": 820002,
+    "steps": 23883,
+    "straight": 20990,
+    "tail": 23882,
+    "split_board": 22468,
+    "density": 2877.711961284085,
+    "high": 5826,
+    "tail_high": 5825
+  },
+  {
+    "seed": 820003,
+    "steps": 22803,
+    "straight": 20113,
+    "tail": 22803,
+    "split_board": 21564,
+    "density": 2681.3512280356686,
+    "high": 4883,
+    "tail_high": 4883
+  },
+  {
+    "seed": 820004,
+    "steps": 21907,
+    "straight": 19253,
+    "tail": 21907,
+    "split_board": 20206,
+    "density": 2649.149682184899,
+    "high": 4933,
+    "tail_high": 4933
+  },
+  {
+    "seed": 820005,
+    "steps": 29657,
+    "straight": 25419,
+    "tail": 29657,
+    "split_board": 27996,
+    "density": 4225.642395713574,
+    "high": 8147,
+    "tail_high": 8147
+  },
+  {
+    "seed": 820006,
+    "steps": 22558,
+    "straight": 19423,
+    "tail": 22557,
+    "split_board": 21195,
+    "density": 3110.2021519166997,
+    "high": 6434,
+    "tail_high": 6433
+  },
+  {
+    "seed": 820007,
+    "steps": 23969,
+    "straight": 20977,
+    "tail": 23969,
+    "split_board": 22507,
+    "density": 2971.90126231955,
+    "high": 6299,
+    "tail_high": 6299
+  },
+  {
+    "seed": 820008,
+    "steps": 24404,
+    "straight": 21288,
+    "tail": 24403,
+    "split_board": 22906,
+    "density": 3092.9537354266627,
+    "high": 5122,
+    "tail_high": 5121
+  },
+  {
+    "seed": 820009,
+    "steps": 22237,
+    "straight": 19498,
+    "tail": 22236,
+    "split_board": 21020,
+    "density": 2717.7612137322226,
+    "high": 5676,
+    "tail_high": 5675
+  },
+  {
+    "seed": 820010,
+    "steps": 27605,
+    "straight": 23773,
+    "tail": 27604,
+    "split_board": 25777,
+    "density": 3815.830360742557,
+    "high": 8263,
+    "tail_high": 8262
+  },
+  {
+    "seed": 820011,
+    "steps": 23750,
+    "straight": 21087,
+    "tail": 23750,
+    "split_board": 21742,
+    "density": 2647.3332560737545,
+    "high": 6106,
+    "tail_high": 6106
+  },
+  {
+    "seed": 820012,
+    "steps": 27340,
+    "straight": 23531,
+    "tail": 27340,
+    "split_board": 25855,
+    "density": 3787.5756111860273,
+    "high": 6996,
+    "tail_high": 6996
+  },
+  {
+    "seed": 820013,
+    "steps": 24172,
+    "straight": 21223,
+    "tail": 24172,
+    "split_board": 22745,
+    "density": 2941.035284262723,
+    "high": 5572,
+    "tail_high": 5572
+  },
+  {
+    "seed": 820014,
+    "steps": 25764,
+    "straight": 22458,
+    "tail": 25764,
+    "split_board": 24241,
+    "density": 3284.1155008940655,
+    "high": 7361,
+    "tail_high": 7361
+  },
+  {
+    "seed": 820015,
+    "steps": 23093,
+    "straight": 20036,
+    "tail": 23093,
+    "split_board": 21444,
+    "density": 3026.8105071626183,
+    "high": 6563,
+    "tail_high": 6563
+  },
+  {
+    "seed": 820016,
+    "steps": 22240,
+    "straight": 19566,
+    "tail": 22240,
+    "split_board": 20920,
+    "density": 2652.3843012419143,
+    "high": 5440,
+    "tail_high": 5440
+  },
+  {
+    "seed": 820017,
+    "steps": 25338,
+    "straight": 21914,
+    "tail": 25338,
+    "split_board": 23953,
+    "density": 3409.8876374162173,
+    "high": 7552,
+    "tail_high": 7552
+  },
+  {
+    "seed": 820018,
+    "steps": 21352,
+    "straight": 18483,
+    "tail": 21352,
+    "split_board": 19981,
+    "density": 2840.8536473127742,
+    "high": 6652,
+    "tail_high": 6652
+  },
+  {
+    "seed": 820019,
+    "steps": 23473,
+    "straight": 20643,
+    "tail": 23473,
+    "split_board": 22251,
+    "density": 2824.7716954517637,
+    "high": 5334,
+    "tail_high": 5334
+  },
+  {
+    "seed": 820020,
+    "steps": 26460,
+    "straight": 23277,
+    "tail": 26460,
+    "split_board": 25165,
+    "density": 3162.2328150951103,
+    "high": 6079,
+    "tail_high": 6079
+  },
+  {
+    "seed": 820021,
+    "steps": 22616,
+    "straight": 19768,
+    "tail": 22615,
+    "split_board": 21174,
+    "density": 2827.581774777822,
+    "high": 4869,
+    "tail_high": 4868
+  },
+  {
+    "seed": 820022,
+    "steps": 25048,
+    "straight": 21947,
+    "tail": 25048,
+    "split_board": 23500,
+    "density": 3085.5140958461106,
+    "high": 6048,
+    "tail_high": 6048
+  },
+  {
+    "seed": 820023,
+    "steps": 27075,
+    "straight": 22222,
+    "tail": 27075,
+    "split_board": 25896,
+    "density": 4831.24605443043,
+    "high": 7716,
+    "tail_high": 7716
+  },
+  {
+    "seed": 820024,
+    "steps": 26105,
+    "straight": 22158,
+    "tail": 26104,
+    "split_board": 24540,
+    "density": 3929.368074448805,
+    "high": 8971,
+    "tail_high": 8970
+  },
+  {
+    "seed": 820025,
+    "steps": 22954,
+    "straight": 20141,
+    "tail": 22954,
+    "split_board": 21382,
+    "density": 2808.415118250826,
+    "high": 5480,
+    "tail_high": 5480
+  },
+  {
+    "seed": 820026,
+    "steps": 22361,
+    "straight": 19789,
+    "tail": 22361,
+    "split_board": 21080,
+    "density": 2565.5615979853496,
+    "high": 4093,
+    "tail_high": 4093
+  },
+  {
+    "seed": 820027,
+    "steps": 25748,
+    "straight": 22240,
+    "tail": 25748,
+    "split_board": 24443,
+    "density": 3492.327880990993,
+    "high": 6829,
+    "tail_high": 6829
+  },
+  {
+    "seed": 820028,
+    "steps": 25261,
+    "straight": 22062,
+    "tail": 25261,
+    "split_board": 23894,
+    "density": 3189.474235608032,
+    "high": 5780,
+    "tail_high": 5780
+  },
+  {
+    "seed": 820029,
+    "steps": 19783,
+    "straight": 17524,
+    "tail": 19783,
+    "split_board": 18365,
+    "density": 2253.961398570417,
+    "high": 3020,
+    "tail_high": 3020
+  },
+  {
+    "seed": 820030,
+    "steps": 26989,
+    "straight": 23179,
+    "tail": 26988,
+    "split_board": 25868,
+    "density": 3787.5202949731224,
+    "high": 7696,
+    "tail_high": 7695
+  },
+  {
+    "seed": 820031,
+    "steps": 22805,
+    "straight": 19880,
+    "tail": 22805,
+    "split_board": 21270,
+    "density": 2906.97837571524,
+    "high": 5834,
+    "tail_high": 5834
+  }
+]

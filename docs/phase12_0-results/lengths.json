@@ -1,0 +1,156 @@
+[
+  {
+    "group": "teacher",
+    "low": 3,
+    "high": 29,
+    "count": 97081,
+    "diff": 0
+  },
+  {
+    "group": "teacher",
+    "low": 30,
+    "high": 49,
+    "count": 85095,
+    "diff": 0
+  },
+  {
+    "group": "teacher",
+    "low": 50,
+    "high": 99,
+    "count": 306957,
+    "diff": 0
+  },
+  {
+    "group": "teacher",
+    "low": 100,
+    "high": 149,
+    "count": 454461,
+    "diff": 0
+  },
+  {
+    "group": "teacher",
+    "low": 150,
+    "high": 199,
+    "count": 625274,
+    "diff": 0
+  },
+  {
+    "group": "teacher",
+    "low": 200,
+    "high": 249,
+    "count": 820848,
+    "diff": 0
+  },
+  {
+    "group": "teacher",
+    "low": 250,
+    "high": 299,
+    "count": 1055638,
+    "diff": 37
+  },
+  {
+    "group": "teacher",
+    "low": 300,
+    "high": 349,
+    "count": 1269459,
+    "diff": 182
+  },
+  {
+    "group": "teacher",
+    "low": 350,
+    "high": 389,
+    "count": 1221334,
+    "diff": 1629
+  },
+  {
+    "group": "teacher",
+    "low": 390,
+    "high": 396,
+    "count": 251171,
+    "diff": 1146
+  },
+  {
+    "group": "teacher",
+    "low": 397,
+    "high": 399,
+    "count": 57923,
+    "diff": 169
+  },
+  {
+    "group": "validation",
+    "low": 3,
+    "high": 29,
+    "count": 11963,
+    "diff": 0
+  },
+  {
+    "group": "validation",
+    "low": 30,
+    "high": 49,
+    "count": 10484,
+    "diff": 0
+  },
+  {
+    "group": "validation",
+    "low": 50,
+    "high": 99,
+    "count": 39436,
+    "diff": 0
+  },
+  {
+    "group": "validation",
+    "low": 100,
+    "high": 149,
+    "count": 57407,
+    "diff": 0
+  },
+  {
+    "group": "validation",
+    "low": 150,
+    "high": 199,
+    "count": 74839,
+    "diff": 0
+  },
+  {
+    "group": "validation",
+    "low": 200,
+    "high": 249,
+    "count": 98844,
+    "diff": 0
+  },
+  {
+    "group": "validation",
+    "low": 250,
+    "high": 299,
+    "count": 128296,
+    "diff": 64
+  },
+  {
+    "group": "validation",
+    "low": 300,
+    "high": 349,
+    "count": 157676,
+    "diff": 26
+  },
+  {
+    "group": "validation",
+    "low": 350,
+    "high": 389,
+    "count": 157757,
+    "diff": 344
+  },
+  {
+    "group": "validation",
+    "low": 390,
+    "high": 396,
+    "count": 33803,
+    "diff": 286
+  },
+  {
+    "group": "validation",
+    "low": 397,
+    "high": 399,
+    "count": 6573,
+    "diff": 17
+  }
+]

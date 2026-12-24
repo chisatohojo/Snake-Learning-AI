@@ -1,0 +1,124 @@
+{
+  "base": "8bed1daf7222b1e8bce4c9f936571dbb65b2d237",
+  "environment": "SnakeGrid-v0/20x20/L3/H400/R0",
+  "teacher": "11.3 B2",
+  "demonstration": [
+    810000,
+    810255
+  ],
+  "validation": [
+    820000,
+    820031
+  ],
+  "pilot": [
+    830000,
+    830003
+  ],
+  "pilot_seed": 120901,
+  "development": [
+    1000000,
+    1000049
+  ],
+  "fixed": [
+    2000000,
+    2000099
+  ],
+  "independent": [
+    2400000,
+    2400099
+  ],
+  "trials": [
+    [
+      "I0-A",
+      1729
+    ],
+    [
+      "I1-A",
+      1729
+    ],
+    [
+      "I0-B",
+      2718
+    ],
+    [
+      "I1-B",
+      2718
+    ],
+    [
+      "I0-C",
+      3141
+    ],
+    [
+      "I1-C",
+      3141
+    ]
+  ],
+  "input": "head, body, current food, N/E/S/W, order/400, hunger/400. No search labels",
+  "model": "Wide 9-32-32-32(dilation 2)-64-1600-128-3, ReLU",
+  "init": "torch.manual_seed + native random initialization",
+  "batch": 256,
+  "epochs": 5,
+  "samples_per_epoch": 6245241,
+  "updates_per_trial": 121980,
+  "last_batch": 121,
+  "sampling": "with replacement, exact per-epoch rounded quotas shuffled, PCG64 [seed,epoch,120]",
+  "strata": [
+    "natural",
+    "multi legal",
+    "length >=350",
+    "different from P0"
+  ],
+  "I0": [
+    1,
+    0,
+    0,
+    0
+  ],
+  "I1": [
+    0.6,
+    0.2,
+    0.15,
+    0.05
+  ],
+  "precision": "bf16",
+  "eval_precision": "fp32",
+  "optimizer": "Adam",
+  "lr": 0.0003,
+  "clip": 10,
+  "loss": "cross_entropy",
+  "checkpoints": "4096 batches and end of each epoch, latest 2",
+  "models": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "validation_epochs": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "dev_M0_epochs": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "final_epoch": 5,
+  "methods": [
+    "M0",
+    "M1",
+    "M2"
+  ],
+  "fallback": "M2 static tail preserving -> M1 legal -> M0, stable forward left right, no food BFS",
+  "comparisons": "fixed all modes, independent M0 only. repeat all after reloading",
+  "differences": "paired model seed means, sample standard deviation, no independent-episode inference",
+  "replay": "first development seed, epochs 1 3 5; first fixed M0 avoidable collision per trial for B2 diagnostic",
+  "performance": "GPU 256 mixed precision chosen for measured throughput; stats and evaluation float32",
+  "training_seconds_estimate": 2407.983864624477
+}

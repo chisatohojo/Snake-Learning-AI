@@ -1,0 +1,90 @@
+[
+  {
+    "policy": "CNN",
+    "score": 32.894,
+    "category": "DDQN",
+    "budget": "1M",
+    "us": 167.51125018345192,
+    "timing": "CPU, input ready"
+  },
+  {
+    "policy": "AS1 4M",
+    "score": 45.696,
+    "category": "Afterstate",
+    "budget": "4M",
+    "us": 679.1787501424551,
+    "timing": "CPU, 4M model A, input ready plus 3 candidates"
+  },
+  {
+    "policy": "AS2 3M",
+    "score": 46.374,
+    "category": "Afterstate",
+    "budget": "3M",
+    "us": 726.6755000455305,
+    "timing": "CPU, 4M model A, input ready plus 3 candidates"
+  },
+  {
+    "policy": "AS2 4M",
+    "score": 46.14,
+    "category": "Afterstate",
+    "budget": "4M",
+    "us": 726.6755000455305,
+    "timing": "CPU, 4M model A, input ready plus 3 candidates"
+  },
+  {
+    "policy": "I0",
+    "score": 32.67333333333333,
+    "category": "BC",
+    "budget": "31.226M samples",
+    "us": 305.09700009133667,
+    "timing": "CPU, input ready"
+  },
+  {
+    "policy": "I1",
+    "score": 24.623333333333335,
+    "category": "BC",
+    "budget": "31.226M samples",
+    "us": 301.50849983328953,
+    "timing": "CPU, input ready"
+  },
+  {
+    "policy": "BFS",
+    "score": 59.84,
+    "category": "rule",
+    "budget": null,
+    "us": 83.93402004226238,
+    "timing": "historical policy"
+  },
+  {
+    "policy": "Safe BFS",
+    "score": 219.01,
+    "category": "rule",
+    "budget": null,
+    "us": 52.01269095637844,
+    "timing": "historical policy"
+  },
+  {
+    "policy": "P0",
+    "score": 377.21,
+    "category": "rule",
+    "budget": null,
+    "us": 31.216695460473243,
+    "timing": "historical episode"
+  },
+  {
+    "policy": "B2",
+    "score": 395.25,
+    "category": "rule",
+    "budget": null,
+    "us": 21.06007528447858,
+    "timing": "historical policy"
+  },
+  {
+    "policy": "HC",
+    "score": 397,
+    "category": "rule",
+    "budget": null,
+    "us": 0.6240474528203508,
+    "timing": "historical policy"
+  }
+]

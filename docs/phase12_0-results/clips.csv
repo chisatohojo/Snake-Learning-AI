@@ -1,0 +1,4 @@
+condition,imitation,forage,factorial,dynamic,cross,interventions,routes,trial,seed,transition,steps,score,left,right,focus,example
+AS pair,True,True,True,True,True,True,True,A,1000000,0,28755,393,B2,I1-A M0 epoch 5,0,模倣学習 A
+AS pair,True,True,True,True,True,True,True,B,1000000,0,27066,393,B2,I1-B M0 epoch 5,0,模倣学習 B
+AS pair,True,True,True,True,True,True,True,C,1000000,0,31141,393,B2,I1-C M0 epoch 5,0,模倣学習 C

@@ -1,0 +1,56 @@
+[
+  {
+    "name": "I0-A",
+    "seed": 1729,
+    "start": 30223844,
+    "steps": 1002361,
+    "initial": "3d22bbfa3f0fdd6b07d7e5b5f35a84d8107d2652ef45210855f45a5b886cb155",
+    "final": "1454ea8ff01332766fb8f094ba22c17a9a6c806c664662f119b9d4efb2215559",
+    "equal": true
+  },
+  {
+    "name": "I1-A",
+    "seed": 1729,
+    "start": 30223844,
+    "steps": 1002361,
+    "initial": "3d22bbfa3f0fdd6b07d7e5b5f35a84d8107d2652ef45210855f45a5b886cb155",
+    "final": "75b325fb7f3d1d07f6afc9801971033ef7397a8abbdcb001be77c6118813d82d",
+    "equal": true
+  },
+  {
+    "name": "I0-B",
+    "seed": 2718,
+    "start": 30223844,
+    "steps": 1002361,
+    "initial": "fbaf00155d983f9bafc4951cea559621c86e07ed5b1ad6547ce76c8f833f9465",
+    "final": "4bcc9e8fa736d69128850a4caa5bc1284de044c489cfbb0d116d731d92030672",
+    "equal": true
+  },
+  {
+    "name": "I1-B",
+    "seed": 2718,
+    "start": 30223844,
+    "steps": 1002361,
+    "initial": "fbaf00155d983f9bafc4951cea559621c86e07ed5b1ad6547ce76c8f833f9465",
+    "final": "c036d2dda05ca6254798d9602fc1d1b80a57bab248d3d996982d1a26e299ccce",
+    "equal": true
+  },
+  {
+    "name": "I0-C",
+    "seed": 3141,
+    "start": 30223844,
+    "steps": 1002361,
+    "initial": "f9617475393504373ca823b16fda56bed89ae71527f0c51112f69129ba68fff3",
+    "final": "260ff9df1da0ae77391f15571b302a03ad78e6e61b4f988508beb45c9a2a2cf5",
+    "equal": true
+  },
+  {
+    "name": "I1-C",
+    "seed": 3141,
+    "start": 30223844,
+    "steps": 1002361,
+    "initial": "f9617475393504373ca823b16fda56bed89ae71527f0c51112f69129ba68fff3",
+    "final": "846ca7f02383b602388806a339d669cdada81d5c46ce4e3aaea32d7dc6e4d707",
+    "equal": true
+  }
+]

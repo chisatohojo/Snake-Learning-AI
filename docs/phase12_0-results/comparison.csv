@@ -1,0 +1,12 @@
+policy,score,category,budget,us,timing
+CNN,32.894,DDQN,1M,167.51125018345192,"CPU, input ready"
+AS1 4M,45.696,Afterstate,4M,679.1787501424551,"CPU, 4M model A, input ready plus 3 candidates"
+AS2 3M,46.374,Afterstate,3M,726.6755000455305,"CPU, 4M model A, input ready plus 3 candidates"
+AS2 4M,46.14,Afterstate,4M,726.6755000455305,"CPU, 4M model A, input ready plus 3 candidates"
+I0,32.67333333333333,BC,31.226M samples,305.09700009133667,"CPU, input ready"
+I1,24.623333333333335,BC,31.226M samples,301.50849983328953,"CPU, input ready"
+BFS,59.84,rule,,83.93402004226238,historical policy
+Safe BFS,219.01,rule,,52.01269095637844,historical policy
+P0,377.21,rule,,31.216695460473243,historical episode
+B2,395.25,rule,,21.06007528447858,historical policy
+HC,397,rule,,0.6240474528203508,historical policy

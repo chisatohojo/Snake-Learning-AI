@@ -1,0 +1,4 @@
+group,n,wins,episodes_diff,steps,straight,left,right,diff,long_diff,multi,bytes,repeated_spatial,repeated_input,different_action,changed_plan
+audit,300,169,255,7261604,6337435,476878,447291,4432,4093,3093157,,,,,
+teacher,256,143,211,6245241,5444660,408515,392066,3163,2944,2665835,108336879,1156,738,0,0
+validation,32,16,27,777078,675552,52512,49014,737,647,329105,13482175,25,0,0,0

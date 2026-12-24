@@ -1,0 +1,242 @@
+[
+  {
+    "split": "fixed",
+    "name": "I0-A",
+    "epoch": 5,
+    "mode": "M0",
+    "n": 100,
+    "avg": 32.1,
+    "seconds": 2.3796194999013096,
+    "steps": 64007
+  },
+  {
+    "split": "fixed",
+    "name": "I0-A",
+    "epoch": 5,
+    "mode": "M1",
+    "n": 100,
+    "avg": 42.29,
+    "seconds": 3.3463017999893054,
+    "steps": 89072
+  },
+  {
+    "split": "fixed",
+    "name": "I0-A",
+    "epoch": 5,
+    "mode": "M2",
+    "n": 100,
+    "avg": 359.88,
+    "seconds": 164.99292190000415,
+    "steps": 2401044
+  },
+  {
+    "split": "fixed",
+    "name": "I1-A",
+    "epoch": 5,
+    "mode": "M0",
+    "n": 100,
+    "avg": 18.81,
+    "seconds": 1.2593952000606805,
+    "steps": 34600
+  },
+  {
+    "split": "fixed",
+    "name": "I1-A",
+    "epoch": 5,
+    "mode": "M1",
+    "n": 100,
+    "avg": 39.9,
+    "seconds": 3.2575416999170557,
+    "steps": 81794
+  },
+  {
+    "split": "fixed",
+    "name": "I1-A",
+    "epoch": 5,
+    "mode": "M2",
+    "n": 100,
+    "avg": 317.67,
+    "seconds": 142.09940920001827,
+    "steps": 2069254
+  },
+  {
+    "split": "fixed",
+    "name": "I0-B",
+    "epoch": 5,
+    "mode": "M0",
+    "n": 100,
+    "avg": 32.46,
+    "seconds": 2.508634699974209,
+    "steps": 66607
+  },
+  {
+    "split": "fixed",
+    "name": "I0-B",
+    "epoch": 5,
+    "mode": "M1",
+    "n": 100,
+    "avg": 43.03,
+    "seconds": 3.4516475999262184,
+    "steps": 91657
+  },
+  {
+    "split": "fixed",
+    "name": "I0-B",
+    "epoch": 5,
+    "mode": "M2",
+    "n": 100,
+    "avg": 358.21,
+    "seconds": 162.0164206000045,
+    "steps": 2353187
+  },
+  {
+    "split": "fixed",
+    "name": "I1-B",
+    "epoch": 5,
+    "mode": "M0",
+    "n": 100,
+    "avg": 27.24,
+    "seconds": 2.11514879995957,
+    "steps": 57597
+  },
+  {
+    "split": "fixed",
+    "name": "I1-B",
+    "epoch": 5,
+    "mode": "M1",
+    "n": 100,
+    "avg": 39.71,
+    "seconds": 3.2839828999713063,
+    "steps": 88318
+  },
+  {
+    "split": "fixed",
+    "name": "I1-B",
+    "epoch": 5,
+    "mode": "M2",
+    "n": 100,
+    "avg": 339.89,
+    "seconds": 154.0284184999764,
+    "steps": 2273791
+  },
+  {
+    "split": "fixed",
+    "name": "I0-C",
+    "epoch": 5,
+    "mode": "M0",
+    "n": 100,
+    "avg": 33.46,
+    "seconds": 2.55867960001342,
+    "steps": 67198
+  },
+  {
+    "split": "fixed",
+    "name": "I0-C",
+    "epoch": 5,
+    "mode": "M1",
+    "n": 100,
+    "avg": 42.98,
+    "seconds": 3.435090999933891,
+    "steps": 90195
+  },
+  {
+    "split": "fixed",
+    "name": "I0-C",
+    "epoch": 5,
+    "mode": "M2",
+    "n": 100,
+    "avg": 344.49,
+    "seconds": 149.03619410004467,
+    "steps": 2189135
+  },
+  {
+    "split": "fixed",
+    "name": "I1-C",
+    "epoch": 5,
+    "mode": "M0",
+    "n": 100,
+    "avg": 27.82,
+    "seconds": 1.8756161000346765,
+    "steps": 51595
+  },
+  {
+    "split": "fixed",
+    "name": "I1-C",
+    "epoch": 5,
+    "mode": "M1",
+    "n": 100,
+    "avg": 40.8,
+    "seconds": 3.0994043999817222,
+    "steps": 81641
+  },
+  {
+    "split": "fixed",
+    "name": "I1-C",
+    "epoch": 5,
+    "mode": "M2",
+    "n": 100,
+    "avg": 333.57,
+    "seconds": 146.51435589999892,
+    "steps": 2116838
+  },
+  {
+    "split": "new",
+    "name": "I0-A",
+    "epoch": 5,
+    "mode": "M0",
+    "n": 100,
+    "avg": 32.96,
+    "seconds": 2.308234700001776,
+    "steps": 65953
+  },
+  {
+    "split": "new",
+    "name": "I1-A",
+    "epoch": 5,
+    "mode": "M0",
+    "n": 100,
+    "avg": 19.92,
+    "seconds": 1.3187216999940574,
+    "steps": 37801
+  },
+  {
+    "split": "new",
+    "name": "I0-B",
+    "epoch": 5,
+    "mode": "M0",
+    "n": 100,
+    "avg": 36.17,
+    "seconds": 2.614378400030546,
+    "steps": 72526
+  },
+  {
+    "split": "new",
+    "name": "I1-B",
+    "epoch": 5,
+    "mode": "M0",
+    "n": 100,
+    "avg": 27.29,
+    "seconds": 2.1024977000197396,
+    "steps": 57881
+  },
+  {
+    "split": "new",
+    "name": "I0-C",
+    "epoch": 5,
+    "mode": "M0",
+    "n": 100,
+    "avg": 35.52,
+    "seconds": 2.6266039001056924,
+    "steps": 73114
+  },
+  {
+    "split": "new",
+    "name": "I1-C",
+    "epoch": 5,
+    "mode": "M0",
+    "n": 100,
+    "avg": 25.31,
+    "seconds": 1.7360498000634834,
+    "steps": 50063
+  }
+]
