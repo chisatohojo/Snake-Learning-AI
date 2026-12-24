@@ -1,0 +1,64 @@
+{
+  "base": "a9c83ef07c174d472065af92124a8aaa9ae1769f",
+  "source": "Phase12.0 I0 epoch5 full checkpoint, 121980 Adam steps",
+  "settings": "SnakeGrid-v0/20x20/L3/H400/R0",
+  "network": "Wide 9, 244931, ordered body, hunger",
+  "labels": "11.3 B2 replan on current history. Only witnessed meal, non-fallback",
+  "seeds": {
+    "A": 1729,
+    "B": 2718,
+    "C": 3141
+  },
+  "seed_file_sha256": "e28835f51c188c78056d99cc5a429033cd5b887bf2f6a7d3adfded647bec2622",
+  "workers": 3,
+  "partitions": "consecutive blocks of 1024 in A1,A2,A3,B1,... order; diagnostics 128 per I0",
+  "batches": 4096,
+  "batch": 256,
+  "rounds": 3,
+  "lr": 0.0003,
+  "clip": 10,
+  "precision": "bf16",
+  "evaluation": "fp32",
+  "optimizer": "Adam",
+  "loss": "cross_entropy",
+  "methods": [
+    "D0",
+    "D1",
+    "D2"
+  ],
+  "sampling": "PCG64 121,seed,round",
+  "extraction": "First loss then collision offsets 0/1/5/10 then early(turn or multiple) 6, multiple 6, uniform 12, fill without replacement. Full current observation identity.",
+  "mixture": "240 common iid + 16 slots. D0 iid. D2 shuffled passes over valid cumulative labels. D1 exact band match, uniform within band. Unfilled slots common iid.",
+  "band_starts": [
+    3,
+    10,
+    20,
+    30,
+    40,
+    50,
+    70,
+    100,
+    150,
+    200,
+    300
+  ],
+  "max_draws_per_row_per_round": 8,
+  "checkpoint_interval": 1024,
+  "final_round": 3,
+  "main": "D2-D0 M0 fixed score, paired means over training seeds",
+  "modes": "12.0 M0 raw; M1 legal; M2 legal static tail then M1 then M0. Stable forward/left/right",
+  "dev": [
+    1000000,
+    1000049
+  ],
+  "fixed": [
+    2000000,
+    2000099
+  ],
+  "independent": [
+    2500000,
+    2500099
+  ],
+  "diagnostics": "common pooled initial I0 states, never train; teacher validation 32 episodes",
+  "standard": "pooled M2 step distribution over four methods restricted to shared length bands"
+}

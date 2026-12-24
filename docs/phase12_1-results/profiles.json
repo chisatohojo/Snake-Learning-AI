@@ -1,0 +1,110 @@
+[
+  {
+    "split": "fixed",
+    "mode": "M0",
+    "method": "I0",
+    "tv": 0.9389568450995786,
+    "adjusted_loss": 1.7225553176019055,
+    "steps": 197812,
+    "overlap_steps": 197812
+  },
+  {
+    "split": "fixed",
+    "mode": "M0",
+    "method": "D0",
+    "tv": 0.9430515978739312,
+    "adjusted_loss": 1.7985832745609638,
+    "steps": 187239,
+    "overlap_steps": 187239
+  },
+  {
+    "split": "fixed",
+    "mode": "M0",
+    "method": "D1",
+    "tv": 0.9487359942502369,
+    "adjusted_loss": 2.0100684190479785,
+    "steps": 181618,
+    "overlap_steps": 181618
+  },
+  {
+    "split": "fixed",
+    "mode": "M0",
+    "method": "D2",
+    "tv": 0.9287789733791721,
+    "adjusted_loss": 1.601541475519274,
+    "steps": 235915,
+    "overlap_steps": 235915
+  },
+  {
+    "split": "new",
+    "mode": "M0",
+    "method": "I0",
+    "tv": 0.9403920145969547,
+    "adjusted_loss": 1.8203561830475847,
+    "steps": 198548,
+    "overlap_steps": 198548
+  },
+  {
+    "split": "new",
+    "mode": "M0",
+    "method": "D0",
+    "tv": 0.9427770148345346,
+    "adjusted_loss": 1.8079295796123862,
+    "steps": 183946,
+    "overlap_steps": 183946
+  },
+  {
+    "split": "new",
+    "mode": "M0",
+    "method": "D1",
+    "tv": 0.9474186704017252,
+    "adjusted_loss": 1.814271948431294,
+    "steps": 188437,
+    "overlap_steps": 188437
+  },
+  {
+    "split": "new",
+    "mode": "M0",
+    "method": "D2",
+    "tv": 0.9304978439587156,
+    "adjusted_loss": 1.692592913352221,
+    "steps": 218625,
+    "overlap_steps": 218625
+  },
+  {
+    "split": "fixed",
+    "mode": "M2",
+    "method": "I0",
+    "tv": 0.10912483912409042,
+    "adjusted_loss": 0.0,
+    "steps": 6943366,
+    "overlap_steps": 6943366
+  },
+  {
+    "split": "fixed",
+    "mode": "M2",
+    "method": "D0",
+    "tv": 0.08792967838353197,
+    "adjusted_loss": 0.0,
+    "steps": 7269782,
+    "overlap_steps": 7269782
+  },
+  {
+    "split": "fixed",
+    "mode": "M2",
+    "method": "D1",
+    "tv": 0.09472529120847584,
+    "adjusted_loss": 0.0,
+    "steps": 7037076,
+    "overlap_steps": 7037076
+  },
+  {
+    "split": "fixed",
+    "mode": "M2",
+    "method": "D2",
+    "tv": 0.0968607986511692,
+    "adjusted_loss": 0.0,
+    "steps": 6806530,
+    "overlap_steps": 6806530
+  }
+]

@@ -744,6 +744,10 @@ function dynamicTrack(t){
   if(clip.imitation){
    f.prob=t.probabilities?.[i]
    f.teacher=t.key==="B2"
+   if(clip.dagger){
+    f.lost=t.losses?.includes(i+1)
+    f.replan=t.queries?.[i+1]
+   }
    f.first=i+1===t.first
    f.crash=i+1===t.steps&&t.end.endsWith("_collision")
   }
@@ -813,6 +817,10 @@ function forageInfo(id,f,b,n,space){
   if(clip.imitation){
    if(n&&f.prob)text+="　"+(100*f.prob[n-1]).toFixed(2)+"%"
    if(!n)text=(f.teacher?"教師 ":"生徒 ")+text+(f.first?"　初相違":"")
+   if(!n&&f.replan){
+    const [a,k,t,ok]=f.replan
+    text+="<br>再計画 "+turns[a]+" ・ "+k+" ・ "+t+"手 "+(ok?"餌到達":"ラベル対象外")
+   }
   }
   const distance=b.r===1?0:(space.foodPath.length||"∞")
   el(id+"Info").innerHTML="<b>"+text+"</b>"+(n?"":why)+"<br>"+(b.r<0?"移動不可":"BFS "+distance+"　尾経路"+(space.tail?"あり":"なし")+"　空間 "+space.area)
@@ -984,8 +992,17 @@ function dualBoards(atStep){
  }
  if(clip.dynamic){
   if(clip.imitation){
-   el("asEat").nextElementSibling.nextElementSibling.textContent="確率は介入前のCNN出力。橙線は教師の採用経路。初相違以降は別々の盤面で行動します。"
+   el("asChecker").parentNode.nextElementSibling.textContent=clip.dagger?
+    "確率は補助前。再計画は生徒の初相違・退路喪失・最終手などで実施。橙線は教師の経路。R0は各方式共通の開始モデルです。":
+    "確率は介入前のCNN出力。橙線は教師の採用経路。初相違以降は別々の盤面で行動します。"
    for(const [id] of buttons)el(id).hidden=!["asFood","asTrap","asEat"].includes(id)
+   if(clip.dagger){
+    el("asDiff").hidden=false
+    if(!el("asQuery"))el("asChecker").parentNode.insertAdjacentHTML("beforebegin",'<button id="asQuery">教師の再計画</button>')
+    const events=Array.from({length:clip.steps},(_,i)=>i).filter(j=>clip.frames.some(t=>t.frames[j]?.replan))
+    el("asQuery").disabled=!events.length
+    el("asQuery").onclick=()=>jump(events.find(i=>i>index)??events[0])
+   }
    for(const [id,key,text] of [["asFirst","first","教師との初相違"],["asCrash","crash","衝突直前"]]){
     if(!el(id))el("asChecker").parentNode.insertAdjacentHTML("beforebegin",'<button id="'+id+'"></button>')
     const at=clip.frames.map(t=>t.frames.findIndex(f=>f[key])).filter(i=>i>=0).sort((a,b)=>a-b)
@@ -1216,7 +1233,7 @@ function select(at){
  forks()
 }
 clips.forEach((c,i)=>el("clip").add(new Option(c.imitation?
- [c.example,"開発 seed "+c.seed,"教師 "+c.score+"点"].join("　"):c.condition==="Order comparison"?
+ [c.example,(c.dagger?"固定 seed ":"開発 seed ")+c.seed,"教師 "+c.score+"点"].join("　"):c.condition==="Order comparison"?
  [c.example,c.trial,c.transition/10000+"万",c.left+" vs "+c.right+" 点"].join("　"):[c.condition,c.example,c.trial,names[c.category],
  c.group||c.family?c.transition.toLocaleString()+" 手":c.series?.startsWith("mask-")?"":c.transition/10000+"万",c.score+"点"].filter(Boolean).join("　"),i)))
 el("clip").onchange=select

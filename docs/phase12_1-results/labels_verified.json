@@ -1,0 +1,86 @@
+[
+  {
+    "key": "diagnostic-A",
+    "rows": 4057,
+    "queried_by_reference": 396,
+    "exact": true,
+    "sha256": "c188800be2fd37f9dc121cc207ad5f6adb4552f900478fc8aa47df4a387a8d78"
+  },
+  {
+    "key": "D2-A-1",
+    "rows": 32553,
+    "queried_by_reference": 3181,
+    "exact": true,
+    "sha256": "20ceeb273261bf1e769a340be5a5d5d19198287af220401eb4ea191f3ef13f7c"
+  },
+  {
+    "key": "D2-A-2",
+    "rows": 32728,
+    "queried_by_reference": 2674,
+    "exact": true,
+    "sha256": "2a309b4392aa812286a0da0f3a60e3d225b84fc34331adebb0bb3eb5041ba942"
+  },
+  {
+    "key": "D2-A-3",
+    "rows": 32692,
+    "queried_by_reference": 2657,
+    "exact": true,
+    "sha256": "93ca81f18ca18ea03ae3951b03fabcb72ea9f565ee7223cf90d4ca1aa412ee36"
+  },
+  {
+    "key": "diagnostic-B",
+    "rows": 4073,
+    "queried_by_reference": 355,
+    "exact": true,
+    "sha256": "f90a84870ddbb88fb80bd310d819e7d4b45a496b62bb2f73150e89325288968e"
+  },
+  {
+    "key": "D2-B-1",
+    "rows": 32664,
+    "queried_by_reference": 2969,
+    "exact": true,
+    "sha256": "b97af1e0231597a5ad9810cf9d272964a1d6b1957ea2a7eed6a98d804f14e2dd"
+  },
+  {
+    "key": "D2-B-2",
+    "rows": 32669,
+    "queried_by_reference": 2554,
+    "exact": true,
+    "sha256": "dd31a0203e7a6b813b540cb5a095a0848596d8b8e2bc1d24de6242638d4370fc"
+  },
+  {
+    "key": "D2-B-3",
+    "rows": 32725,
+    "queried_by_reference": 3274,
+    "exact": true,
+    "sha256": "8ce198cb196956887b52b4e3696b8ba6758ef894e95c99969a03db5412080b75"
+  },
+  {
+    "key": "diagnostic-C",
+    "rows": 4077,
+    "queried_by_reference": 375,
+    "exact": true,
+    "sha256": "8c35ac3248463ab1e27047b8d5784d687a7625cfac1da6eb046926a23f6d4128"
+  },
+  {
+    "key": "D2-C-1",
+    "rows": 32538,
+    "queried_by_reference": 2792,
+    "exact": true,
+    "sha256": "69ba05f5f936d317d37469b0ea4f1052f51e044f851f81c0d87479839fab370a"
+  },
+  {
+    "key": "D2-C-2",
+    "rows": 32642,
+    "queried_by_reference": 2878,
+    "exact": true,
+    "sha256": "b8fa3bcba91819edd15f1a46a2e63073bbc72ef6ec4637abbc8c40ad6d97f2c4"
+  },
+  {
+    "key": "D2-C-3",
+    "rows": 32700,
+    "queried_by_reference": 3402,
+    "exact": true,
+    "sha256": "870b65d9b5d0151b863b968d830eea65a96e5254a034e707d1e43a0266d3624e"
+  }
+]

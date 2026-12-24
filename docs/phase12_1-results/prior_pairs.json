@@ -1,0 +1,26 @@
+[
+  {
+    "source": "M0",
+    "target": "M1",
+    "better": 118,
+    "same": 182,
+    "worse": 0,
+    "diff": 10.093333333333334
+  },
+  {
+    "source": "M1",
+    "target": "M2",
+    "better": 300,
+    "same": 0,
+    "worse": 0,
+    "diff": 311.4266666666667
+  },
+  {
+    "source": "M0",
+    "target": "M2",
+    "better": 300,
+    "same": 0,
+    "worse": 0,
+    "diff": 321.52
+  }
+]

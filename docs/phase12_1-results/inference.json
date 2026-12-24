@@ -1,0 +1,290 @@
+[
+  {
+    "name": "I0-A",
+    "device": "cuda",
+    "batch": 1,
+    "us": 1218.2559998473153
+  },
+  {
+    "name": "I0-A",
+    "device": "cuda",
+    "batch": 64,
+    "us": 12.53664063369797
+  },
+  {
+    "name": "I0-A",
+    "device": "cpu",
+    "batch": 1,
+    "us": 298.31749969162047
+  },
+  {
+    "name": "I0-A",
+    "device": "cpu",
+    "batch": 64,
+    "us": 75.1980077893677
+  },
+  {
+    "name": "I0-B",
+    "device": "cuda",
+    "batch": 1,
+    "us": 490.383500000462
+  },
+  {
+    "name": "I0-B",
+    "device": "cuda",
+    "batch": 64,
+    "us": 12.334687517068232
+  },
+  {
+    "name": "I0-B",
+    "device": "cpu",
+    "batch": 1,
+    "us": 297.72199981380254
+  },
+  {
+    "name": "I0-B",
+    "device": "cpu",
+    "batch": 64,
+    "us": 79.44374997350678
+  },
+  {
+    "name": "I0-C",
+    "device": "cuda",
+    "batch": 1,
+    "us": 571.8434997834265
+  },
+  {
+    "name": "I0-C",
+    "device": "cuda",
+    "batch": 64,
+    "us": 12.33359375873988
+  },
+  {
+    "name": "I0-C",
+    "device": "cpu",
+    "batch": 1,
+    "us": 315.46549987979233
+  },
+  {
+    "name": "I0-C",
+    "device": "cpu",
+    "batch": 64,
+    "us": 75.4419922031957
+  },
+  {
+    "name": "D0-A",
+    "device": "cuda",
+    "batch": 1,
+    "us": 429.20200037769973
+  },
+  {
+    "name": "D0-A",
+    "device": "cuda",
+    "batch": 64,
+    "us": 12.496015642682323
+  },
+  {
+    "name": "D0-A",
+    "device": "cpu",
+    "batch": 1,
+    "us": 296.9965001102537
+  },
+  {
+    "name": "D0-A",
+    "device": "cpu",
+    "batch": 64,
+    "us": 76.2111718813685
+  },
+  {
+    "name": "D0-B",
+    "device": "cuda",
+    "batch": 1,
+    "us": 455.07000002544373
+  },
+  {
+    "name": "D0-B",
+    "device": "cuda",
+    "batch": 64,
+    "us": 17.328554667983553
+  },
+  {
+    "name": "D0-B",
+    "device": "cpu",
+    "batch": 1,
+    "us": 298.2289995998144
+  },
+  {
+    "name": "D0-B",
+    "device": "cpu",
+    "batch": 64,
+    "us": 78.71328125474975
+  },
+  {
+    "name": "D0-C",
+    "device": "cuda",
+    "batch": 1,
+    "us": 475.9800003375858
+  },
+  {
+    "name": "D0-C",
+    "device": "cuda",
+    "batch": 64,
+    "us": 13.76039062961354
+  },
+  {
+    "name": "D0-C",
+    "device": "cpu",
+    "batch": 1,
+    "us": 301.88950011506677
+  },
+  {
+    "name": "D0-C",
+    "device": "cpu",
+    "batch": 64,
+    "us": 81.56750000125612
+  },
+  {
+    "name": "D1-A",
+    "device": "cuda",
+    "batch": 1,
+    "us": 481.11599986441433
+  },
+  {
+    "name": "D1-A",
+    "device": "cuda",
+    "batch": 64,
+    "us": 13.95187500747852
+  },
+  {
+    "name": "D1-A",
+    "device": "cpu",
+    "batch": 1,
+    "us": 319.9669998139143
+  },
+  {
+    "name": "D1-A",
+    "device": "cpu",
+    "batch": 64,
+    "us": 80.20621094146918
+  },
+  {
+    "name": "D1-B",
+    "device": "cuda",
+    "batch": 1,
+    "us": 609.5984997227788
+  },
+  {
+    "name": "D1-B",
+    "device": "cuda",
+    "batch": 64,
+    "us": 13.417421860140166
+  },
+  {
+    "name": "D1-B",
+    "device": "cpu",
+    "batch": 1,
+    "us": 300.4709997912869
+  },
+  {
+    "name": "D1-B",
+    "device": "cpu",
+    "batch": 64,
+    "us": 81.0128125067422
+  },
+  {
+    "name": "D1-C",
+    "device": "cuda",
+    "batch": 1,
+    "us": 456.07600011862814
+  },
+  {
+    "name": "D1-C",
+    "device": "cuda",
+    "batch": 64,
+    "us": 17.98023436094809
+  },
+  {
+    "name": "D1-C",
+    "device": "cpu",
+    "batch": 1,
+    "us": 306.4925002399832
+  },
+  {
+    "name": "D1-C",
+    "device": "cpu",
+    "batch": 64,
+    "us": 79.710859381521
+  },
+  {
+    "name": "D2-A",
+    "device": "cuda",
+    "batch": 1,
+    "us": 474.66050018556416
+  },
+  {
+    "name": "D2-A",
+    "device": "cuda",
+    "batch": 64,
+    "us": 17.672460944595514
+  },
+  {
+    "name": "D2-A",
+    "device": "cpu",
+    "batch": 1,
+    "us": 299.9715000623837
+  },
+  {
+    "name": "D2-A",
+    "device": "cpu",
+    "batch": 64,
+    "us": 76.35601564288663
+  },
+  {
+    "name": "D2-B",
+    "device": "cuda",
+    "batch": 1,
+    "us": 451.69949997216463
+  },
+  {
+    "name": "D2-B",
+    "device": "cuda",
+    "batch": 64,
+    "us": 13.918046852268162
+  },
+  {
+    "name": "D2-B",
+    "device": "cpu",
+    "batch": 1,
+    "us": 303.4960001241416
+  },
+  {
+    "name": "D2-B",
+    "device": "cpu",
+    "batch": 64,
+    "us": 76.17382811986317
+  },
+  {
+    "name": "D2-C",
+    "device": "cuda",
+    "batch": 1,
+    "us": 488.4065000806003
+  },
+  {
+    "name": "D2-C",
+    "device": "cuda",
+    "batch": 64,
+    "us": 13.935390643382561
+  },
+  {
+    "name": "D2-C",
+    "device": "cpu",
+    "batch": 1,
+    "us": 304.2525000637397
+  },
+  {
+    "name": "D2-C",
+    "device": "cpu",
+    "batch": 64,
+    "us": 76.38769529876299
+  }
+]
