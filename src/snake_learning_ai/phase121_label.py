@@ -155,8 +155,8 @@ def sample(row):
     return selected,shortage
 
 
-def annotate(row):
-    indices,shortage = sample(row)
+def annotate(row, *, selection=None):
+    indices,shortage = sample(row) if selection is None else selection
     seen = set()
     unique = set()
     records,coords = [],[]
@@ -173,7 +173,7 @@ def annotate(row):
             records.append((row["seed"],i+1,r["expanded"],r["pruned"],len(b),f,h,r["duration"],
                             len(seen),d,route[0],a,a==route[0],r["legal"],r["tails"],
                             KINDS.index(kind),OUTCOME.index(r["outcome"]),r["limit"],r["ate"],
-                            b in seen,GROUPS.index(indices[i])))
+                            b in seen,(GROUPS+("focus",)).index(indices[i])))
             coords.extend(reversed(b))
         seen.add(b)
     return np.array(records,dtype=FIELDS),np.array(coords,dtype=np.uint16),shortage

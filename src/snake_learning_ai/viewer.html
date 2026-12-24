@@ -747,6 +747,11 @@ function dynamicTrack(t){
    if(clip.dagger){
     f.lost=t.losses?.includes(i+1)
     f.replan=t.queries?.[i+1]
+    if(clip.recovery){
+     f.initialLoss=f.lost&&t.losses[0]===i+1
+     f.again=f.lost&&!f.initialLoss
+     f.recovered=t.recoveries?.includes(i+1)
+    }
    }
    f.first=i+1===t.first
    f.crash=i+1===t.steps&&t.end.endsWith("_collision")
@@ -816,6 +821,7 @@ function forageInfo(id,f,b,n,space){
   let text=n?(b.r<0?"衝突":b.r?"餌取得":"移動"):"実行 "+turns[f.action]+" ・ 無餌 "+f.hunger
   if(clip.imitation){
    if(n&&f.prob)text+="　"+(100*f.prob[n-1]).toFixed(2)+"%"
+   if(n&&clip.recovery&&b.r>=0&&space.tail)text+=" ・ 退路可"
    if(!n)text=(f.teacher?"教師 ":"生徒 ")+text+(f.first?"　初相違":"")
    if(!n&&f.replan){
     const [a,k,t,ok]=f.replan
@@ -998,6 +1004,17 @@ function dualBoards(atStep){
    for(const [id] of buttons)el(id).hidden=!["asFood","asTrap","asEat"].includes(id)
    if(clip.dagger){
     el("asDiff").hidden=false
+    if(clip.recovery){
+     el("asDiff").hidden=true
+     el("asChecker").parentNode.nextElementSibling.textContent="R3は共通のD2。確率は補助前。退路は移動後の静的な尾経路。ジャンプは該当行動の直前。"
+     for(const [id,key,title] of [["asInitial","initialLoss","初回喪失"],["asAgain","again","再喪失"],["asReturn","recovered","退路回復"]]){
+      if(!el(id))el("asChecker").parentNode.insertAdjacentHTML("beforebegin",'<button id="'+id+'"></button>')
+      const points=Array.from({length:clip.steps},(_,i)=>i).filter(j=>clip.frames.some(t=>t.frames[j]?.[key]))
+      el(id).textContent=title+" ("+points.length+")"
+      el(id).disabled=!points.length
+      el(id).onclick=()=>jump(points.find(j=>j>index)??points[0])
+     }
+    }
     if(!el("asQuery"))el("asChecker").parentNode.insertAdjacentHTML("beforebegin",'<button id="asQuery">教師の再計画</button>')
     const events=Array.from({length:clip.steps},(_,i)=>i).filter(j=>clip.frames.some(t=>t.frames[j]?.replan))
     el("asQuery").disabled=!events.length

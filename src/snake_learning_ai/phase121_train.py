@@ -54,8 +54,8 @@ def freeze():
         save(path/"design.json",spec(),lock=True)
 
 
-def collect(p,pool,key,net,seeds,stage):
-    target = ROOT/"collections"/key
+def collect(p,pool,key,net,seeds,stage,*,root=ROOT,labeler=annotate):
+    target = root/"collections"/key
     target.mkdir(parents=True,exist_ok=True)
     file = target/"stats.json"
     if file.exists():
@@ -81,7 +81,7 @@ def collect(p,pool,key,net,seeds,stage):
     p.stage(stage,detail=f"{key} B2教師再計画",evaluated=0,total_evaluations=len(rows))
     records,coords,fill = [],[],[]
     start = perf_counter()
-    for i,(rr,bb,shortage) in enumerate(pool.map(annotate,rows,chunksize=2),1):
+    for i,(rr,bb,shortage) in enumerate(pool.map(labeler,rows,chunksize=2),1):
         records.append(rr)
         coords.append(bb)
         fill.append(dict(seed=rows[i-1]["seed"],**shortage))
@@ -115,11 +115,11 @@ def collect(p,pool,key,net,seeds,stage):
     return stats
 
 
-def extra(keys):
+def extra(keys,root=ROOT):
     """Load only witnessed teacher labels, keeping all decisions on disk for audit."""
     rr,bb = [],[]
     for key in keys:
-        with np.load(ROOT/"collections"/key/"labels.npz") as a:
+        with np.load(root/"collections"/key/"labels.npz") as a:
             r = a["rows"]
             keep = r["outcome"]==0
             assert r["ate"][keep].all()
@@ -259,6 +259,13 @@ def train_round(p,name,r,dataset,idx,done):
                budget=3*SAMPLES,updates=(r-1)*UPDATES+pos,method=name[:2],unit="標本",
                detail=f"{name} ラウンド{r} 復元",done_trials=3*list(LABELS).index(name[-1])+(METHODS.index(name[:2]) if r==3 else 0))
     t = restored(dataset,name,r,state,pos)
+    return update_batches(p,name,r,idx,final,t,state,pos,spec(),r-1,27,3)
+
+
+def update_batches(p,name,r,idx,final,t,state,pos,design,elapsed_rounds,total_rounds,last):
+    """Run a predetermined draw matrix. Retain the 3072 save for exact replay."""
+    partial = final.with_name(f"resume-{r}.pt")
+    seed = LABELS[name[-1]]
     digest = hashlib.sha256(idx.tobytes()).hexdigest()
     if pos:
         assert state["indices"]==digest
@@ -278,10 +285,10 @@ def train_round(p,name,r,dataset,idx,done):
         elapsed += perf_counter()-start
         speed = count*BATCH/elapsed
         loss = float(sums[0]/(count*BATCH))
-        text = f"{name} R{r}/3 batch {count}/{UPDATES} loss {loss:.5f}"
-        p.tick((r-1)*SAMPLES+count*BATCH,(r-1)*UPDATES+count)
+        text = f"{name} R{r}/{last} batch {count}/{UPDATES} loss {loss:.5f}"
+        p.tick(elapsed_rounds*SAMPLES+count*BATCH,elapsed_rounds*UPDATES+count)
         p.update(epoch=r,batch=count,loss=loss,detail=text,speed=speed,
-                 remaining_s=(27*SAMPLES-p.state["transitions"])/speed)
+                 remaining_s=(total_rounds*SAMPLES-p.state["transitions"])/speed)
         guarded(p)
         if count%1024==0:
             record = dict(name=name,seed=seed,round=r,updates=count,samples=count*BATCH,
@@ -290,7 +297,7 @@ def train_round(p,name,r,dataset,idx,done):
                           seconds=elapsed,speed=speed,**bc.resources("cuda"))
             path = final if count==UPDATES else partial
             p.stage("saving",detail=text+" 完全保存")
-            bc.save_pt(path,dict(**t.snapshot(),design=spec(),batch=count,round=r,name=name,
+            bc.save_pt(path,dict(**t.snapshot(),design=design,batch=count,round=r,name=name,
                                  elapsed=elapsed,start=before,sums=sums.tolist(),record=record,indices=digest))
             p.stage("training",detail=text,checkpoint=str(path))
         start = perf_counter()

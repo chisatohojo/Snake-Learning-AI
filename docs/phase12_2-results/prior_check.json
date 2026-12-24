@@ -1,0 +1,14 @@
+[
+  {
+    "split": "fixed",
+    "n": 142,
+    "multiple": 96,
+    "over50": 97
+  },
+  {
+    "split": "new",
+    "n": 128,
+    "multiple": 77,
+    "over50": 79
+  }
+]
