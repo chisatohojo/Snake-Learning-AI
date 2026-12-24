@@ -1,0 +1,7 @@
+split,seed,left,right,example
+fixed,2000007,B0,B1,ビームで改善
+previous,2200048,B1,B2,全配置で制覇
+new,2300000,B2,B5,残り4マスの事例
+fixed,2000009,B1,B2,衝突の事例
+new,2300006,B2,B4,幅の比較
+previous,2200035,B2,HC,閉路との比較

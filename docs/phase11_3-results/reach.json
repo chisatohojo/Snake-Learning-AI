@@ -1,0 +1,1946 @@
+[
+  {
+    "split": "fixed",
+    "mode": "B0",
+    "score": 350,
+    "n": 93,
+    "rate": 0.93,
+    "wins": 20,
+    "conditional": 0.21505376344086022
+  },
+  {
+    "split": "fixed",
+    "mode": "B0",
+    "score": 370,
+    "n": 72,
+    "rate": 0.72,
+    "wins": 20,
+    "conditional": 0.2777777777777778
+  },
+  {
+    "split": "fixed",
+    "mode": "B0",
+    "score": 380,
+    "n": 61,
+    "rate": 0.61,
+    "wins": 20,
+    "conditional": 0.32786885245901637
+  },
+  {
+    "split": "fixed",
+    "mode": "B0",
+    "score": 390,
+    "n": 36,
+    "rate": 0.36,
+    "wins": 20,
+    "conditional": 0.5555555555555556
+  },
+  {
+    "split": "fixed",
+    "mode": "B0",
+    "score": 393,
+    "n": 30,
+    "rate": 0.3,
+    "wins": 20,
+    "conditional": 0.6666666666666666
+  },
+  {
+    "split": "fixed",
+    "mode": "B0",
+    "score": 394,
+    "n": 26,
+    "rate": 0.26,
+    "wins": 20,
+    "conditional": 0.7692307692307693
+  },
+  {
+    "split": "fixed",
+    "mode": "B0",
+    "score": 395,
+    "n": 26,
+    "rate": 0.26,
+    "wins": 20,
+    "conditional": 0.7692307692307693
+  },
+  {
+    "split": "fixed",
+    "mode": "B0",
+    "score": 396,
+    "n": 21,
+    "rate": 0.21,
+    "wins": 20,
+    "conditional": 0.9523809523809523
+  },
+  {
+    "split": "fixed",
+    "mode": "B0",
+    "score": 397,
+    "n": 20,
+    "rate": 0.2,
+    "wins": 20,
+    "conditional": 1.0
+  },
+  {
+    "split": "fixed",
+    "mode": "B1",
+    "score": 350,
+    "n": 100,
+    "rate": 1.0,
+    "wins": 43,
+    "conditional": 0.43
+  },
+  {
+    "split": "fixed",
+    "mode": "B1",
+    "score": 370,
+    "n": 100,
+    "rate": 1.0,
+    "wins": 43,
+    "conditional": 0.43
+  },
+  {
+    "split": "fixed",
+    "mode": "B1",
+    "score": 380,
+    "n": 99,
+    "rate": 0.99,
+    "wins": 43,
+    "conditional": 0.43434343434343436
+  },
+  {
+    "split": "fixed",
+    "mode": "B1",
+    "score": 390,
+    "n": 97,
+    "rate": 0.97,
+    "wins": 43,
+    "conditional": 0.44329896907216493
+  },
+  {
+    "split": "fixed",
+    "mode": "B1",
+    "score": 393,
+    "n": 93,
+    "rate": 0.93,
+    "wins": 43,
+    "conditional": 0.46236559139784944
+  },
+  {
+    "split": "fixed",
+    "mode": "B1",
+    "score": 394,
+    "n": 79,
+    "rate": 0.79,
+    "wins": 43,
+    "conditional": 0.5443037974683544
+  },
+  {
+    "split": "fixed",
+    "mode": "B1",
+    "score": 395,
+    "n": 79,
+    "rate": 0.79,
+    "wins": 43,
+    "conditional": 0.5443037974683544
+  },
+  {
+    "split": "fixed",
+    "mode": "B1",
+    "score": 396,
+    "n": 48,
+    "rate": 0.48,
+    "wins": 43,
+    "conditional": 0.8958333333333334
+  },
+  {
+    "split": "fixed",
+    "mode": "B1",
+    "score": 397,
+    "n": 43,
+    "rate": 0.43,
+    "wins": 43,
+    "conditional": 1.0
+  },
+  {
+    "split": "fixed",
+    "mode": "B2",
+    "score": 350,
+    "n": 100,
+    "rate": 1.0,
+    "wins": 47,
+    "conditional": 0.47
+  },
+  {
+    "split": "fixed",
+    "mode": "B2",
+    "score": 370,
+    "n": 100,
+    "rate": 1.0,
+    "wins": 47,
+    "conditional": 0.47
+  },
+  {
+    "split": "fixed",
+    "mode": "B2",
+    "score": 380,
+    "n": 99,
+    "rate": 0.99,
+    "wins": 47,
+    "conditional": 0.47474747474747475
+  },
+  {
+    "split": "fixed",
+    "mode": "B2",
+    "score": 390,
+    "n": 97,
+    "rate": 0.97,
+    "wins": 47,
+    "conditional": 0.4845360824742268
+  },
+  {
+    "split": "fixed",
+    "mode": "B2",
+    "score": 393,
+    "n": 93,
+    "rate": 0.93,
+    "wins": 47,
+    "conditional": 0.5053763440860215
+  },
+  {
+    "split": "fixed",
+    "mode": "B2",
+    "score": 394,
+    "n": 79,
+    "rate": 0.79,
+    "wins": 47,
+    "conditional": 0.5949367088607594
+  },
+  {
+    "split": "fixed",
+    "mode": "B2",
+    "score": 395,
+    "n": 79,
+    "rate": 0.79,
+    "wins": 47,
+    "conditional": 0.5949367088607594
+  },
+  {
+    "split": "fixed",
+    "mode": "B2",
+    "score": 396,
+    "n": 50,
+    "rate": 0.5,
+    "wins": 47,
+    "conditional": 0.94
+  },
+  {
+    "split": "fixed",
+    "mode": "B2",
+    "score": 397,
+    "n": 47,
+    "rate": 0.47,
+    "wins": 47,
+    "conditional": 1.0
+  },
+  {
+    "split": "fixed",
+    "mode": "HC",
+    "score": 350,
+    "n": 100,
+    "rate": 1.0,
+    "wins": 100,
+    "conditional": 1.0
+  },
+  {
+    "split": "fixed",
+    "mode": "HC",
+    "score": 370,
+    "n": 100,
+    "rate": 1.0,
+    "wins": 100,
+    "conditional": 1.0
+  },
+  {
+    "split": "fixed",
+    "mode": "HC",
+    "score": 380,
+    "n": 100,
+    "rate": 1.0,
+    "wins": 100,
+    "conditional": 1.0
+  },
+  {
+    "split": "fixed",
+    "mode": "HC",
+    "score": 390,
+    "n": 100,
+    "rate": 1.0,
+    "wins": 100,
+    "conditional": 1.0
+  },
+  {
+    "split": "fixed",
+    "mode": "HC",
+    "score": 393,
+    "n": 100,
+    "rate": 1.0,
+    "wins": 100,
+    "conditional": 1.0
+  },
+  {
+    "split": "fixed",
+    "mode": "HC",
+    "score": 394,
+    "n": 100,
+    "rate": 1.0,
+    "wins": 100,
+    "conditional": 1.0
+  },
+  {
+    "split": "fixed",
+    "mode": "HC",
+    "score": 395,
+    "n": 100,
+    "rate": 1.0,
+    "wins": 100,
+    "conditional": 1.0
+  },
+  {
+    "split": "fixed",
+    "mode": "HC",
+    "score": 396,
+    "n": 100,
+    "rate": 1.0,
+    "wins": 100,
+    "conditional": 1.0
+  },
+  {
+    "split": "fixed",
+    "mode": "HC",
+    "score": 397,
+    "n": 100,
+    "rate": 1.0,
+    "wins": 100,
+    "conditional": 1.0
+  },
+  {
+    "split": "fixed",
+    "mode": "B6",
+    "score": 350,
+    "n": 100,
+    "rate": 1.0,
+    "wins": 56,
+    "conditional": 0.56
+  },
+  {
+    "split": "fixed",
+    "mode": "B6",
+    "score": 370,
+    "n": 100,
+    "rate": 1.0,
+    "wins": 56,
+    "conditional": 0.56
+  },
+  {
+    "split": "fixed",
+    "mode": "B6",
+    "score": 380,
+    "n": 100,
+    "rate": 1.0,
+    "wins": 56,
+    "conditional": 0.56
+  },
+  {
+    "split": "fixed",
+    "mode": "B6",
+    "score": 390,
+    "n": 100,
+    "rate": 1.0,
+    "wins": 56,
+    "conditional": 0.56
+  },
+  {
+    "split": "fixed",
+    "mode": "B6",
+    "score": 393,
+    "n": 95,
+    "rate": 0.95,
+    "wins": 56,
+    "conditional": 0.5894736842105263
+  },
+  {
+    "split": "fixed",
+    "mode": "B6",
+    "score": 394,
+    "n": 83,
+    "rate": 0.83,
+    "wins": 56,
+    "conditional": 0.6746987951807228
+  },
+  {
+    "split": "fixed",
+    "mode": "B6",
+    "score": 395,
+    "n": 83,
+    "rate": 0.83,
+    "wins": 56,
+    "conditional": 0.6746987951807228
+  },
+  {
+    "split": "fixed",
+    "mode": "B6",
+    "score": 396,
+    "n": 62,
+    "rate": 0.62,
+    "wins": 56,
+    "conditional": 0.9032258064516129
+  },
+  {
+    "split": "fixed",
+    "mode": "B6",
+    "score": 397,
+    "n": 56,
+    "rate": 0.56,
+    "wins": 56,
+    "conditional": 1.0
+  },
+  {
+    "split": "fixed",
+    "mode": "B5",
+    "score": 350,
+    "n": 100,
+    "rate": 1.0,
+    "wins": 50,
+    "conditional": 0.5
+  },
+  {
+    "split": "fixed",
+    "mode": "B5",
+    "score": 370,
+    "n": 100,
+    "rate": 1.0,
+    "wins": 50,
+    "conditional": 0.5
+  },
+  {
+    "split": "fixed",
+    "mode": "B5",
+    "score": 380,
+    "n": 99,
+    "rate": 0.99,
+    "wins": 50,
+    "conditional": 0.5050505050505051
+  },
+  {
+    "split": "fixed",
+    "mode": "B5",
+    "score": 390,
+    "n": 97,
+    "rate": 0.97,
+    "wins": 50,
+    "conditional": 0.5154639175257731
+  },
+  {
+    "split": "fixed",
+    "mode": "B5",
+    "score": 393,
+    "n": 93,
+    "rate": 0.93,
+    "wins": 50,
+    "conditional": 0.5376344086021505
+  },
+  {
+    "split": "fixed",
+    "mode": "B5",
+    "score": 394,
+    "n": 79,
+    "rate": 0.79,
+    "wins": 50,
+    "conditional": 0.6329113924050633
+  },
+  {
+    "split": "fixed",
+    "mode": "B5",
+    "score": 395,
+    "n": 79,
+    "rate": 0.79,
+    "wins": 50,
+    "conditional": 0.6329113924050633
+  },
+  {
+    "split": "fixed",
+    "mode": "B5",
+    "score": 396,
+    "n": 53,
+    "rate": 0.53,
+    "wins": 50,
+    "conditional": 0.9433962264150944
+  },
+  {
+    "split": "fixed",
+    "mode": "B5",
+    "score": 397,
+    "n": 50,
+    "rate": 0.5,
+    "wins": 50,
+    "conditional": 1.0
+  },
+  {
+    "split": "fixed",
+    "mode": "B3",
+    "score": 350,
+    "n": 100,
+    "rate": 1.0,
+    "wins": 48,
+    "conditional": 0.48
+  },
+  {
+    "split": "fixed",
+    "mode": "B3",
+    "score": 370,
+    "n": 100,
+    "rate": 1.0,
+    "wins": 48,
+    "conditional": 0.48
+  },
+  {
+    "split": "fixed",
+    "mode": "B3",
+    "score": 380,
+    "n": 99,
+    "rate": 0.99,
+    "wins": 48,
+    "conditional": 0.48484848484848486
+  },
+  {
+    "split": "fixed",
+    "mode": "B3",
+    "score": 390,
+    "n": 97,
+    "rate": 0.97,
+    "wins": 48,
+    "conditional": 0.4948453608247423
+  },
+  {
+    "split": "fixed",
+    "mode": "B3",
+    "score": 393,
+    "n": 94,
+    "rate": 0.94,
+    "wins": 48,
+    "conditional": 0.5106382978723404
+  },
+  {
+    "split": "fixed",
+    "mode": "B3",
+    "score": 394,
+    "n": 82,
+    "rate": 0.82,
+    "wins": 48,
+    "conditional": 0.5853658536585366
+  },
+  {
+    "split": "fixed",
+    "mode": "B3",
+    "score": 395,
+    "n": 82,
+    "rate": 0.82,
+    "wins": 48,
+    "conditional": 0.5853658536585366
+  },
+  {
+    "split": "fixed",
+    "mode": "B3",
+    "score": 396,
+    "n": 52,
+    "rate": 0.52,
+    "wins": 48,
+    "conditional": 0.9230769230769231
+  },
+  {
+    "split": "fixed",
+    "mode": "B3",
+    "score": 397,
+    "n": 48,
+    "rate": 0.48,
+    "wins": 48,
+    "conditional": 1.0
+  },
+  {
+    "split": "fixed",
+    "mode": "B4",
+    "score": 350,
+    "n": 100,
+    "rate": 1.0,
+    "wins": 51,
+    "conditional": 0.51
+  },
+  {
+    "split": "fixed",
+    "mode": "B4",
+    "score": 370,
+    "n": 100,
+    "rate": 1.0,
+    "wins": 51,
+    "conditional": 0.51
+  },
+  {
+    "split": "fixed",
+    "mode": "B4",
+    "score": 380,
+    "n": 100,
+    "rate": 1.0,
+    "wins": 51,
+    "conditional": 0.51
+  },
+  {
+    "split": "fixed",
+    "mode": "B4",
+    "score": 390,
+    "n": 99,
+    "rate": 0.99,
+    "wins": 51,
+    "conditional": 0.5151515151515151
+  },
+  {
+    "split": "fixed",
+    "mode": "B4",
+    "score": 393,
+    "n": 97,
+    "rate": 0.97,
+    "wins": 51,
+    "conditional": 0.5257731958762887
+  },
+  {
+    "split": "fixed",
+    "mode": "B4",
+    "score": 394,
+    "n": 83,
+    "rate": 0.83,
+    "wins": 51,
+    "conditional": 0.6144578313253012
+  },
+  {
+    "split": "fixed",
+    "mode": "B4",
+    "score": 395,
+    "n": 83,
+    "rate": 0.83,
+    "wins": 51,
+    "conditional": 0.6144578313253012
+  },
+  {
+    "split": "fixed",
+    "mode": "B4",
+    "score": 396,
+    "n": 53,
+    "rate": 0.53,
+    "wins": 51,
+    "conditional": 0.9622641509433962
+  },
+  {
+    "split": "fixed",
+    "mode": "B4",
+    "score": 397,
+    "n": 51,
+    "rate": 0.51,
+    "wins": 51,
+    "conditional": 1.0
+  },
+  {
+    "split": "previous",
+    "mode": "B0",
+    "score": 350,
+    "n": 89,
+    "rate": 0.89,
+    "wins": 20,
+    "conditional": 0.2247191011235955
+  },
+  {
+    "split": "previous",
+    "mode": "B0",
+    "score": 370,
+    "n": 77,
+    "rate": 0.77,
+    "wins": 20,
+    "conditional": 0.2597402597402597
+  },
+  {
+    "split": "previous",
+    "mode": "B0",
+    "score": 380,
+    "n": 58,
+    "rate": 0.58,
+    "wins": 20,
+    "conditional": 0.3448275862068966
+  },
+  {
+    "split": "previous",
+    "mode": "B0",
+    "score": 390,
+    "n": 38,
+    "rate": 0.38,
+    "wins": 20,
+    "conditional": 0.5263157894736842
+  },
+  {
+    "split": "previous",
+    "mode": "B0",
+    "score": 393,
+    "n": 33,
+    "rate": 0.33,
+    "wins": 20,
+    "conditional": 0.6060606060606061
+  },
+  {
+    "split": "previous",
+    "mode": "B0",
+    "score": 394,
+    "n": 25,
+    "rate": 0.25,
+    "wins": 20,
+    "conditional": 0.8
+  },
+  {
+    "split": "previous",
+    "mode": "B0",
+    "score": 395,
+    "n": 25,
+    "rate": 0.25,
+    "wins": 20,
+    "conditional": 0.8
+  },
+  {
+    "split": "previous",
+    "mode": "B0",
+    "score": 396,
+    "n": 22,
+    "rate": 0.22,
+    "wins": 20,
+    "conditional": 0.9090909090909091
+  },
+  {
+    "split": "previous",
+    "mode": "B0",
+    "score": 397,
+    "n": 20,
+    "rate": 0.2,
+    "wins": 20,
+    "conditional": 1.0
+  },
+  {
+    "split": "previous",
+    "mode": "B1",
+    "score": 350,
+    "n": 100,
+    "rate": 1.0,
+    "wins": 54,
+    "conditional": 0.54
+  },
+  {
+    "split": "previous",
+    "mode": "B1",
+    "score": 370,
+    "n": 100,
+    "rate": 1.0,
+    "wins": 54,
+    "conditional": 0.54
+  },
+  {
+    "split": "previous",
+    "mode": "B1",
+    "score": 380,
+    "n": 100,
+    "rate": 1.0,
+    "wins": 54,
+    "conditional": 0.54
+  },
+  {
+    "split": "previous",
+    "mode": "B1",
+    "score": 390,
+    "n": 99,
+    "rate": 0.99,
+    "wins": 54,
+    "conditional": 0.5454545454545454
+  },
+  {
+    "split": "previous",
+    "mode": "B1",
+    "score": 393,
+    "n": 95,
+    "rate": 0.95,
+    "wins": 54,
+    "conditional": 0.5684210526315789
+  },
+  {
+    "split": "previous",
+    "mode": "B1",
+    "score": 394,
+    "n": 82,
+    "rate": 0.82,
+    "wins": 54,
+    "conditional": 0.6585365853658537
+  },
+  {
+    "split": "previous",
+    "mode": "B1",
+    "score": 395,
+    "n": 79,
+    "rate": 0.79,
+    "wins": 54,
+    "conditional": 0.6835443037974683
+  },
+  {
+    "split": "previous",
+    "mode": "B1",
+    "score": 396,
+    "n": 60,
+    "rate": 0.6,
+    "wins": 54,
+    "conditional": 0.9
+  },
+  {
+    "split": "previous",
+    "mode": "B1",
+    "score": 397,
+    "n": 54,
+    "rate": 0.54,
+    "wins": 54,
+    "conditional": 1.0
+  },
+  {
+    "split": "previous",
+    "mode": "B2",
+    "score": 350,
+    "n": 100,
+    "rate": 1.0,
+    "wins": 62,
+    "conditional": 0.62
+  },
+  {
+    "split": "previous",
+    "mode": "B2",
+    "score": 370,
+    "n": 100,
+    "rate": 1.0,
+    "wins": 62,
+    "conditional": 0.62
+  },
+  {
+    "split": "previous",
+    "mode": "B2",
+    "score": 380,
+    "n": 100,
+    "rate": 1.0,
+    "wins": 62,
+    "conditional": 0.62
+  },
+  {
+    "split": "previous",
+    "mode": "B2",
+    "score": 390,
+    "n": 99,
+    "rate": 0.99,
+    "wins": 62,
+    "conditional": 0.6262626262626263
+  },
+  {
+    "split": "previous",
+    "mode": "B2",
+    "score": 393,
+    "n": 95,
+    "rate": 0.95,
+    "wins": 62,
+    "conditional": 0.6526315789473685
+  },
+  {
+    "split": "previous",
+    "mode": "B2",
+    "score": 394,
+    "n": 82,
+    "rate": 0.82,
+    "wins": 62,
+    "conditional": 0.7560975609756098
+  },
+  {
+    "split": "previous",
+    "mode": "B2",
+    "score": 395,
+    "n": 79,
+    "rate": 0.79,
+    "wins": 62,
+    "conditional": 0.7848101265822784
+  },
+  {
+    "split": "previous",
+    "mode": "B2",
+    "score": 396,
+    "n": 66,
+    "rate": 0.66,
+    "wins": 62,
+    "conditional": 0.9393939393939394
+  },
+  {
+    "split": "previous",
+    "mode": "B2",
+    "score": 397,
+    "n": 62,
+    "rate": 0.62,
+    "wins": 62,
+    "conditional": 1.0
+  },
+  {
+    "split": "previous",
+    "mode": "HC",
+    "score": 350,
+    "n": 100,
+    "rate": 1.0,
+    "wins": 100,
+    "conditional": 1.0
+  },
+  {
+    "split": "previous",
+    "mode": "HC",
+    "score": 370,
+    "n": 100,
+    "rate": 1.0,
+    "wins": 100,
+    "conditional": 1.0
+  },
+  {
+    "split": "previous",
+    "mode": "HC",
+    "score": 380,
+    "n": 100,
+    "rate": 1.0,
+    "wins": 100,
+    "conditional": 1.0
+  },
+  {
+    "split": "previous",
+    "mode": "HC",
+    "score": 390,
+    "n": 100,
+    "rate": 1.0,
+    "wins": 100,
+    "conditional": 1.0
+  },
+  {
+    "split": "previous",
+    "mode": "HC",
+    "score": 393,
+    "n": 100,
+    "rate": 1.0,
+    "wins": 100,
+    "conditional": 1.0
+  },
+  {
+    "split": "previous",
+    "mode": "HC",
+    "score": 394,
+    "n": 100,
+    "rate": 1.0,
+    "wins": 100,
+    "conditional": 1.0
+  },
+  {
+    "split": "previous",
+    "mode": "HC",
+    "score": 395,
+    "n": 100,
+    "rate": 1.0,
+    "wins": 100,
+    "conditional": 1.0
+  },
+  {
+    "split": "previous",
+    "mode": "HC",
+    "score": 396,
+    "n": 100,
+    "rate": 1.0,
+    "wins": 100,
+    "conditional": 1.0
+  },
+  {
+    "split": "previous",
+    "mode": "HC",
+    "score": 397,
+    "n": 100,
+    "rate": 1.0,
+    "wins": 100,
+    "conditional": 1.0
+  },
+  {
+    "split": "previous",
+    "mode": "B6",
+    "score": 350,
+    "n": 100,
+    "rate": 1.0,
+    "wins": 53,
+    "conditional": 0.53
+  },
+  {
+    "split": "previous",
+    "mode": "B6",
+    "score": 370,
+    "n": 100,
+    "rate": 1.0,
+    "wins": 53,
+    "conditional": 0.53
+  },
+  {
+    "split": "previous",
+    "mode": "B6",
+    "score": 380,
+    "n": 99,
+    "rate": 0.99,
+    "wins": 53,
+    "conditional": 0.5353535353535354
+  },
+  {
+    "split": "previous",
+    "mode": "B6",
+    "score": 390,
+    "n": 98,
+    "rate": 0.98,
+    "wins": 53,
+    "conditional": 0.5408163265306123
+  },
+  {
+    "split": "previous",
+    "mode": "B6",
+    "score": 393,
+    "n": 94,
+    "rate": 0.94,
+    "wins": 53,
+    "conditional": 0.5638297872340425
+  },
+  {
+    "split": "previous",
+    "mode": "B6",
+    "score": 394,
+    "n": 77,
+    "rate": 0.77,
+    "wins": 53,
+    "conditional": 0.6883116883116883
+  },
+  {
+    "split": "previous",
+    "mode": "B6",
+    "score": 395,
+    "n": 75,
+    "rate": 0.75,
+    "wins": 53,
+    "conditional": 0.7066666666666667
+  },
+  {
+    "split": "previous",
+    "mode": "B6",
+    "score": 396,
+    "n": 56,
+    "rate": 0.56,
+    "wins": 53,
+    "conditional": 0.9464285714285714
+  },
+  {
+    "split": "previous",
+    "mode": "B6",
+    "score": 397,
+    "n": 53,
+    "rate": 0.53,
+    "wins": 53,
+    "conditional": 1.0
+  },
+  {
+    "split": "previous",
+    "mode": "B5",
+    "score": 350,
+    "n": 100,
+    "rate": 1.0,
+    "wins": 63,
+    "conditional": 0.63
+  },
+  {
+    "split": "previous",
+    "mode": "B5",
+    "score": 370,
+    "n": 100,
+    "rate": 1.0,
+    "wins": 63,
+    "conditional": 0.63
+  },
+  {
+    "split": "previous",
+    "mode": "B5",
+    "score": 380,
+    "n": 100,
+    "rate": 1.0,
+    "wins": 63,
+    "conditional": 0.63
+  },
+  {
+    "split": "previous",
+    "mode": "B5",
+    "score": 390,
+    "n": 99,
+    "rate": 0.99,
+    "wins": 63,
+    "conditional": 0.6363636363636364
+  },
+  {
+    "split": "previous",
+    "mode": "B5",
+    "score": 393,
+    "n": 95,
+    "rate": 0.95,
+    "wins": 63,
+    "conditional": 0.6631578947368421
+  },
+  {
+    "split": "previous",
+    "mode": "B5",
+    "score": 394,
+    "n": 82,
+    "rate": 0.82,
+    "wins": 63,
+    "conditional": 0.7682926829268293
+  },
+  {
+    "split": "previous",
+    "mode": "B5",
+    "score": 395,
+    "n": 79,
+    "rate": 0.79,
+    "wins": 63,
+    "conditional": 0.7974683544303798
+  },
+  {
+    "split": "previous",
+    "mode": "B5",
+    "score": 396,
+    "n": 66,
+    "rate": 0.66,
+    "wins": 63,
+    "conditional": 0.9545454545454546
+  },
+  {
+    "split": "previous",
+    "mode": "B5",
+    "score": 397,
+    "n": 63,
+    "rate": 0.63,
+    "wins": 63,
+    "conditional": 1.0
+  },
+  {
+    "split": "previous",
+    "mode": "B3",
+    "score": 350,
+    "n": 100,
+    "rate": 1.0,
+    "wins": 59,
+    "conditional": 0.59
+  },
+  {
+    "split": "previous",
+    "mode": "B3",
+    "score": 370,
+    "n": 100,
+    "rate": 1.0,
+    "wins": 59,
+    "conditional": 0.59
+  },
+  {
+    "split": "previous",
+    "mode": "B3",
+    "score": 380,
+    "n": 100,
+    "rate": 1.0,
+    "wins": 59,
+    "conditional": 0.59
+  },
+  {
+    "split": "previous",
+    "mode": "B3",
+    "score": 390,
+    "n": 99,
+    "rate": 0.99,
+    "wins": 59,
+    "conditional": 0.5959595959595959
+  },
+  {
+    "split": "previous",
+    "mode": "B3",
+    "score": 393,
+    "n": 98,
+    "rate": 0.98,
+    "wins": 59,
+    "conditional": 0.6020408163265306
+  },
+  {
+    "split": "previous",
+    "mode": "B3",
+    "score": 394,
+    "n": 79,
+    "rate": 0.79,
+    "wins": 59,
+    "conditional": 0.7468354430379747
+  },
+  {
+    "split": "previous",
+    "mode": "B3",
+    "score": 395,
+    "n": 79,
+    "rate": 0.79,
+    "wins": 59,
+    "conditional": 0.7468354430379747
+  },
+  {
+    "split": "previous",
+    "mode": "B3",
+    "score": 396,
+    "n": 64,
+    "rate": 0.64,
+    "wins": 59,
+    "conditional": 0.921875
+  },
+  {
+    "split": "previous",
+    "mode": "B3",
+    "score": 397,
+    "n": 59,
+    "rate": 0.59,
+    "wins": 59,
+    "conditional": 1.0
+  },
+  {
+    "split": "previous",
+    "mode": "B4",
+    "score": 350,
+    "n": 100,
+    "rate": 1.0,
+    "wins": 57,
+    "conditional": 0.57
+  },
+  {
+    "split": "previous",
+    "mode": "B4",
+    "score": 370,
+    "n": 100,
+    "rate": 1.0,
+    "wins": 57,
+    "conditional": 0.57
+  },
+  {
+    "split": "previous",
+    "mode": "B4",
+    "score": 380,
+    "n": 99,
+    "rate": 0.99,
+    "wins": 57,
+    "conditional": 0.5757575757575758
+  },
+  {
+    "split": "previous",
+    "mode": "B4",
+    "score": 390,
+    "n": 98,
+    "rate": 0.98,
+    "wins": 57,
+    "conditional": 0.5816326530612245
+  },
+  {
+    "split": "previous",
+    "mode": "B4",
+    "score": 393,
+    "n": 94,
+    "rate": 0.94,
+    "wins": 57,
+    "conditional": 0.6063829787234043
+  },
+  {
+    "split": "previous",
+    "mode": "B4",
+    "score": 394,
+    "n": 85,
+    "rate": 0.85,
+    "wins": 57,
+    "conditional": 0.6705882352941176
+  },
+  {
+    "split": "previous",
+    "mode": "B4",
+    "score": 395,
+    "n": 85,
+    "rate": 0.85,
+    "wins": 57,
+    "conditional": 0.6705882352941176
+  },
+  {
+    "split": "previous",
+    "mode": "B4",
+    "score": 396,
+    "n": 61,
+    "rate": 0.61,
+    "wins": 57,
+    "conditional": 0.9344262295081968
+  },
+  {
+    "split": "previous",
+    "mode": "B4",
+    "score": 397,
+    "n": 57,
+    "rate": 0.57,
+    "wins": 57,
+    "conditional": 1.0
+  },
+  {
+    "split": "new",
+    "mode": "B0",
+    "score": 350,
+    "n": 90,
+    "rate": 0.9,
+    "wins": 16,
+    "conditional": 0.17777777777777778
+  },
+  {
+    "split": "new",
+    "mode": "B0",
+    "score": 370,
+    "n": 75,
+    "rate": 0.75,
+    "wins": 16,
+    "conditional": 0.21333333333333335
+  },
+  {
+    "split": "new",
+    "mode": "B0",
+    "score": 380,
+    "n": 55,
+    "rate": 0.55,
+    "wins": 16,
+    "conditional": 0.2909090909090909
+  },
+  {
+    "split": "new",
+    "mode": "B0",
+    "score": 390,
+    "n": 35,
+    "rate": 0.35,
+    "wins": 16,
+    "conditional": 0.45714285714285713
+  },
+  {
+    "split": "new",
+    "mode": "B0",
+    "score": 393,
+    "n": 29,
+    "rate": 0.29,
+    "wins": 16,
+    "conditional": 0.5517241379310345
+  },
+  {
+    "split": "new",
+    "mode": "B0",
+    "score": 394,
+    "n": 22,
+    "rate": 0.22,
+    "wins": 16,
+    "conditional": 0.7272727272727273
+  },
+  {
+    "split": "new",
+    "mode": "B0",
+    "score": 395,
+    "n": 22,
+    "rate": 0.22,
+    "wins": 16,
+    "conditional": 0.7272727272727273
+  },
+  {
+    "split": "new",
+    "mode": "B0",
+    "score": 396,
+    "n": 19,
+    "rate": 0.19,
+    "wins": 16,
+    "conditional": 0.8421052631578947
+  },
+  {
+    "split": "new",
+    "mode": "B0",
+    "score": 397,
+    "n": 16,
+    "rate": 0.16,
+    "wins": 16,
+    "conditional": 1.0
+  },
+  {
+    "split": "new",
+    "mode": "B1",
+    "score": 350,
+    "n": 100,
+    "rate": 1.0,
+    "wins": 47,
+    "conditional": 0.47
+  },
+  {
+    "split": "new",
+    "mode": "B1",
+    "score": 370,
+    "n": 100,
+    "rate": 1.0,
+    "wins": 47,
+    "conditional": 0.47
+  },
+  {
+    "split": "new",
+    "mode": "B1",
+    "score": 380,
+    "n": 99,
+    "rate": 0.99,
+    "wins": 47,
+    "conditional": 0.47474747474747475
+  },
+  {
+    "split": "new",
+    "mode": "B1",
+    "score": 390,
+    "n": 99,
+    "rate": 0.99,
+    "wins": 47,
+    "conditional": 0.47474747474747475
+  },
+  {
+    "split": "new",
+    "mode": "B1",
+    "score": 393,
+    "n": 95,
+    "rate": 0.95,
+    "wins": 47,
+    "conditional": 0.49473684210526314
+  },
+  {
+    "split": "new",
+    "mode": "B1",
+    "score": 394,
+    "n": 85,
+    "rate": 0.85,
+    "wins": 47,
+    "conditional": 0.5529411764705883
+  },
+  {
+    "split": "new",
+    "mode": "B1",
+    "score": 395,
+    "n": 84,
+    "rate": 0.84,
+    "wins": 47,
+    "conditional": 0.5595238095238095
+  },
+  {
+    "split": "new",
+    "mode": "B1",
+    "score": 396,
+    "n": 59,
+    "rate": 0.59,
+    "wins": 47,
+    "conditional": 0.7966101694915254
+  },
+  {
+    "split": "new",
+    "mode": "B1",
+    "score": 397,
+    "n": 47,
+    "rate": 0.47,
+    "wins": 47,
+    "conditional": 1.0
+  },
+  {
+    "split": "new",
+    "mode": "B2",
+    "score": 350,
+    "n": 100,
+    "rate": 1.0,
+    "wins": 60,
+    "conditional": 0.6
+  },
+  {
+    "split": "new",
+    "mode": "B2",
+    "score": 370,
+    "n": 100,
+    "rate": 1.0,
+    "wins": 60,
+    "conditional": 0.6
+  },
+  {
+    "split": "new",
+    "mode": "B2",
+    "score": 380,
+    "n": 99,
+    "rate": 0.99,
+    "wins": 60,
+    "conditional": 0.6060606060606061
+  },
+  {
+    "split": "new",
+    "mode": "B2",
+    "score": 390,
+    "n": 99,
+    "rate": 0.99,
+    "wins": 60,
+    "conditional": 0.6060606060606061
+  },
+  {
+    "split": "new",
+    "mode": "B2",
+    "score": 393,
+    "n": 95,
+    "rate": 0.95,
+    "wins": 60,
+    "conditional": 0.631578947368421
+  },
+  {
+    "split": "new",
+    "mode": "B2",
+    "score": 394,
+    "n": 85,
+    "rate": 0.85,
+    "wins": 60,
+    "conditional": 0.7058823529411765
+  },
+  {
+    "split": "new",
+    "mode": "B2",
+    "score": 395,
+    "n": 84,
+    "rate": 0.84,
+    "wins": 60,
+    "conditional": 0.7142857142857143
+  },
+  {
+    "split": "new",
+    "mode": "B2",
+    "score": 396,
+    "n": 66,
+    "rate": 0.66,
+    "wins": 60,
+    "conditional": 0.9090909090909091
+  },
+  {
+    "split": "new",
+    "mode": "B2",
+    "score": 397,
+    "n": 60,
+    "rate": 0.6,
+    "wins": 60,
+    "conditional": 1.0
+  },
+  {
+    "split": "new",
+    "mode": "HC",
+    "score": 350,
+    "n": 100,
+    "rate": 1.0,
+    "wins": 100,
+    "conditional": 1.0
+  },
+  {
+    "split": "new",
+    "mode": "HC",
+    "score": 370,
+    "n": 100,
+    "rate": 1.0,
+    "wins": 100,
+    "conditional": 1.0
+  },
+  {
+    "split": "new",
+    "mode": "HC",
+    "score": 380,
+    "n": 100,
+    "rate": 1.0,
+    "wins": 100,
+    "conditional": 1.0
+  },
+  {
+    "split": "new",
+    "mode": "HC",
+    "score": 390,
+    "n": 100,
+    "rate": 1.0,
+    "wins": 100,
+    "conditional": 1.0
+  },
+  {
+    "split": "new",
+    "mode": "HC",
+    "score": 393,
+    "n": 100,
+    "rate": 1.0,
+    "wins": 100,
+    "conditional": 1.0
+  },
+  {
+    "split": "new",
+    "mode": "HC",
+    "score": 394,
+    "n": 100,
+    "rate": 1.0,
+    "wins": 100,
+    "conditional": 1.0
+  },
+  {
+    "split": "new",
+    "mode": "HC",
+    "score": 395,
+    "n": 100,
+    "rate": 1.0,
+    "wins": 100,
+    "conditional": 1.0
+  },
+  {
+    "split": "new",
+    "mode": "HC",
+    "score": 396,
+    "n": 100,
+    "rate": 1.0,
+    "wins": 100,
+    "conditional": 1.0
+  },
+  {
+    "split": "new",
+    "mode": "HC",
+    "score": 397,
+    "n": 100,
+    "rate": 1.0,
+    "wins": 100,
+    "conditional": 1.0
+  },
+  {
+    "split": "new",
+    "mode": "B6",
+    "score": 350,
+    "n": 100,
+    "rate": 1.0,
+    "wins": 54,
+    "conditional": 0.54
+  },
+  {
+    "split": "new",
+    "mode": "B6",
+    "score": 370,
+    "n": 100,
+    "rate": 1.0,
+    "wins": 54,
+    "conditional": 0.54
+  },
+  {
+    "split": "new",
+    "mode": "B6",
+    "score": 380,
+    "n": 98,
+    "rate": 0.98,
+    "wins": 54,
+    "conditional": 0.5510204081632653
+  },
+  {
+    "split": "new",
+    "mode": "B6",
+    "score": 390,
+    "n": 97,
+    "rate": 0.97,
+    "wins": 54,
+    "conditional": 0.5567010309278351
+  },
+  {
+    "split": "new",
+    "mode": "B6",
+    "score": 393,
+    "n": 94,
+    "rate": 0.94,
+    "wins": 54,
+    "conditional": 0.574468085106383
+  },
+  {
+    "split": "new",
+    "mode": "B6",
+    "score": 394,
+    "n": 81,
+    "rate": 0.81,
+    "wins": 54,
+    "conditional": 0.6666666666666666
+  },
+  {
+    "split": "new",
+    "mode": "B6",
+    "score": 395,
+    "n": 81,
+    "rate": 0.81,
+    "wins": 54,
+    "conditional": 0.6666666666666666
+  },
+  {
+    "split": "new",
+    "mode": "B6",
+    "score": 396,
+    "n": 59,
+    "rate": 0.59,
+    "wins": 54,
+    "conditional": 0.9152542372881356
+  },
+  {
+    "split": "new",
+    "mode": "B6",
+    "score": 397,
+    "n": 54,
+    "rate": 0.54,
+    "wins": 54,
+    "conditional": 1.0
+  },
+  {
+    "split": "new",
+    "mode": "B5",
+    "score": 350,
+    "n": 100,
+    "rate": 1.0,
+    "wins": 60,
+    "conditional": 0.6
+  },
+  {
+    "split": "new",
+    "mode": "B5",
+    "score": 370,
+    "n": 100,
+    "rate": 1.0,
+    "wins": 60,
+    "conditional": 0.6
+  },
+  {
+    "split": "new",
+    "mode": "B5",
+    "score": 380,
+    "n": 99,
+    "rate": 0.99,
+    "wins": 60,
+    "conditional": 0.6060606060606061
+  },
+  {
+    "split": "new",
+    "mode": "B5",
+    "score": 390,
+    "n": 99,
+    "rate": 0.99,
+    "wins": 60,
+    "conditional": 0.6060606060606061
+  },
+  {
+    "split": "new",
+    "mode": "B5",
+    "score": 393,
+    "n": 95,
+    "rate": 0.95,
+    "wins": 60,
+    "conditional": 0.631578947368421
+  },
+  {
+    "split": "new",
+    "mode": "B5",
+    "score": 394,
+    "n": 85,
+    "rate": 0.85,
+    "wins": 60,
+    "conditional": 0.7058823529411765
+  },
+  {
+    "split": "new",
+    "mode": "B5",
+    "score": 395,
+    "n": 84,
+    "rate": 0.84,
+    "wins": 60,
+    "conditional": 0.7142857142857143
+  },
+  {
+    "split": "new",
+    "mode": "B5",
+    "score": 396,
+    "n": 66,
+    "rate": 0.66,
+    "wins": 60,
+    "conditional": 0.9090909090909091
+  },
+  {
+    "split": "new",
+    "mode": "B5",
+    "score": 397,
+    "n": 60,
+    "rate": 0.6,
+    "wins": 60,
+    "conditional": 1.0
+  },
+  {
+    "split": "new",
+    "mode": "B3",
+    "score": 350,
+    "n": 100,
+    "rate": 1.0,
+    "wins": 61,
+    "conditional": 0.61
+  },
+  {
+    "split": "new",
+    "mode": "B3",
+    "score": 370,
+    "n": 100,
+    "rate": 1.0,
+    "wins": 61,
+    "conditional": 0.61
+  },
+  {
+    "split": "new",
+    "mode": "B3",
+    "score": 380,
+    "n": 99,
+    "rate": 0.99,
+    "wins": 61,
+    "conditional": 0.6161616161616161
+  },
+  {
+    "split": "new",
+    "mode": "B3",
+    "score": 390,
+    "n": 97,
+    "rate": 0.97,
+    "wins": 61,
+    "conditional": 0.6288659793814433
+  },
+  {
+    "split": "new",
+    "mode": "B3",
+    "score": 393,
+    "n": 96,
+    "rate": 0.96,
+    "wins": 61,
+    "conditional": 0.6354166666666666
+  },
+  {
+    "split": "new",
+    "mode": "B3",
+    "score": 394,
+    "n": 86,
+    "rate": 0.86,
+    "wins": 61,
+    "conditional": 0.7093023255813954
+  },
+  {
+    "split": "new",
+    "mode": "B3",
+    "score": 395,
+    "n": 86,
+    "rate": 0.86,
+    "wins": 61,
+    "conditional": 0.7093023255813954
+  },
+  {
+    "split": "new",
+    "mode": "B3",
+    "score": 396,
+    "n": 67,
+    "rate": 0.67,
+    "wins": 61,
+    "conditional": 0.9104477611940298
+  },
+  {
+    "split": "new",
+    "mode": "B3",
+    "score": 397,
+    "n": 61,
+    "rate": 0.61,
+    "wins": 61,
+    "conditional": 1.0
+  },
+  {
+    "split": "new",
+    "mode": "B4",
+    "score": 350,
+    "n": 100,
+    "rate": 1.0,
+    "wins": 56,
+    "conditional": 0.56
+  },
+  {
+    "split": "new",
+    "mode": "B4",
+    "score": 370,
+    "n": 100,
+    "rate": 1.0,
+    "wins": 56,
+    "conditional": 0.56
+  },
+  {
+    "split": "new",
+    "mode": "B4",
+    "score": 380,
+    "n": 99,
+    "rate": 0.99,
+    "wins": 56,
+    "conditional": 0.5656565656565656
+  },
+  {
+    "split": "new",
+    "mode": "B4",
+    "score": 390,
+    "n": 97,
+    "rate": 0.97,
+    "wins": 56,
+    "conditional": 0.5773195876288659
+  },
+  {
+    "split": "new",
+    "mode": "B4",
+    "score": 393,
+    "n": 95,
+    "rate": 0.95,
+    "wins": 56,
+    "conditional": 0.5894736842105263
+  },
+  {
+    "split": "new",
+    "mode": "B4",
+    "score": 394,
+    "n": 81,
+    "rate": 0.81,
+    "wins": 56,
+    "conditional": 0.691358024691358
+  },
+  {
+    "split": "new",
+    "mode": "B4",
+    "score": 395,
+    "n": 81,
+    "rate": 0.81,
+    "wins": 56,
+    "conditional": 0.691358024691358
+  },
+  {
+    "split": "new",
+    "mode": "B4",
+    "score": 396,
+    "n": 60,
+    "rate": 0.6,
+    "wins": 56,
+    "conditional": 0.9333333333333333
+  },
+  {
+    "split": "new",
+    "mode": "B4",
+    "score": 397,
+    "n": 56,
+    "rate": 0.56,
+    "wins": 56,
+    "conditional": 1.0
+  }
+]

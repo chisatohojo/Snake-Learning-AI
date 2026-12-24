@@ -600,6 +600,12 @@ function drawSpace(id,f,gradient,numbers){
   for(const j of f.plan)c.lineTo(j%20*24+12,Math.floor(j/20)*24+12)
   c.stroke()
  }
+ if(f.beam){
+  for(const j of f.beam){
+   c.beginPath();c.arc(j%20*24+12,Math.floor(j/20)*24+12,5,0,Math.PI*2)
+   c.fillStyle="#6d28d9";c.fill();c.strokeStyle="white";c.lineWidth=1;c.stroke()
+  }
+ }
 }
 function forkShow(t){
  const a=forkPoint.options[forkPoint.raw], b=forkPoint.options[+el("alt").value]
@@ -716,7 +722,40 @@ function interventionTrack(track){
  return {...track,frames}
 }
 // Phase 11.1 stores compact per-move observations and shares head histories.
+function dynamicTrack(t){
+ const frames=[],heads=new Uint16Array(t.steps+3),events=new Map()
+ heads.set([210,209,208],t.steps)
+ for(const event of t.logs){
+  if(!events.has(event.start))events.set(event.start,[])
+  events.get(event.start).push(event)
+ }
+ let length=3,d=1,hunger=0,segment=0
+ for(let i=0;i<t.steps;i++){
+  const food=t.apples[length-3],direction=d,action=+t.actions[i],p=t.steps-i
+  const body=heads.subarray(p,p+length),head=body[0],left=400-length
+  const targets=[0,-1,1].map(turn=>head+[-20,1,20,-1][(direction+turn+4)%4])
+  const r=targets.map(x=>x<0||x>=400||Math.abs(x%20-head%20)>1||body.subarray(0,-1).includes(x)?-1:+(x===food))
+  const eating=r[action]===1,logs=events.get(segment)||[],route=logs.at(-1)
+  const f={body,direction,action,food,hunger,eating,r,rule:true,logs,offset:i-segment,
+   searchStart:events.has(i),clearNext:eating&&left===1,trapped:r.every(x=>x<0),
+   skip:r.includes(1)&&!eating,escaped:false,beam:route?.heads?.[i-segment+1],
+   get branches(){return r.map((reward,a)=>({head:targets[a],direction:reward<0?direction:(direction+[0,-1,1][a]+4)%4,
+    food:reward===1?null:food,r:reward}))}}
+  if(i===segment)f["remaining"+left]=true
+  frames.push(f)
+  d=(direction+[0,-1,1][action]+4)%4
+  heads[p-1]=targets[action]
+  if(eating){length++;hunger=0;segment=i+1}else hunger++
+ }
+ let end=t.steps
+ for(let i=t.steps-1;i>=0;i--){
+  if(frames[i].eating)end=i+1
+  frames[i].end=end
+ }
+ return {...t,frames}
+}
 function forageTrack(t){
+ if(clip.dynamic)return dynamicTrack(t)
  const rule=t.rule??(t.policy==="G4"),size=rule?15:55
  const data=new DataView(Uint8Array.from(atob(t.packed),x=>x.charCodeAt(0)).buffer)
  if(data.byteLength!==size*t.steps)throw Error("invalid replay length")
@@ -761,6 +800,14 @@ function forageTrack(t){
  return {...t,frames}
 }
 function forageInfo(id,f,b,n,space){
+ if(clip.dynamic){
+  const status={solved:"制覇経路",guaranteed:"全配置成功",partial:"一部配置のみ",limit:"上限・未確定",exhausted:"保証解なし",miss:"ビーム不発",found:"採用"}
+  const why=f.logs.map(e=>e.kind+" "+status[e.status]).join(" → ")
+  const text=n?(b.r<0?"衝突":b.r?"餌取得":"移動"):"実行 "+turns[f.action]+" ・ 無餌 "+f.hunger
+  const distance=b.r===1?0:(space.foodPath.length||"∞")
+  el(id+"Info").innerHTML="<b>"+text+"</b>"+(n?"":why)+"<br>"+(b.r<0?"移動不可":"BFS "+distance+"　尾経路"+(space.tail?"あり":"なし")+"　空間 "+space.area)
+  return
+ }
  const cause=["F3・退路維持","完全制覇","再訪・餌取得優先","退路候補なし","全方向衝突",
   "餌への経路なし","最短マンハッタン","最短BFS","マンハッタン同距離・Q","BFS同距離・"+(f.rule||f.policy==="H01"?"固定順":"Q"),"完全制覇探索"][f.why]
  const decision=f.rule||f.policy==="H10"?"固定順":f.why===5||f.why===3?"G0へ復帰":""
@@ -806,6 +853,7 @@ function dualShow(i){
  el("afterIndex").textContent=(index+1)+" / "+clip.steps+" 手"
  clip.frames.forEach((track,k)=>{
   const j=Math.min(index,track.frames.length-1),f=track.frames[j]
+  if(clip.dynamic)f.tail=staticRoute(f.body,f.food).tail
   const flags=[f.tail?"尾に到達可":"尾経路なし",f.lost?"退路喪失":"",f.recovered?"退路回復":"",f.skip?"見送り":"",
    f.lap?("循環 "+f.lap+" 周目・周期 "+f.period):f.repeat?"循環":"",
    f.branches.every(b=>b.r===-1)?"全方向衝突":"",
@@ -818,6 +866,7 @@ function dualShow(i){
     let bends=0
     for(let m=2;m<f.body.length;m++)bends+=Number(f.body[m]+f.body[m-2]!==2*f.body[m-1])
     flags.push("屈曲 "+bends+" ・ 空き "+(400-f.body.length))
+    if(clip.dynamic&&f.beam)flags.push("次の深さの候補 "+f.beam.length)
     if(track.start!=null&&j>=track.start)flags.push(track.solved?"制覇経路 残り"+(track.steps-j)+"手":"探索解なし・G4")
    }
    if(f.routeChange)flags.push("G0で退路優先")
@@ -829,8 +878,13 @@ function dualShow(i){
    const id="dual"+k+n,chosen=n===f.action+1
    const body=(!n||b.r===-1)?f.body:[b.head,...(b.r===1?f.body:f.body.slice(0,-1))]
    const spatial=clip.routes?staticRoute(body,clip.forage?b.food:null):null
-   const plan=!n&&track.solved&&j>=track.start?[...track.frames.slice(j).map(x=>x.body[0]),track.frames.at(-1).food]:null
-   drawSpace(id,{...spatial,body,head:body[0],apple:b.food,direction:b.direction,parity:clip.factorial,plan},true,el("asNumbers").checked)
+   let plan=!n&&track.solved&&j>=track.start?[...track.frames.slice(j).map(x=>x.body[0]),track.frames.at(-1).food]:null
+   if(!n&&clip.dynamic){
+    const stop=f.logs.some(e=>e.status==="solved")?track.steps:f.end
+    plan=track.frames.slice(j,stop).map(x=>x.body[0])
+    if(track.frames[stop-1].eating)plan.push(track.frames[stop-1].food)
+   }
+   drawSpace(id,{...spatial,body,head:body[0],apple:b.food,direction:b.direction,parity:clip.factorial,plan,beam:!n&&f.beam},true,el("asNumbers").checked)
    const below=n&&(b.low??(b.u!=null&&b.u < -1))
    el(id+"Board").parentNode.classList.toggle("chosen",chosen)
    el(id+"Board").parentNode.classList.toggle("below",!!below)
@@ -917,6 +971,17 @@ function dualBoards(atStep){
   const at=Array.from({length:clip.steps},(_,j)=>j).filter(j=>clip.frames.some(t=>t.frames[j]?.[key]))
   el(id).textContent=label+" ("+at.length+")";el(id).disabled=!at.length
   el(id).onclick=()=>jump(at.find(j=>j>index)??at[0])
+ }
+ if(clip.dynamic){
+  el("asEat").nextElementSibling.nextElementSibling.textContent="紫の点はビームの候補頭位置（同じ深さ）、橙線は採用経路。赤紫は静的最短経路。B5は残り4マス探索、HCは閉路。"
+  for(const [id] of buttons)el(id).hidden=!["asFood","asTrap","asSearch","asClear","asEat"].includes(id)
+  for(const n of [10,5,4,3,2,1]){
+   const id="remain"+n
+   if(!el(id))el("asChecker").parentNode.insertAdjacentHTML("beforebegin",'<button id="'+id+'"></button>')
+   const at=clip.frames.map(t=>t.frames.findIndex(f=>f["remaining"+n])).filter(i=>i>=0).sort((a,b)=>a-b)
+   el(id).textContent="残り"+n;el(id).disabled=!at.length
+   el(id).onclick=()=>jump(at.find(i=>i>index)??at[0])
+  }
  }
  el("afterSeek").max=clip.steps-1
  el("afterSeek").oninput=e=>jump(+e.target.value)

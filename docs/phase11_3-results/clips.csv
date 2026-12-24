@@ -1,0 +1,7 @@
+condition,forage,factorial,dynamic,cross,interventions,routes,trial,seed,transition,steps,score,left,right,focus,example,split
+AS pair,True,True,True,True,True,True,fixed,2000007,0,41131,397,B0,B1,14754,ビームで改善,fixed
+AS pair,True,True,True,True,True,True,previous,2200048,0,40646,397,B1,B2,23930,全配置で制覇,previous
+AS pair,True,True,True,True,True,True,new,2300000,0,38652,397,B2,B5,20444,残り4マスの事例,new
+AS pair,True,True,True,True,True,True,fixed,2000009,0,39860,397,B1,B2,24488,衝突の事例,fixed
+AS pair,True,True,True,True,True,True,new,2300006,0,40256,397,B2,B4,20421,幅の比較,new
+AS pair,True,True,True,True,True,True,previous,2200035,0,42208,397,B2,HC,0,閉路との比較,previous

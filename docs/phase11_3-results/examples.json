@@ -1,0 +1,44 @@
+[
+  {
+    "split": "fixed",
+    "seed": 2000007,
+    "left": "B0",
+    "right": "B1",
+    "example": "\u30d3\u30fc\u30e0\u3067\u6539\u5584"
+  },
+  {
+    "split": "previous",
+    "seed": 2200048,
+    "left": "B1",
+    "right": "B2",
+    "example": "\u5168\u914d\u7f6e\u3067\u5236\u8987"
+  },
+  {
+    "split": "new",
+    "seed": 2300000,
+    "left": "B2",
+    "right": "B5",
+    "example": "\u6b8b\u308a4\u30de\u30b9\u306e\u4e8b\u4f8b"
+  },
+  {
+    "split": "fixed",
+    "seed": 2000009,
+    "left": "B1",
+    "right": "B2",
+    "example": "\u885d\u7a81\u306e\u4e8b\u4f8b"
+  },
+  {
+    "split": "new",
+    "seed": 2300006,
+    "left": "B2",
+    "right": "B4",
+    "example": "\u5e45\u306e\u6bd4\u8f03"
+  },
+  {
+    "split": "previous",
+    "seed": 2200035,
+    "left": "B2",
+    "right": "HC",
+    "example": "\u9589\u8def\u3068\u306e\u6bd4\u8f03"
+  }
+]
