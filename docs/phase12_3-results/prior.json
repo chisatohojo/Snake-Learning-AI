@@ -1,0 +1,488 @@
+[
+  {
+    "name": "D2-A",
+    "group": "all",
+    "n": 11346,
+    "agree": 9873,
+    "possible": 11252,
+    "kept": 10836,
+    "other_kept": 1040
+  },
+  {
+    "name": "D2-A",
+    "group": "avoidable_loss",
+    "n": 514,
+    "agree": 171,
+    "possible": 514,
+    "kept": 173,
+    "other_kept": 2
+  },
+  {
+    "name": "D2-A",
+    "group": "3",
+    "n": 2120,
+    "agree": 2045,
+    "possible": 2120,
+    "kept": 2118,
+    "other_kept": 73
+  },
+  {
+    "name": "D2-A",
+    "group": "40",
+    "n": 1344,
+    "agree": 1001,
+    "possible": 1324,
+    "kept": 1226,
+    "other_kept": 241
+  },
+  {
+    "name": "D2-A",
+    "group": "50",
+    "n": 839,
+    "agree": 583,
+    "possible": 801,
+    "kept": 710,
+    "other_kept": 158
+  },
+  {
+    "name": "D2-A",
+    "group": "60",
+    "n": 354,
+    "agree": 246,
+    "possible": 345,
+    "kept": 299,
+    "other_kept": 62
+  },
+  {
+    "name": "D2-B",
+    "group": "all",
+    "n": 11346,
+    "agree": 9753,
+    "possible": 11252,
+    "kept": 10845,
+    "other_kept": 1175
+  },
+  {
+    "name": "D2-B",
+    "group": "avoidable_loss",
+    "n": 514,
+    "agree": 137,
+    "possible": 514,
+    "kept": 137,
+    "other_kept": 0
+  },
+  {
+    "name": "D2-B",
+    "group": "3",
+    "n": 2120,
+    "agree": 2015,
+    "possible": 2120,
+    "kept": 2120,
+    "other_kept": 105
+  },
+  {
+    "name": "D2-B",
+    "group": "40",
+    "n": 1344,
+    "agree": 956,
+    "possible": 1324,
+    "kept": 1216,
+    "other_kept": 275
+  },
+  {
+    "name": "D2-B",
+    "group": "50",
+    "n": 839,
+    "agree": 558,
+    "possible": 801,
+    "kept": 702,
+    "other_kept": 178
+  },
+  {
+    "name": "D2-B",
+    "group": "60",
+    "n": 354,
+    "agree": 231,
+    "possible": 345,
+    "kept": 289,
+    "other_kept": 67
+  },
+  {
+    "name": "D2-C",
+    "group": "all",
+    "n": 11346,
+    "agree": 9972,
+    "possible": 11252,
+    "kept": 10871,
+    "other_kept": 973
+  },
+  {
+    "name": "D2-C",
+    "group": "avoidable_loss",
+    "n": 514,
+    "agree": 181,
+    "possible": 514,
+    "kept": 181,
+    "other_kept": 0
+  },
+  {
+    "name": "D2-C",
+    "group": "3",
+    "n": 2120,
+    "agree": 2044,
+    "possible": 2120,
+    "kept": 2120,
+    "other_kept": 76
+  },
+  {
+    "name": "D2-C",
+    "group": "40",
+    "n": 1344,
+    "agree": 1017,
+    "possible": 1324,
+    "kept": 1224,
+    "other_kept": 221
+  },
+  {
+    "name": "D2-C",
+    "group": "50",
+    "n": 839,
+    "agree": 579,
+    "possible": 801,
+    "kept": 710,
+    "other_kept": 163
+  },
+  {
+    "name": "D2-C",
+    "group": "60",
+    "n": 354,
+    "agree": 257,
+    "possible": 345,
+    "kept": 306,
+    "other_kept": 57
+  },
+  {
+    "name": "D3-A",
+    "group": "all",
+    "n": 11346,
+    "agree": 10064,
+    "possible": 11252,
+    "kept": 10929,
+    "other_kept": 942
+  },
+  {
+    "name": "D3-A",
+    "group": "avoidable_loss",
+    "n": 514,
+    "agree": 240,
+    "possible": 514,
+    "kept": 242,
+    "other_kept": 2
+  },
+  {
+    "name": "D3-A",
+    "group": "3",
+    "n": 2120,
+    "agree": 2053,
+    "possible": 2120,
+    "kept": 2119,
+    "other_kept": 66
+  },
+  {
+    "name": "D3-A",
+    "group": "40",
+    "n": 1344,
+    "agree": 1036,
+    "possible": 1324,
+    "kept": 1246,
+    "other_kept": 224
+  },
+  {
+    "name": "D3-A",
+    "group": "50",
+    "n": 839,
+    "agree": 615,
+    "possible": 801,
+    "kept": 734,
+    "other_kept": 150
+  },
+  {
+    "name": "D3-A",
+    "group": "60",
+    "n": 354,
+    "agree": 253,
+    "possible": 345,
+    "kept": 304,
+    "other_kept": 60
+  },
+  {
+    "name": "D3-B",
+    "group": "all",
+    "n": 11346,
+    "agree": 10053,
+    "possible": 11252,
+    "kept": 10940,
+    "other_kept": 967
+  },
+  {
+    "name": "D3-B",
+    "group": "avoidable_loss",
+    "n": 514,
+    "agree": 232,
+    "possible": 514,
+    "kept": 235,
+    "other_kept": 3
+  },
+  {
+    "name": "D3-B",
+    "group": "3",
+    "n": 2120,
+    "agree": 2069,
+    "possible": 2120,
+    "kept": 2120,
+    "other_kept": 51
+  },
+  {
+    "name": "D3-B",
+    "group": "40",
+    "n": 1344,
+    "agree": 1035,
+    "possible": 1324,
+    "kept": 1240,
+    "other_kept": 219
+  },
+  {
+    "name": "D3-B",
+    "group": "50",
+    "n": 839,
+    "agree": 603,
+    "possible": 801,
+    "kept": 730,
+    "other_kept": 160
+  },
+  {
+    "name": "D3-B",
+    "group": "60",
+    "n": 354,
+    "agree": 263,
+    "possible": 345,
+    "kept": 307,
+    "other_kept": 52
+  },
+  {
+    "name": "D3-C",
+    "group": "all",
+    "n": 11346,
+    "agree": 10106,
+    "possible": 11252,
+    "kept": 10960,
+    "other_kept": 929
+  },
+  {
+    "name": "D3-C",
+    "group": "avoidable_loss",
+    "n": 514,
+    "agree": 260,
+    "possible": 514,
+    "kept": 260,
+    "other_kept": 0
+  },
+  {
+    "name": "D3-C",
+    "group": "3",
+    "n": 2120,
+    "agree": 2053,
+    "possible": 2120,
+    "kept": 2120,
+    "other_kept": 67
+  },
+  {
+    "name": "D3-C",
+    "group": "40",
+    "n": 1344,
+    "agree": 1035,
+    "possible": 1324,
+    "kept": 1243,
+    "other_kept": 222
+  },
+  {
+    "name": "D3-C",
+    "group": "50",
+    "n": 839,
+    "agree": 612,
+    "possible": 801,
+    "kept": 739,
+    "other_kept": 159
+  },
+  {
+    "name": "D3-C",
+    "group": "60",
+    "n": 354,
+    "agree": 260,
+    "possible": 345,
+    "kept": 311,
+    "other_kept": 58
+  },
+  {
+    "name": "D4-A",
+    "group": "all",
+    "n": 11346,
+    "agree": 10073,
+    "possible": 11252,
+    "kept": 10948,
+    "other_kept": 951
+  },
+  {
+    "name": "D4-A",
+    "group": "avoidable_loss",
+    "n": 514,
+    "agree": 242,
+    "possible": 514,
+    "kept": 245,
+    "other_kept": 3
+  },
+  {
+    "name": "D4-A",
+    "group": "3",
+    "n": 2120,
+    "agree": 2058,
+    "possible": 2120,
+    "kept": 2119,
+    "other_kept": 61
+  },
+  {
+    "name": "D4-A",
+    "group": "40",
+    "n": 1344,
+    "agree": 1032,
+    "possible": 1324,
+    "kept": 1239,
+    "other_kept": 222
+  },
+  {
+    "name": "D4-A",
+    "group": "50",
+    "n": 839,
+    "agree": 614,
+    "possible": 801,
+    "kept": 733,
+    "other_kept": 148
+  },
+  {
+    "name": "D4-A",
+    "group": "60",
+    "n": 354,
+    "agree": 261,
+    "possible": 345,
+    "kept": 309,
+    "other_kept": 57
+  },
+  {
+    "name": "D4-B",
+    "group": "all",
+    "n": 11346,
+    "agree": 10063,
+    "possible": 11252,
+    "kept": 10949,
+    "other_kept": 964
+  },
+  {
+    "name": "D4-B",
+    "group": "avoidable_loss",
+    "n": 514,
+    "agree": 238,
+    "possible": 514,
+    "kept": 240,
+    "other_kept": 2
+  },
+  {
+    "name": "D4-B",
+    "group": "3",
+    "n": 2120,
+    "agree": 2069,
+    "possible": 2120,
+    "kept": 2120,
+    "other_kept": 51
+  },
+  {
+    "name": "D4-B",
+    "group": "40",
+    "n": 1344,
+    "agree": 1036,
+    "possible": 1324,
+    "kept": 1248,
+    "other_kept": 226
+  },
+  {
+    "name": "D4-B",
+    "group": "50",
+    "n": 839,
+    "agree": 589,
+    "possible": 801,
+    "kept": 725,
+    "other_kept": 168
+  },
+  {
+    "name": "D4-B",
+    "group": "60",
+    "n": 354,
+    "agree": 267,
+    "possible": 345,
+    "kept": 314,
+    "other_kept": 56
+  },
+  {
+    "name": "D4-C",
+    "group": "all",
+    "n": 11346,
+    "agree": 10086,
+    "possible": 11252,
+    "kept": 10968,
+    "other_kept": 958
+  },
+  {
+    "name": "D4-C",
+    "group": "avoidable_loss",
+    "n": 514,
+    "agree": 262,
+    "possible": 514,
+    "kept": 263,
+    "other_kept": 1
+  },
+  {
+    "name": "D4-C",
+    "group": "3",
+    "n": 2120,
+    "agree": 2050,
+    "possible": 2120,
+    "kept": 2120,
+    "other_kept": 70
+  },
+  {
+    "name": "D4-C",
+    "group": "40",
+    "n": 1344,
+    "agree": 1046,
+    "possible": 1324,
+    "kept": 1253,
+    "other_kept": 221
+  },
+  {
+    "name": "D4-C",
+    "group": "50",
+    "n": 839,
+    "agree": 608,
+    "possible": 801,
+    "kept": 737,
+    "other_kept": 162
+  },
+  {
+    "name": "D4-C",
+    "group": "60",
+    "n": 354,
+    "agree": 259,
+    "possible": 345,
+    "kept": 310,
+    "other_kept": 59
+  }
+]

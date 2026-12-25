@@ -871,10 +871,73 @@ function modePair(){
  left.onchange=right.onchange=()=>change()
  change(clip.focus??0)
 }
+function fieldSelect(){
+ const stage=el("asStep"),field=el("asModel")
+ if(!clip.paths)clip.paths=clip.frames
+ stage.replaceChildren(new Option("第1段階 ｜ 通常模倣","1"),new Option("第2段階 ｜ 固定混合","2"))
+ stage.value="2"
+ field.replaceChildren(new Option("遠方の身体を強調","-1"),...clip.rf[0].map((r,i)=>new Option("Conv4　行"+(r.y+1)+"・列"+(r.x+1),i)))
+ field.setAttribute("aria-label","強調する遠方領域または受容野")
+ const area=el("asBoards")
+ area.style.gridTemplateColumns="repeat(auto-fit,minmax(min(100%,280px),1fr))"
+ area.innerHTML=[0,1,2].map(k=>'<section><h2 id="rfTitle'+k+'"></h2><canvas width="480" height="480" id="rf'+k+'Board"></canvas><p id="rfInfo'+k+'"></p></section>').join("")
+ area.nextElementSibling.textContent="紫枠は頭から縦横いずれか10マス以上離れた身体。Conv4を選ぶと緑枠は参照範囲、枠内の赤い帯は接続のないマスです。勾配の強さとは異なります。青は静的退路、橙は分断領域。ジャンプは行動直前。"
+ const change=at=>{
+  asStop()
+  clip.frames=clip.paths.filter(t=>t.stage===+stage.value).map(forageTrack)
+  clip.steps=Math.max(...clip.frames.map(t=>t.steps))
+  el("asSummary").textContent=clip.example+" ・ M0 ・ seed "+clip.seed+"　最終得点 "+clip.frames.map(t=>t.key+" "+t.score).join(" / ")
+  el("afterSeek").max=clip.steps-1
+  const jump=j=>{asStop();dualShow(j)}
+  el("afterSeek").oninput=e=>jump(+e.target.value)
+  el("asPrev").onclick=()=>jump(index-1)
+  el("asNext").onclick=()=>jump(index+1)
+  for(const [id,key,label] of [["asDiff","lost","退路喪失"],["asFood","crash","衝突直前"]]){
+   const times=Array.from({length:clip.steps},(_,j)=>j).filter(j=>clip.frames.some(t=>t.frames[j]?.[key]))
+   el(id).disabled=!times.length
+   el(id).textContent=label+" ("+times.length+")"
+   el(id).onclick=()=>jump(times.find(j=>j>index)??times[0])
+  }
+  dualShow(at)
+ }
+ stage.onchange=()=>change(index)
+ field.onchange=el("asNumbers").onchange=()=>dualShow(index)
+ el("asSpeed").onchange=asStop
+ el("afterPlay").onclick=()=>{
+  if(timer)return asStop()
+  if(index===clip.steps-1)dualShow(0)
+  el("afterPlay").textContent="停止"
+  timer=setInterval(()=>{dualShow(index+1);if(index===clip.steps-1)asStop()},1000/+el("asSpeed").value)
+ }
+ change(0)
+}
+function fieldShow(){
+ clip.frames.forEach((t,k)=>{
+  const j=Math.min(index,t.steps-1),f=t.frames[j],head=f.body[0],id="rf"+k
+  const s=staticRoute(f.body,f.food),r=clip.rf[k][+el("asModel").value]
+  drawSpace(id,{...s,body:f.body,head,apple:f.food,direction:f.direction},true,el("asNumbers").checked)
+  const c=el(id+"Board").getContext("2d")
+  c.lineWidth=3
+  if(r){
+   c.strokeStyle="#017550"
+   c.strokeRect(r.x0*24+2,r.y0*24+2,24*(r.x1-r.x0+1)-4,24*(r.y1-r.y0+1)-4)
+   c.fillStyle="rgba(136,31,57,.47)"
+   for(const v of r.gaps)c.fillRect(v%20*24,Math.floor(v/20)*24,24,24)
+  }else{
+   c.strokeStyle="#8f36b4"
+   for(const v of f.body)if(Math.max(Math.abs(v%20-head%20),Math.abs(Math.floor(v/20)-Math.floor(head/20)))>=10)
+    c.strokeRect(v%20*24+2,Math.floor(v/20)*24+2,20,20)
+  }
+  el("rfTitle"+k).textContent=t.key+"　"+(f.body.length-3)+"点　"+(index>j?"終了済み":turns[f.action])+(f.lost?"・退路喪失":"")
+  el("rfInfo"+k).textContent=f.prob.map((p,a)=>turns[a]+" "+(100*p).toFixed(1)+"%").join(" ｜ ")+
+   "　"+(s.tail?"尾経路あり":"尾経路なし")+(r?" ・ "+r.cells+"マス":"")+(j===t.steps-1?" ・ "+reasons[t.end]:"")
+ })
+}
 function dualShow(i){
  index=Math.min(Math.max(i,0),clip.steps-1)
  el("afterSeek").value=index
  el("afterIndex").textContent=(index+1)+" / "+clip.steps+" 手"
+ if(clip.rf)return fieldShow()
  clip.frames.forEach((track,k)=>{
   const j=Math.min(index,track.frames.length-1),f=track.frames[j]
   if(clip.dynamic)f.tail=staticRoute(f.body,f.food).tail
@@ -936,6 +999,7 @@ function dualSelect(){
  el("after").hidden=false
  el("after").classList.add("paired")
  el("board").closest("article").hidden=true
+ if(clip.rf)return fieldSelect()
  if(clip.interventions)return modePair()
  el("asSummary").textContent=clip.example+"　"+clip.trial+" ・ "+clip.transition/10000+" 万 ・ seed "+clip.seed
  const menu=el("asModel"),steps=el("asStep")
@@ -1249,7 +1313,7 @@ function select(at){
  jump(typeof at==="number"?at:(clip.focus??(clip.category==="stage"?0:clip.steps-1)))
  forks()
 }
-clips.forEach((c,i)=>el("clip").add(new Option(c.imitation?
+clips.forEach((c,i)=>el("clip").add(new Option(c.rf?c.example+"　固定 seed "+c.seed:c.imitation?
  [c.example,(c.dagger?"固定 seed ":"開発 seed ")+c.seed,"教師 "+c.score+"点"].join("　"):c.condition==="Order comparison"?
  [c.example,c.trial,c.transition/10000+"万",c.left+" vs "+c.right+" 点"].join("　"):[c.condition,c.example,c.trial,names[c.category],
  c.group||c.family?c.transition.toLocaleString()+" 手":c.series?.startsWith("mask-")?"":c.transition/10000+"万",c.score+"点"].filter(Boolean).join("　"),i)))

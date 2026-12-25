@@ -1,0 +1,14 @@
+[
+  {
+    "rows": 547176,
+    "unique": 536658,
+    "duplicates": 10518,
+    "conflicting_states": 0,
+    "conflicting_rows": 0,
+    "overlaps_with_original": 1953,
+    "cross_conflicts": 0,
+    "rows_sha": "61f3ff7c032ccbb7a70f24805b2ab27711094ebc7508b1761273ea96964c8209",
+    "body_sha": "8e6aea1b3e256c0a0bd058358806f04c3e6fdacb805c2901b57a1f6f1134563c",
+    "original_sha": "30a6ce4d2d26f19149fede5208d834bdd260b0316d35be1aad2f89e2195570b8"
+  }
+]

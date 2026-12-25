@@ -95,14 +95,14 @@ def summary(rows,v):
                 **measures(v))
 
 
-def standardize(rows,assist=False):
+def standardize(rows,assist=False,*,methods=ALL,conditions=CONDITIONS):
     """Direct standardization on common support, conditional rates weighted by exposure at risk."""
     aggregate = defaultdict(Counter)
     for row in rows:
         v = aggregate[row["split"],row["mode"],row["method"],row["band"]]
         v.update({k:x for k,x in row.items() if k not in ("split","mode","method","name","seed","band")})
     bands,adjusted = [],[]
-    for split,mode in CONDITIONS:
+    for split,mode in conditions:
         values = {}
         for (s,k,m,b),v in sorted(aggregate.items()):
             if s!=split or k!=mode:
@@ -123,9 +123,9 @@ def standardize(rows,assist=False):
                         **{f"collision{w}":f"observed{w}" for w in (10,30,50)}}.get(metric,"steps")
             for low in (3,40):
                 support = [b for b in sorted({j for _,j in values}) if b>=low and
-                           all((m,b) in values and values[m,b][1][metric] is not None for m in ALL)]
-                weight = {b:sum(values[m,b][0][exposure] for m in ALL) for b in support}
-                for m in ALL:
+                           all((m,b) in values and values[m,b][1][metric] is not None for m in methods)]
+                weight = {b:sum(values[m,b][0][exposure] for m in methods) for b in support}
+                for m in methods:
                     adjusted.append(dict(split=split,mode=mode,method=m,minimum=low,metric=metric,
                         adjusted=ratio(sum(weight[b]*values[m,b][1][metric] for b in support),sum(weight.values())),
                         support=" ".join(map(str,support)),exposure=exposure,pooled=sum(weight.values())))

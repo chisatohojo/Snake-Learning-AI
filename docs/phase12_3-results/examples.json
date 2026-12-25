@@ -1,0 +1,197 @@
+[
+  {
+    "trial": "A",
+    "seed": 2000003,
+    "example": "\u6539\u5584",
+    "value": 66,
+    "subject": "N2",
+    "scores": [
+      14,
+      62,
+      80
+    ],
+    "public": true
+  },
+  {
+    "trial": "A",
+    "seed": 2000093,
+    "example": "\u60aa\u5316",
+    "value": -71,
+    "subject": "N1",
+    "scores": [
+      72,
+      1,
+      46
+    ],
+    "public": true
+  },
+  {
+    "trial": "A",
+    "seed": 2000084,
+    "example": "\u6700\u9ad8\u5f97\u70b9",
+    "value": 83,
+    "subject": "N0",
+    "scores": [
+      83,
+      39,
+      28
+    ],
+    "public": false
+  },
+  {
+    "trial": "B",
+    "seed": 2000046,
+    "example": "\u6539\u5584",
+    "value": 48,
+    "subject": "N1",
+    "scores": [
+      16,
+      64,
+      16
+    ],
+    "public": false
+  },
+  {
+    "trial": "B",
+    "seed": 2000078,
+    "example": "\u60aa\u5316",
+    "value": -57,
+    "subject": "N1",
+    "scores": [
+      59,
+      2,
+      3
+    ],
+    "public": false
+  },
+  {
+    "trial": "B",
+    "seed": 2000006,
+    "example": "\u6700\u9ad8\u5f97\u70b9",
+    "value": 77,
+    "subject": "N1",
+    "scores": [
+      41,
+      77,
+      28
+    ],
+    "public": false
+  },
+  {
+    "trial": "C",
+    "seed": 2000065,
+    "example": "\u6539\u5584",
+    "value": 63,
+    "subject": "N1",
+    "scores": [
+      25,
+      88,
+      24
+    ],
+    "public": false
+  },
+  {
+    "trial": "C",
+    "seed": 2000036,
+    "example": "\u60aa\u5316",
+    "value": -70,
+    "subject": "N2",
+    "scores": [
+      71,
+      32,
+      1
+    ],
+    "public": false
+  },
+  {
+    "trial": "C",
+    "seed": 2000065,
+    "example": "\u6700\u9ad8\u5f97\u70b9",
+    "value": 88,
+    "subject": "N1",
+    "scores": [
+      25,
+      88,
+      24
+    ],
+    "public": false
+  },
+  {
+    "trial": "D",
+    "seed": 2000063,
+    "example": "\u6539\u5584",
+    "value": 51,
+    "subject": "N2",
+    "scores": [
+      6,
+      2,
+      57
+    ],
+    "public": false
+  },
+  {
+    "trial": "D",
+    "seed": 2000062,
+    "example": "\u60aa\u5316",
+    "value": -70,
+    "subject": "N2",
+    "scores": [
+      91,
+      55,
+      21
+    ],
+    "public": false
+  },
+  {
+    "trial": "D",
+    "seed": 2000032,
+    "example": "\u6700\u9ad8\u5f97\u70b9",
+    "value": 104,
+    "subject": "N0",
+    "scores": [
+      104,
+      39,
+      44
+    ],
+    "public": true
+  },
+  {
+    "trial": "E",
+    "seed": 2000005,
+    "example": "\u6539\u5584",
+    "value": 57,
+    "subject": "N2",
+    "scores": [
+      32,
+      60,
+      89
+    ],
+    "public": false
+  },
+  {
+    "trial": "E",
+    "seed": 2000085,
+    "example": "\u60aa\u5316",
+    "value": -48,
+    "subject": "N1",
+    "scores": [
+      52,
+      4,
+      69
+    ],
+    "public": false
+  },
+  {
+    "trial": "E",
+    "seed": 2000005,
+    "example": "\u6700\u9ad8\u5f97\u70b9",
+    "value": 89,
+    "subject": "N2",
+    "scores": [
+      32,
+      60,
+      89
+    ],
+    "public": false
+  }
+]

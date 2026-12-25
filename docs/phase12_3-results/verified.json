@@ -1,0 +1,92 @@
+[
+  {
+    "name": "N0-A",
+    "replayed": 1024,
+    "exact": true,
+    "digest": "c09ffb37a516516c4ff28932cd1c206e697a625aea62f586157a4ae34fa3e431"
+  },
+  {
+    "name": "N1-A",
+    "replayed": 1024,
+    "exact": true,
+    "digest": "6cec571ba8e1cab634c501ad6f48e34d450742f3433c6f67e651ab0d381f8ce4"
+  },
+  {
+    "name": "N2-A",
+    "replayed": 1024,
+    "exact": true,
+    "digest": "a5bbcf74839cba720042f9074597bbdc8e33836366a5700d1ff6740124151b86"
+  },
+  {
+    "name": "N0-B",
+    "replayed": 1024,
+    "exact": true,
+    "digest": "8427c2d3161d99065475b3c305ed18bb023921303bf7ef304cb6206dbe332d54"
+  },
+  {
+    "name": "N1-B",
+    "replayed": 1024,
+    "exact": true,
+    "digest": "2c1759ba7b3de29e1bcf7c8555906d2a132511d600e55449e39a8094a0c5256a"
+  },
+  {
+    "name": "N2-B",
+    "replayed": 1024,
+    "exact": true,
+    "digest": "8f7da5243edfe4cc7936fe1d812c9ec56a31393f44c3881647bcaf58e1a968fa"
+  },
+  {
+    "name": "N0-C",
+    "replayed": 1024,
+    "exact": true,
+    "digest": "fcf185dec9b39561de12c17d9cd2190217c8c9363c1b8edd91bc3d759ff2c698"
+  },
+  {
+    "name": "N1-C",
+    "replayed": 1024,
+    "exact": true,
+    "digest": "99e7096a390bbdf63ab96ca4fb2ff64046e0f4b50df27a11a48c3c1569505350"
+  },
+  {
+    "name": "N2-C",
+    "replayed": 1024,
+    "exact": true,
+    "digest": "b3b49baf9d8e7884e71faf24bbab2c1eba998b73d27888818e6882730d6aa90f"
+  },
+  {
+    "name": "N0-D",
+    "replayed": 1024,
+    "exact": true,
+    "digest": "6981ef53d78ebf40cd29321a5680df16c9bc3bf401777d4c1a7f9f8a0646d579"
+  },
+  {
+    "name": "N1-D",
+    "replayed": 1024,
+    "exact": true,
+    "digest": "379782a296af3629be4e78b6def2c54396895bfeb094c994501a4344722923ed"
+  },
+  {
+    "name": "N2-D",
+    "replayed": 1024,
+    "exact": true,
+    "digest": "f5763f379cf74030403a6949deece5fcdf6ead1616d1f58c3f5689cca4af345a"
+  },
+  {
+    "name": "N0-E",
+    "replayed": 1024,
+    "exact": true,
+    "digest": "fb13ea8884d25fe3218da5321408865f251e81c9887687e978c1fd2987a03f4b"
+  },
+  {
+    "name": "N1-E",
+    "replayed": 1024,
+    "exact": true,
+    "digest": "c6b5a76f373d9dcc0dfc02b6e8d9c4fa575e6b9b4fca32999a3224963f2fff81"
+  },
+  {
+    "name": "N2-E",
+    "replayed": 1024,
+    "exact": true,
+    "digest": "c156b80b67d5e107fd3a2a5d1336473c80509de99619e8f2d168e288de9f5d61"
+  }
+]

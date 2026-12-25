@@ -135,10 +135,10 @@ class Sampling:
 
 
 class Learner:
-    def __init__(self, data, seed, batch, precision, restore=None):
+    def __init__(self, data, seed, batch, precision, restore=None, *, factory=network):
         self.device = data.device
         self.data = data
-        self.model = network(seed).to(self.device)
+        self.model = factory(seed).to(self.device)
         self.initial = weights_id(self.model)
         self.mixed = precision=="bf16"
         gpu = self.device=="cuda"
