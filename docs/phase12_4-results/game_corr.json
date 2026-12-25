@@ -1,0 +1,92 @@
+[
+  {
+    "group": "pooled",
+    "n": 15,
+    "metric": "both_rate",
+    "r": -0.4663744100743574
+  },
+  {
+    "group": "pooled",
+    "n": 15,
+    "metric": "switch_rate",
+    "r": -0.49409083507348356
+  },
+  {
+    "group": "pooled",
+    "n": 15,
+    "metric": "conditional",
+    "r": -0.14144251829980112
+  },
+  {
+    "group": "within",
+    "n": 15,
+    "metric": "both_rate",
+    "r": -0.7639306536398695
+  },
+  {
+    "group": "within",
+    "n": 15,
+    "metric": "switch_rate",
+    "r": -0.7613410320622925
+  },
+  {
+    "group": "within",
+    "n": 15,
+    "metric": "conditional",
+    "r": -0.42071721364044967
+  },
+  {
+    "group": "K0",
+    "n": 5,
+    "metric": "both_rate",
+    "r": -0.8345999605021562
+  },
+  {
+    "group": "K0",
+    "n": 5,
+    "metric": "switch_rate",
+    "r": -0.8601403826328615
+  },
+  {
+    "group": "K0",
+    "n": 5,
+    "metric": "conditional",
+    "r": -0.6557830160119097
+  },
+  {
+    "group": "K1",
+    "n": 5,
+    "metric": "both_rate",
+    "r": -0.9070836800322153
+  },
+  {
+    "group": "K1",
+    "n": 5,
+    "metric": "switch_rate",
+    "r": -0.9062653007011939
+  },
+  {
+    "group": "K1",
+    "n": 5,
+    "metric": "conditional",
+    "r": -0.4530977169359679
+  },
+  {
+    "group": "K2",
+    "n": 5,
+    "metric": "both_rate",
+    "r": -0.6484075430222223
+  },
+  {
+    "group": "K2",
+    "n": 5,
+    "metric": "switch_rate",
+    "r": -0.6118161199739268
+  },
+  {
+    "group": "K2",
+    "n": 5,
+    "metric": "conditional",
+    "r": -0.38240258439515906
+  }
+]

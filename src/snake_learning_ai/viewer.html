@@ -86,6 +86,7 @@ hr{border:0;border-top:1px solid #dce6e9;margin:16px 0}
 <section>
 <div class="controls">
 <select id="asModel" aria-label="方式"></select><select id="asStep" aria-label="学習時点"></select>
+<select hidden id="spMode" aria-label="行動選択"><option value="M0">M0 単独</option><option value="M1">M1 即時回避</option><option value="M2">M2 退路維持</option></select>
 <button id="asPrev">◀</button><button id="afterPlay">再生</button><button id="asNext">▶</button>
 <select id="asSpeed" aria-label="毎秒の手数"><option>2</option><option selected>10</option><option>30</option><option>60</option></select>
 <button id="asFood">餌取得候補へ</button><button id="asDiff">即時報酬との相違へ</button>
@@ -871,11 +872,49 @@ function modePair(){
  left.onchange=right.onchange=()=>change()
  change(clip.focus??0)
 }
+function spatialLab(){
+ const previous=el("spLab")
+ if(previous)previous.remove()
+ const box=document.createElement("section")
+ box.id="spLab"
+ box.innerHTML='<h2>反復の観察 ｜ 独立診断盤面・第2段階</h2>'+
+  '<select id="spExample" aria-label="診断例"></select> <select id="spNet" aria-label="構造"><option>K1</option><option>K2</option><option>K0</option></select> <select id="spK" aria-label="反復回数"></select>'+
+  '<p id="spFact"></p><article style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:16px">'+
+  ["診断盤面","特徴マップ ｜ チャンネル間 L2","入力勾配 ｜ 上位2 logit の差"].map((v,i)=>'<div><h3>'+v+'</h3><canvas id="sp'+i+'Board" width="480" height="480" style="width:100%"></canvas></div>').join("")+
+  '</article><p class="hint">上のプレイとは別の固定入力。黄色は尻尾。明るいほど強く、各図の最大値で正規化。K0はConv2出力。K1・K2の4回以外は学習時と異なる診断条件。</p>'
+ el("asBoards").nextElementSibling.after(box)
+ const example=el("spExample"),net=el("spNet"),k=el("spK")
+ clip.windows.forEach((v,i)=>example.add(new Option("K1 "+v.title+" ｜ #"+v.number,i)))
+ function show(){
+  const v=clip.windows[+example.value],s=v.models[net.value][+k.value]
+  const paths=turns.filter((_,a)=>v.mask&(1<<a))
+  el("spFact").textContent="教師 "+turns[v.teacher]+" ・ 退路維持 "+(paths.join(" / ")||"なし")+" ・ 予測 "+turns[s.action]+"　"+s.prob.map((p,i)=>turns[i]+" "+(100*p).toFixed(1)+"%").join(" ｜ ")
+  drawSpace("sp0",{...staticRoute(v.body,v.food),body:v.body,head:v.body[0],apple:v.food,direction:v.direction},true,true)
+  for(const [i,values] of [[1,s.feature],[2,s.grad]]){
+   const c=el("sp"+i+"Board").getContext("2d"),n=Math.sqrt(values.length),px=480/n
+   values.forEach((a,j)=>{
+    const t=Math.sqrt(a/255)
+    c.fillStyle="rgb("+[23+230*t,27+205*t*t,60+82*Math.sin(t*3)].map(Math.round).join(",")+")"
+    c.fillRect(j%n*px,Math.floor(j/n)*px,px,px)
+   })
+  }
+ }
+ net.onchange=()=>{
+  k.replaceChildren(...clip.windows[0].models[net.value].map((_,i)=>new Option(net.value==="K0"?"基準":i+" 回",i)))
+  k.value=net.value==="K0"?"0":"4"
+  show()
+ }
+ k.onchange=example.onchange=show
+ net.onchange()
+}
 function fieldSelect(){
  const stage=el("asStep"),field=el("asModel")
  if(!clip.paths)clip.paths=clip.frames
  stage.replaceChildren(new Option("第1段階 ｜ 通常模倣","1"),new Option("第2段階 ｜ 固定混合","2"))
  stage.value="2"
+ const mode=el("spMode")
+ mode.hidden=!clip.spatial
+ if(clip.spatial)spatialLab()
  field.replaceChildren(new Option("遠方の身体を強調","-1"),...clip.rf[0].map((r,i)=>new Option("Conv4　行"+(r.y+1)+"・列"+(r.x+1),i)))
  field.setAttribute("aria-label","強調する遠方領域または受容野")
  const area=el("asBoards")
@@ -884,9 +923,11 @@ function fieldSelect(){
  area.nextElementSibling.textContent="紫枠は頭から縦横いずれか10マス以上離れた身体。Conv4を選ぶと緑枠は参照範囲、枠内の赤い帯は接続のないマスです。勾配の強さとは異なります。青は静的退路、橙は分断領域。ジャンプは行動直前。"
  const change=at=>{
   asStop()
-  clip.frames=clip.paths.filter(t=>t.stage===+stage.value).map(forageTrack)
+  if(stage.value==="1")mode.value="M0"
+  mode.disabled=stage.value==="1"
+  clip.frames=clip.paths.filter(t=>t.stage===+stage.value&&(!clip.spatial||t.mode===mode.value)).map(forageTrack)
   clip.steps=Math.max(...clip.frames.map(t=>t.steps))
-  el("asSummary").textContent=clip.example+" ・ M0 ・ seed "+clip.seed+"　最終得点 "+clip.frames.map(t=>t.key+" "+t.score).join(" / ")
+  el("asSummary").textContent=clip.example+" ・ "+mode.value+" ・ seed "+clip.seed+"　最終得点 "+clip.frames.map(t=>t.key+" "+t.score).join(" / ")
   el("afterSeek").max=clip.steps-1
   const jump=j=>{asStop();dualShow(j)}
   el("afterSeek").oninput=e=>jump(+e.target.value)
@@ -900,7 +941,7 @@ function fieldSelect(){
   }
   dualShow(at)
  }
- stage.onchange=()=>change(index)
+ mode.onchange=stage.onchange=()=>change(index)
  field.onchange=el("asNumbers").onchange=()=>dualShow(index)
  el("asSpeed").onchange=asStop
  el("afterPlay").onclick=()=>{

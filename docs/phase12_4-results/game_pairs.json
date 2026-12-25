@@ -1,0 +1,167 @@
+[
+  {
+    "name": "K0-A",
+    "score": 38.64,
+    "maximum": 83,
+    "switch": 156,
+    "both": 137,
+    "pairs": 1350,
+    "both_rate": 0.10148148148148148,
+    "switch_rate": 0.11555555555555555,
+    "conditional": 0.8782051282051282
+  },
+  {
+    "name": "K0-B",
+    "score": 41.65,
+    "maximum": 75,
+    "switch": 152,
+    "both": 132,
+    "pairs": 1350,
+    "both_rate": 0.09777777777777778,
+    "switch_rate": 0.11259259259259259,
+    "conditional": 0.868421052631579
+  },
+  {
+    "name": "K0-C",
+    "score": 35.94,
+    "maximum": 81,
+    "switch": 188,
+    "both": 159,
+    "pairs": 1350,
+    "both_rate": 0.11777777777777777,
+    "switch_rate": 0.13925925925925925,
+    "conditional": 0.8457446808510638
+  },
+  {
+    "name": "K0-D",
+    "score": 44.49,
+    "maximum": 104,
+    "switch": 99,
+    "both": 79,
+    "pairs": 1350,
+    "both_rate": 0.05851851851851852,
+    "switch_rate": 0.07333333333333333,
+    "conditional": 0.797979797979798
+  },
+  {
+    "name": "K0-E",
+    "score": 36.94,
+    "maximum": 81,
+    "switch": 238,
+    "both": 216,
+    "pairs": 1350,
+    "both_rate": 0.16,
+    "switch_rate": 0.17629629629629628,
+    "conditional": 0.907563025210084
+  },
+  {
+    "name": "K1-A",
+    "score": 40.27,
+    "maximum": 78,
+    "switch": 581,
+    "both": 578,
+    "pairs": 1350,
+    "both_rate": 0.42814814814814817,
+    "switch_rate": 0.43037037037037035,
+    "conditional": 0.9948364888123924
+  },
+  {
+    "name": "K1-B",
+    "score": 46.97,
+    "maximum": 79,
+    "switch": 9,
+    "both": 6,
+    "pairs": 1350,
+    "both_rate": 0.0044444444444444444,
+    "switch_rate": 0.006666666666666667,
+    "conditional": 0.6666666666666666
+  },
+  {
+    "name": "K1-C",
+    "score": 40.97,
+    "maximum": 100,
+    "switch": 461,
+    "both": 461,
+    "pairs": 1350,
+    "both_rate": 0.3414814814814815,
+    "switch_rate": 0.3414814814814815,
+    "conditional": 1.0
+  },
+  {
+    "name": "K1-D",
+    "score": 43.95,
+    "maximum": 89,
+    "switch": 179,
+    "both": 179,
+    "pairs": 1350,
+    "both_rate": 0.1325925925925926,
+    "switch_rate": 0.1325925925925926,
+    "conditional": 1.0
+  },
+  {
+    "name": "K1-E",
+    "score": 50.75,
+    "maximum": 96,
+    "switch": 34,
+    "both": 32,
+    "pairs": 1350,
+    "both_rate": 0.023703703703703703,
+    "switch_rate": 0.025185185185185185,
+    "conditional": 0.9411764705882353
+  },
+  {
+    "name": "K2-A",
+    "score": 42.32,
+    "maximum": 81,
+    "switch": 325,
+    "both": 323,
+    "pairs": 1350,
+    "both_rate": 0.23925925925925925,
+    "switch_rate": 0.24074074074074073,
+    "conditional": 0.9938461538461538
+  },
+  {
+    "name": "K2-B",
+    "score": 46.67,
+    "maximum": 82,
+    "switch": 118,
+    "both": 89,
+    "pairs": 1350,
+    "both_rate": 0.06592592592592593,
+    "switch_rate": 0.0874074074074074,
+    "conditional": 0.7542372881355932
+  },
+  {
+    "name": "K2-C",
+    "score": 47.83,
+    "maximum": 86,
+    "switch": 2,
+    "both": 2,
+    "pairs": 1350,
+    "both_rate": 0.0014814814814814814,
+    "switch_rate": 0.0014814814814814814,
+    "conditional": 1.0
+  },
+  {
+    "name": "K2-D",
+    "score": 49.92,
+    "maximum": 103,
+    "switch": 155,
+    "both": 123,
+    "pairs": 1350,
+    "both_rate": 0.09111111111111111,
+    "switch_rate": 0.11481481481481481,
+    "conditional": 0.7935483870967742
+  },
+  {
+    "name": "K2-E",
+    "score": 47.82,
+    "maximum": 96,
+    "switch": 234,
+    "both": 234,
+    "pairs": 1350,
+    "both_rate": 0.17333333333333334,
+    "switch_rate": 0.17333333333333334,
+    "conditional": 1.0
+  }
+]

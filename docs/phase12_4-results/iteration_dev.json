@@ -1,0 +1,402 @@
+[
+  {
+    "name": "K1-A",
+    "seed": 1729,
+    "iteration": 0,
+    "formal": false,
+    "score": 0.04,
+    "life": 21
+  },
+  {
+    "name": "K1-A",
+    "seed": 1729,
+    "iteration": 1,
+    "formal": false,
+    "score": 0.08,
+    "life": 20.84
+  },
+  {
+    "name": "K1-A",
+    "seed": 1729,
+    "iteration": 2,
+    "formal": false,
+    "score": 0.86,
+    "life": 78.02
+  },
+  {
+    "name": "K1-A",
+    "seed": 1729,
+    "iteration": 4,
+    "formal": true,
+    "score": 44.64,
+    "life": 777.38
+  },
+  {
+    "name": "K1-A",
+    "seed": 1729,
+    "iteration": 8,
+    "formal": false,
+    "score": 0.82,
+    "life": 25.14
+  },
+  {
+    "name": "K2-A",
+    "seed": 1729,
+    "iteration": 0,
+    "formal": false,
+    "score": 0.04,
+    "life": 21.82
+  },
+  {
+    "name": "K2-A",
+    "seed": 1729,
+    "iteration": 1,
+    "formal": false,
+    "score": 0.06,
+    "life": 25.6
+  },
+  {
+    "name": "K2-A",
+    "seed": 1729,
+    "iteration": 2,
+    "formal": false,
+    "score": 0.48,
+    "life": 319.24
+  },
+  {
+    "name": "K2-A",
+    "seed": 1729,
+    "iteration": 3,
+    "formal": false,
+    "score": 1.48,
+    "life": 235.62
+  },
+  {
+    "name": "K2-A",
+    "seed": 1729,
+    "iteration": 4,
+    "formal": true,
+    "score": 43.58,
+    "life": 765.4
+  },
+  {
+    "name": "K1-B",
+    "seed": 2718,
+    "iteration": 0,
+    "formal": false,
+    "score": 0.1,
+    "life": 72.96
+  },
+  {
+    "name": "K1-B",
+    "seed": 2718,
+    "iteration": 1,
+    "formal": false,
+    "score": 0.22,
+    "life": 407.44
+  },
+  {
+    "name": "K1-B",
+    "seed": 2718,
+    "iteration": 2,
+    "formal": false,
+    "score": 3.22,
+    "life": 151.22
+  },
+  {
+    "name": "K1-B",
+    "seed": 2718,
+    "iteration": 4,
+    "formal": true,
+    "score": 48.3,
+    "life": 844.86
+  },
+  {
+    "name": "K1-B",
+    "seed": 2718,
+    "iteration": 8,
+    "formal": false,
+    "score": 0.14,
+    "life": 17.12
+  },
+  {
+    "name": "K2-B",
+    "seed": 2718,
+    "iteration": 0,
+    "formal": false,
+    "score": 0.04,
+    "life": 392.24
+  },
+  {
+    "name": "K2-B",
+    "seed": 2718,
+    "iteration": 1,
+    "formal": false,
+    "score": 0.14,
+    "life": 108.02
+  },
+  {
+    "name": "K2-B",
+    "seed": 2718,
+    "iteration": 2,
+    "formal": false,
+    "score": 0.5,
+    "life": 351
+  },
+  {
+    "name": "K2-B",
+    "seed": 2718,
+    "iteration": 3,
+    "formal": false,
+    "score": 8.02,
+    "life": 324.32
+  },
+  {
+    "name": "K2-B",
+    "seed": 2718,
+    "iteration": 4,
+    "formal": true,
+    "score": 44.26,
+    "life": 766.8
+  },
+  {
+    "name": "K1-C",
+    "seed": 3141,
+    "iteration": 0,
+    "formal": false,
+    "score": 0,
+    "life": 23.24
+  },
+  {
+    "name": "K1-C",
+    "seed": 3141,
+    "iteration": 1,
+    "formal": false,
+    "score": 0.06,
+    "life": 286.4
+  },
+  {
+    "name": "K1-C",
+    "seed": 3141,
+    "iteration": 2,
+    "formal": false,
+    "score": 2.46,
+    "life": 217.66
+  },
+  {
+    "name": "K1-C",
+    "seed": 3141,
+    "iteration": 4,
+    "formal": true,
+    "score": 49.66,
+    "life": 877.8
+  },
+  {
+    "name": "K1-C",
+    "seed": 3141,
+    "iteration": 8,
+    "formal": false,
+    "score": 1.04,
+    "life": 40.92
+  },
+  {
+    "name": "K2-C",
+    "seed": 3141,
+    "iteration": 0,
+    "formal": false,
+    "score": 0.08,
+    "life": 255.14
+  },
+  {
+    "name": "K2-C",
+    "seed": 3141,
+    "iteration": 1,
+    "formal": false,
+    "score": 0.06,
+    "life": 23.5
+  },
+  {
+    "name": "K2-C",
+    "seed": 3141,
+    "iteration": 2,
+    "formal": false,
+    "score": 0.38,
+    "life": 318.18
+  },
+  {
+    "name": "K2-C",
+    "seed": 3141,
+    "iteration": 3,
+    "formal": false,
+    "score": 12.56,
+    "life": 307.42
+  },
+  {
+    "name": "K2-C",
+    "seed": 3141,
+    "iteration": 4,
+    "formal": true,
+    "score": 55.18,
+    "life": 978.06
+  },
+  {
+    "name": "K1-D",
+    "seed": 5772,
+    "iteration": 0,
+    "formal": false,
+    "score": 0.08,
+    "life": 367.14
+  },
+  {
+    "name": "K1-D",
+    "seed": 5772,
+    "iteration": 1,
+    "formal": false,
+    "score": 0.22,
+    "life": 387.94
+  },
+  {
+    "name": "K1-D",
+    "seed": 5772,
+    "iteration": 2,
+    "formal": false,
+    "score": 1.36,
+    "life": 268.3
+  },
+  {
+    "name": "K1-D",
+    "seed": 5772,
+    "iteration": 4,
+    "formal": true,
+    "score": 43.64,
+    "life": 760.46
+  },
+  {
+    "name": "K1-D",
+    "seed": 5772,
+    "iteration": 8,
+    "formal": false,
+    "score": 0.3,
+    "life": 26.4
+  },
+  {
+    "name": "K2-D",
+    "seed": 5772,
+    "iteration": 0,
+    "formal": false,
+    "score": 0.04,
+    "life": 10
+  },
+  {
+    "name": "K2-D",
+    "seed": 5772,
+    "iteration": 1,
+    "formal": false,
+    "score": 0.08,
+    "life": 292.16
+  },
+  {
+    "name": "K2-D",
+    "seed": 5772,
+    "iteration": 2,
+    "formal": false,
+    "score": 0.32,
+    "life": 392.3
+  },
+  {
+    "name": "K2-D",
+    "seed": 5772,
+    "iteration": 3,
+    "formal": false,
+    "score": 26.28,
+    "life": 491.04
+  },
+  {
+    "name": "K2-D",
+    "seed": 5772,
+    "iteration": 4,
+    "formal": true,
+    "score": 50.08,
+    "life": 900.62
+  },
+  {
+    "name": "K1-E",
+    "seed": 7919,
+    "iteration": 0,
+    "formal": false,
+    "score": 0.08,
+    "life": 37.64
+  },
+  {
+    "name": "K1-E",
+    "seed": 7919,
+    "iteration": 1,
+    "formal": false,
+    "score": 0.38,
+    "life": 78.66
+  },
+  {
+    "name": "K1-E",
+    "seed": 7919,
+    "iteration": 2,
+    "formal": false,
+    "score": 9.12,
+    "life": 258.14
+  },
+  {
+    "name": "K1-E",
+    "seed": 7919,
+    "iteration": 4,
+    "formal": true,
+    "score": 49.6,
+    "life": 895.04
+  },
+  {
+    "name": "K1-E",
+    "seed": 7919,
+    "iteration": 8,
+    "formal": false,
+    "score": 1.12,
+    "life": 78.8
+  },
+  {
+    "name": "K2-E",
+    "seed": 7919,
+    "iteration": 0,
+    "formal": false,
+    "score": 0.08,
+    "life": 16.14
+  },
+  {
+    "name": "K2-E",
+    "seed": 7919,
+    "iteration": 1,
+    "formal": false,
+    "score": 0.08,
+    "life": 69.04
+  },
+  {
+    "name": "K2-E",
+    "seed": 7919,
+    "iteration": 2,
+    "formal": false,
+    "score": 0.74,
+    "life": 43.18
+  },
+  {
+    "name": "K2-E",
+    "seed": 7919,
+    "iteration": 3,
+    "formal": false,
+    "score": 16.1,
+    "life": 325.64
+  },
+  {
+    "name": "K2-E",
+    "seed": 7919,
+    "iteration": 4,
+    "formal": true,
+    "score": 55.62,
+    "life": 1005.64
+  }
+]
