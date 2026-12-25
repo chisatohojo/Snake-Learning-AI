@@ -1,0 +1,272 @@
+[
+  {
+    "name": "L1-A",
+    "round": 1,
+    "score": 37.88,
+    "life": 652.14
+  },
+  {
+    "name": "L1-A",
+    "round": 2,
+    "score": 50.2,
+    "life": 891.22
+  },
+  {
+    "name": "L1-A",
+    "round": 3,
+    "score": 53.42,
+    "life": 995.1
+  },
+  {
+    "name": "L2-A",
+    "round": 1,
+    "score": 43.9,
+    "life": 771.8
+  },
+  {
+    "name": "L2-A",
+    "round": 2,
+    "score": 50.1,
+    "life": 897.7
+  },
+  {
+    "name": "L2-A",
+    "round": 3,
+    "score": 43.5,
+    "life": 759.92
+  },
+  {
+    "name": "L3-A",
+    "round": 1,
+    "score": 37.88,
+    "life": 652.14
+  },
+  {
+    "name": "L3-A",
+    "round": 2,
+    "score": 55.02,
+    "life": 994.68
+  },
+  {
+    "name": "L3-A",
+    "round": 3,
+    "score": 48.8,
+    "life": 915.12
+  },
+  {
+    "name": "L1-B",
+    "round": 1,
+    "score": 52.36,
+    "life": 946.1
+  },
+  {
+    "name": "L1-B",
+    "round": 2,
+    "score": 39.84,
+    "life": 767.26
+  },
+  {
+    "name": "L1-B",
+    "round": 3,
+    "score": 53.04,
+    "life": 961.64
+  },
+  {
+    "name": "L2-B",
+    "round": 1,
+    "score": 56.64,
+    "life": 1059.26
+  },
+  {
+    "name": "L2-B",
+    "round": 2,
+    "score": 49.74,
+    "life": 893.78
+  },
+  {
+    "name": "L2-B",
+    "round": 3,
+    "score": 52.22,
+    "life": 924.2
+  },
+  {
+    "name": "L3-B",
+    "round": 1,
+    "score": 52.36,
+    "life": 946.1
+  },
+  {
+    "name": "L3-B",
+    "round": 2,
+    "score": 45.46,
+    "life": 783.18
+  },
+  {
+    "name": "L3-B",
+    "round": 3,
+    "score": 49.38,
+    "life": 863.5
+  },
+  {
+    "name": "L1-C",
+    "round": 1,
+    "score": 50.86,
+    "life": 888.12
+  },
+  {
+    "name": "L1-C",
+    "round": 2,
+    "score": 55.5,
+    "life": 982.22
+  },
+  {
+    "name": "L1-C",
+    "round": 3,
+    "score": 56,
+    "life": 1009.74
+  },
+  {
+    "name": "L2-C",
+    "round": 1,
+    "score": 46.94,
+    "life": 819.82
+  },
+  {
+    "name": "L2-C",
+    "round": 2,
+    "score": 56.48,
+    "life": 1033.16
+  },
+  {
+    "name": "L2-C",
+    "round": 3,
+    "score": 58.86,
+    "life": 1107.6
+  },
+  {
+    "name": "L3-C",
+    "round": 1,
+    "score": 50.86,
+    "life": 888.12
+  },
+  {
+    "name": "L3-C",
+    "round": 2,
+    "score": 55.68,
+    "life": 992.1
+  },
+  {
+    "name": "L3-C",
+    "round": 3,
+    "score": 56.84,
+    "life": 1053.28
+  },
+  {
+    "name": "L1-D",
+    "round": 1,
+    "score": 51.14,
+    "life": 923.4
+  },
+  {
+    "name": "L1-D",
+    "round": 2,
+    "score": 52.56,
+    "life": 978.26
+  },
+  {
+    "name": "L1-D",
+    "round": 3,
+    "score": 48.74,
+    "life": 906.3
+  },
+  {
+    "name": "L2-D",
+    "round": 1,
+    "score": 49.68,
+    "life": 904.04
+  },
+  {
+    "name": "L2-D",
+    "round": 2,
+    "score": 57.32,
+    "life": 1066.36
+  },
+  {
+    "name": "L2-D",
+    "round": 3,
+    "score": 49.08,
+    "life": 894.42
+  },
+  {
+    "name": "L3-D",
+    "round": 1,
+    "score": 51.14,
+    "life": 923.4
+  },
+  {
+    "name": "L3-D",
+    "round": 2,
+    "score": 54.28,
+    "life": 995.36
+  },
+  {
+    "name": "L3-D",
+    "round": 3,
+    "score": 54.48,
+    "life": 1026.02
+  },
+  {
+    "name": "L1-E",
+    "round": 1,
+    "score": 56.94,
+    "life": 1021.86
+  },
+  {
+    "name": "L1-E",
+    "round": 2,
+    "score": 61.42,
+    "life": 1119.78
+  },
+  {
+    "name": "L1-E",
+    "round": 3,
+    "score": 53.16,
+    "life": 968.44
+  },
+  {
+    "name": "L2-E",
+    "round": 1,
+    "score": 53.52,
+    "life": 971.52
+  },
+  {
+    "name": "L2-E",
+    "round": 2,
+    "score": 55.14,
+    "life": 982.4
+  },
+  {
+    "name": "L2-E",
+    "round": 3,
+    "score": 50.04,
+    "life": 906.42
+  },
+  {
+    "name": "L3-E",
+    "round": 1,
+    "score": 56.94,
+    "life": 1021.86
+  },
+  {
+    "name": "L3-E",
+    "round": 2,
+    "score": 63.48,
+    "life": 1190.98
+  },
+  {
+    "name": "L3-E",
+    "round": 3,
+    "score": 50.76,
+    "life": 887.84
+  }
+]

@@ -1,0 +1,51 @@
+[
+  {
+    "stage": "aggregation",
+    "n": 171,
+    "min_free_mib": 7229.797,
+    "min_at_utc_epoch": 1798208080.128,
+    "max_worker_rss_mib": 774.42
+  },
+  {
+    "stage": "evaluation",
+    "n": 1054,
+    "min_free_mib": 4170.051,
+    "min_at_utc_epoch": 1798212297.116,
+    "max_worker_rss_mib": 1803.65
+  },
+  {
+    "stage": "pilot",
+    "n": 4,
+    "min_free_mib": 6701.586,
+    "min_at_utc_epoch": 1798206821.484,
+    "max_worker_rss_mib": 1809.23
+  },
+  {
+    "stage": "replay",
+    "n": 112,
+    "min_free_mib": 7890.125,
+    "min_at_utc_epoch": 1798216512.509,
+    "max_worker_rss_mib": 1215.85
+  },
+  {
+    "stage": "test",
+    "n": 15,
+    "min_free_mib": 5532.746,
+    "min_at_utc_epoch": 1798208452.129,
+    "max_worker_rss_mib": 1702.23
+  },
+  {
+    "stage": "training",
+    "n": 184,
+    "min_free_mib": 5097.742,
+    "min_at_utc_epoch": 1798208051.485,
+    "max_worker_rss_mib": 1803.69
+  },
+  {
+    "stage": "waiting",
+    "n": 80,
+    "min_free_mib": 7059.934,
+    "min_at_utc_epoch": 1798212297.745,
+    "max_worker_rss_mib": 0.0
+  }
+]

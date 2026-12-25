@@ -756,6 +756,7 @@ function dynamicTrack(t){
    }
    f.first=i+1===t.first
    f.crash=i+1===t.steps&&t.end.endsWith("_collision")
+   if(clip.mixture)f.wall=f.crash&&t.end==="wall_collision"
   }
   if(i===segment)f["remaining"+left]=true
   frames.push(f)
@@ -927,6 +928,7 @@ function fieldSelect(){
  area.nextElementSibling.textContent="紫枠は頭から縦横いずれか10マス以上離れた身体。Conv4を選ぶと緑枠は参照範囲、枠内の赤い帯は接続のないマスです。勾配の強さとは異なります。青は静的退路、橙は分断領域。ジャンプは行動直前。"
  if(clip.tutor){
   area.nextElementSibling.textContent="K2 は追加学習前。確率は補助前、青は静的な退路、橙は分断領域、紫は遠方。教師 B2 は同じ seed の独立プレイ。各生徒の要所では、その時点の履歴から再計画した教師の初手も表示します。"
+  if(clip.mixture)area.nextElementSibling.textContent="K2 は追加学習前、L0 は既存 J2。L1 は J2 データ倍量、L2 は最新優先、L3 は両方。確率は補助前。青は静的退路、橙は分断領域、紫は遠方。B2 は同じ seed の保存済み独立プレイです。"
  }
  const change=at=>{
   asStop()
@@ -943,7 +945,7 @@ function fieldSelect(){
   el("asPrev").onclick=()=>jump(index-1)
   el("asNext").onclick=()=>jump(index+1)
   const marks=[["asDiff","lost","退路喪失"],["asFood","crash","衝突直前"]]
-  if(clip.tutor)marks.push(["asFirstLoss","initialLoss","初回喪失"],["asRepeatLoss","again","再喪失"],["asRecovered","recovered","回復"],["asPlan","replan","教師再計画"])
+  if(clip.tutor)marks.push(["asFirstLoss","initialLoss","初回喪失"],["asRepeatLoss","again","再喪失"],["asRecovered","recovered","回復"],clip.mixture?["asWall","wall","壁衝突"]:["asPlan","replan","教師再計画"])
   for(const [id,key,label] of marks){
    if(!el(id))el("asDiff").insertAdjacentHTML("beforebegin",'<button id="'+id+'"></button>')
    const times=Array.from({length:clip.steps},(_,j)=>j).filter(j=>clip.frames.some(t=>t.frames[j]?.[key]))

@@ -1,0 +1,652 @@
+[
+  {
+    "split": "fixed",
+    "name": "L1-A",
+    "mode": "M0",
+    "score": 52.5,
+    "episodes": 100,
+    "steps": 100229,
+    "seconds": 7.659696300048381,
+    "forward": 4.437988602789119
+  },
+  {
+    "split": "fixed",
+    "name": "L1-A",
+    "mode": "M1",
+    "score": 55.23,
+    "episodes": 100,
+    "steps": 106864,
+    "seconds": 9.341714199981652,
+    "forward": 5.6494552998337895
+  },
+  {
+    "split": "fixed",
+    "name": "L1-A",
+    "mode": "M2",
+    "score": 363.91,
+    "episodes": 100,
+    "steps": 2277791,
+    "seconds": 190.52074450009968,
+    "forward": 110.19905330147594
+  },
+  {
+    "split": "fixed",
+    "name": "L2-A",
+    "mode": "M0",
+    "score": 47.93,
+    "episodes": 100,
+    "steps": 87241,
+    "seconds": 7.207738099968992,
+    "forward": 4.253977800952271
+  },
+  {
+    "split": "fixed",
+    "name": "L2-A",
+    "mode": "M1",
+    "score": 53.79,
+    "episodes": 100,
+    "steps": 100299,
+    "seconds": 9.517750600003637,
+    "forward": 5.673578601446934
+  },
+  {
+    "split": "fixed",
+    "name": "L2-A",
+    "mode": "M2",
+    "score": 339.83,
+    "episodes": 100,
+    "steps": 2106493,
+    "seconds": 176.94319699995685,
+    "forward": 104.61709849745966
+  },
+  {
+    "split": "fixed",
+    "name": "L3-A",
+    "mode": "M0",
+    "score": 47.91,
+    "episodes": 100,
+    "steps": 88866,
+    "seconds": 6.477161100017838,
+    "forward": 3.6857713980134577
+  },
+  {
+    "split": "fixed",
+    "name": "L3-A",
+    "mode": "M1",
+    "score": 53.38,
+    "episodes": 100,
+    "steps": 101891,
+    "seconds": 8.735894500045106,
+    "forward": 5.284740500152111
+  },
+  {
+    "split": "fixed",
+    "name": "L3-A",
+    "mode": "M2",
+    "score": 323.82,
+    "episodes": 100,
+    "steps": 1988922,
+    "seconds": 171.2050057000015,
+    "forward": 101.26708770345431
+  },
+  {
+    "split": "fixed",
+    "name": "L1-B",
+    "mode": "M0",
+    "score": 51.07,
+    "episodes": 100,
+    "steps": 92823,
+    "seconds": 7.011617299984209,
+    "forward": 3.917559598572552
+  },
+  {
+    "split": "fixed",
+    "name": "L1-B",
+    "mode": "M1",
+    "score": 56.62,
+    "episodes": 100,
+    "steps": 105115,
+    "seconds": 10.12407889997121,
+    "forward": 6.084179700468667
+  },
+  {
+    "split": "fixed",
+    "name": "L1-B",
+    "mode": "M2",
+    "score": 356.52,
+    "episodes": 100,
+    "steps": 2185564,
+    "seconds": 194.16551330010407,
+    "forward": 113.56585551961325
+  },
+  {
+    "split": "fixed",
+    "name": "L2-B",
+    "mode": "M0",
+    "score": 48.79,
+    "episodes": 100,
+    "steps": 85542,
+    "seconds": 7.081523000029847,
+    "forward": 4.139849198167212
+  },
+  {
+    "split": "fixed",
+    "name": "L2-B",
+    "mode": "M1",
+    "score": 54.3,
+    "episodes": 100,
+    "steps": 98708,
+    "seconds": 8.49764130008407,
+    "forward": 4.984633002080955
+  },
+  {
+    "split": "fixed",
+    "name": "L2-B",
+    "mode": "M2",
+    "score": 366.69,
+    "episodes": 100,
+    "steps": 2278786,
+    "seconds": 192.20999739994295,
+    "forward": 113.19857640773989
+  },
+  {
+    "split": "fixed",
+    "name": "L3-B",
+    "mode": "M0",
+    "score": 52.83,
+    "episodes": 100,
+    "steps": 96684,
+    "seconds": 7.265792199992575,
+    "forward": 4.2133731979411095
+  },
+  {
+    "split": "fixed",
+    "name": "L3-B",
+    "mode": "M1",
+    "score": 58.02,
+    "episodes": 100,
+    "steps": 109122,
+    "seconds": 9.170692899962887,
+    "forward": 5.488317696610466
+  },
+  {
+    "split": "fixed",
+    "name": "L3-B",
+    "mode": "M2",
+    "score": 361.06,
+    "episodes": 100,
+    "steps": 2209644,
+    "seconds": 189.34196890005842,
+    "forward": 111.62783869646955
+  },
+  {
+    "split": "fixed",
+    "name": "L1-C",
+    "mode": "M0",
+    "score": 59.47,
+    "episodes": 100,
+    "steps": 116510,
+    "seconds": 10.036029899958521,
+    "forward": 5.963555002585053
+  },
+  {
+    "split": "fixed",
+    "name": "L1-C",
+    "mode": "M1",
+    "score": 63.04,
+    "episodes": 100,
+    "steps": 125733,
+    "seconds": 11.457568799960427,
+    "forward": 6.810681005357765
+  },
+  {
+    "split": "fixed",
+    "name": "L1-C",
+    "mode": "M2",
+    "score": 346.75,
+    "episodes": 100,
+    "steps": 2155717,
+    "seconds": 188.69052949990146,
+    "forward": 111.2466413086513
+  },
+  {
+    "split": "fixed",
+    "name": "L2-C",
+    "mode": "M0",
+    "score": 52.66,
+    "episodes": 100,
+    "steps": 97362,
+    "seconds": 7.849579000030644,
+    "forward": 4.646674902061932
+  },
+  {
+    "split": "fixed",
+    "name": "L2-C",
+    "mode": "M1",
+    "score": 55.62,
+    "episodes": 100,
+    "steps": 105385,
+    "seconds": 10.10125299997162,
+    "forward": 5.879482701420784
+  },
+  {
+    "split": "fixed",
+    "name": "L2-C",
+    "mode": "M2",
+    "score": 366.45,
+    "episodes": 100,
+    "steps": 2266830,
+    "seconds": 197.04039840004407,
+    "forward": 115.286304895184
+  },
+  {
+    "split": "fixed",
+    "name": "L3-C",
+    "mode": "M0",
+    "score": 53.83,
+    "episodes": 100,
+    "steps": 99804,
+    "seconds": 7.656743500032462,
+    "forward": 4.440170398913324
+  },
+  {
+    "split": "fixed",
+    "name": "L3-C",
+    "mode": "M1",
+    "score": 58.51,
+    "episodes": 100,
+    "steps": 111349,
+    "seconds": 9.972505600075237,
+    "forward": 5.682668801629916
+  },
+  {
+    "split": "fixed",
+    "name": "L3-C",
+    "mode": "M2",
+    "score": 372.27,
+    "episodes": 100,
+    "steps": 2358292,
+    "seconds": 197.9216784000164,
+    "forward": 116.21830490068533
+  },
+  {
+    "split": "fixed",
+    "name": "L1-D",
+    "mode": "M0",
+    "score": 50.72,
+    "episodes": 100,
+    "steps": 95938,
+    "seconds": 7.9579203999601305,
+    "forward": 4.822668295586482
+  },
+  {
+    "split": "fixed",
+    "name": "L1-D",
+    "mode": "M1",
+    "score": 57.33,
+    "episodes": 100,
+    "steps": 112050,
+    "seconds": 10.629478899994865,
+    "forward": 6.281302000046708
+  },
+  {
+    "split": "fixed",
+    "name": "L1-D",
+    "mode": "M2",
+    "score": 353.85,
+    "episodes": 100,
+    "steps": 2209115,
+    "seconds": 190.11671199998818,
+    "forward": 111.95104869664647
+  },
+  {
+    "split": "fixed",
+    "name": "L2-D",
+    "mode": "M0",
+    "score": 49.66,
+    "episodes": 100,
+    "steps": 93027,
+    "seconds": 7.291776499943808,
+    "forward": 4.198958303895779
+  },
+  {
+    "split": "fixed",
+    "name": "L2-D",
+    "mode": "M1",
+    "score": 55.69,
+    "episodes": 100,
+    "steps": 107455,
+    "seconds": 9.380122299888171,
+    "forward": 5.6240515996469185
+  },
+  {
+    "split": "fixed",
+    "name": "L2-D",
+    "mode": "M2",
+    "score": 356.48,
+    "episodes": 100,
+    "steps": 2225061,
+    "seconds": 190.20161270000972,
+    "forward": 110.48096609814093
+  },
+  {
+    "split": "fixed",
+    "name": "L3-D",
+    "mode": "M0",
+    "score": 51.88,
+    "episodes": 100,
+    "steps": 98584,
+    "seconds": 7.767244799993932,
+    "forward": 4.466000801883638
+  },
+  {
+    "split": "fixed",
+    "name": "L3-D",
+    "mode": "M1",
+    "score": 56.55,
+    "episodes": 100,
+    "steps": 110447,
+    "seconds": 10.311587399919517,
+    "forward": 5.8152152934344485
+  },
+  {
+    "split": "fixed",
+    "name": "L3-D",
+    "mode": "M2",
+    "score": 352.81,
+    "episodes": 100,
+    "steps": 2173931,
+    "seconds": 187.25851299997885,
+    "forward": 109.95173989550676
+  },
+  {
+    "split": "fixed",
+    "name": "L1-E",
+    "mode": "M0",
+    "score": 57.12,
+    "episodes": 100,
+    "steps": 105978,
+    "seconds": 8.649180499953218,
+    "forward": 5.020093598286621
+  },
+  {
+    "split": "fixed",
+    "name": "L1-E",
+    "mode": "M1",
+    "score": 58.86,
+    "episodes": 100,
+    "steps": 111171,
+    "seconds": 10.142827300005592,
+    "forward": 5.884002597187646
+  },
+  {
+    "split": "fixed",
+    "name": "L1-E",
+    "mode": "M2",
+    "score": 359.07,
+    "episodes": 100,
+    "steps": 2247518,
+    "seconds": 187.05514220008627,
+    "forward": 110.57625590229873
+  },
+  {
+    "split": "fixed",
+    "name": "L2-E",
+    "mode": "M0",
+    "score": 53.01,
+    "episodes": 100,
+    "steps": 95966,
+    "seconds": 7.333940499927849,
+    "forward": 4.194948300602846
+  },
+  {
+    "split": "fixed",
+    "name": "L2-E",
+    "mode": "M1",
+    "score": 57.94,
+    "episodes": 100,
+    "steps": 106793,
+    "seconds": 9.68271540000569,
+    "forward": 5.679096800158732
+  },
+  {
+    "split": "fixed",
+    "name": "L2-E",
+    "mode": "M2",
+    "score": 367.04,
+    "episodes": 100,
+    "steps": 2253987,
+    "seconds": 188.94880050001666,
+    "forward": 109.37411949562375
+  },
+  {
+    "split": "fixed",
+    "name": "L3-E",
+    "mode": "M0",
+    "score": 55,
+    "episodes": 100,
+    "steps": 102084,
+    "seconds": 8.432378700003028,
+    "forward": 4.8089373025577515
+  },
+  {
+    "split": "fixed",
+    "name": "L3-E",
+    "mode": "M1",
+    "score": 60.92,
+    "episodes": 100,
+    "steps": 117179,
+    "seconds": 10.986338099930435,
+    "forward": 6.5146366993431
+  },
+  {
+    "split": "fixed",
+    "name": "L3-E",
+    "mode": "M2",
+    "score": 361.34,
+    "episodes": 100,
+    "steps": 2239091,
+    "seconds": 191.46086200000718,
+    "forward": 112.04932540643495
+  },
+  {
+    "split": "new",
+    "name": "L0-A",
+    "mode": "M0",
+    "score": 47.82,
+    "episodes": 100,
+    "steps": 84770,
+    "seconds": 7.2175046999473125,
+    "forward": 4.1504024979658425
+  },
+  {
+    "split": "new",
+    "name": "L0-B",
+    "mode": "M0",
+    "score": 49.64,
+    "episodes": 100,
+    "steps": 87656,
+    "seconds": 6.944190799957141,
+    "forward": 4.164310498628765
+  },
+  {
+    "split": "new",
+    "name": "L0-C",
+    "mode": "M0",
+    "score": 57.52,
+    "episodes": 100,
+    "steps": 106608,
+    "seconds": 9.008166899904609,
+    "forward": 5.424730500089936
+  },
+  {
+    "split": "new",
+    "name": "L0-D",
+    "mode": "M0",
+    "score": 52.47,
+    "episodes": 100,
+    "steps": 98965,
+    "seconds": 7.942270700004883,
+    "forward": 4.690089698880911
+  },
+  {
+    "split": "new",
+    "name": "L0-E",
+    "mode": "M0",
+    "score": 55.24,
+    "episodes": 100,
+    "steps": 101745,
+    "seconds": 8.350579099962488,
+    "forward": 4.934201998868957
+  },
+  {
+    "split": "new",
+    "name": "L1-A",
+    "mode": "M0",
+    "score": 51.84,
+    "episodes": 100,
+    "steps": 96866,
+    "seconds": 8.728236600058153,
+    "forward": 5.3102721008472145
+  },
+  {
+    "split": "new",
+    "name": "L1-B",
+    "mode": "M0",
+    "score": 52.16,
+    "episodes": 100,
+    "steps": 93072,
+    "seconds": 7.291036399896257,
+    "forward": 4.222935301368125
+  },
+  {
+    "split": "new",
+    "name": "L1-C",
+    "mode": "M0",
+    "score": 57.73,
+    "episodes": 100,
+    "steps": 106493,
+    "seconds": 8.974025600007735,
+    "forward": 5.470555998035707
+  },
+  {
+    "split": "new",
+    "name": "L1-D",
+    "mode": "M0",
+    "score": 54.63,
+    "episodes": 100,
+    "steps": 101772,
+    "seconds": 9.283636700012721,
+    "forward": 5.536420401767828
+  },
+  {
+    "split": "new",
+    "name": "L1-E",
+    "mode": "M0",
+    "score": 57.35,
+    "episodes": 100,
+    "steps": 103891,
+    "seconds": 9.296888699987903,
+    "forward": 5.640801601926796
+  },
+  {
+    "split": "new",
+    "name": "L2-A",
+    "mode": "M0",
+    "score": 47.88,
+    "episodes": 100,
+    "steps": 84811,
+    "seconds": 6.8290141999023035,
+    "forward": 4.110219298163429
+  },
+  {
+    "split": "new",
+    "name": "L2-B",
+    "mode": "M0",
+    "score": 51.63,
+    "episodes": 100,
+    "steps": 91118,
+    "seconds": 7.494515300029889,
+    "forward": 4.480977102415636
+  },
+  {
+    "split": "new",
+    "name": "L2-C",
+    "mode": "M0",
+    "score": 56.58,
+    "episodes": 100,
+    "steps": 103392,
+    "seconds": 8.734632699983194,
+    "forward": 5.285368300275877
+  },
+  {
+    "split": "new",
+    "name": "L2-D",
+    "mode": "M0",
+    "score": 54.86,
+    "episodes": 100,
+    "steps": 102232,
+    "seconds": 8.90586510009598,
+    "forward": 5.389129702816717
+  },
+  {
+    "split": "new",
+    "name": "L2-E",
+    "mode": "M0",
+    "score": 54.3,
+    "episodes": 100,
+    "steps": 96588,
+    "seconds": 8.477273799944669,
+    "forward": 5.22591379575897
+  },
+  {
+    "split": "new",
+    "name": "L3-A",
+    "mode": "M0",
+    "score": 43.55,
+    "episodes": 100,
+    "steps": 78341,
+    "seconds": 6.727747899945825,
+    "forward": 4.059978899080306
+  },
+  {
+    "split": "new",
+    "name": "L3-B",
+    "mode": "M0",
+    "score": 51.09,
+    "episodes": 100,
+    "steps": 94095,
+    "seconds": 7.243709400063381,
+    "forward": 4.190184498322196
+  },
+  {
+    "split": "new",
+    "name": "L3-C",
+    "mode": "M0",
+    "score": 56.8,
+    "episodes": 100,
+    "steps": 105330,
+    "seconds": 8.260574100073427,
+    "forward": 4.99082069832366
+  },
+  {
+    "split": "new",
+    "name": "L3-D",
+    "mode": "M0",
+    "score": 52.81,
+    "episodes": 100,
+    "steps": 99244,
+    "seconds": 7.998896199977025,
+    "forward": 4.765352203859948
+  },
+  {
+    "split": "new",
+    "name": "L3-E",
+    "mode": "M0",
+    "score": 54.48,
+    "episodes": 100,
+    "steps": 98300,
+    "seconds": 8.413691699970514,
+    "forward": 5.082818100461736
+  }
+]

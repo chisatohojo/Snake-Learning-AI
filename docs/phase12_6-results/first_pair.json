@@ -1,0 +1,82 @@
+[
+  {
+    "name": "L2-A",
+    "reference": "L0-A",
+    "model": "83cc2553b03e866200dfce19562d3b4588a0744628f92e12d08780456bbb86d4",
+    "draws": "f5edcaa1d1944e289d721d731186bce1d604af3124c295857f1d70c01cef9986",
+    "adam": true,
+    "random": true
+  },
+  {
+    "name": "L3-A",
+    "reference": "L1-A",
+    "model": "87185643c7aae9b5c8d02684489179b7f6661cf44a45cb5deeef99f0b06e8f80",
+    "draws": "38134de1a2886491f9dd49070e8cc2ae5177d7c60f6f50d82005d07047bfa675",
+    "adam": true,
+    "random": true
+  },
+  {
+    "name": "L2-B",
+    "reference": "L0-B",
+    "model": "a12bb034411760390aa00a662c2cd2049935429fd063acbaa6fe3dd31f788235",
+    "draws": "510e8c66377d59e9d9d27ee76aadee6c376c42f149611c1e3d506f15faf6aad4",
+    "adam": true,
+    "random": true
+  },
+  {
+    "name": "L3-B",
+    "reference": "L1-B",
+    "model": "d5e90a0ce4aa8f517c758ecffdf74266165a15a67b1d06fbd55fda868bc2e4e1",
+    "draws": "7749ca3d660a921afb99d72369f874c93dd31576abbd486483d3d2adf0f35515",
+    "adam": true,
+    "random": true
+  },
+  {
+    "name": "L2-C",
+    "reference": "L0-C",
+    "model": "5f6174143b3d787abc5bf2a30d2a39cf0463b04b770ac39d8e0364789e63065c",
+    "draws": "481541ece5f1e1340072b9c364a7cebd802d8a263567ea1e96ffa2fdb6cd41d3",
+    "adam": true,
+    "random": true
+  },
+  {
+    "name": "L3-C",
+    "reference": "L1-C",
+    "model": "27c78a0388e05562a77fb2f16c74588394abe8185fe20fa067620495e529c881",
+    "draws": "9d028e6c1bd9f080c9e274d0c502f1680cd133457ec6ddcb6666e13d9bb6a11c",
+    "adam": true,
+    "random": true
+  },
+  {
+    "name": "L2-D",
+    "reference": "L0-D",
+    "model": "f5c8eca50a0170a21ed9f5d3ed1899c63ddba0d5fe7f7ec9e20767749c4a7154",
+    "draws": "77115f8ee09951bd1b956d6e9342d2bad07c619f30b3c8e4898a96b801a16548",
+    "adam": true,
+    "random": true
+  },
+  {
+    "name": "L3-D",
+    "reference": "L1-D",
+    "model": "1e7e344fc570ed1174e9d961f64327ce8c3e2166086e2fc7f8a081d8c9b7df9b",
+    "draws": "9e48a73f8d43e76db90b33800f063419ea6da002055cf4092be61d11cac19c84",
+    "adam": true,
+    "random": true
+  },
+  {
+    "name": "L2-E",
+    "reference": "L0-E",
+    "model": "0cc6ad327f56a3ce34e028e79bcd620b429fe543f6583dc2e9c41f7bc355757f",
+    "draws": "0a21e9e61695b2f410c81fafe8c002b47a2ec59e6901e804e7af2328b974b63c",
+    "adam": true,
+    "random": true
+  },
+  {
+    "name": "L3-E",
+    "reference": "L1-E",
+    "model": "67810da0a8d66a8b6ec10c7c89631dac4d304c5872f94b94867a8844b3f0de79",
+    "draws": "0e4e3192c6539964de6cf1a82be4660300ba3c6ae6494168360b801ee01b2215",
+    "adam": true,
+    "random": true
+  }
+]

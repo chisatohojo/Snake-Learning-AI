@@ -1,0 +1,128 @@
+[
+  {
+    "trial": "D",
+    "seed": 2000073,
+    "scores": [
+      12,
+      37,
+      12,
+      79
+    ],
+    "change": 67,
+    "wall": true,
+    "example": "L3 \u5bfe L0 \u6539\u5584",
+    "public": true
+  },
+  {
+    "trial": "C",
+    "seed": 2000008,
+    "scores": [
+      93,
+      77,
+      75,
+      4
+    ],
+    "change": -89,
+    "wall": false,
+    "example": "L3 \u5bfe L0 \u4f4e\u4e0b",
+    "public": true
+  },
+  {
+    "trial": "C",
+    "seed": 2000057,
+    "scores": [
+      85,
+      120,
+      87,
+      75
+    ],
+    "change": -10,
+    "wall": true,
+    "example": "\u56fa\u5b9a M0 \u6700\u9ad8\u70b9",
+    "public": true
+  },
+  {
+    "trial": "C",
+    "seed": 2000038,
+    "scores": [
+      56,
+      56,
+      0,
+      69
+    ],
+    "change": 13,
+    "wall": true,
+    "example": "\u58c1\u885d\u7a81",
+    "public": true
+  },
+  {
+    "trial": "A",
+    "seed": 2000000,
+    "scores": [
+      52,
+      62,
+      43,
+      32
+    ],
+    "change": -20,
+    "wall": false,
+    "example": "M2 \u5236\u8987",
+    "public": true
+  },
+  {
+    "trial": "B",
+    "seed": 2000000,
+    "scores": [
+      46,
+      39,
+      31,
+      78
+    ],
+    "change": 32,
+    "wall": false,
+    "example": "M2 \u5236\u8987",
+    "public": false
+  },
+  {
+    "trial": "C",
+    "seed": 2000001,
+    "scores": [
+      58,
+      46,
+      53,
+      61
+    ],
+    "change": 3,
+    "wall": false,
+    "example": "M2 \u5236\u8987",
+    "public": false
+  },
+  {
+    "trial": "D",
+    "seed": 2000012,
+    "scores": [
+      26,
+      42,
+      62,
+      19
+    ],
+    "change": -7,
+    "wall": false,
+    "example": "M2 \u5236\u8987",
+    "public": false
+  },
+  {
+    "trial": "E",
+    "seed": 2000000,
+    "scores": [
+      56,
+      46,
+      56,
+      48
+    ],
+    "change": -8,
+    "wall": false,
+    "example": "M2 \u5236\u8987",
+    "public": false
+  }
+]

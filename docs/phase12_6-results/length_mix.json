@@ -1,0 +1,1802 @@
+[
+  {
+    "name": "L0-A",
+    "round": 1,
+    "band": 3,
+    "n": 19428
+  },
+  {
+    "name": "L0-A",
+    "round": 1,
+    "band": 30,
+    "n": 4288
+  },
+  {
+    "name": "L0-A",
+    "round": 1,
+    "band": 40,
+    "n": 6749
+  },
+  {
+    "name": "L0-A",
+    "round": 1,
+    "band": 60,
+    "n": 2168
+  },
+  {
+    "name": "L0-A",
+    "round": 1,
+    "band": 80,
+    "n": 135
+  },
+  {
+    "name": "L1-A",
+    "round": 1,
+    "band": 3,
+    "n": 38877
+  },
+  {
+    "name": "L1-A",
+    "round": 1,
+    "band": 30,
+    "n": 8575
+  },
+  {
+    "name": "L1-A",
+    "round": 1,
+    "band": 40,
+    "n": 13505
+  },
+  {
+    "name": "L1-A",
+    "round": 1,
+    "band": 60,
+    "n": 4310
+  },
+  {
+    "name": "L1-A",
+    "round": 1,
+    "band": 80,
+    "n": 269
+  },
+  {
+    "name": "L2-A",
+    "round": 1,
+    "band": 3,
+    "n": 19428
+  },
+  {
+    "name": "L2-A",
+    "round": 1,
+    "band": 30,
+    "n": 4288
+  },
+  {
+    "name": "L2-A",
+    "round": 1,
+    "band": 40,
+    "n": 6749
+  },
+  {
+    "name": "L2-A",
+    "round": 1,
+    "band": 60,
+    "n": 2168
+  },
+  {
+    "name": "L2-A",
+    "round": 1,
+    "band": 80,
+    "n": 135
+  },
+  {
+    "name": "L3-A",
+    "round": 1,
+    "band": 3,
+    "n": 38877
+  },
+  {
+    "name": "L3-A",
+    "round": 1,
+    "band": 30,
+    "n": 8575
+  },
+  {
+    "name": "L3-A",
+    "round": 1,
+    "band": 40,
+    "n": 13505
+  },
+  {
+    "name": "L3-A",
+    "round": 1,
+    "band": 60,
+    "n": 4310
+  },
+  {
+    "name": "L3-A",
+    "round": 1,
+    "band": 80,
+    "n": 269
+  },
+  {
+    "name": "L0-A",
+    "round": 2,
+    "band": 3,
+    "n": 18673
+  },
+  {
+    "name": "L0-A",
+    "round": 2,
+    "band": 30,
+    "n": 4543
+  },
+  {
+    "name": "L0-A",
+    "round": 2,
+    "band": 40,
+    "n": 7150
+  },
+  {
+    "name": "L0-A",
+    "round": 2,
+    "band": 60,
+    "n": 2228
+  },
+  {
+    "name": "L0-A",
+    "round": 2,
+    "band": 80,
+    "n": 174
+  },
+  {
+    "name": "L1-A",
+    "round": 2,
+    "band": 3,
+    "n": 37356
+  },
+  {
+    "name": "L1-A",
+    "round": 2,
+    "band": 30,
+    "n": 9033
+  },
+  {
+    "name": "L1-A",
+    "round": 2,
+    "band": 40,
+    "n": 14200
+  },
+  {
+    "name": "L1-A",
+    "round": 2,
+    "band": 60,
+    "n": 4594
+  },
+  {
+    "name": "L1-A",
+    "round": 2,
+    "band": 80,
+    "n": 353
+  },
+  {
+    "name": "L2-A",
+    "round": 2,
+    "band": 3,
+    "n": 18239
+  },
+  {
+    "name": "L2-A",
+    "round": 2,
+    "band": 30,
+    "n": 4645
+  },
+  {
+    "name": "L2-A",
+    "round": 2,
+    "band": 40,
+    "n": 7324
+  },
+  {
+    "name": "L2-A",
+    "round": 2,
+    "band": 60,
+    "n": 2351
+  },
+  {
+    "name": "L2-A",
+    "round": 2,
+    "band": 80,
+    "n": 209
+  },
+  {
+    "name": "L3-A",
+    "round": 2,
+    "band": 3,
+    "n": 36554
+  },
+  {
+    "name": "L3-A",
+    "round": 2,
+    "band": 30,
+    "n": 9286
+  },
+  {
+    "name": "L3-A",
+    "round": 2,
+    "band": 40,
+    "n": 14573
+  },
+  {
+    "name": "L3-A",
+    "round": 2,
+    "band": 60,
+    "n": 4714
+  },
+  {
+    "name": "L3-A",
+    "round": 2,
+    "band": 80,
+    "n": 409
+  },
+  {
+    "name": "L0-A",
+    "round": 3,
+    "band": 3,
+    "n": 18397
+  },
+  {
+    "name": "L0-A",
+    "round": 3,
+    "band": 30,
+    "n": 4682
+  },
+  {
+    "name": "L0-A",
+    "round": 3,
+    "band": 40,
+    "n": 7153
+  },
+  {
+    "name": "L0-A",
+    "round": 3,
+    "band": 60,
+    "n": 2341
+  },
+  {
+    "name": "L0-A",
+    "round": 3,
+    "band": 80,
+    "n": 195
+  },
+  {
+    "name": "L1-A",
+    "round": 3,
+    "band": 3,
+    "n": 36755
+  },
+  {
+    "name": "L1-A",
+    "round": 3,
+    "band": 30,
+    "n": 9462
+  },
+  {
+    "name": "L1-A",
+    "round": 3,
+    "band": 40,
+    "n": 14325
+  },
+  {
+    "name": "L1-A",
+    "round": 3,
+    "band": 60,
+    "n": 4643
+  },
+  {
+    "name": "L1-A",
+    "round": 3,
+    "band": 80,
+    "n": 351
+  },
+  {
+    "name": "L2-A",
+    "round": 3,
+    "band": 3,
+    "n": 17989
+  },
+  {
+    "name": "L2-A",
+    "round": 3,
+    "band": 30,
+    "n": 4920
+  },
+  {
+    "name": "L2-A",
+    "round": 3,
+    "band": 40,
+    "n": 7395
+  },
+  {
+    "name": "L2-A",
+    "round": 3,
+    "band": 60,
+    "n": 2279
+  },
+  {
+    "name": "L2-A",
+    "round": 3,
+    "band": 80,
+    "n": 185
+  },
+  {
+    "name": "L3-A",
+    "round": 3,
+    "band": 3,
+    "n": 36072
+  },
+  {
+    "name": "L3-A",
+    "round": 3,
+    "band": 30,
+    "n": 9829
+  },
+  {
+    "name": "L3-A",
+    "round": 3,
+    "band": 40,
+    "n": 14684
+  },
+  {
+    "name": "L3-A",
+    "round": 3,
+    "band": 60,
+    "n": 4587
+  },
+  {
+    "name": "L3-A",
+    "round": 3,
+    "band": 80,
+    "n": 364
+  },
+  {
+    "name": "L0-B",
+    "round": 1,
+    "band": 3,
+    "n": 16717
+  },
+  {
+    "name": "L0-B",
+    "round": 1,
+    "band": 30,
+    "n": 4688
+  },
+  {
+    "name": "L0-B",
+    "round": 1,
+    "band": 40,
+    "n": 8374
+  },
+  {
+    "name": "L0-B",
+    "round": 1,
+    "band": 60,
+    "n": 2802
+  },
+  {
+    "name": "L0-B",
+    "round": 1,
+    "band": 80,
+    "n": 187
+  },
+  {
+    "name": "L1-B",
+    "round": 1,
+    "band": 3,
+    "n": 33454
+  },
+  {
+    "name": "L1-B",
+    "round": 1,
+    "band": 30,
+    "n": 9342
+  },
+  {
+    "name": "L1-B",
+    "round": 1,
+    "band": 40,
+    "n": 16798
+  },
+  {
+    "name": "L1-B",
+    "round": 1,
+    "band": 60,
+    "n": 5578
+  },
+  {
+    "name": "L1-B",
+    "round": 1,
+    "band": 80,
+    "n": 364
+  },
+  {
+    "name": "L2-B",
+    "round": 1,
+    "band": 3,
+    "n": 16717
+  },
+  {
+    "name": "L2-B",
+    "round": 1,
+    "band": 30,
+    "n": 4688
+  },
+  {
+    "name": "L2-B",
+    "round": 1,
+    "band": 40,
+    "n": 8374
+  },
+  {
+    "name": "L2-B",
+    "round": 1,
+    "band": 60,
+    "n": 2802
+  },
+  {
+    "name": "L2-B",
+    "round": 1,
+    "band": 80,
+    "n": 187
+  },
+  {
+    "name": "L3-B",
+    "round": 1,
+    "band": 3,
+    "n": 33454
+  },
+  {
+    "name": "L3-B",
+    "round": 1,
+    "band": 30,
+    "n": 9342
+  },
+  {
+    "name": "L3-B",
+    "round": 1,
+    "band": 40,
+    "n": 16798
+  },
+  {
+    "name": "L3-B",
+    "round": 1,
+    "band": 60,
+    "n": 5578
+  },
+  {
+    "name": "L3-B",
+    "round": 1,
+    "band": 80,
+    "n": 364
+  },
+  {
+    "name": "L0-B",
+    "round": 2,
+    "band": 3,
+    "n": 15941
+  },
+  {
+    "name": "L0-B",
+    "round": 2,
+    "band": 30,
+    "n": 4836
+  },
+  {
+    "name": "L0-B",
+    "round": 2,
+    "band": 40,
+    "n": 8477
+  },
+  {
+    "name": "L0-B",
+    "round": 2,
+    "band": 60,
+    "n": 3205
+  },
+  {
+    "name": "L0-B",
+    "round": 2,
+    "band": 80,
+    "n": 309
+  },
+  {
+    "name": "L1-B",
+    "round": 2,
+    "band": 3,
+    "n": 31997
+  },
+  {
+    "name": "L1-B",
+    "round": 2,
+    "band": 30,
+    "n": 9773
+  },
+  {
+    "name": "L1-B",
+    "round": 2,
+    "band": 40,
+    "n": 16791
+  },
+  {
+    "name": "L1-B",
+    "round": 2,
+    "band": 60,
+    "n": 6339
+  },
+  {
+    "name": "L1-B",
+    "round": 2,
+    "band": 80,
+    "n": 636
+  },
+  {
+    "name": "L2-B",
+    "round": 2,
+    "band": 3,
+    "n": 15526
+  },
+  {
+    "name": "L2-B",
+    "round": 2,
+    "band": 30,
+    "n": 5033
+  },
+  {
+    "name": "L2-B",
+    "round": 2,
+    "band": 40,
+    "n": 8402
+  },
+  {
+    "name": "L2-B",
+    "round": 2,
+    "band": 60,
+    "n": 3408
+  },
+  {
+    "name": "L2-B",
+    "round": 2,
+    "band": 80,
+    "n": 399
+  },
+  {
+    "name": "L3-B",
+    "round": 2,
+    "band": 3,
+    "n": 31265
+  },
+  {
+    "name": "L3-B",
+    "round": 2,
+    "band": 30,
+    "n": 10016
+  },
+  {
+    "name": "L3-B",
+    "round": 2,
+    "band": 40,
+    "n": 16722
+  },
+  {
+    "name": "L3-B",
+    "round": 2,
+    "band": 60,
+    "n": 6761
+  },
+  {
+    "name": "L3-B",
+    "round": 2,
+    "band": 80,
+    "n": 772
+  },
+  {
+    "name": "L0-B",
+    "round": 3,
+    "band": 3,
+    "n": 17241
+  },
+  {
+    "name": "L0-B",
+    "round": 3,
+    "band": 30,
+    "n": 4839
+  },
+  {
+    "name": "L0-B",
+    "round": 3,
+    "band": 40,
+    "n": 7777
+  },
+  {
+    "name": "L0-B",
+    "round": 3,
+    "band": 60,
+    "n": 2664
+  },
+  {
+    "name": "L0-B",
+    "round": 3,
+    "band": 80,
+    "n": 247
+  },
+  {
+    "name": "L1-B",
+    "round": 3,
+    "band": 3,
+    "n": 34387
+  },
+  {
+    "name": "L1-B",
+    "round": 3,
+    "band": 30,
+    "n": 9637
+  },
+  {
+    "name": "L1-B",
+    "round": 3,
+    "band": 40,
+    "n": 15633
+  },
+  {
+    "name": "L1-B",
+    "round": 3,
+    "band": 60,
+    "n": 5393
+  },
+  {
+    "name": "L1-B",
+    "round": 3,
+    "band": 80,
+    "n": 486
+  },
+  {
+    "name": "L2-B",
+    "round": 3,
+    "band": 3,
+    "n": 18436
+  },
+  {
+    "name": "L2-B",
+    "round": 3,
+    "band": 30,
+    "n": 4868
+  },
+  {
+    "name": "L2-B",
+    "round": 3,
+    "band": 40,
+    "n": 7163
+  },
+  {
+    "name": "L2-B",
+    "round": 3,
+    "band": 60,
+    "n": 2144
+  },
+  {
+    "name": "L2-B",
+    "round": 3,
+    "band": 80,
+    "n": 157
+  },
+  {
+    "name": "L3-B",
+    "round": 3,
+    "band": 3,
+    "n": 36961
+  },
+  {
+    "name": "L3-B",
+    "round": 3,
+    "band": 30,
+    "n": 9690
+  },
+  {
+    "name": "L3-B",
+    "round": 3,
+    "band": 40,
+    "n": 14326
+  },
+  {
+    "name": "L3-B",
+    "round": 3,
+    "band": 60,
+    "n": 4230
+  },
+  {
+    "name": "L3-B",
+    "round": 3,
+    "band": 80,
+    "n": 329
+  },
+  {
+    "name": "L0-C",
+    "round": 1,
+    "band": 3,
+    "n": 15942
+  },
+  {
+    "name": "L0-C",
+    "round": 1,
+    "band": 30,
+    "n": 4879
+  },
+  {
+    "name": "L0-C",
+    "round": 1,
+    "band": 40,
+    "n": 8526
+  },
+  {
+    "name": "L0-C",
+    "round": 1,
+    "band": 60,
+    "n": 3084
+  },
+  {
+    "name": "L0-C",
+    "round": 1,
+    "band": 80,
+    "n": 337
+  },
+  {
+    "name": "L1-C",
+    "round": 1,
+    "band": 3,
+    "n": 31865
+  },
+  {
+    "name": "L1-C",
+    "round": 1,
+    "band": 30,
+    "n": 9736
+  },
+  {
+    "name": "L1-C",
+    "round": 1,
+    "band": 40,
+    "n": 17091
+  },
+  {
+    "name": "L1-C",
+    "round": 1,
+    "band": 60,
+    "n": 6177
+  },
+  {
+    "name": "L1-C",
+    "round": 1,
+    "band": 80,
+    "n": 667
+  },
+  {
+    "name": "L2-C",
+    "round": 1,
+    "band": 3,
+    "n": 15942
+  },
+  {
+    "name": "L2-C",
+    "round": 1,
+    "band": 30,
+    "n": 4879
+  },
+  {
+    "name": "L2-C",
+    "round": 1,
+    "band": 40,
+    "n": 8526
+  },
+  {
+    "name": "L2-C",
+    "round": 1,
+    "band": 60,
+    "n": 3084
+  },
+  {
+    "name": "L2-C",
+    "round": 1,
+    "band": 80,
+    "n": 337
+  },
+  {
+    "name": "L3-C",
+    "round": 1,
+    "band": 3,
+    "n": 31865
+  },
+  {
+    "name": "L3-C",
+    "round": 1,
+    "band": 30,
+    "n": 9736
+  },
+  {
+    "name": "L3-C",
+    "round": 1,
+    "band": 40,
+    "n": 17091
+  },
+  {
+    "name": "L3-C",
+    "round": 1,
+    "band": 60,
+    "n": 6177
+  },
+  {
+    "name": "L3-C",
+    "round": 1,
+    "band": 80,
+    "n": 667
+  },
+  {
+    "name": "L0-C",
+    "round": 2,
+    "band": 3,
+    "n": 16148
+  },
+  {
+    "name": "L0-C",
+    "round": 2,
+    "band": 30,
+    "n": 4923
+  },
+  {
+    "name": "L0-C",
+    "round": 2,
+    "band": 40,
+    "n": 8437
+  },
+  {
+    "name": "L0-C",
+    "round": 2,
+    "band": 60,
+    "n": 2941
+  },
+  {
+    "name": "L0-C",
+    "round": 2,
+    "band": 80,
+    "n": 319
+  },
+  {
+    "name": "L1-C",
+    "round": 2,
+    "band": 3,
+    "n": 32383
+  },
+  {
+    "name": "L1-C",
+    "round": 2,
+    "band": 30,
+    "n": 9887
+  },
+  {
+    "name": "L1-C",
+    "round": 2,
+    "band": 40,
+    "n": 16732
+  },
+  {
+    "name": "L1-C",
+    "round": 2,
+    "band": 60,
+    "n": 5964
+  },
+  {
+    "name": "L1-C",
+    "round": 2,
+    "band": 80,
+    "n": 570
+  },
+  {
+    "name": "L2-C",
+    "round": 2,
+    "band": 3,
+    "n": 16326
+  },
+  {
+    "name": "L2-C",
+    "round": 2,
+    "band": 30,
+    "n": 4955
+  },
+  {
+    "name": "L2-C",
+    "round": 2,
+    "band": 40,
+    "n": 8306
+  },
+  {
+    "name": "L2-C",
+    "round": 2,
+    "band": 60,
+    "n": 2925
+  },
+  {
+    "name": "L2-C",
+    "round": 2,
+    "band": 80,
+    "n": 256
+  },
+  {
+    "name": "L3-C",
+    "round": 2,
+    "band": 3,
+    "n": 32696
+  },
+  {
+    "name": "L3-C",
+    "round": 2,
+    "band": 30,
+    "n": 9915
+  },
+  {
+    "name": "L3-C",
+    "round": 2,
+    "band": 40,
+    "n": 16580
+  },
+  {
+    "name": "L3-C",
+    "round": 2,
+    "band": 60,
+    "n": 5823
+  },
+  {
+    "name": "L3-C",
+    "round": 2,
+    "band": 80,
+    "n": 522
+  },
+  {
+    "name": "L0-C",
+    "round": 3,
+    "band": 3,
+    "n": 15664
+  },
+  {
+    "name": "L0-C",
+    "round": 3,
+    "band": 30,
+    "n": 4868
+  },
+  {
+    "name": "L0-C",
+    "round": 3,
+    "band": 40,
+    "n": 8629
+  },
+  {
+    "name": "L0-C",
+    "round": 3,
+    "band": 60,
+    "n": 3267
+  },
+  {
+    "name": "L0-C",
+    "round": 3,
+    "band": 80,
+    "n": 340
+  },
+  {
+    "name": "L1-C",
+    "round": 3,
+    "band": 3,
+    "n": 31364
+  },
+  {
+    "name": "L1-C",
+    "round": 3,
+    "band": 30,
+    "n": 9700
+  },
+  {
+    "name": "L1-C",
+    "round": 3,
+    "band": 40,
+    "n": 17222
+  },
+  {
+    "name": "L1-C",
+    "round": 3,
+    "band": 60,
+    "n": 6604
+  },
+  {
+    "name": "L1-C",
+    "round": 3,
+    "band": 80,
+    "n": 646
+  },
+  {
+    "name": "L2-C",
+    "round": 3,
+    "band": 3,
+    "n": 15013
+  },
+  {
+    "name": "L2-C",
+    "round": 3,
+    "band": 30,
+    "n": 4692
+  },
+  {
+    "name": "L2-C",
+    "round": 3,
+    "band": 40,
+    "n": 9001
+  },
+  {
+    "name": "L2-C",
+    "round": 3,
+    "band": 60,
+    "n": 3703
+  },
+  {
+    "name": "L2-C",
+    "round": 3,
+    "band": 80,
+    "n": 359
+  },
+  {
+    "name": "L3-C",
+    "round": 3,
+    "band": 3,
+    "n": 30098
+  },
+  {
+    "name": "L3-C",
+    "round": 3,
+    "band": 30,
+    "n": 9414
+  },
+  {
+    "name": "L3-C",
+    "round": 3,
+    "band": 40,
+    "n": 17930
+  },
+  {
+    "name": "L3-C",
+    "round": 3,
+    "band": 60,
+    "n": 7388
+  },
+  {
+    "name": "L3-C",
+    "round": 3,
+    "band": 80,
+    "n": 706
+  },
+  {
+    "name": "L0-D",
+    "round": 1,
+    "band": 3,
+    "n": 16143
+  },
+  {
+    "name": "L0-D",
+    "round": 1,
+    "band": 30,
+    "n": 4778
+  },
+  {
+    "name": "L0-D",
+    "round": 1,
+    "band": 40,
+    "n": 8546
+  },
+  {
+    "name": "L0-D",
+    "round": 1,
+    "band": 60,
+    "n": 3010
+  },
+  {
+    "name": "L0-D",
+    "round": 1,
+    "band": 80,
+    "n": 291
+  },
+  {
+    "name": "L1-D",
+    "round": 1,
+    "band": 3,
+    "n": 32291
+  },
+  {
+    "name": "L1-D",
+    "round": 1,
+    "band": 30,
+    "n": 9581
+  },
+  {
+    "name": "L1-D",
+    "round": 1,
+    "band": 40,
+    "n": 17094
+  },
+  {
+    "name": "L1-D",
+    "round": 1,
+    "band": 60,
+    "n": 6006
+  },
+  {
+    "name": "L1-D",
+    "round": 1,
+    "band": 80,
+    "n": 564
+  },
+  {
+    "name": "L2-D",
+    "round": 1,
+    "band": 3,
+    "n": 16143
+  },
+  {
+    "name": "L2-D",
+    "round": 1,
+    "band": 30,
+    "n": 4778
+  },
+  {
+    "name": "L2-D",
+    "round": 1,
+    "band": 40,
+    "n": 8546
+  },
+  {
+    "name": "L2-D",
+    "round": 1,
+    "band": 60,
+    "n": 3010
+  },
+  {
+    "name": "L2-D",
+    "round": 1,
+    "band": 80,
+    "n": 291
+  },
+  {
+    "name": "L3-D",
+    "round": 1,
+    "band": 3,
+    "n": 32291
+  },
+  {
+    "name": "L3-D",
+    "round": 1,
+    "band": 30,
+    "n": 9581
+  },
+  {
+    "name": "L3-D",
+    "round": 1,
+    "band": 40,
+    "n": 17094
+  },
+  {
+    "name": "L3-D",
+    "round": 1,
+    "band": 60,
+    "n": 6006
+  },
+  {
+    "name": "L3-D",
+    "round": 1,
+    "band": 80,
+    "n": 564
+  },
+  {
+    "name": "L0-D",
+    "round": 2,
+    "band": 3,
+    "n": 15930
+  },
+  {
+    "name": "L0-D",
+    "round": 2,
+    "band": 30,
+    "n": 4910
+  },
+  {
+    "name": "L0-D",
+    "round": 2,
+    "band": 40,
+    "n": 8482
+  },
+  {
+    "name": "L0-D",
+    "round": 2,
+    "band": 60,
+    "n": 3161
+  },
+  {
+    "name": "L0-D",
+    "round": 2,
+    "band": 80,
+    "n": 285
+  },
+  {
+    "name": "L1-D",
+    "round": 2,
+    "band": 3,
+    "n": 31796
+  },
+  {
+    "name": "L1-D",
+    "round": 2,
+    "band": 30,
+    "n": 9900
+  },
+  {
+    "name": "L1-D",
+    "round": 2,
+    "band": 40,
+    "n": 17105
+  },
+  {
+    "name": "L1-D",
+    "round": 2,
+    "band": 60,
+    "n": 6186
+  },
+  {
+    "name": "L1-D",
+    "round": 2,
+    "band": 80,
+    "n": 549
+  },
+  {
+    "name": "L2-D",
+    "round": 2,
+    "band": 3,
+    "n": 15767
+  },
+  {
+    "name": "L2-D",
+    "round": 2,
+    "band": 30,
+    "n": 5036
+  },
+  {
+    "name": "L2-D",
+    "round": 2,
+    "band": 40,
+    "n": 8508
+  },
+  {
+    "name": "L2-D",
+    "round": 2,
+    "band": 60,
+    "n": 3180
+  },
+  {
+    "name": "L2-D",
+    "round": 2,
+    "band": 80,
+    "n": 277
+  },
+  {
+    "name": "L3-D",
+    "round": 2,
+    "band": 3,
+    "n": 31698
+  },
+  {
+    "name": "L3-D",
+    "round": 2,
+    "band": 30,
+    "n": 10047
+  },
+  {
+    "name": "L3-D",
+    "round": 2,
+    "band": 40,
+    "n": 16964
+  },
+  {
+    "name": "L3-D",
+    "round": 2,
+    "band": 60,
+    "n": 6280
+  },
+  {
+    "name": "L3-D",
+    "round": 2,
+    "band": 80,
+    "n": 547
+  },
+  {
+    "name": "L0-D",
+    "round": 3,
+    "band": 3,
+    "n": 15671
+  },
+  {
+    "name": "L0-D",
+    "round": 3,
+    "band": 30,
+    "n": 4885
+  },
+  {
+    "name": "L0-D",
+    "round": 3,
+    "band": 40,
+    "n": 8610
+  },
+  {
+    "name": "L0-D",
+    "round": 3,
+    "band": 60,
+    "n": 3260
+  },
+  {
+    "name": "L0-D",
+    "round": 3,
+    "band": 80,
+    "n": 342
+  },
+  {
+    "name": "L1-D",
+    "round": 3,
+    "band": 3,
+    "n": 31497
+  },
+  {
+    "name": "L1-D",
+    "round": 3,
+    "band": 30,
+    "n": 9847
+  },
+  {
+    "name": "L1-D",
+    "round": 3,
+    "band": 40,
+    "n": 16991
+  },
+  {
+    "name": "L1-D",
+    "round": 3,
+    "band": 60,
+    "n": 6536
+  },
+  {
+    "name": "L1-D",
+    "round": 3,
+    "band": 80,
+    "n": 665
+  },
+  {
+    "name": "L2-D",
+    "round": 3,
+    "band": 3,
+    "n": 15585
+  },
+  {
+    "name": "L2-D",
+    "round": 3,
+    "band": 30,
+    "n": 4832
+  },
+  {
+    "name": "L2-D",
+    "round": 3,
+    "band": 40,
+    "n": 8414
+  },
+  {
+    "name": "L2-D",
+    "round": 3,
+    "band": 60,
+    "n": 3527
+  },
+  {
+    "name": "L2-D",
+    "round": 3,
+    "band": 80,
+    "n": 410
+  },
+  {
+    "name": "L3-D",
+    "round": 3,
+    "band": 3,
+    "n": 31156
+  },
+  {
+    "name": "L3-D",
+    "round": 3,
+    "band": 30,
+    "n": 9687
+  },
+  {
+    "name": "L3-D",
+    "round": 3,
+    "band": 40,
+    "n": 16841
+  },
+  {
+    "name": "L3-D",
+    "round": 3,
+    "band": 60,
+    "n": 7030
+  },
+  {
+    "name": "L3-D",
+    "round": 3,
+    "band": 80,
+    "n": 822
+  },
+  {
+    "name": "L0-E",
+    "round": 1,
+    "band": 3,
+    "n": 16230
+  },
+  {
+    "name": "L0-E",
+    "round": 1,
+    "band": 30,
+    "n": 4736
+  },
+  {
+    "name": "L0-E",
+    "round": 1,
+    "band": 40,
+    "n": 8133
+  },
+  {
+    "name": "L0-E",
+    "round": 1,
+    "band": 60,
+    "n": 3256
+  },
+  {
+    "name": "L0-E",
+    "round": 1,
+    "band": 80,
+    "n": 413
+  },
+  {
+    "name": "L1-E",
+    "round": 1,
+    "band": 3,
+    "n": 32467
+  },
+  {
+    "name": "L1-E",
+    "round": 1,
+    "band": 30,
+    "n": 9444
+  },
+  {
+    "name": "L1-E",
+    "round": 1,
+    "band": 40,
+    "n": 16320
+  },
+  {
+    "name": "L1-E",
+    "round": 1,
+    "band": 60,
+    "n": 6468
+  },
+  {
+    "name": "L1-E",
+    "round": 1,
+    "band": 80,
+    "n": 837
+  },
+  {
+    "name": "L2-E",
+    "round": 1,
+    "band": 3,
+    "n": 16230
+  },
+  {
+    "name": "L2-E",
+    "round": 1,
+    "band": 30,
+    "n": 4736
+  },
+  {
+    "name": "L2-E",
+    "round": 1,
+    "band": 40,
+    "n": 8133
+  },
+  {
+    "name": "L2-E",
+    "round": 1,
+    "band": 60,
+    "n": 3256
+  },
+  {
+    "name": "L2-E",
+    "round": 1,
+    "band": 80,
+    "n": 413
+  },
+  {
+    "name": "L3-E",
+    "round": 1,
+    "band": 3,
+    "n": 32467
+  },
+  {
+    "name": "L3-E",
+    "round": 1,
+    "band": 30,
+    "n": 9444
+  },
+  {
+    "name": "L3-E",
+    "round": 1,
+    "band": 40,
+    "n": 16320
+  },
+  {
+    "name": "L3-E",
+    "round": 1,
+    "band": 60,
+    "n": 6468
+  },
+  {
+    "name": "L3-E",
+    "round": 1,
+    "band": 80,
+    "n": 837
+  },
+  {
+    "name": "L0-E",
+    "round": 2,
+    "band": 3,
+    "n": 15301
+  },
+  {
+    "name": "L0-E",
+    "round": 2,
+    "band": 30,
+    "n": 4591
+  },
+  {
+    "name": "L0-E",
+    "round": 2,
+    "band": 40,
+    "n": 8440
+  },
+  {
+    "name": "L0-E",
+    "round": 2,
+    "band": 60,
+    "n": 3838
+  },
+  {
+    "name": "L0-E",
+    "round": 2,
+    "band": 80,
+    "n": 598
+  },
+  {
+    "name": "L1-E",
+    "round": 2,
+    "band": 3,
+    "n": 30807
+  },
+  {
+    "name": "L1-E",
+    "round": 2,
+    "band": 30,
+    "n": 9176
+  },
+  {
+    "name": "L1-E",
+    "round": 2,
+    "band": 40,
+    "n": 16699
+  },
+  {
+    "name": "L1-E",
+    "round": 2,
+    "band": 60,
+    "n": 7654
+  },
+  {
+    "name": "L1-E",
+    "round": 2,
+    "band": 80,
+    "n": 1200
+  },
+  {
+    "name": "L2-E",
+    "round": 2,
+    "band": 3,
+    "n": 15047
+  },
+  {
+    "name": "L2-E",
+    "round": 2,
+    "band": 30,
+    "n": 4579
+  },
+  {
+    "name": "L2-E",
+    "round": 2,
+    "band": 40,
+    "n": 8479
+  },
+  {
+    "name": "L2-E",
+    "round": 2,
+    "band": 60,
+    "n": 3980
+  },
+  {
+    "name": "L2-E",
+    "round": 2,
+    "band": 80,
+    "n": 683
+  },
+  {
+    "name": "L3-E",
+    "round": 2,
+    "band": 3,
+    "n": 30084
+  },
+  {
+    "name": "L3-E",
+    "round": 2,
+    "band": 30,
+    "n": 9108
+  },
+  {
+    "name": "L3-E",
+    "round": 2,
+    "band": 40,
+    "n": 16886
+  },
+  {
+    "name": "L3-E",
+    "round": 2,
+    "band": 60,
+    "n": 8091
+  },
+  {
+    "name": "L3-E",
+    "round": 2,
+    "band": 80,
+    "n": 1367
+  },
+  {
+    "name": "L0-E",
+    "round": 3,
+    "band": 3,
+    "n": 14933
+  },
+  {
+    "name": "L0-E",
+    "round": 3,
+    "band": 30,
+    "n": 4458
+  },
+  {
+    "name": "L0-E",
+    "round": 3,
+    "band": 40,
+    "n": 8594
+  },
+  {
+    "name": "L0-E",
+    "round": 3,
+    "band": 60,
+    "n": 4111
+  },
+  {
+    "name": "L0-E",
+    "round": 3,
+    "band": 80,
+    "n": 672
+  },
+  {
+    "name": "L1-E",
+    "round": 3,
+    "band": 3,
+    "n": 29797
+  },
+  {
+    "name": "L1-E",
+    "round": 3,
+    "band": 30,
+    "n": 9024
+  },
+  {
+    "name": "L1-E",
+    "round": 3,
+    "band": 40,
+    "n": 17056
+  },
+  {
+    "name": "L1-E",
+    "round": 3,
+    "band": 60,
+    "n": 8334
+  },
+  {
+    "name": "L1-E",
+    "round": 3,
+    "band": 80,
+    "n": 1325
+  },
+  {
+    "name": "L2-E",
+    "round": 3,
+    "band": 3,
+    "n": 14213
+  },
+  {
+    "name": "L2-E",
+    "round": 3,
+    "band": 30,
+    "n": 4444
+  },
+  {
+    "name": "L2-E",
+    "round": 3,
+    "band": 40,
+    "n": 8770
+  },
+  {
+    "name": "L2-E",
+    "round": 3,
+    "band": 60,
+    "n": 4623
+  },
+  {
+    "name": "L2-E",
+    "round": 3,
+    "band": 80,
+    "n": 718
+  },
+  {
+    "name": "L3-E",
+    "round": 3,
+    "band": 3,
+    "n": 28459
+  },
+  {
+    "name": "L3-E",
+    "round": 3,
+    "band": 30,
+    "n": 8952
+  },
+  {
+    "name": "L3-E",
+    "round": 3,
+    "band": 40,
+    "n": 17441
+  },
+  {
+    "name": "L3-E",
+    "round": 3,
+    "band": 60,
+    "n": 9226
+  },
+  {
+    "name": "L3-E",
+    "round": 3,
+    "band": 80,
+    "n": 1458
+  }
+]
