@@ -1,0 +1,182 @@
+[
+  {
+    "name": "K2-A",
+    "split": "fixed",
+    "mode": "M0",
+    "n": 100,
+    "score": 42.32,
+    "steps": 75834,
+    "interventions": 0
+  },
+  {
+    "name": "K2-A",
+    "split": "fixed",
+    "mode": "M1",
+    "n": 100,
+    "score": 52.02,
+    "steps": 98900,
+    "interventions": 86
+  },
+  {
+    "name": "K2-A",
+    "split": "fixed",
+    "mode": "M2",
+    "n": 100,
+    "score": 361.16,
+    "steps": 2285966,
+    "interventions": 9523
+  },
+  {
+    "name": "K2-A",
+    "split": "new",
+    "mode": "M0",
+    "n": 100,
+    "score": 40.93,
+    "steps": 70923,
+    "interventions": 0
+  },
+  {
+    "name": "K2-B",
+    "split": "fixed",
+    "mode": "M0",
+    "n": 100,
+    "score": 46.67,
+    "steps": 85928,
+    "interventions": 0
+  },
+  {
+    "name": "K2-B",
+    "split": "fixed",
+    "mode": "M1",
+    "n": 100,
+    "score": 54.02,
+    "steps": 103528,
+    "interventions": 56
+  },
+  {
+    "name": "K2-B",
+    "split": "fixed",
+    "mode": "M2",
+    "n": 100,
+    "score": 354.94,
+    "steps": 2209159,
+    "interventions": 7775
+  },
+  {
+    "name": "K2-B",
+    "split": "new",
+    "mode": "M0",
+    "n": 100,
+    "score": 46.19,
+    "steps": 83587,
+    "interventions": 0
+  },
+  {
+    "name": "K2-C",
+    "split": "fixed",
+    "mode": "M0",
+    "n": 100,
+    "score": 47.83,
+    "steps": 84981,
+    "interventions": 0
+  },
+  {
+    "name": "K2-C",
+    "split": "fixed",
+    "mode": "M1",
+    "n": 100,
+    "score": 53.86,
+    "steps": 99496,
+    "interventions": 45
+  },
+  {
+    "name": "K2-C",
+    "split": "fixed",
+    "mode": "M2",
+    "n": 100,
+    "score": 364.62,
+    "steps": 2270157,
+    "interventions": 7434
+  },
+  {
+    "name": "K2-C",
+    "split": "new",
+    "mode": "M0",
+    "n": 100,
+    "score": 52.01,
+    "steps": 92321,
+    "interventions": 0
+  },
+  {
+    "name": "K2-D",
+    "split": "fixed",
+    "mode": "M0",
+    "n": 100,
+    "score": 49.92,
+    "steps": 89026,
+    "interventions": 0
+  },
+  {
+    "name": "K2-D",
+    "split": "fixed",
+    "mode": "M1",
+    "n": 100,
+    "score": 54.88,
+    "steps": 101141,
+    "interventions": 32
+  },
+  {
+    "name": "K2-D",
+    "split": "fixed",
+    "mode": "M2",
+    "n": 100,
+    "score": 360.12,
+    "steps": 2248353,
+    "interventions": 7472
+  },
+  {
+    "name": "K2-D",
+    "split": "new",
+    "mode": "M0",
+    "n": 100,
+    "score": 47.22,
+    "steps": 81603,
+    "interventions": 0
+  },
+  {
+    "name": "K2-E",
+    "split": "fixed",
+    "mode": "M0",
+    "n": 100,
+    "score": 47.82,
+    "steps": 85792,
+    "interventions": 0
+  },
+  {
+    "name": "K2-E",
+    "split": "fixed",
+    "mode": "M1",
+    "n": 100,
+    "score": 55.09,
+    "steps": 102455,
+    "interventions": 58
+  },
+  {
+    "name": "K2-E",
+    "split": "fixed",
+    "mode": "M2",
+    "n": 100,
+    "score": 361.08,
+    "steps": 2262488,
+    "interventions": 7430
+  },
+  {
+    "name": "K2-E",
+    "split": "new",
+    "mode": "M0",
+    "n": 100,
+    "score": 51.18,
+    "steps": 91616,
+    "interventions": 0
+  }
+]

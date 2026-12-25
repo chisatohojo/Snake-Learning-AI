@@ -913,19 +913,28 @@ function fieldSelect(){
  stage.replaceChildren(new Option("第1段階 ｜ 通常模倣","1"),new Option("第2段階 ｜ 固定混合","2"))
  stage.value="2"
  const mode=el("spMode")
- mode.hidden=!clip.spatial
+ mode.hidden=!(clip.spatial||clip.tutor)
+ if(clip.tutor){
+  stage.replaceChildren(...[1,2,3].map(r=>new Option("追加ラウンド "+r,r)))
+  stage.value="3"
+ }
  if(clip.spatial)spatialLab()
  field.replaceChildren(new Option("遠方の身体を強調","-1"),...clip.rf[0].map((r,i)=>new Option("Conv4　行"+(r.y+1)+"・列"+(r.x+1),i)))
  field.setAttribute("aria-label","強調する遠方領域または受容野")
  const area=el("asBoards")
  area.style.gridTemplateColumns="repeat(auto-fit,minmax(min(100%,280px),1fr))"
- area.innerHTML=[0,1,2].map(k=>'<section><h2 id="rfTitle'+k+'"></h2><canvas width="480" height="480" id="rf'+k+'Board"></canvas><p id="rfInfo'+k+'"></p></section>').join("")
+ area.innerHTML=clip.rf.map((_,k)=>'<section><h2 id="rfTitle'+k+'"></h2><canvas width="480" height="480" id="rf'+k+'Board"></canvas><p id="rfInfo'+k+'"></p></section>').join("")
  area.nextElementSibling.textContent="紫枠は頭から縦横いずれか10マス以上離れた身体。Conv4を選ぶと緑枠は参照範囲、枠内の赤い帯は接続のないマスです。勾配の強さとは異なります。青は静的退路、橙は分断領域。ジャンプは行動直前。"
+ if(clip.tutor){
+  area.nextElementSibling.textContent="K2 は追加学習前。確率は補助前、青は静的な退路、橙は分断領域、紫は遠方。教師 B2 は同じ seed の独立プレイ。各生徒の要所では、その時点の履歴から再計画した教師の初手も表示します。"
+ }
  const change=at=>{
   asStop()
-  if(stage.value==="1")mode.value="M0"
-  mode.disabled=stage.value==="1"
-  clip.frames=clip.paths.filter(t=>t.stage===+stage.value&&(!clip.spatial||t.mode===mode.value)).map(forageTrack)
+  if(!clip.tutor&&stage.value==="1")mode.value="M0"
+  mode.disabled=!clip.tutor&&stage.value==="1"
+  clip.frames=clip.paths.filter(t=>clip.tutor ?
+   (t.key==="B2"||(t.mode===mode.value&&(t.key==="K2"||t.stage===+stage.value))) :
+   t.stage===+stage.value&&(!clip.spatial||t.mode===mode.value)).map(forageTrack)
   clip.steps=Math.max(...clip.frames.map(t=>t.steps))
   el("asSummary").textContent=clip.example+" ・ "+mode.value+" ・ seed "+clip.seed+"　最終得点 "+clip.frames.map(t=>t.key+" "+t.score).join(" / ")
   el("afterSeek").max=clip.steps-1
@@ -933,7 +942,10 @@ function fieldSelect(){
   el("afterSeek").oninput=e=>jump(+e.target.value)
   el("asPrev").onclick=()=>jump(index-1)
   el("asNext").onclick=()=>jump(index+1)
-  for(const [id,key,label] of [["asDiff","lost","退路喪失"],["asFood","crash","衝突直前"]]){
+  const marks=[["asDiff","lost","退路喪失"],["asFood","crash","衝突直前"]]
+  if(clip.tutor)marks.push(["asFirstLoss","initialLoss","初回喪失"],["asRepeatLoss","again","再喪失"],["asRecovered","recovered","回復"],["asPlan","replan","教師再計画"])
+  for(const [id,key,label] of marks){
+   if(!el(id))el("asDiff").insertAdjacentHTML("beforebegin",'<button id="'+id+'"></button>')
    const times=Array.from({length:clip.steps},(_,j)=>j).filter(j=>clip.frames.some(t=>t.frames[j]?.[key]))
    el(id).disabled=!times.length
    el(id).textContent=label+" ("+times.length+")"
@@ -970,8 +982,13 @@ function fieldShow(){
     c.strokeRect(v%20*24+2,Math.floor(v/20)*24+2,20,20)
   }
   el("rfTitle"+k).textContent=t.key+"　"+(f.body.length-3)+"点　"+(index>j?"終了済み":turns[f.action])+(f.lost?"・退路喪失":"")
-  el("rfInfo"+k).textContent=f.prob.map((p,a)=>turns[a]+" "+(100*p).toFixed(1)+"%").join(" ｜ ")+
+  el("rfInfo"+k).textContent=(f.teacher?"教師の独立プレイ":f.prob.map((p,a)=>turns[a]+" "+(100*p).toFixed(1)+"%").join(" ｜ "))+
    "　"+(s.tail?"尾経路あり":"尾経路なし")+(r?" ・ "+r.cells+"マス":"")+(j===t.steps-1?" ・ "+reasons[t.end]:"")
+  if(clip.tutor){
+   const options=turns.filter((_,a)=>t.paths[j]&(1<<a)).join("・")||"なし"
+   const plan=f.replan?"　教師再計画 "+turns[f.replan[0]]+" ("+f.replan[1]+(f.replan[3]?"":" / 採用対象外")+")":""
+   el("rfInfo"+k).textContent+="　維持可能 "+options+plan+(f.recovered?"　退路回復":"")
+  }
  })
 }
 function dualShow(i){

@@ -1,0 +1,449 @@
+split,mode,method,minimum,metric,adjusted,support,exposure,pooled
+fixed,M0,K2,3,per1k,2.098513109887526,3 30 40 60 80,steps,1812003
+fixed,M0,J0,3,per1k,1.995002228437169,3 30 40 60 80,steps,1812003
+fixed,M0,J1,3,per1k,1.8628124405507296,3 30 40 60 80,steps,1812003
+fixed,M0,J2,3,per1k,1.7923485456531645,3 30 40 60 80,steps,1812003
+fixed,M0,K2,40,per1k,4.086973192695366,40 60 80,steps,741635
+fixed,M0,J0,40,per1k,3.827590067681859,40 60 80,steps,741635
+fixed,M0,J1,40,per1k,3.542534910047248,40 60 80,steps,741635
+fixed,M0,J2,40,per1k,3.4861715665513526,40 60 80,steps,741635
+fixed,M0,K2,3,first1k,1.0257315475830941,3 30 40 60 80,steps,1812003
+fixed,M0,J0,3,first1k,0.9730201563188615,3 30 40 60 80,steps,1812003
+fixed,M0,J1,3,first1k,0.9209385090082554,3 30 40 60 80,steps,1812003
+fixed,M0,J2,3,first1k,0.8955703173203615,3 30 40 60 80,steps,1812003
+fixed,M0,K2,40,first1k,1.5825612956486483,40 60 80,steps,741635
+fixed,M0,J0,40,first1k,1.51172928103844,40 60 80,steps,741635
+fixed,M0,J1,40,first1k,1.3773325535510552,40 60 80,steps,741635
+fixed,M0,J2,40,first1k,1.422198665365855,40 60 80,steps,741635
+fixed,M0,K2,3,repeat1k,1.0727815623044314,3 30 40 60 80,steps,1812003
+fixed,M0,J0,3,repeat1k,1.0219820721183075,3 30 40 60 80,steps,1812003
+fixed,M0,J1,3,repeat1k,0.9418739315424745,3 30 40 60 80,steps,1812003
+fixed,M0,J2,3,repeat1k,0.896778228332803,3 30 40 60 80,steps,1812003
+fixed,M0,K2,40,repeat1k,2.5044118970467166,40 60 80,steps,741635
+fixed,M0,J0,40,repeat1k,2.3158607866434187,40 60 80,steps,741635
+fixed,M0,J1,40,repeat1k,2.165202356496193,40 60 80,steps,741635
+fixed,M0,J2,40,repeat1k,2.0639729011854975,40 60 80,steps,741635
+fixed,M0,K2,3,opportunity_loss,0.20731549020733933,3 30 40 60 80,opportunities,18030
+fixed,M0,J0,3,opportunity_loss,0.19840224267493733,3 30 40 60 80,opportunities,18030
+fixed,M0,J1,3,opportunity_loss,0.18994353567703504,3 30 40 60 80,opportunities,18030
+fixed,M0,J2,3,opportunity_loss,0.18158792184780695,3 30 40 60 80,opportunities,18030
+fixed,M0,K2,40,opportunity_loss,0.2208054452013844,40 60 80,opportunities,13500
+fixed,M0,J0,40,opportunity_loss,0.2072301877306423,40 60 80,opportunities,13500
+fixed,M0,J1,40,opportunity_loss,0.19832352289753113,40 60 80,opportunities,13500
+fixed,M0,J2,40,opportunity_loss,0.19263005125801563,40 60 80,opportunities,13500
+fixed,M0,K2,3,maintained_loss,0.0021946112000091876,3 30 40 60 80,maintainable,1746902
+fixed,M0,J0,3,maintained_loss,0.002074872979961949,3 30 40 60 80,maintainable,1746902
+fixed,M0,J1,3,maintained_loss,0.0019338613179793154,3 30 40 60 80,maintainable,1746902
+fixed,M0,J2,3,maintained_loss,0.001843629820151129,3 30 40 60 80,maintainable,1746902
+fixed,M0,K2,40,maintained_loss,0.004494582126011724,40 60 80,maintainable,681185
+fixed,M0,J0,40,maintained_loss,0.004181060270538567,40 60 80,maintainable,681185
+fixed,M0,J1,40,maintained_loss,0.003861168622524317,40 60 80,maintainable,681185
+fixed,M0,J2,40,maintained_loss,0.0037567240784037175,40 60 80,maintainable,681185
+fixed,M0,K2,3,recovery_rate,0.518217617414865,3 30 40 60 80,loss,3488
+fixed,M0,J0,3,recovery_rate,0.5391714590514639,3 30 40 60 80,loss,3488
+fixed,M0,J1,3,recovery_rate,0.544717355639464,3 30 40 60 80,loss,3488
+fixed,M0,J2,3,recovery_rate,0.5491929933060642,3 30 40 60 80,loss,3488
+fixed,M0,K2,40,recovery_rate,0.48977502160477787,40 60 80,loss,2749
+fixed,M0,J0,40,recovery_rate,0.49179757177058187,40 60 80,loss,2749
+fixed,M0,J1,40,recovery_rate,0.494333514529198,40 60 80,loss,2749
+fixed,M0,J2,40,recovery_rate,0.5097329750675291,40 60 80,loss,2749
+fixed,M0,K2,3,reloss_rate,0.922753538918152,3 30 40 60 80,recovered,1875
+fixed,M0,J0,3,reloss_rate,0.93570934531417,3 30 40 60 80,recovered,1875
+fixed,M0,J1,3,reloss_rate,0.947633131799176,3 30 40 60 80,recovered,1875
+fixed,M0,J2,3,reloss_rate,0.9547661826090473,3 30 40 60 80,recovered,1875
+fixed,M0,K2,40,reloss_rate,0.9266702859874777,40 60 80,recovered,1364
+fixed,M0,J0,40,reloss_rate,0.9524802567484635,40 60 80,recovered,1364
+fixed,M0,J1,40,reloss_rate,0.9523003396253638,40 60 80,recovered,1364
+fixed,M0,J2,40,reloss_rate,0.9570147883719445,40 60 80,recovered,1364
+fixed,M0,K2,3,meal_loss,0.002601800670044313,3 30 40 60 80,meals,99949
+fixed,M0,J0,3,meal_loss,0.0024957836078431553,3 30 40 60 80,meals,99949
+fixed,M0,J1,3,meal_loss,0.002295313972187403,3 30 40 60 80,meals,99949
+fixed,M0,J2,3,meal_loss,0.0021449156453665634,3 30 40 60 80,meals,99949
+fixed,M0,K2,40,meal_loss,0.006007695163906361,40 60 80,meals,31626
+fixed,M0,J0,40,meal_loss,0.006352394037172841,40 60 80,meals,31626
+fixed,M0,J1,40,meal_loss,0.004915206349282007,40 60 80,meals,31626
+fixed,M0,J2,40,meal_loss,0.005781796696233564,40 60 80,meals,31626
+fixed,M0,K2,3,path_fraction,0.9606749032041071,3 30 40 60 80,steps,1812003
+fixed,M0,J0,3,path_fraction,0.962919058965699,3 30 40 60 80,steps,1812003
+fixed,M0,J1,3,path_fraction,0.9636418503254347,3 30 40 60 80,steps,1812003
+fixed,M0,J2,3,path_fraction,0.9679571233221645,3 30 40 60 80,steps,1812003
+fixed,M0,K2,40,path_fraction,0.9107643741732349,40 60 80,steps,741635
+fixed,M0,J0,40,path_fraction,0.9159779805120921,40 60 80,steps,741635
+fixed,M0,J1,40,path_fraction,0.9172910131738793,40 60 80,steps,741635
+fixed,M0,J2,40,path_fraction,0.9272957922816512,40 60 80,steps,741635
+fixed,M0,K2,3,trap1k,0.8085940411810736,3 30 40 60 80,steps,1812003
+fixed,M0,J0,3,trap1k,0.7019706579940201,3 30 40 60 80,steps,1812003
+fixed,M0,J1,3,trap1k,0.6993157184636267,3 30 40 60 80,steps,1812003
+fixed,M0,J2,3,trap1k,0.6680557162109673,3 30 40 60 80,steps,1812003
+fixed,M0,K2,40,trap1k,1.692863167049674,40 60 80,steps,741635
+fixed,M0,J0,40,trap1k,1.5287345321967358,40 60 80,steps,741635
+fixed,M0,J1,40,trap1k,1.5200475034355436,40 60 80,steps,741635
+fixed,M0,J2,40,trap1k,1.4092000865842031,40 60 80,steps,741635
+fixed,M0,K2,3,avoid1k,0.456482875164885,3 30 40 60 80,steps,1812003
+fixed,M0,J0,3,avoid1k,0.45129536943699167,3 30 40 60 80,steps,1812003
+fixed,M0,J1,3,avoid1k,0.3222128606758389,3 30 40 60 80,steps,1812003
+fixed,M0,J2,3,avoid1k,0.3107933962787991,3 30 40 60 80,steps,1812003
+fixed,M0,K2,40,avoid1k,0.6867802049755789,40 60 80,steps,741635
+fixed,M0,J0,40,avoid1k,0.6705794970784928,40 60 80,steps,741635
+fixed,M0,J1,40,avoid1k,0.5072042905416893,40 60 80,steps,741635
+fixed,M0,J2,40,avoid1k,0.4818904243416481,40 60 80,steps,741635
+fixed,M0,K2,3,collision10,0.18641063081286707,3 30 40 60 80,observed10,3488
+fixed,M0,J0,3,collision10,0.1589041136693856,3 30 40 60 80,observed10,3488
+fixed,M0,J1,3,collision10,0.1443200155902223,3 30 40 60 80,observed10,3488
+fixed,M0,J2,3,collision10,0.17669850207050838,3 30 40 60 80,observed10,3488
+fixed,M0,K2,40,collision10,0.16034329943933437,40 60 80,observed10,2749
+fixed,M0,J0,40,collision10,0.14498447998517863,40 60 80,observed10,2749
+fixed,M0,J1,40,collision10,0.12331009619386894,40 60 80,observed10,2749
+fixed,M0,J2,40,collision10,0.16492119535148894,40 60 80,observed10,2749
+fixed,M0,K2,3,collision30,0.3733951286990278,3 30 40 60 80,observed30,3488
+fixed,M0,J0,3,collision30,0.3343910606640008,3 30 40 60 80,observed30,3488
+fixed,M0,J1,3,collision30,0.3352454490529737,3 30 40 60 80,observed30,3488
+fixed,M0,J2,3,collision30,0.35406435175886086,3 30 40 60 80,observed30,3488
+fixed,M0,K2,40,collision30,0.37119414274743484,40 60 80,observed30,2749
+fixed,M0,J0,40,collision30,0.34344111822515594,40 60 80,observed30,2749
+fixed,M0,J1,40,collision30,0.3533602878597518,40 60 80,observed30,2749
+fixed,M0,J2,40,collision30,0.3659076534052119,40 60 80,observed30,2749
+fixed,M0,K2,3,collision50,0.4523643341877287,3 30 40 60 80,observed50,3488
+fixed,M0,J0,3,collision50,0.42873128481111045,3 30 40 60 80,observed50,3488
+fixed,M0,J1,3,collision50,0.40546630752444346,3 30 40 60 80,observed50,3488
+fixed,M0,J2,3,collision50,0.4311160414887475,3 30 40 60 80,observed50,3488
+fixed,M0,K2,40,collision50,0.4686408333188981,40 60 80,observed50,2749
+fixed,M0,J0,40,collision50,0.46008522932776696,40 60 80,observed50,2749
+fixed,M0,J1,40,collision50,0.4424582705256253,40 60 80,observed50,2749
+fixed,M0,J2,40,collision50,0.46208496475951505,40 60 80,observed50,2749
+fixed,M1,K2,3,per1k,2.36406231329393,3 30 40 60 80,steps,2109088
+fixed,M1,J0,3,per1k,2.249857506403453,3 30 40 60 80,steps,2109088
+fixed,M1,J1,3,per1k,2.0686220162741047,3 30 40 60 80,steps,2109088
+fixed,M1,J2,3,per1k,2.032059419632586,3 30 40 60 80,steps,2109088
+fixed,M1,K2,40,per1k,4.198883771021591,40 60 80,steps,975654
+fixed,M1,J0,40,per1k,4.005634177178795,40 60 80,steps,975654
+fixed,M1,J1,40,per1k,3.640027829568598,40 60 80,steps,975654
+fixed,M1,J2,40,per1k,3.6386060529096076,40 60 80,steps,975654
+fixed,M1,K2,3,first1k,0.9825920874444151,3 30 40 60 80,steps,2109088
+fixed,M1,J0,3,first1k,0.9524473341913438,3 30 40 60 80,steps,2109088
+fixed,M1,J1,3,first1k,0.9196196433234337,3 30 40 60 80,steps,2109088
+fixed,M1,J2,3,first1k,0.9133702434790139,3 30 40 60 80,steps,2109088
+fixed,M1,K2,40,first1k,1.3495137872205645,40 60 80,steps,975654
+fixed,M1,J0,40,first1k,1.3610499271162868,40 60 80,steps,975654
+fixed,M1,J1,40,first1k,1.282316195774183,40 60 80,steps,975654
+fixed,M1,J2,40,first1k,1.330301522431814,40 60 80,steps,975654
+fixed,M1,K2,3,repeat1k,1.3814702258495146,3 30 40 60 80,steps,2109088
+fixed,M1,J0,3,repeat1k,1.2974101722121087,3 30 40 60 80,steps,2109088
+fixed,M1,J1,3,repeat1k,1.1490023729506713,3 30 40 60 80,steps,2109088
+fixed,M1,J2,3,repeat1k,1.1186891761535716,3 30 40 60 80,steps,2109088
+fixed,M1,K2,40,repeat1k,2.8493699838010267,40 60 80,steps,975654
+fixed,M1,J0,40,repeat1k,2.6445842500625076,40 60 80,steps,975654
+fixed,M1,J1,40,repeat1k,2.357711633794415,40 60 80,steps,975654
+fixed,M1,J2,40,repeat1k,2.308304530477794,40 60 80,steps,975654
+fixed,M1,K2,3,opportunity_loss,0.21303537128238229,3 30 40 60 80,opportunities,23103
+fixed,M1,J0,3,opportunity_loss,0.20249490795863176,3 30 40 60 80,opportunities,23103
+fixed,M1,J1,3,opportunity_loss,0.1906379327531898,3 30 40 60 80,opportunities,23103
+fixed,M1,J2,3,opportunity_loss,0.1885408690939292,3 30 40 60 80,opportunities,23103
+fixed,M1,K2,40,opportunity_loss,0.22423072428446764,40 60 80,opportunities,18110
+fixed,M1,J0,40,opportunity_loss,0.21134599723958958,40 60 80,opportunities,18110
+fixed,M1,J1,40,opportunity_loss,0.19844601735731057,40 60 80,opportunities,18110
+fixed,M1,J2,40,opportunity_loss,0.1991464299061891,40 60 80,opportunities,18110
+fixed,M1,K2,3,maintained_loss,0.002505181105663329,3 30 40 60 80,maintainable,2010853
+fixed,M1,J0,3,maintained_loss,0.0023661147993548686,3 30 40 60 80,maintainable,2010853
+fixed,M1,J1,3,maintained_loss,0.0021622617548341526,3 30 40 60 80,maintainable,2010853
+fixed,M1,J2,3,maintained_loss,0.002118341525203883,3 30 40 60 80,maintainable,2010853
+fixed,M1,K2,40,maintained_loss,0.004696283859284297,40 60 80,maintainable,883072
+fixed,M1,J0,40,maintained_loss,0.004439525701902286,40 60 80,maintainable,883072
+fixed,M1,J1,40,maintained_loss,0.004005098945469841,40 60 80,maintainable,883072
+fixed,M1,J2,40,maintained_loss,0.00399153689591962,40 60 80,maintainable,883072
+fixed,M1,K2,3,recovery_rate,0.5680937971178321,3 30 40 60 80,loss,4580
+fixed,M1,J0,3,recovery_rate,0.5708339226501177,3 30 40 60 80,loss,4580
+fixed,M1,J1,3,recovery_rate,0.5635444812518174,3 30 40 60 80,loss,4580
+fixed,M1,J2,3,recovery_rate,0.5654818438429206,3 30 40 60 80,loss,4580
+fixed,M1,K2,40,recovery_rate,0.5398309205694716,40 60 80,loss,3762
+fixed,M1,J0,40,recovery_rate,0.5274043650788717,40 60 80,loss,3762
+fixed,M1,J1,40,recovery_rate,0.5217424885030568,40 60 80,loss,3762
+fixed,M1,J2,40,recovery_rate,0.5302182817237792,40 60 80,loss,3762
+fixed,M1,K2,3,reloss_rate,0.995411875047529,3 30 40 60 80,recovered,2597
+fixed,M1,J0,3,reloss_rate,0.9985376385025072,3 30 40 60 80,recovered,2597
+fixed,M1,J1,3,reloss_rate,1.0,3 30 40 60 80,recovered,2597
+fixed,M1,J2,3,reloss_rate,1.0,3 30 40 60 80,recovered,2597
+fixed,M1,K2,40,reloss_rate,1.0,40 60 80,recovered,1994
+fixed,M1,J0,40,reloss_rate,1.0,40 60 80,recovered,1994
+fixed,M1,J1,40,reloss_rate,1.0,40 60 80,recovered,1994
+fixed,M1,J2,40,reloss_rate,1.0,40 60 80,recovered,1994
+fixed,M1,K2,3,meal_loss,0.003048837491890975,3 30 40 60 80,meals,112473
+fixed,M1,J0,3,meal_loss,0.0024117841096736284,3 30 40 60 80,meals,112473
+fixed,M1,J1,3,meal_loss,0.002602177468970953,3 30 40 60 80,meals,112473
+fixed,M1,J2,3,meal_loss,0.0023548833327913096,3 30 40 60 80,meals,112473
+fixed,M1,K2,40,meal_loss,0.0062553090309880694,40 60 80,meals,40537
+fixed,M1,J0,40,meal_loss,0.005412398639323295,40 60 80,meals,40537
+fixed,M1,J1,40,meal_loss,0.00525505613962674,40 60 80,meals,40537
+fixed,M1,J2,40,meal_loss,0.005553085661723812,40 60 80,meals,40537
+fixed,M1,K2,3,path_fraction,0.9492223468745156,3 30 40 60 80,steps,2109088
+fixed,M1,J0,3,path_fraction,0.9521340843737578,3 30 40 60 80,steps,2109088
+fixed,M1,J1,3,path_fraction,0.9549109733051093,3 30 40 60 80,steps,2109088
+fixed,M1,J2,3,path_fraction,0.9566204817235785,3 30 40 60 80,steps,2109088
+fixed,M1,K2,40,path_fraction,0.896804492161957,40 60 80,steps,975654
+fixed,M1,J0,40,path_fraction,0.9027225635296382,40 60 80,steps,975654
+fixed,M1,J1,40,path_fraction,0.9079950881998012,40 60 80,steps,975654
+fixed,M1,J2,40,path_fraction,0.9111882762077683,40 60 80,steps,975654
+fixed,M1,K2,3,trap1k,1.0271462464906076,3 30 40 60 80,steps,2109088
+fixed,M1,J0,3,trap1k,0.9611223841816625,3 30 40 60 80,steps,2109088
+fixed,M1,J1,3,trap1k,0.8993628531698741,3 30 40 60 80,steps,2109088
+fixed,M1,J2,3,trap1k,0.8843355397085785,3 30 40 60 80,steps,2109088
+fixed,M1,K2,40,trap1k,1.9548747360667005,40 60 80,steps,975654
+fixed,M1,J0,40,trap1k,1.8888347632354388,40 60 80,steps,975654
+fixed,M1,J1,40,trap1k,1.7485198813751481,40 60 80,steps,975654
+fixed,M1,J2,40,trap1k,1.711988564229251,40 60 80,steps,975654
+fixed,M1,K2,3,avoid1k,0.0,3 30 40 60 80,steps,2109088
+fixed,M1,J0,3,avoid1k,0.0,3 30 40 60 80,steps,2109088
+fixed,M1,J1,3,avoid1k,0.0,3 30 40 60 80,steps,2109088
+fixed,M1,J2,3,avoid1k,0.0,3 30 40 60 80,steps,2109088
+fixed,M1,K2,40,avoid1k,0.0,40 60 80,steps,975654
+fixed,M1,J0,40,avoid1k,0.0,40 60 80,steps,975654
+fixed,M1,J1,40,avoid1k,0.0,40 60 80,steps,975654
+fixed,M1,J2,40,avoid1k,0.0,40 60 80,steps,975654
+fixed,M1,K2,3,collision10,0.13449927543408843,3 30 40 60 80,observed10,4580
+fixed,M1,J0,3,collision10,0.11407985912885862,3 30 40 60 80,observed10,4580
+fixed,M1,J1,3,collision10,0.10782848967202815,3 30 40 60 80,observed10,4580
+fixed,M1,J2,3,collision10,0.1401285967609208,3 30 40 60 80,observed10,4580
+fixed,M1,K2,40,collision10,0.11724900877785895,40 60 80,observed10,3762
+fixed,M1,J0,40,collision10,0.10628213606678708,40 60 80,observed10,3762
+fixed,M1,J1,40,collision10,0.0918049684182103,40 60 80,observed10,3762
+fixed,M1,J2,40,collision10,0.12929731237344894,40 60 80,observed10,3762
+fixed,M1,K2,3,collision30,0.30473689838201223,3 30 40 60 80,observed30,4580
+fixed,M1,J0,3,collision30,0.28066014666405453,3 30 40 60 80,observed30,4580
+fixed,M1,J1,3,collision30,0.2960543783636863,3 30 40 60 80,observed30,4580
+fixed,M1,J2,3,collision30,0.2990153094254036,3 30 40 60 80,observed30,4580
+fixed,M1,K2,40,collision30,0.30240266338903704,40 60 80,observed30,3762
+fixed,M1,J0,40,collision30,0.28875776926251673,40 60 80,observed30,3762
+fixed,M1,J1,40,collision30,0.30732789348498335,40 60 80,observed30,3762
+fixed,M1,J2,40,collision30,0.30481546680597205,40 60 80,observed30,3762
+fixed,M1,K2,3,collision50,0.38148236844308164,3 30 40 60 80,observed50,4580
+fixed,M1,J0,3,collision50,0.37433981848271114,3 30 40 60 80,observed50,4580
+fixed,M1,J1,3,collision50,0.3671332713675553,3 30 40 60 80,observed50,4580
+fixed,M1,J2,3,collision50,0.38300327709870924,3 30 40 60 80,observed50,4580
+fixed,M1,K2,40,collision50,0.39394079027123413,40 60 80,observed50,3762
+fixed,M1,J0,40,collision50,0.4017112933983521,40 60 80,observed50,3762
+fixed,M1,J1,40,collision50,0.3938620056481199,40 60 80,observed50,3762
+fixed,M1,J2,40,collision50,0.40706557099091084,40 60 80,observed50,3762
+fixed,M2,K2,3,per1k,0.0,3 30 40 60 80,steps,44507882
+fixed,M2,J0,3,per1k,0.0,3 30 40 60 80,steps,44507882
+fixed,M2,J1,3,per1k,0.0,3 30 40 60 80,steps,44507882
+fixed,M2,J2,3,per1k,0.0,3 30 40 60 80,steps,44507882
+fixed,M2,K2,40,per1k,0.0,40 60 80,steps,43335297
+fixed,M2,J0,40,per1k,0.0,40 60 80,steps,43335297
+fixed,M2,J1,40,per1k,0.0,40 60 80,steps,43335297
+fixed,M2,J2,40,per1k,0.0,40 60 80,steps,43335297
+fixed,M2,K2,3,first1k,0.0,3 30 40 60 80,steps,44507882
+fixed,M2,J0,3,first1k,0.0,3 30 40 60 80,steps,44507882
+fixed,M2,J1,3,first1k,0.0,3 30 40 60 80,steps,44507882
+fixed,M2,J2,3,first1k,0.0,3 30 40 60 80,steps,44507882
+fixed,M2,K2,40,first1k,0.0,40 60 80,steps,43335297
+fixed,M2,J0,40,first1k,0.0,40 60 80,steps,43335297
+fixed,M2,J1,40,first1k,0.0,40 60 80,steps,43335297
+fixed,M2,J2,40,first1k,0.0,40 60 80,steps,43335297
+fixed,M2,K2,3,repeat1k,0.0,3 30 40 60 80,steps,44507882
+fixed,M2,J0,3,repeat1k,0.0,3 30 40 60 80,steps,44507882
+fixed,M2,J1,3,repeat1k,0.0,3 30 40 60 80,steps,44507882
+fixed,M2,J2,3,repeat1k,0.0,3 30 40 60 80,steps,44507882
+fixed,M2,K2,40,repeat1k,0.0,40 60 80,steps,43335297
+fixed,M2,J0,40,repeat1k,0.0,40 60 80,steps,43335297
+fixed,M2,J1,40,repeat1k,0.0,40 60 80,steps,43335297
+fixed,M2,J2,40,repeat1k,0.0,40 60 80,steps,43335297
+fixed,M2,K2,3,opportunity_loss,0.0,3 30 40 60 80,opportunities,1211634
+fixed,M2,J0,3,opportunity_loss,0.0,3 30 40 60 80,opportunities,1211634
+fixed,M2,J1,3,opportunity_loss,0.0,3 30 40 60 80,opportunities,1211634
+fixed,M2,J2,3,opportunity_loss,0.0,3 30 40 60 80,opportunities,1211634
+fixed,M2,K2,40,opportunity_loss,0.0,40 60 80,opportunities,1206136
+fixed,M2,J0,40,opportunity_loss,0.0,40 60 80,opportunities,1206136
+fixed,M2,J1,40,opportunity_loss,0.0,40 60 80,opportunities,1206136
+fixed,M2,J2,40,opportunity_loss,0.0,40 60 80,opportunities,1206136
+fixed,M2,K2,3,maintained_loss,0.0,3 30 40 60 80,maintainable,44507882
+fixed,M2,J0,3,maintained_loss,0.0,3 30 40 60 80,maintainable,44507882
+fixed,M2,J1,3,maintained_loss,0.0,3 30 40 60 80,maintainable,44507882
+fixed,M2,J2,3,maintained_loss,0.0,3 30 40 60 80,maintainable,44507882
+fixed,M2,K2,40,maintained_loss,0.0,40 60 80,maintainable,43335297
+fixed,M2,J0,40,maintained_loss,0.0,40 60 80,maintainable,43335297
+fixed,M2,J1,40,maintained_loss,0.0,40 60 80,maintainable,43335297
+fixed,M2,J2,40,maintained_loss,0.0,40 60 80,maintainable,43335297
+fixed,M2,K2,3,recovery_rate,,,loss,0
+fixed,M2,J0,3,recovery_rate,,,loss,0
+fixed,M2,J1,3,recovery_rate,,,loss,0
+fixed,M2,J2,3,recovery_rate,,,loss,0
+fixed,M2,K2,40,recovery_rate,,,loss,0
+fixed,M2,J0,40,recovery_rate,,,loss,0
+fixed,M2,J1,40,recovery_rate,,,loss,0
+fixed,M2,J2,40,recovery_rate,,,loss,0
+fixed,M2,K2,3,reloss_rate,,,recovered,0
+fixed,M2,J0,3,reloss_rate,,,recovered,0
+fixed,M2,J1,3,reloss_rate,,,recovered,0
+fixed,M2,J2,3,reloss_rate,,,recovered,0
+fixed,M2,K2,40,reloss_rate,,,recovered,0
+fixed,M2,J0,40,reloss_rate,,,recovered,0
+fixed,M2,J1,40,reloss_rate,,,recovered,0
+fixed,M2,J2,40,reloss_rate,,,recovered,0
+fixed,M2,K2,3,meal_loss,0.0,3 30 40 60 80,meals,718291
+fixed,M2,J0,3,meal_loss,0.0,3 30 40 60 80,meals,718291
+fixed,M2,J1,3,meal_loss,0.0,3 30 40 60 80,meals,718291
+fixed,M2,J2,3,meal_loss,0.0,3 30 40 60 80,meals,718291
+fixed,M2,K2,40,meal_loss,0.0,40 60 80,meals,644433
+fixed,M2,J0,40,meal_loss,0.0,40 60 80,meals,644433
+fixed,M2,J1,40,meal_loss,0.0,40 60 80,meals,644433
+fixed,M2,J2,40,meal_loss,0.0,40 60 80,meals,644433
+fixed,M2,K2,3,path_fraction,1.0,3 30 40 60 80,steps,44507882
+fixed,M2,J0,3,path_fraction,1.0,3 30 40 60 80,steps,44507882
+fixed,M2,J1,3,path_fraction,1.0,3 30 40 60 80,steps,44507882
+fixed,M2,J2,3,path_fraction,1.0,3 30 40 60 80,steps,44507882
+fixed,M2,K2,40,path_fraction,1.0,40 60 80,steps,43335297
+fixed,M2,J0,40,path_fraction,1.0,40 60 80,steps,43335297
+fixed,M2,J1,40,path_fraction,1.0,40 60 80,steps,43335297
+fixed,M2,J2,40,path_fraction,1.0,40 60 80,steps,43335297
+fixed,M2,K2,3,trap1k,0.0,3 30 40 60 80,steps,44507882
+fixed,M2,J0,3,trap1k,0.0,3 30 40 60 80,steps,44507882
+fixed,M2,J1,3,trap1k,0.0,3 30 40 60 80,steps,44507882
+fixed,M2,J2,3,trap1k,0.0,3 30 40 60 80,steps,44507882
+fixed,M2,K2,40,trap1k,0.0,40 60 80,steps,43335297
+fixed,M2,J0,40,trap1k,0.0,40 60 80,steps,43335297
+fixed,M2,J1,40,trap1k,0.0,40 60 80,steps,43335297
+fixed,M2,J2,40,trap1k,0.0,40 60 80,steps,43335297
+fixed,M2,K2,3,avoid1k,0.0,3 30 40 60 80,steps,44507882
+fixed,M2,J0,3,avoid1k,0.0,3 30 40 60 80,steps,44507882
+fixed,M2,J1,3,avoid1k,0.0,3 30 40 60 80,steps,44507882
+fixed,M2,J2,3,avoid1k,0.0,3 30 40 60 80,steps,44507882
+fixed,M2,K2,40,avoid1k,0.0,40 60 80,steps,43335297
+fixed,M2,J0,40,avoid1k,0.0,40 60 80,steps,43335297
+fixed,M2,J1,40,avoid1k,0.0,40 60 80,steps,43335297
+fixed,M2,J2,40,avoid1k,0.0,40 60 80,steps,43335297
+fixed,M2,K2,3,collision10,,,observed10,0
+fixed,M2,J0,3,collision10,,,observed10,0
+fixed,M2,J1,3,collision10,,,observed10,0
+fixed,M2,J2,3,collision10,,,observed10,0
+fixed,M2,K2,40,collision10,,,observed10,0
+fixed,M2,J0,40,collision10,,,observed10,0
+fixed,M2,J1,40,collision10,,,observed10,0
+fixed,M2,J2,40,collision10,,,observed10,0
+fixed,M2,K2,3,collision30,,,observed30,0
+fixed,M2,J0,3,collision30,,,observed30,0
+fixed,M2,J1,3,collision30,,,observed30,0
+fixed,M2,J2,3,collision30,,,observed30,0
+fixed,M2,K2,40,collision30,,,observed30,0
+fixed,M2,J0,40,collision30,,,observed30,0
+fixed,M2,J1,40,collision30,,,observed30,0
+fixed,M2,J2,40,collision30,,,observed30,0
+fixed,M2,K2,3,collision50,,,observed50,0
+fixed,M2,J0,3,collision50,,,observed50,0
+fixed,M2,J1,3,collision50,,,observed50,0
+fixed,M2,J2,3,collision50,,,observed50,0
+fixed,M2,K2,40,collision50,,,observed50,0
+fixed,M2,J0,40,collision50,,,observed50,0
+fixed,M2,J1,40,collision50,,,observed50,0
+fixed,M2,J2,40,collision50,,,observed50,0
+new,M0,K2,3,per1k,2.1719553125536843,3 30 40 60 80,steps,1802776
+new,M0,J0,3,per1k,2.0069778180342572,3 30 40 60 80,steps,1802776
+new,M0,J1,3,per1k,1.813951682313381,3 30 40 60 80,steps,1802776
+new,M0,J2,3,per1k,1.8109289227796943,3 30 40 60 80,steps,1802776
+new,M0,K2,40,per1k,3.9607836109441803,40 60 80,steps,737085
+new,M0,J0,40,per1k,3.6930817552570083,40 60 80,steps,737085
+new,M0,J1,40,per1k,3.3731019796836432,40 60 80,steps,737085
+new,M0,J2,40,per1k,3.5298103245708394,40 60 80,steps,737085
+new,M0,K2,3,first1k,1.0567674808864096,3 30 40 60 80,steps,1802776
+new,M0,J0,3,first1k,0.9982523679321418,3 30 40 60 80,steps,1802776
+new,M0,J1,3,first1k,0.9186943179673184,3 30 40 60 80,steps,1802776
+new,M0,J2,3,first1k,0.9119659337481085,3 30 40 60 80,steps,1802776
+new,M0,K2,40,first1k,1.439290001274454,40 60 80,steps,737085
+new,M0,J0,40,first1k,1.3903646542300676,40 60 80,steps,737085
+new,M0,J1,40,first1k,1.3253049927122933,40 60 80,steps,737085
+new,M0,J2,40,first1k,1.4303608205053697,40 60 80,steps,737085
+new,M0,K2,3,repeat1k,1.1151878316672748,3 30 40 60 80,steps,1802776
+new,M0,J0,3,repeat1k,1.0087254501021157,3 30 40 60 80,steps,1802776
+new,M0,J1,3,repeat1k,0.8952573643460626,3 30 40 60 80,steps,1802776
+new,M0,J2,3,repeat1k,0.8989629890315859,3 30 40 60 80,steps,1802776
+new,M0,K2,40,repeat1k,2.5214936096697267,40 60 80,steps,737085
+new,M0,J0,40,repeat1k,2.302717101026941,40 60 80,steps,737085
+new,M0,J1,40,repeat1k,2.0477969869713495,40 60 80,steps,737085
+new,M0,J2,40,repeat1k,2.0994495040654697,40 60 80,steps,737085
+new,M0,K2,3,opportunity_loss,0.21378276953366787,3 30 40 60 80,opportunities,18229
+new,M0,J0,3,opportunity_loss,0.19609350857987204,3 30 40 60 80,opportunities,18229
+new,M0,J1,3,opportunity_loss,0.18308186412183508,3 30 40 60 80,opportunities,18229
+new,M0,J2,3,opportunity_loss,0.17827161779997977,3 30 40 60 80,opportunities,18229
+new,M0,K2,40,opportunity_loss,0.2165670051141628,40 60 80,opportunities,13407
+new,M0,J0,40,opportunity_loss,0.20094633272027393,40 60 80,opportunities,13407
+new,M0,J1,40,opportunity_loss,0.1891362948987209,40 60 80,opportunities,13407
+new,M0,J2,40,opportunity_loss,0.19301305950739536,40 60 80,opportunities,13407
+new,M0,K2,3,maintained_loss,0.0022626330254992047,3 30 40 60 80,maintainable,1739445
+new,M0,J0,3,maintained_loss,0.0020702806012715133,3 30 40 60 80,maintainable,1739445
+new,M0,J1,3,maintained_loss,0.0018772797872373607,3 30 40 60 80,maintainable,1739445
+new,M0,J2,3,maintained_loss,0.0018851891101492062,3 30 40 60 80,maintainable,1739445
+new,M0,K2,40,maintained_loss,0.0043239909056440205,40 60 80,maintainable,679094
+new,M0,J0,40,maintained_loss,0.0039838144517482165,40 60 80,maintainable,679094
+new,M0,J1,40,maintained_loss,0.0036555660417328943,40 60 80,maintainable,679094
+new,M0,J2,40,maintained_loss,0.003853847553335245,40 60 80,maintainable,679094
+new,M0,K2,3,recovery_rate,0.5032053248891145,3 30 40 60 80,loss,3491
+new,M0,J0,3,recovery_rate,0.5297320138515554,3 30 40 60 80,loss,3491
+new,M0,J1,3,recovery_rate,0.5559479917681934,3 30 40 60 80,loss,3491
+new,M0,J2,3,recovery_rate,0.5463288694040986,3 30 40 60 80,loss,3491
+new,M0,K2,40,recovery_rate,0.4458662448290085,40 60 80,loss,2660
+new,M0,J0,40,recovery_rate,0.4840433571131568,40 60 80,loss,2660
+new,M0,J1,40,recovery_rate,0.508966963711763,40 60 80,loss,2660
+new,M0,J2,40,recovery_rate,0.49229153533229186,40 60 80,loss,2660
+new,M0,K2,3,reloss_rate,0.9199617994810818,3 30 40 60 80,recovered,1867
+new,M0,J0,3,reloss_rate,0.9342198768645154,3 30 40 60 80,recovered,1867
+new,M0,J1,3,reloss_rate,0.9425507505099328,3 30 40 60 80,recovered,1867
+new,M0,J2,3,reloss_rate,0.9426491014806487,3 30 40 60 80,recovered,1867
+new,M0,K2,40,reloss_rate,0.9356251280223353,40 60 80,recovered,1289
+new,M0,J0,40,reloss_rate,0.9292708155941142,40 60 80,recovered,1289
+new,M0,J1,40,reloss_rate,0.9512455786387464,40 60 80,recovered,1289
+new,M0,J2,40,reloss_rate,0.938764702989658,40 60 80,recovered,1289
+new,M0,K2,3,meal_loss,0.0026213303650366128,3 30 40 60 80,meals,100341
+new,M0,J0,3,meal_loss,0.0023322426244240767,3 30 40 60 80,meals,100341
+new,M0,J1,3,meal_loss,0.0024331017130305556,3 30 40 60 80,meals,100341
+new,M0,J2,3,meal_loss,0.0019382418392853047,3 30 40 60 80,meals,100341
+new,M0,K2,40,meal_loss,0.005806431216452191,40 60 80,meals,31831
+new,M0,J0,40,meal_loss,0.005680027842098525,40 60 80,meals,31831
+new,M0,J1,40,meal_loss,0.005704128650636233,40 60 80,meals,31831
+new,M0,J2,40,meal_loss,0.004168599794999681,40 60 80,meals,31831
+new,M0,K2,3,path_fraction,0.9616284581448136,3 30 40 60 80,steps,1802776
+new,M0,J0,3,path_fraction,0.9666406091647237,3 30 40 60 80,steps,1802776
+new,M0,J1,3,path_fraction,0.9663987416894283,3 30 40 60 80,steps,1802776
+new,M0,J2,3,path_fraction,0.9642630580022095,3 30 40 60 80,steps,1802776
+new,M0,K2,40,path_fraction,0.9154189186684007,40 60 80,steps,737085
+new,M0,J0,40,path_fraction,0.9253848926150104,40 60 80,steps,737085
+new,M0,J1,40,path_fraction,0.924486807694306,40 60 80,steps,737085
+new,M0,J2,40,path_fraction,0.9187864053522802,40 60 80,steps,737085
+new,M0,K2,3,trap1k,0.8730541928632577,3 30 40 60 80,steps,1802776
+new,M0,J0,3,trap1k,0.7279201449829341,3 30 40 60 80,steps,1802776
+new,M0,J1,3,trap1k,0.6513510089930842,3 30 40 60 80,steps,1802776
+new,M0,J2,3,trap1k,0.6938878470844215,3 30 40 60 80,steps,1802776
+new,M0,K2,40,trap1k,1.8244789843940241,40 60 80,steps,737085
+new,M0,J0,40,trap1k,1.5044379143106208,40 60 80,steps,737085
+new,M0,J1,40,trap1k,1.3922948803280517,40 60 80,steps,737085
+new,M0,J2,40,trap1k,1.528710628182053,40 60 80,steps,737085
+new,M0,K2,3,avoid1k,0.4591157768543368,3 30 40 60 80,steps,1802776
+new,M0,J0,3,avoid1k,0.4472231106508608,3 30 40 60 80,steps,1802776
+new,M0,J1,3,avoid1k,0.32070118602904535,3 30 40 60 80,steps,1802776
+new,M0,J2,3,avoid1k,0.3068350733823212,3 30 40 60 80,steps,1802776
+new,M0,K2,40,avoid1k,0.6984676395719677,40 60 80,steps,737085
+new,M0,J0,40,avoid1k,0.6595487898887263,40 60 80,steps,737085
+new,M0,J1,40,avoid1k,0.48016190725956354,40 60 80,steps,737085
+new,M0,J2,40,avoid1k,0.4752574996171468,40 60 80,steps,737085
+new,M0,K2,3,collision10,0.1797797293900346,3 30 40 60 80,observed10,3491
+new,M0,J0,3,collision10,0.19454097129596154,3 30 40 60 80,observed10,3491
+new,M0,J1,3,collision10,0.16644135576430671,3 30 40 60 80,observed10,3491
+new,M0,J2,3,collision10,0.14907135941655864,3 30 40 60 80,observed10,3491
+new,M0,K2,40,collision10,0.1580319309115463,40 60 80,observed10,2660
+new,M0,J0,40,collision10,0.1701160720037548,40 60 80,observed10,2660
+new,M0,J1,40,collision10,0.14114928148972497,40 60 80,observed10,2660
+new,M0,J2,40,collision10,0.12985009785096382,40 60 80,observed10,2660
+new,M0,K2,3,collision30,0.36732336039267244,3 30 40 60 80,observed30,3491
+new,M0,J0,3,collision30,0.38292340283140547,3 30 40 60 80,observed30,3491
+new,M0,J1,3,collision30,0.34016796242810576,3 30 40 60 80,observed30,3491
+new,M0,J2,3,collision30,0.3354843649229216,3 30 40 60 80,observed30,3491
+new,M0,K2,40,collision30,0.3839853635365421,40 60 80,observed30,2660
+new,M0,J0,40,collision30,0.39698417555516696,40 60 80,observed30,2660
+new,M0,J1,40,collision30,0.35161984131171004,40 60 80,observed30,2660
+new,M0,J2,40,collision30,0.3525940639275416,40 60 80,observed30,2660
+new,M0,K2,3,collision50,0.4619844229640863,3 30 40 60 80,observed50,3491
+new,M0,J0,3,collision50,0.4622905575135681,3 30 40 60 80,observed50,3491
+new,M0,J1,3,collision50,0.41110342707844416,3 30 40 60 80,observed50,3491
+new,M0,J2,3,collision50,0.4223424698829468,3 30 40 60 80,observed50,3491
+new,M0,K2,40,collision50,0.5031167573930411,40 60 80,observed50,2660
+new,M0,J0,40,collision50,0.49825991971695116,40 60 80,observed50,2660
+new,M0,J1,40,collision50,0.43989792668551875,40 60 80,observed50,2660
+new,M0,J2,40,collision50,0.4611121120673204,40 60 80,observed50,2660

@@ -1,0 +1,65 @@
+[
+  {
+    "source": "K2",
+    "valid": 21590,
+    "distinct": 21564,
+    "distinct_old_removed": 402,
+    "distinct_new_removed": 29,
+    "removed": 457,
+    "retained": 21133
+  },
+  {
+    "source": "D2",
+    "valid": 11346,
+    "distinct": 11340,
+    "distinct_old_removed": 224,
+    "distinct_new_removed": 11,
+    "removed": 241,
+    "retained": 11105
+  },
+  {
+    "source": "B2",
+    "valid": 12175,
+    "distinct": 12175,
+    "distinct_old_removed": 0,
+    "distinct_new_removed": 1,
+    "removed": 1,
+    "retained": 12174
+  },
+  {
+    "source": "raw",
+    "valid": 23568,
+    "distinct": 23542,
+    "distinct_old_removed": 402,
+    "distinct_new_removed": 29,
+    "removed": 457,
+    "retained": 23111
+  },
+  {
+    "source": "original",
+    "valid": 2700,
+    "distinct": 2700,
+    "distinct_old_removed": 0,
+    "distinct_new_removed": 0,
+    "removed": 0,
+    "retained": 2700
+  },
+  {
+    "source": "wall",
+    "valid": 1344,
+    "distinct": 1344,
+    "distinct_old_removed": 0,
+    "distinct_new_removed": 0,
+    "removed": 0,
+    "retained": 1344
+  },
+  {
+    "source": "interior",
+    "valid": 864,
+    "distinct": 864,
+    "distinct_old_removed": 0,
+    "distinct_new_removed": 0,
+    "removed": 0,
+    "retained": 864
+  }
+]

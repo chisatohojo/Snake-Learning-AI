@@ -1,0 +1,106 @@
+[
+  {
+    "trial": "E",
+    "seed": 2000009,
+    "scores": [
+      33,
+      38,
+      81,
+      113
+    ],
+    "change": 75,
+    "example": "J2 \u5bfe J0 \u6539\u5584",
+    "public": true
+  },
+  {
+    "trial": "E",
+    "seed": 2000055,
+    "scores": [
+      54,
+      108,
+      67,
+      36
+    ],
+    "change": -72,
+    "example": "J2 \u5bfe J0 \u4f4e\u4e0b",
+    "public": true
+  },
+  {
+    "trial": "C",
+    "seed": 2000032,
+    "scores": [
+      34,
+      115,
+      66,
+      53
+    ],
+    "change": -62,
+    "example": "\u56fa\u5b9a M0 \u6700\u9ad8\u70b9",
+    "public": true
+  },
+  {
+    "trial": "A",
+    "seed": 2000001,
+    "scores": [
+      67,
+      19,
+      62,
+      42
+    ],
+    "change": 23,
+    "example": "M2 \u5236\u8987",
+    "public": true
+  },
+  {
+    "trial": "B",
+    "seed": 2000009,
+    "scores": [
+      55,
+      47,
+      72,
+      40
+    ],
+    "change": -7,
+    "example": "M2 \u5236\u8987",
+    "public": false
+  },
+  {
+    "trial": "C",
+    "seed": 2000001,
+    "scores": [
+      37,
+      59,
+      56,
+      58
+    ],
+    "change": -1,
+    "example": "M2 \u5236\u8987",
+    "public": false
+  },
+  {
+    "trial": "D",
+    "seed": 2000005,
+    "scores": [
+      64,
+      56,
+      74,
+      72
+    ],
+    "change": 16,
+    "example": "M2 \u5236\u8987",
+    "public": false
+  },
+  {
+    "trial": "E",
+    "seed": 2000000,
+    "scores": [
+      65,
+      46,
+      53,
+      56
+    ],
+    "change": 10,
+    "example": "M2 \u5236\u8987",
+    "public": false
+  }
+]

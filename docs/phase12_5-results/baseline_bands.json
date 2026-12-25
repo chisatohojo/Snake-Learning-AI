@@ -1,0 +1,58 @@
+[
+  {
+    "split": "fixed",
+    "band": 3,
+    "n": 71,
+    "avoidable": 50,
+    "trapped": 18
+  },
+  {
+    "split": "fixed",
+    "band": 30,
+    "n": 62,
+    "avoidable": 28,
+    "trapped": 33
+  },
+  {
+    "split": "fixed",
+    "band": 40,
+    "n": 208,
+    "avoidable": 68,
+    "trapped": 138
+  },
+  {
+    "split": "fixed",
+    "band": 60,
+    "n": 159,
+    "avoidable": 40,
+    "trapped": 119
+  },
+  {
+    "split": "new",
+    "band": 3,
+    "n": 77,
+    "avoidable": 50,
+    "trapped": 26
+  },
+  {
+    "split": "new",
+    "band": 30,
+    "n": 70,
+    "avoidable": 26,
+    "trapped": 43
+  },
+  {
+    "split": "new",
+    "band": 40,
+    "n": 169,
+    "avoidable": 60,
+    "trapped": 107
+  },
+  {
+    "split": "new",
+    "band": 60,
+    "n": 184,
+    "avoidable": 45,
+    "trapped": 139
+  }
+]

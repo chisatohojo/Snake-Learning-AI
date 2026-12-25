@@ -1,0 +1,8 @@
+source,valid,distinct,distinct_old_removed,distinct_new_removed,removed,retained
+K2,21590,21564,402,29,457,21133
+D2,11346,11340,224,11,241,11105
+B2,12175,12175,0,1,1,12174
+raw,23568,23542,402,29,457,23111
+original,2700,2700,0,0,0,2700
+wall,1344,1344,0,0,0,1344
+interior,864,864,0,0,0,864

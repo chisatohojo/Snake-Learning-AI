@@ -1,0 +1,52 @@
+[
+  {
+    "letter": "A",
+    "trajectories": 1024,
+    "labels": true,
+    "bodies": true,
+    "optimizer": true,
+    "model": "83cc2553b03e866200dfce19562d3b4588a0744628f92e12d08780456bbb86d4",
+    "draws": "f5edcaa1d1944e289d721d731186bce1d604af3124c295857f1d70c01cef9986",
+    "rng": true
+  },
+  {
+    "letter": "B",
+    "trajectories": 1024,
+    "labels": true,
+    "bodies": true,
+    "optimizer": true,
+    "model": "a12bb034411760390aa00a662c2cd2049935429fd063acbaa6fe3dd31f788235",
+    "draws": "510e8c66377d59e9d9d27ee76aadee6c376c42f149611c1e3d506f15faf6aad4",
+    "rng": true
+  },
+  {
+    "letter": "C",
+    "trajectories": 1024,
+    "labels": true,
+    "bodies": true,
+    "optimizer": true,
+    "model": "5f6174143b3d787abc5bf2a30d2a39cf0463b04b770ac39d8e0364789e63065c",
+    "draws": "481541ece5f1e1340072b9c364a7cebd802d8a263567ea1e96ffa2fdb6cd41d3",
+    "rng": true
+  },
+  {
+    "letter": "D",
+    "trajectories": 1024,
+    "labels": true,
+    "bodies": true,
+    "optimizer": true,
+    "model": "f5c8eca50a0170a21ed9f5d3ed1899c63ddba0d5fe7f7ec9e20767749c4a7154",
+    "draws": "77115f8ee09951bd1b956d6e9342d2bad07c619f30b3c8e4898a96b801a16548",
+    "rng": true
+  },
+  {
+    "letter": "E",
+    "trajectories": 1024,
+    "labels": true,
+    "bodies": true,
+    "optimizer": true,
+    "model": "0cc6ad327f56a3ce34e028e79bcd620b429fe543f6583dc2e9c41f7bc355757f",
+    "draws": "0a21e9e61695b2f410c81fafe8c002b47a2ec59e6901e804e7af2328b974b63c",
+    "rng": true
+  }
+]
