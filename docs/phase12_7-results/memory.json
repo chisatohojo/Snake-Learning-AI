@@ -1,0 +1,44 @@
+[
+  {
+    "stage": "aggregation",
+    "n": 365,
+    "min_free_mib": 7139.172,
+    "min_at_utc_epoch": 1798246550.447,
+    "max_worker_rss_mib": 876.62
+  },
+  {
+    "stage": "evaluation",
+    "n": 803,
+    "min_free_mib": 5942.148,
+    "min_at_utc_epoch": 1798247048.461,
+    "max_worker_rss_mib": 1783.87
+  },
+  {
+    "stage": "pilot",
+    "n": 4,
+    "min_free_mib": 7137.086,
+    "min_at_utc_epoch": 1798240941.529,
+    "max_worker_rss_mib": 1811.63
+  },
+  {
+    "stage": "replay",
+    "n": 112,
+    "min_free_mib": 6806.012,
+    "min_at_utc_epoch": 1798247916.797,
+    "max_worker_rss_mib": 1212.41
+  },
+  {
+    "stage": "test",
+    "n": 11,
+    "min_free_mib": 6924.965,
+    "min_at_utc_epoch": 1798241944.536,
+    "max_worker_rss_mib": 1697.16
+  },
+  {
+    "stage": "training",
+    "n": 148,
+    "min_free_mib": 6912.141,
+    "min_at_utc_epoch": 1798241891.545,
+    "max_worker_rss_mib": 1787.98
+  }
+]

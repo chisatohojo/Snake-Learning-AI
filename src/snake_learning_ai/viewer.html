@@ -929,6 +929,7 @@ function fieldSelect(){
  if(clip.tutor){
   area.nextElementSibling.textContent="K2 は追加学習前。確率は補助前、青は静的な退路、橙は分断領域、紫は遠方。教師 B2 は同じ seed の独立プレイ。各生徒の要所では、その時点の履歴から再計画した教師の初手も表示します。"
   if(clip.mixture)area.nextElementSibling.textContent="K2 は追加学習前、L0 は既存 J2。L1 は J2 データ倍量、L2 は最新優先、L3 は両方。確率は補助前。青は静的退路、橙は分断領域、紫は遠方。B2 は同じ seed の保存済み独立プレイです。"
+  if(clip.expansion)area.nextElementSibling.textContent="K2 は追加学習前、T0 は既存 L1。T1 は通常、T2 は体長60以上、T3 は高体長の退路喪失・閉じ込め前を追加。青は静的退路、橙は分断領域。確率は補助前。B2 は同じ seed の独立プレイです。"
  }
  const change=at=>{
   asStop()

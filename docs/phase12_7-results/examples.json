@@ -1,0 +1,142 @@
+[
+  {
+    "trial": "E",
+    "seed": 2000060,
+    "scores": [
+      70,
+      4,
+      4,
+      84
+    ],
+    "change": 80,
+    "wall": false,
+    "example": "T3 \u5bfe T2 \u6539\u5584",
+    "public": true
+  },
+  {
+    "trial": "A",
+    "seed": 2000092,
+    "scores": [
+      40,
+      55,
+      89,
+      12
+    ],
+    "change": -77,
+    "wall": true,
+    "example": "T3 \u5bfe T2 \u4f4e\u4e0b\u30fb\u58c1\u885d\u7a81",
+    "public": true
+  },
+  {
+    "trial": "C",
+    "seed": 2000057,
+    "scores": [
+      120,
+      67,
+      61,
+      66
+    ],
+    "change": 5,
+    "wall": true,
+    "example": "\u56fa\u5b9a M0 \u6700\u9ad8\u70b9",
+    "public": true
+  },
+  {
+    "trial": "B",
+    "seed": 2000039,
+    "scores": [
+      61,
+      56,
+      77,
+      88
+    ],
+    "change": 11,
+    "wall": false,
+    "example": "\u58c1\u969b\u9589\u3058\u8fbc\u3081",
+    "public": true
+  },
+  {
+    "trial": "C",
+    "seed": 2000066,
+    "scores": [
+      57,
+      37,
+      42,
+      101
+    ],
+    "change": 59,
+    "wall": false,
+    "example": "\u9000\u8def\u7dad\u6301\u6210\u529f",
+    "public": true
+  },
+  {
+    "trial": "A",
+    "seed": 2000000,
+    "scores": [
+      62,
+      49,
+      46,
+      52
+    ],
+    "change": 6,
+    "wall": false,
+    "example": "M2 \u5236\u8987",
+    "public": true
+  },
+  {
+    "trial": "B",
+    "seed": 2000001,
+    "scores": [
+      63,
+      57,
+      37,
+      57
+    ],
+    "change": 20,
+    "wall": false,
+    "example": "M2 \u5236\u8987",
+    "public": false
+  },
+  {
+    "trial": "C",
+    "seed": 2000002,
+    "scores": [
+      46,
+      32,
+      62,
+      48
+    ],
+    "change": -14,
+    "wall": false,
+    "example": "M2 \u5236\u8987",
+    "public": false
+  },
+  {
+    "trial": "D",
+    "seed": 2000003,
+    "scores": [
+      49,
+      57,
+      76,
+      54
+    ],
+    "change": -22,
+    "wall": true,
+    "example": "M2 \u5236\u8987",
+    "public": false
+  },
+  {
+    "trial": "E",
+    "seed": 2000000,
+    "scores": [
+      46,
+      31,
+      70,
+      40
+    ],
+    "change": -30,
+    "wall": false,
+    "example": "M2 \u5236\u8987",
+    "public": false
+  }
+]

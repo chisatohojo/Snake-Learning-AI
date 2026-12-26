@@ -1,0 +1,8507 @@
+[
+  {
+    "name": "T0-A",
+    "round": 1,
+    "source": "J2",
+    "low": 3,
+    "eligible": 17883,
+    "count": 38877,
+    "distinct": 17883
+  },
+  {
+    "name": "T0-A",
+    "round": 1,
+    "source": "J2",
+    "low": 30,
+    "eligible": 3952,
+    "count": 8575,
+    "distinct": 3952
+  },
+  {
+    "name": "T0-A",
+    "round": 1,
+    "source": "J2",
+    "low": 40,
+    "eligible": 3696,
+    "count": 7948,
+    "distinct": 3696
+  },
+  {
+    "name": "T0-A",
+    "round": 1,
+    "source": "J2",
+    "low": 50,
+    "eligible": 2565,
+    "count": 5557,
+    "distinct": 2565
+  },
+  {
+    "name": "T0-A",
+    "round": 1,
+    "source": "J2",
+    "low": 60,
+    "eligible": 1473,
+    "count": 3216,
+    "distinct": 1473
+  },
+  {
+    "name": "T0-A",
+    "round": 1,
+    "source": "J2",
+    "low": 70,
+    "eligible": 501,
+    "count": 1094,
+    "distinct": 501
+  },
+  {
+    "name": "T0-A",
+    "round": 1,
+    "source": "J2",
+    "low": 80,
+    "eligible": 123,
+    "count": 269,
+    "distinct": 123
+  },
+  {
+    "name": "T0-A",
+    "round": 1,
+    "source": "J2",
+    "low": 100,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T0-A",
+    "round": 1,
+    "source": "J2",
+    "low": 120,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T1-A",
+    "round": 1,
+    "source": "fresh",
+    "low": 3,
+    "eligible": 2844,
+    "count": 7898,
+    "distinct": 2844
+  },
+  {
+    "name": "T1-A",
+    "round": 1,
+    "source": "fresh",
+    "low": 30,
+    "eligible": 991,
+    "count": 2751,
+    "distinct": 991
+  },
+  {
+    "name": "T1-A",
+    "round": 1,
+    "source": "fresh",
+    "low": 40,
+    "eligible": 878,
+    "count": 2431,
+    "distinct": 878
+  },
+  {
+    "name": "T1-A",
+    "round": 1,
+    "source": "fresh",
+    "low": 50,
+    "eligible": 660,
+    "count": 1841,
+    "distinct": 660
+  },
+  {
+    "name": "T1-A",
+    "round": 1,
+    "source": "fresh",
+    "low": 60,
+    "eligible": 347,
+    "count": 966,
+    "distinct": 347
+  },
+  {
+    "name": "T1-A",
+    "round": 1,
+    "source": "fresh",
+    "low": 70,
+    "eligible": 137,
+    "count": 387,
+    "distinct": 137
+  },
+  {
+    "name": "T1-A",
+    "round": 1,
+    "source": "fresh",
+    "low": 80,
+    "eligible": 39,
+    "count": 110,
+    "distinct": 39
+  },
+  {
+    "name": "T1-A",
+    "round": 1,
+    "source": "fresh",
+    "low": 100,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T1-A",
+    "round": 1,
+    "source": "fresh",
+    "low": 120,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T1-A",
+    "round": 1,
+    "source": "J2",
+    "low": 3,
+    "eligible": 17883,
+    "count": 29169,
+    "distinct": 17883
+  },
+  {
+    "name": "T1-A",
+    "round": 1,
+    "source": "J2",
+    "low": 30,
+    "eligible": 3952,
+    "count": 6398,
+    "distinct": 3952
+  },
+  {
+    "name": "T1-A",
+    "round": 1,
+    "source": "J2",
+    "low": 40,
+    "eligible": 3696,
+    "count": 5965,
+    "distinct": 3696
+  },
+  {
+    "name": "T1-A",
+    "round": 1,
+    "source": "J2",
+    "low": 50,
+    "eligible": 2565,
+    "count": 4198,
+    "distinct": 2565
+  },
+  {
+    "name": "T1-A",
+    "round": 1,
+    "source": "J2",
+    "low": 60,
+    "eligible": 1473,
+    "count": 2402,
+    "distinct": 1473
+  },
+  {
+    "name": "T1-A",
+    "round": 1,
+    "source": "J2",
+    "low": 70,
+    "eligible": 501,
+    "count": 820,
+    "distinct": 501
+  },
+  {
+    "name": "T1-A",
+    "round": 1,
+    "source": "J2",
+    "low": 80,
+    "eligible": 123,
+    "count": 200,
+    "distinct": 123
+  },
+  {
+    "name": "T1-A",
+    "round": 1,
+    "source": "J2",
+    "low": 100,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T1-A",
+    "round": 1,
+    "source": "J2",
+    "low": 120,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T2-A",
+    "round": 1,
+    "source": "fresh",
+    "low": 3,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T2-A",
+    "round": 1,
+    "source": "fresh",
+    "low": 30,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T2-A",
+    "round": 1,
+    "source": "fresh",
+    "low": 40,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T2-A",
+    "round": 1,
+    "source": "fresh",
+    "low": 50,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T2-A",
+    "round": 1,
+    "source": "fresh",
+    "low": 60,
+    "eligible": 4130,
+    "count": 13642,
+    "distinct": 4130
+  },
+  {
+    "name": "T2-A",
+    "round": 1,
+    "source": "fresh",
+    "low": 70,
+    "eligible": 698,
+    "count": 2323,
+    "distinct": 698
+  },
+  {
+    "name": "T2-A",
+    "round": 1,
+    "source": "fresh",
+    "low": 80,
+    "eligible": 126,
+    "count": 419,
+    "distinct": 126
+  },
+  {
+    "name": "T2-A",
+    "round": 1,
+    "source": "fresh",
+    "low": 100,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T2-A",
+    "round": 1,
+    "source": "fresh",
+    "low": 120,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T2-A",
+    "round": 1,
+    "source": "J2",
+    "low": 3,
+    "eligible": 17883,
+    "count": 29169,
+    "distinct": 17883
+  },
+  {
+    "name": "T2-A",
+    "round": 1,
+    "source": "J2",
+    "low": 30,
+    "eligible": 3952,
+    "count": 6398,
+    "distinct": 3952
+  },
+  {
+    "name": "T2-A",
+    "round": 1,
+    "source": "J2",
+    "low": 40,
+    "eligible": 3696,
+    "count": 5965,
+    "distinct": 3696
+  },
+  {
+    "name": "T2-A",
+    "round": 1,
+    "source": "J2",
+    "low": 50,
+    "eligible": 2565,
+    "count": 4198,
+    "distinct": 2565
+  },
+  {
+    "name": "T2-A",
+    "round": 1,
+    "source": "J2",
+    "low": 60,
+    "eligible": 1473,
+    "count": 2402,
+    "distinct": 1473
+  },
+  {
+    "name": "T2-A",
+    "round": 1,
+    "source": "J2",
+    "low": 70,
+    "eligible": 501,
+    "count": 820,
+    "distinct": 501
+  },
+  {
+    "name": "T2-A",
+    "round": 1,
+    "source": "J2",
+    "low": 80,
+    "eligible": 123,
+    "count": 200,
+    "distinct": 123
+  },
+  {
+    "name": "T2-A",
+    "round": 1,
+    "source": "J2",
+    "low": 100,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T2-A",
+    "round": 1,
+    "source": "J2",
+    "low": 120,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T3-A",
+    "round": 1,
+    "source": "fresh",
+    "low": 3,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T3-A",
+    "round": 1,
+    "source": "fresh",
+    "low": 30,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T3-A",
+    "round": 1,
+    "source": "fresh",
+    "low": 40,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T3-A",
+    "round": 1,
+    "source": "fresh",
+    "low": 50,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T3-A",
+    "round": 1,
+    "source": "fresh",
+    "low": 60,
+    "eligible": 2685,
+    "count": 9996,
+    "distinct": 2685
+  },
+  {
+    "name": "T3-A",
+    "round": 1,
+    "source": "fresh",
+    "low": 70,
+    "eligible": 1287,
+    "count": 4801,
+    "distinct": 1287
+  },
+  {
+    "name": "T3-A",
+    "round": 1,
+    "source": "fresh",
+    "low": 80,
+    "eligible": 426,
+    "count": 1587,
+    "distinct": 426
+  },
+  {
+    "name": "T3-A",
+    "round": 1,
+    "source": "fresh",
+    "low": 100,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T3-A",
+    "round": 1,
+    "source": "fresh",
+    "low": 120,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T3-A",
+    "round": 1,
+    "source": "J2",
+    "low": 3,
+    "eligible": 17883,
+    "count": 29169,
+    "distinct": 17883
+  },
+  {
+    "name": "T3-A",
+    "round": 1,
+    "source": "J2",
+    "low": 30,
+    "eligible": 3952,
+    "count": 6398,
+    "distinct": 3952
+  },
+  {
+    "name": "T3-A",
+    "round": 1,
+    "source": "J2",
+    "low": 40,
+    "eligible": 3696,
+    "count": 5965,
+    "distinct": 3696
+  },
+  {
+    "name": "T3-A",
+    "round": 1,
+    "source": "J2",
+    "low": 50,
+    "eligible": 2565,
+    "count": 4198,
+    "distinct": 2565
+  },
+  {
+    "name": "T3-A",
+    "round": 1,
+    "source": "J2",
+    "low": 60,
+    "eligible": 1473,
+    "count": 2402,
+    "distinct": 1473
+  },
+  {
+    "name": "T3-A",
+    "round": 1,
+    "source": "J2",
+    "low": 70,
+    "eligible": 501,
+    "count": 820,
+    "distinct": 501
+  },
+  {
+    "name": "T3-A",
+    "round": 1,
+    "source": "J2",
+    "low": 80,
+    "eligible": 123,
+    "count": 200,
+    "distinct": 123
+  },
+  {
+    "name": "T3-A",
+    "round": 1,
+    "source": "J2",
+    "low": 100,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T3-A",
+    "round": 1,
+    "source": "J2",
+    "low": 120,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T0-A",
+    "round": 2,
+    "source": "J2",
+    "low": 3,
+    "eligible": 34445,
+    "count": 37356,
+    "distinct": 34445
+  },
+  {
+    "name": "T0-A",
+    "round": 2,
+    "source": "J2",
+    "low": 30,
+    "eligible": 8359,
+    "count": 9033,
+    "distinct": 8359
+  },
+  {
+    "name": "T0-A",
+    "round": 2,
+    "source": "J2",
+    "low": 40,
+    "eligible": 7725,
+    "count": 8350,
+    "distinct": 7725
+  },
+  {
+    "name": "T0-A",
+    "round": 2,
+    "source": "J2",
+    "low": 50,
+    "eligible": 5392,
+    "count": 5850,
+    "distinct": 5392
+  },
+  {
+    "name": "T0-A",
+    "round": 2,
+    "source": "J2",
+    "low": 60,
+    "eligible": 3096,
+    "count": 3369,
+    "distinct": 3096
+  },
+  {
+    "name": "T0-A",
+    "round": 2,
+    "source": "J2",
+    "low": 70,
+    "eligible": 1138,
+    "count": 1225,
+    "distinct": 1138
+  },
+  {
+    "name": "T0-A",
+    "round": 2,
+    "source": "J2",
+    "low": 80,
+    "eligible": 334,
+    "count": 351,
+    "distinct": 334
+  },
+  {
+    "name": "T0-A",
+    "round": 2,
+    "source": "J2",
+    "low": 100,
+    "eligible": 2,
+    "count": 2,
+    "distinct": 2
+  },
+  {
+    "name": "T0-A",
+    "round": 2,
+    "source": "J2",
+    "low": 120,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T1-A",
+    "round": 2,
+    "source": "fresh",
+    "low": 3,
+    "eligible": 5629,
+    "count": 7793,
+    "distinct": 5629
+  },
+  {
+    "name": "T1-A",
+    "round": 2,
+    "source": "fresh",
+    "low": 30,
+    "eligible": 2002,
+    "count": 2775,
+    "distinct": 2002
+  },
+  {
+    "name": "T1-A",
+    "round": 2,
+    "source": "fresh",
+    "low": 40,
+    "eligible": 1748,
+    "count": 2407,
+    "distinct": 1748
+  },
+  {
+    "name": "T1-A",
+    "round": 2,
+    "source": "fresh",
+    "low": 50,
+    "eligible": 1338,
+    "count": 1859,
+    "distinct": 1338
+  },
+  {
+    "name": "T1-A",
+    "round": 2,
+    "source": "fresh",
+    "low": 60,
+    "eligible": 691,
+    "count": 968,
+    "distinct": 691
+  },
+  {
+    "name": "T1-A",
+    "round": 2,
+    "source": "fresh",
+    "low": 70,
+    "eligible": 309,
+    "count": 430,
+    "distinct": 309
+  },
+  {
+    "name": "T1-A",
+    "round": 2,
+    "source": "fresh",
+    "low": 80,
+    "eligible": 111,
+    "count": 149,
+    "distinct": 111
+  },
+  {
+    "name": "T1-A",
+    "round": 2,
+    "source": "fresh",
+    "low": 100,
+    "eligible": 3,
+    "count": 3,
+    "distinct": 3
+  },
+  {
+    "name": "T1-A",
+    "round": 2,
+    "source": "fresh",
+    "low": 120,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T1-A",
+    "round": 2,
+    "source": "J2",
+    "low": 3,
+    "eligible": 34445,
+    "count": 28082,
+    "distinct": 26582
+  },
+  {
+    "name": "T1-A",
+    "round": 2,
+    "source": "J2",
+    "low": 30,
+    "eligible": 8359,
+    "count": 6790,
+    "distinct": 6446
+  },
+  {
+    "name": "T1-A",
+    "round": 2,
+    "source": "J2",
+    "low": 40,
+    "eligible": 7725,
+    "count": 6205,
+    "distinct": 5912
+  },
+  {
+    "name": "T1-A",
+    "round": 2,
+    "source": "J2",
+    "low": 50,
+    "eligible": 5392,
+    "count": 4354,
+    "distinct": 4144
+  },
+  {
+    "name": "T1-A",
+    "round": 2,
+    "source": "J2",
+    "low": 60,
+    "eligible": 3096,
+    "count": 2544,
+    "distinct": 2417
+  },
+  {
+    "name": "T1-A",
+    "round": 2,
+    "source": "J2",
+    "low": 70,
+    "eligible": 1138,
+    "count": 918,
+    "distinct": 874
+  },
+  {
+    "name": "T1-A",
+    "round": 2,
+    "source": "J2",
+    "low": 80,
+    "eligible": 334,
+    "count": 257,
+    "distinct": 247
+  },
+  {
+    "name": "T1-A",
+    "round": 2,
+    "source": "J2",
+    "low": 100,
+    "eligible": 2,
+    "count": 2,
+    "distinct": 2
+  },
+  {
+    "name": "T1-A",
+    "round": 2,
+    "source": "J2",
+    "low": 120,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T2-A",
+    "round": 2,
+    "source": "fresh",
+    "low": 3,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T2-A",
+    "round": 2,
+    "source": "fresh",
+    "low": 30,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T2-A",
+    "round": 2,
+    "source": "fresh",
+    "low": 40,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T2-A",
+    "round": 2,
+    "source": "fresh",
+    "low": 50,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T2-A",
+    "round": 2,
+    "source": "fresh",
+    "low": 60,
+    "eligible": 8214,
+    "count": 13222,
+    "distinct": 8214
+  },
+  {
+    "name": "T2-A",
+    "round": 2,
+    "source": "fresh",
+    "low": 70,
+    "eligible": 1603,
+    "count": 2578,
+    "distinct": 1603
+  },
+  {
+    "name": "T2-A",
+    "round": 2,
+    "source": "fresh",
+    "low": 80,
+    "eligible": 353,
+    "count": 577,
+    "distinct": 353
+  },
+  {
+    "name": "T2-A",
+    "round": 2,
+    "source": "fresh",
+    "low": 100,
+    "eligible": 4,
+    "count": 7,
+    "distinct": 4
+  },
+  {
+    "name": "T2-A",
+    "round": 2,
+    "source": "fresh",
+    "low": 120,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T2-A",
+    "round": 2,
+    "source": "J2",
+    "low": 3,
+    "eligible": 34445,
+    "count": 28082,
+    "distinct": 26582
+  },
+  {
+    "name": "T2-A",
+    "round": 2,
+    "source": "J2",
+    "low": 30,
+    "eligible": 8359,
+    "count": 6790,
+    "distinct": 6446
+  },
+  {
+    "name": "T2-A",
+    "round": 2,
+    "source": "J2",
+    "low": 40,
+    "eligible": 7725,
+    "count": 6205,
+    "distinct": 5912
+  },
+  {
+    "name": "T2-A",
+    "round": 2,
+    "source": "J2",
+    "low": 50,
+    "eligible": 5392,
+    "count": 4354,
+    "distinct": 4144
+  },
+  {
+    "name": "T2-A",
+    "round": 2,
+    "source": "J2",
+    "low": 60,
+    "eligible": 3096,
+    "count": 2544,
+    "distinct": 2417
+  },
+  {
+    "name": "T2-A",
+    "round": 2,
+    "source": "J2",
+    "low": 70,
+    "eligible": 1138,
+    "count": 918,
+    "distinct": 874
+  },
+  {
+    "name": "T2-A",
+    "round": 2,
+    "source": "J2",
+    "low": 80,
+    "eligible": 334,
+    "count": 257,
+    "distinct": 247
+  },
+  {
+    "name": "T2-A",
+    "round": 2,
+    "source": "J2",
+    "low": 100,
+    "eligible": 2,
+    "count": 2,
+    "distinct": 2
+  },
+  {
+    "name": "T2-A",
+    "round": 2,
+    "source": "J2",
+    "low": 120,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T3-A",
+    "round": 2,
+    "source": "fresh",
+    "low": 3,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T3-A",
+    "round": 2,
+    "source": "fresh",
+    "low": 30,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T3-A",
+    "round": 2,
+    "source": "fresh",
+    "low": 40,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T3-A",
+    "round": 2,
+    "source": "fresh",
+    "low": 50,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T3-A",
+    "round": 2,
+    "source": "fresh",
+    "low": 60,
+    "eligible": 5643,
+    "count": 9721,
+    "distinct": 5643
+  },
+  {
+    "name": "T3-A",
+    "round": 2,
+    "source": "fresh",
+    "low": 70,
+    "eligible": 2671,
+    "count": 4591,
+    "distinct": 2671
+  },
+  {
+    "name": "T3-A",
+    "round": 2,
+    "source": "fresh",
+    "low": 80,
+    "eligible": 1165,
+    "count": 2032,
+    "distinct": 1165
+  },
+  {
+    "name": "T3-A",
+    "round": 2,
+    "source": "fresh",
+    "low": 100,
+    "eligible": 24,
+    "count": 40,
+    "distinct": 24
+  },
+  {
+    "name": "T3-A",
+    "round": 2,
+    "source": "fresh",
+    "low": 120,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T3-A",
+    "round": 2,
+    "source": "J2",
+    "low": 3,
+    "eligible": 34445,
+    "count": 28082,
+    "distinct": 26582
+  },
+  {
+    "name": "T3-A",
+    "round": 2,
+    "source": "J2",
+    "low": 30,
+    "eligible": 8359,
+    "count": 6790,
+    "distinct": 6446
+  },
+  {
+    "name": "T3-A",
+    "round": 2,
+    "source": "J2",
+    "low": 40,
+    "eligible": 7725,
+    "count": 6205,
+    "distinct": 5912
+  },
+  {
+    "name": "T3-A",
+    "round": 2,
+    "source": "J2",
+    "low": 50,
+    "eligible": 5392,
+    "count": 4354,
+    "distinct": 4144
+  },
+  {
+    "name": "T3-A",
+    "round": 2,
+    "source": "J2",
+    "low": 60,
+    "eligible": 3096,
+    "count": 2544,
+    "distinct": 2417
+  },
+  {
+    "name": "T3-A",
+    "round": 2,
+    "source": "J2",
+    "low": 70,
+    "eligible": 1138,
+    "count": 918,
+    "distinct": 874
+  },
+  {
+    "name": "T3-A",
+    "round": 2,
+    "source": "J2",
+    "low": 80,
+    "eligible": 334,
+    "count": 257,
+    "distinct": 247
+  },
+  {
+    "name": "T3-A",
+    "round": 2,
+    "source": "J2",
+    "low": 100,
+    "eligible": 2,
+    "count": 2,
+    "distinct": 2
+  },
+  {
+    "name": "T3-A",
+    "round": 2,
+    "source": "J2",
+    "low": 120,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T0-A",
+    "round": 3,
+    "source": "J2",
+    "low": 3,
+    "eligible": 50751,
+    "count": 36755,
+    "distinct": 36755
+  },
+  {
+    "name": "T0-A",
+    "round": 3,
+    "source": "J2",
+    "low": 30,
+    "eligible": 12950,
+    "count": 9462,
+    "distinct": 9462
+  },
+  {
+    "name": "T0-A",
+    "round": 3,
+    "source": "J2",
+    "low": 40,
+    "eligible": 11544,
+    "count": 8352,
+    "distinct": 8352
+  },
+  {
+    "name": "T0-A",
+    "round": 3,
+    "source": "J2",
+    "low": 50,
+    "eligible": 8316,
+    "count": 5973,
+    "distinct": 5973
+  },
+  {
+    "name": "T0-A",
+    "round": 3,
+    "source": "J2",
+    "low": 60,
+    "eligible": 4708,
+    "count": 3439,
+    "distinct": 3439
+  },
+  {
+    "name": "T0-A",
+    "round": 3,
+    "source": "J2",
+    "low": 70,
+    "eligible": 1615,
+    "count": 1204,
+    "distinct": 1204
+  },
+  {
+    "name": "T0-A",
+    "round": 3,
+    "source": "J2",
+    "low": 80,
+    "eligible": 485,
+    "count": 347,
+    "distinct": 347
+  },
+  {
+    "name": "T0-A",
+    "round": 3,
+    "source": "J2",
+    "low": 100,
+    "eligible": 6,
+    "count": 4,
+    "distinct": 4
+  },
+  {
+    "name": "T0-A",
+    "round": 3,
+    "source": "J2",
+    "low": 120,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T1-A",
+    "round": 3,
+    "source": "fresh",
+    "low": 3,
+    "eligible": 8444,
+    "count": 7766,
+    "distinct": 7766
+  },
+  {
+    "name": "T1-A",
+    "round": 3,
+    "source": "fresh",
+    "low": 30,
+    "eligible": 3064,
+    "count": 2832,
+    "distinct": 2832
+  },
+  {
+    "name": "T1-A",
+    "round": 3,
+    "source": "fresh",
+    "low": 40,
+    "eligible": 2637,
+    "count": 2444,
+    "distinct": 2444
+  },
+  {
+    "name": "T1-A",
+    "round": 3,
+    "source": "fresh",
+    "low": 50,
+    "eligible": 2028,
+    "count": 1878,
+    "distinct": 1878
+  },
+  {
+    "name": "T1-A",
+    "round": 3,
+    "source": "fresh",
+    "low": 60,
+    "eligible": 1034,
+    "count": 940,
+    "distinct": 940
+  },
+  {
+    "name": "T1-A",
+    "round": 3,
+    "source": "fresh",
+    "low": 70,
+    "eligible": 423,
+    "count": 383,
+    "distinct": 383
+  },
+  {
+    "name": "T1-A",
+    "round": 3,
+    "source": "fresh",
+    "low": 80,
+    "eligible": 156,
+    "count": 138,
+    "distinct": 138
+  },
+  {
+    "name": "T1-A",
+    "round": 3,
+    "source": "fresh",
+    "low": 100,
+    "eligible": 3,
+    "count": 3,
+    "distinct": 3
+  },
+  {
+    "name": "T1-A",
+    "round": 3,
+    "source": "fresh",
+    "low": 120,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T1-A",
+    "round": 3,
+    "source": "J2",
+    "low": 3,
+    "eligible": 50751,
+    "count": 27615,
+    "distinct": 27615
+  },
+  {
+    "name": "T1-A",
+    "round": 3,
+    "source": "J2",
+    "low": 30,
+    "eligible": 12950,
+    "count": 7088,
+    "distinct": 7088
+  },
+  {
+    "name": "T1-A",
+    "round": 3,
+    "source": "J2",
+    "low": 40,
+    "eligible": 11544,
+    "count": 6277,
+    "distinct": 6277
+  },
+  {
+    "name": "T1-A",
+    "round": 3,
+    "source": "J2",
+    "low": 50,
+    "eligible": 8316,
+    "count": 4461,
+    "distinct": 4461
+  },
+  {
+    "name": "T1-A",
+    "round": 3,
+    "source": "J2",
+    "low": 60,
+    "eligible": 4708,
+    "count": 2564,
+    "distinct": 2564
+  },
+  {
+    "name": "T1-A",
+    "round": 3,
+    "source": "J2",
+    "low": 70,
+    "eligible": 1615,
+    "count": 893,
+    "distinct": 893
+  },
+  {
+    "name": "T1-A",
+    "round": 3,
+    "source": "J2",
+    "low": 80,
+    "eligible": 485,
+    "count": 252,
+    "distinct": 252
+  },
+  {
+    "name": "T1-A",
+    "round": 3,
+    "source": "J2",
+    "low": 100,
+    "eligible": 6,
+    "count": 2,
+    "distinct": 2
+  },
+  {
+    "name": "T1-A",
+    "round": 3,
+    "source": "J2",
+    "low": 120,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T2-A",
+    "round": 3,
+    "source": "fresh",
+    "low": 3,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T2-A",
+    "round": 3,
+    "source": "fresh",
+    "low": 30,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T2-A",
+    "round": 3,
+    "source": "fresh",
+    "low": 40,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T2-A",
+    "round": 3,
+    "source": "fresh",
+    "low": 50,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T2-A",
+    "round": 3,
+    "source": "fresh",
+    "low": 60,
+    "eligible": 12324,
+    "count": 13315,
+    "distinct": 12324
+  },
+  {
+    "name": "T2-A",
+    "round": 3,
+    "source": "fresh",
+    "low": 70,
+    "eligible": 2330,
+    "count": 2523,
+    "distinct": 2330
+  },
+  {
+    "name": "T2-A",
+    "round": 3,
+    "source": "fresh",
+    "low": 80,
+    "eligible": 507,
+    "count": 542,
+    "distinct": 507
+  },
+  {
+    "name": "T2-A",
+    "round": 3,
+    "source": "fresh",
+    "low": 100,
+    "eligible": 4,
+    "count": 4,
+    "distinct": 4
+  },
+  {
+    "name": "T2-A",
+    "round": 3,
+    "source": "fresh",
+    "low": 120,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T2-A",
+    "round": 3,
+    "source": "J2",
+    "low": 3,
+    "eligible": 50751,
+    "count": 27615,
+    "distinct": 27615
+  },
+  {
+    "name": "T2-A",
+    "round": 3,
+    "source": "J2",
+    "low": 30,
+    "eligible": 12950,
+    "count": 7088,
+    "distinct": 7088
+  },
+  {
+    "name": "T2-A",
+    "round": 3,
+    "source": "J2",
+    "low": 40,
+    "eligible": 11544,
+    "count": 6277,
+    "distinct": 6277
+  },
+  {
+    "name": "T2-A",
+    "round": 3,
+    "source": "J2",
+    "low": 50,
+    "eligible": 8316,
+    "count": 4461,
+    "distinct": 4461
+  },
+  {
+    "name": "T2-A",
+    "round": 3,
+    "source": "J2",
+    "low": 60,
+    "eligible": 4708,
+    "count": 2564,
+    "distinct": 2564
+  },
+  {
+    "name": "T2-A",
+    "round": 3,
+    "source": "J2",
+    "low": 70,
+    "eligible": 1615,
+    "count": 893,
+    "distinct": 893
+  },
+  {
+    "name": "T2-A",
+    "round": 3,
+    "source": "J2",
+    "low": 80,
+    "eligible": 485,
+    "count": 252,
+    "distinct": 252
+  },
+  {
+    "name": "T2-A",
+    "round": 3,
+    "source": "J2",
+    "low": 100,
+    "eligible": 6,
+    "count": 2,
+    "distinct": 2
+  },
+  {
+    "name": "T2-A",
+    "round": 3,
+    "source": "J2",
+    "low": 120,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T3-A",
+    "round": 3,
+    "source": "fresh",
+    "low": 3,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T3-A",
+    "round": 3,
+    "source": "fresh",
+    "low": 30,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T3-A",
+    "round": 3,
+    "source": "fresh",
+    "low": 40,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T3-A",
+    "round": 3,
+    "source": "fresh",
+    "low": 50,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T3-A",
+    "round": 3,
+    "source": "fresh",
+    "low": 60,
+    "eligible": 8481,
+    "count": 9910,
+    "distinct": 8481
+  },
+  {
+    "name": "T3-A",
+    "round": 3,
+    "source": "fresh",
+    "low": 70,
+    "eligible": 3914,
+    "count": 4493,
+    "distinct": 3914
+  },
+  {
+    "name": "T3-A",
+    "round": 3,
+    "source": "fresh",
+    "low": 80,
+    "eligible": 1659,
+    "count": 1920,
+    "distinct": 1659
+  },
+  {
+    "name": "T3-A",
+    "round": 3,
+    "source": "fresh",
+    "low": 100,
+    "eligible": 50,
+    "count": 61,
+    "distinct": 50
+  },
+  {
+    "name": "T3-A",
+    "round": 3,
+    "source": "fresh",
+    "low": 120,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T3-A",
+    "round": 3,
+    "source": "J2",
+    "low": 3,
+    "eligible": 50751,
+    "count": 27615,
+    "distinct": 27615
+  },
+  {
+    "name": "T3-A",
+    "round": 3,
+    "source": "J2",
+    "low": 30,
+    "eligible": 12950,
+    "count": 7088,
+    "distinct": 7088
+  },
+  {
+    "name": "T3-A",
+    "round": 3,
+    "source": "J2",
+    "low": 40,
+    "eligible": 11544,
+    "count": 6277,
+    "distinct": 6277
+  },
+  {
+    "name": "T3-A",
+    "round": 3,
+    "source": "J2",
+    "low": 50,
+    "eligible": 8316,
+    "count": 4461,
+    "distinct": 4461
+  },
+  {
+    "name": "T3-A",
+    "round": 3,
+    "source": "J2",
+    "low": 60,
+    "eligible": 4708,
+    "count": 2564,
+    "distinct": 2564
+  },
+  {
+    "name": "T3-A",
+    "round": 3,
+    "source": "J2",
+    "low": 70,
+    "eligible": 1615,
+    "count": 893,
+    "distinct": 893
+  },
+  {
+    "name": "T3-A",
+    "round": 3,
+    "source": "J2",
+    "low": 80,
+    "eligible": 485,
+    "count": 252,
+    "distinct": 252
+  },
+  {
+    "name": "T3-A",
+    "round": 3,
+    "source": "J2",
+    "low": 100,
+    "eligible": 6,
+    "count": 2,
+    "distinct": 2
+  },
+  {
+    "name": "T3-A",
+    "round": 3,
+    "source": "J2",
+    "low": 120,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T0-B",
+    "round": 1,
+    "source": "J2",
+    "low": 3,
+    "eligible": 15240,
+    "count": 33454,
+    "distinct": 15240
+  },
+  {
+    "name": "T0-B",
+    "round": 1,
+    "source": "J2",
+    "low": 30,
+    "eligible": 4249,
+    "count": 9342,
+    "distinct": 4249
+  },
+  {
+    "name": "T0-B",
+    "round": 1,
+    "source": "J2",
+    "low": 40,
+    "eligible": 4340,
+    "count": 9556,
+    "distinct": 4340
+  },
+  {
+    "name": "T0-B",
+    "round": 1,
+    "source": "J2",
+    "low": 50,
+    "eligible": 3294,
+    "count": 7242,
+    "distinct": 3294
+  },
+  {
+    "name": "T0-B",
+    "round": 1,
+    "source": "J2",
+    "low": 60,
+    "eligible": 1932,
+    "count": 4240,
+    "distinct": 1932
+  },
+  {
+    "name": "T0-B",
+    "round": 1,
+    "source": "J2",
+    "low": 70,
+    "eligible": 615,
+    "count": 1338,
+    "distinct": 615
+  },
+  {
+    "name": "T0-B",
+    "round": 1,
+    "source": "J2",
+    "low": 80,
+    "eligible": 163,
+    "count": 356,
+    "distinct": 163
+  },
+  {
+    "name": "T0-B",
+    "round": 1,
+    "source": "J2",
+    "low": 100,
+    "eligible": 2,
+    "count": 4,
+    "distinct": 2
+  },
+  {
+    "name": "T0-B",
+    "round": 1,
+    "source": "J2",
+    "low": 120,
+    "eligible": 2,
+    "count": 4,
+    "distinct": 2
+  },
+  {
+    "name": "T1-B",
+    "round": 1,
+    "source": "fresh",
+    "low": 3,
+    "eligible": 2601,
+    "count": 7171,
+    "distinct": 2601
+  },
+  {
+    "name": "T1-B",
+    "round": 1,
+    "source": "fresh",
+    "low": 30,
+    "eligible": 1041,
+    "count": 2873,
+    "distinct": 1041
+  },
+  {
+    "name": "T1-B",
+    "round": 1,
+    "source": "fresh",
+    "low": 40,
+    "eligible": 965,
+    "count": 2630,
+    "distinct": 965
+  },
+  {
+    "name": "T1-B",
+    "round": 1,
+    "source": "fresh",
+    "low": 50,
+    "eligible": 740,
+    "count": 2053,
+    "distinct": 740
+  },
+  {
+    "name": "T1-B",
+    "round": 1,
+    "source": "fresh",
+    "low": 60,
+    "eligible": 397,
+    "count": 1106,
+    "distinct": 397
+  },
+  {
+    "name": "T1-B",
+    "round": 1,
+    "source": "fresh",
+    "low": 70,
+    "eligible": 151,
+    "count": 415,
+    "distinct": 151
+  },
+  {
+    "name": "T1-B",
+    "round": 1,
+    "source": "fresh",
+    "low": 80,
+    "eligible": 41,
+    "count": 110,
+    "distinct": 41
+  },
+  {
+    "name": "T1-B",
+    "round": 1,
+    "source": "fresh",
+    "low": 100,
+    "eligible": 8,
+    "count": 20,
+    "distinct": 8
+  },
+  {
+    "name": "T1-B",
+    "round": 1,
+    "source": "fresh",
+    "low": 120,
+    "eligible": 2,
+    "count": 6,
+    "distinct": 2
+  },
+  {
+    "name": "T1-B",
+    "round": 1,
+    "source": "J2",
+    "low": 3,
+    "eligible": 15240,
+    "count": 25063,
+    "distinct": 15240
+  },
+  {
+    "name": "T1-B",
+    "round": 1,
+    "source": "J2",
+    "low": 30,
+    "eligible": 4249,
+    "count": 7018,
+    "distinct": 4249
+  },
+  {
+    "name": "T1-B",
+    "round": 1,
+    "source": "J2",
+    "low": 40,
+    "eligible": 4340,
+    "count": 7231,
+    "distinct": 4340
+  },
+  {
+    "name": "T1-B",
+    "round": 1,
+    "source": "J2",
+    "low": 50,
+    "eligible": 3294,
+    "count": 5412,
+    "distinct": 3294
+  },
+  {
+    "name": "T1-B",
+    "round": 1,
+    "source": "J2",
+    "low": 60,
+    "eligible": 1932,
+    "count": 3167,
+    "distinct": 1932
+  },
+  {
+    "name": "T1-B",
+    "round": 1,
+    "source": "J2",
+    "low": 70,
+    "eligible": 615,
+    "count": 1003,
+    "distinct": 615
+  },
+  {
+    "name": "T1-B",
+    "round": 1,
+    "source": "J2",
+    "low": 80,
+    "eligible": 163,
+    "count": 251,
+    "distinct": 163
+  },
+  {
+    "name": "T1-B",
+    "round": 1,
+    "source": "J2",
+    "low": 100,
+    "eligible": 2,
+    "count": 3,
+    "distinct": 2
+  },
+  {
+    "name": "T1-B",
+    "round": 1,
+    "source": "J2",
+    "low": 120,
+    "eligible": 2,
+    "count": 4,
+    "distinct": 2
+  },
+  {
+    "name": "T2-B",
+    "round": 1,
+    "source": "fresh",
+    "low": 3,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T2-B",
+    "round": 1,
+    "source": "fresh",
+    "low": 30,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T2-B",
+    "round": 1,
+    "source": "fresh",
+    "low": 40,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T2-B",
+    "round": 1,
+    "source": "fresh",
+    "low": 50,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T2-B",
+    "round": 1,
+    "source": "fresh",
+    "low": 60,
+    "eligible": 4227,
+    "count": 13643,
+    "distinct": 4227
+  },
+  {
+    "name": "T2-B",
+    "round": 1,
+    "source": "fresh",
+    "low": 70,
+    "eligible": 700,
+    "count": 2262,
+    "distinct": 700
+  },
+  {
+    "name": "T2-B",
+    "round": 1,
+    "source": "fresh",
+    "low": 80,
+    "eligible": 142,
+    "count": 458,
+    "distinct": 142
+  },
+  {
+    "name": "T2-B",
+    "round": 1,
+    "source": "fresh",
+    "low": 100,
+    "eligible": 4,
+    "count": 12,
+    "distinct": 4
+  },
+  {
+    "name": "T2-B",
+    "round": 1,
+    "source": "fresh",
+    "low": 120,
+    "eligible": 3,
+    "count": 9,
+    "distinct": 3
+  },
+  {
+    "name": "T2-B",
+    "round": 1,
+    "source": "J2",
+    "low": 3,
+    "eligible": 15240,
+    "count": 25063,
+    "distinct": 15240
+  },
+  {
+    "name": "T2-B",
+    "round": 1,
+    "source": "J2",
+    "low": 30,
+    "eligible": 4249,
+    "count": 7018,
+    "distinct": 4249
+  },
+  {
+    "name": "T2-B",
+    "round": 1,
+    "source": "J2",
+    "low": 40,
+    "eligible": 4340,
+    "count": 7231,
+    "distinct": 4340
+  },
+  {
+    "name": "T2-B",
+    "round": 1,
+    "source": "J2",
+    "low": 50,
+    "eligible": 3294,
+    "count": 5412,
+    "distinct": 3294
+  },
+  {
+    "name": "T2-B",
+    "round": 1,
+    "source": "J2",
+    "low": 60,
+    "eligible": 1932,
+    "count": 3167,
+    "distinct": 1932
+  },
+  {
+    "name": "T2-B",
+    "round": 1,
+    "source": "J2",
+    "low": 70,
+    "eligible": 615,
+    "count": 1003,
+    "distinct": 615
+  },
+  {
+    "name": "T2-B",
+    "round": 1,
+    "source": "J2",
+    "low": 80,
+    "eligible": 163,
+    "count": 251,
+    "distinct": 163
+  },
+  {
+    "name": "T2-B",
+    "round": 1,
+    "source": "J2",
+    "low": 100,
+    "eligible": 2,
+    "count": 3,
+    "distinct": 2
+  },
+  {
+    "name": "T2-B",
+    "round": 1,
+    "source": "J2",
+    "low": 120,
+    "eligible": 2,
+    "count": 4,
+    "distinct": 2
+  },
+  {
+    "name": "T3-B",
+    "round": 1,
+    "source": "fresh",
+    "low": 3,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T3-B",
+    "round": 1,
+    "source": "fresh",
+    "low": 30,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T3-B",
+    "round": 1,
+    "source": "fresh",
+    "low": 40,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T3-B",
+    "round": 1,
+    "source": "fresh",
+    "low": 50,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T3-B",
+    "round": 1,
+    "source": "fresh",
+    "low": 60,
+    "eligible": 3503,
+    "count": 10703,
+    "distinct": 3503
+  },
+  {
+    "name": "T3-B",
+    "round": 1,
+    "source": "fresh",
+    "low": 70,
+    "eligible": 1485,
+    "count": 4537,
+    "distinct": 1485
+  },
+  {
+    "name": "T3-B",
+    "round": 1,
+    "source": "fresh",
+    "low": 80,
+    "eligible": 361,
+    "count": 1099,
+    "distinct": 361
+  },
+  {
+    "name": "T3-B",
+    "round": 1,
+    "source": "fresh",
+    "low": 100,
+    "eligible": 5,
+    "count": 16,
+    "distinct": 5
+  },
+  {
+    "name": "T3-B",
+    "round": 1,
+    "source": "fresh",
+    "low": 120,
+    "eligible": 9,
+    "count": 29,
+    "distinct": 9
+  },
+  {
+    "name": "T3-B",
+    "round": 1,
+    "source": "J2",
+    "low": 3,
+    "eligible": 15240,
+    "count": 25063,
+    "distinct": 15240
+  },
+  {
+    "name": "T3-B",
+    "round": 1,
+    "source": "J2",
+    "low": 30,
+    "eligible": 4249,
+    "count": 7018,
+    "distinct": 4249
+  },
+  {
+    "name": "T3-B",
+    "round": 1,
+    "source": "J2",
+    "low": 40,
+    "eligible": 4340,
+    "count": 7231,
+    "distinct": 4340
+  },
+  {
+    "name": "T3-B",
+    "round": 1,
+    "source": "J2",
+    "low": 50,
+    "eligible": 3294,
+    "count": 5412,
+    "distinct": 3294
+  },
+  {
+    "name": "T3-B",
+    "round": 1,
+    "source": "J2",
+    "low": 60,
+    "eligible": 1932,
+    "count": 3167,
+    "distinct": 1932
+  },
+  {
+    "name": "T3-B",
+    "round": 1,
+    "source": "J2",
+    "low": 70,
+    "eligible": 615,
+    "count": 1003,
+    "distinct": 615
+  },
+  {
+    "name": "T3-B",
+    "round": 1,
+    "source": "J2",
+    "low": 80,
+    "eligible": 163,
+    "count": 251,
+    "distinct": 163
+  },
+  {
+    "name": "T3-B",
+    "round": 1,
+    "source": "J2",
+    "low": 100,
+    "eligible": 2,
+    "count": 3,
+    "distinct": 2
+  },
+  {
+    "name": "T3-B",
+    "round": 1,
+    "source": "J2",
+    "low": 120,
+    "eligible": 2,
+    "count": 4,
+    "distinct": 2
+  },
+  {
+    "name": "T0-B",
+    "round": 2,
+    "source": "J2",
+    "low": 3,
+    "eligible": 28982,
+    "count": 31997,
+    "distinct": 28982
+  },
+  {
+    "name": "T0-B",
+    "round": 2,
+    "source": "J2",
+    "low": 30,
+    "eligible": 8849,
+    "count": 9773,
+    "distinct": 8849
+  },
+  {
+    "name": "T0-B",
+    "round": 2,
+    "source": "J2",
+    "low": 40,
+    "eligible": 8523,
+    "count": 9417,
+    "distinct": 8523
+  },
+  {
+    "name": "T0-B",
+    "round": 2,
+    "source": "J2",
+    "low": 50,
+    "eligible": 6652,
+    "count": 7374,
+    "distinct": 6652
+  },
+  {
+    "name": "T0-B",
+    "round": 2,
+    "source": "J2",
+    "low": 60,
+    "eligible": 4094,
+    "count": 4543,
+    "distinct": 4094
+  },
+  {
+    "name": "T0-B",
+    "round": 2,
+    "source": "J2",
+    "low": 70,
+    "eligible": 1637,
+    "count": 1796,
+    "distinct": 1637
+  },
+  {
+    "name": "T0-B",
+    "round": 2,
+    "source": "J2",
+    "low": 80,
+    "eligible": 552,
+    "count": 610,
+    "distinct": 552
+  },
+  {
+    "name": "T0-B",
+    "round": 2,
+    "source": "J2",
+    "low": 100,
+    "eligible": 22,
+    "count": 23,
+    "distinct": 22
+  },
+  {
+    "name": "T0-B",
+    "round": 2,
+    "source": "J2",
+    "low": 120,
+    "eligible": 2,
+    "count": 3,
+    "distinct": 2
+  },
+  {
+    "name": "T1-B",
+    "round": 2,
+    "source": "fresh",
+    "low": 3,
+    "eligible": 5060,
+    "count": 7002,
+    "distinct": 5060
+  },
+  {
+    "name": "T1-B",
+    "round": 2,
+    "source": "fresh",
+    "low": 30,
+    "eligible": 2026,
+    "count": 2773,
+    "distinct": 2026
+  },
+  {
+    "name": "T1-B",
+    "round": 2,
+    "source": "fresh",
+    "low": 40,
+    "eligible": 1900,
+    "count": 2621,
+    "distinct": 1900
+  },
+  {
+    "name": "T1-B",
+    "round": 2,
+    "source": "fresh",
+    "low": 50,
+    "eligible": 1519,
+    "count": 2104,
+    "distinct": 1519
+  },
+  {
+    "name": "T1-B",
+    "round": 2,
+    "source": "fresh",
+    "low": 60,
+    "eligible": 836,
+    "count": 1144,
+    "distinct": 836
+  },
+  {
+    "name": "T1-B",
+    "round": 2,
+    "source": "fresh",
+    "low": 70,
+    "eligible": 389,
+    "count": 536,
+    "distinct": 389
+  },
+  {
+    "name": "T1-B",
+    "round": 2,
+    "source": "fresh",
+    "low": 80,
+    "eligible": 132,
+    "count": 185,
+    "distinct": 132
+  },
+  {
+    "name": "T1-B",
+    "round": 2,
+    "source": "fresh",
+    "low": 100,
+    "eligible": 12,
+    "count": 15,
+    "distinct": 12
+  },
+  {
+    "name": "T1-B",
+    "round": 2,
+    "source": "fresh",
+    "low": 120,
+    "eligible": 2,
+    "count": 4,
+    "distinct": 2
+  },
+  {
+    "name": "T1-B",
+    "round": 2,
+    "source": "J2",
+    "low": 3,
+    "eligible": 28982,
+    "count": 24091,
+    "distinct": 22600
+  },
+  {
+    "name": "T1-B",
+    "round": 2,
+    "source": "J2",
+    "low": 30,
+    "eligible": 8849,
+    "count": 7363,
+    "distinct": 6896
+  },
+  {
+    "name": "T1-B",
+    "round": 2,
+    "source": "J2",
+    "low": 40,
+    "eligible": 8523,
+    "count": 7017,
+    "distinct": 6565
+  },
+  {
+    "name": "T1-B",
+    "round": 2,
+    "source": "J2",
+    "low": 50,
+    "eligible": 6652,
+    "count": 5495,
+    "distinct": 5137
+  },
+  {
+    "name": "T1-B",
+    "round": 2,
+    "source": "J2",
+    "low": 60,
+    "eligible": 4094,
+    "count": 3374,
+    "distinct": 3143
+  },
+  {
+    "name": "T1-B",
+    "round": 2,
+    "source": "J2",
+    "low": 70,
+    "eligible": 1637,
+    "count": 1335,
+    "distinct": 1251
+  },
+  {
+    "name": "T1-B",
+    "round": 2,
+    "source": "J2",
+    "low": 80,
+    "eligible": 552,
+    "count": 460,
+    "distinct": 436
+  },
+  {
+    "name": "T1-B",
+    "round": 2,
+    "source": "J2",
+    "low": 100,
+    "eligible": 22,
+    "count": 14,
+    "distinct": 14
+  },
+  {
+    "name": "T1-B",
+    "round": 2,
+    "source": "J2",
+    "low": 120,
+    "eligible": 2,
+    "count": 3,
+    "distinct": 2
+  },
+  {
+    "name": "T2-B",
+    "round": 2,
+    "source": "fresh",
+    "low": 3,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T2-B",
+    "round": 2,
+    "source": "fresh",
+    "low": 30,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T2-B",
+    "round": 2,
+    "source": "fresh",
+    "low": 40,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T2-B",
+    "round": 2,
+    "source": "fresh",
+    "low": 50,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T2-B",
+    "round": 2,
+    "source": "fresh",
+    "low": 60,
+    "eligible": 8105,
+    "count": 13097,
+    "distinct": 8105
+  },
+  {
+    "name": "T2-B",
+    "round": 2,
+    "source": "fresh",
+    "low": 70,
+    "eligible": 1610,
+    "count": 2558,
+    "distinct": 1610
+  },
+  {
+    "name": "T2-B",
+    "round": 2,
+    "source": "fresh",
+    "low": 80,
+    "eligible": 422,
+    "count": 694,
+    "distinct": 422
+  },
+  {
+    "name": "T2-B",
+    "round": 2,
+    "source": "fresh",
+    "low": 100,
+    "eligible": 19,
+    "count": 30,
+    "distinct": 19
+  },
+  {
+    "name": "T2-B",
+    "round": 2,
+    "source": "fresh",
+    "low": 120,
+    "eligible": 3,
+    "count": 5,
+    "distinct": 3
+  },
+  {
+    "name": "T2-B",
+    "round": 2,
+    "source": "J2",
+    "low": 3,
+    "eligible": 28982,
+    "count": 24091,
+    "distinct": 22600
+  },
+  {
+    "name": "T2-B",
+    "round": 2,
+    "source": "J2",
+    "low": 30,
+    "eligible": 8849,
+    "count": 7363,
+    "distinct": 6896
+  },
+  {
+    "name": "T2-B",
+    "round": 2,
+    "source": "J2",
+    "low": 40,
+    "eligible": 8523,
+    "count": 7017,
+    "distinct": 6565
+  },
+  {
+    "name": "T2-B",
+    "round": 2,
+    "source": "J2",
+    "low": 50,
+    "eligible": 6652,
+    "count": 5495,
+    "distinct": 5137
+  },
+  {
+    "name": "T2-B",
+    "round": 2,
+    "source": "J2",
+    "low": 60,
+    "eligible": 4094,
+    "count": 3374,
+    "distinct": 3143
+  },
+  {
+    "name": "T2-B",
+    "round": 2,
+    "source": "J2",
+    "low": 70,
+    "eligible": 1637,
+    "count": 1335,
+    "distinct": 1251
+  },
+  {
+    "name": "T2-B",
+    "round": 2,
+    "source": "J2",
+    "low": 80,
+    "eligible": 552,
+    "count": 460,
+    "distinct": 436
+  },
+  {
+    "name": "T2-B",
+    "round": 2,
+    "source": "J2",
+    "low": 100,
+    "eligible": 22,
+    "count": 14,
+    "distinct": 14
+  },
+  {
+    "name": "T2-B",
+    "round": 2,
+    "source": "J2",
+    "low": 120,
+    "eligible": 2,
+    "count": 3,
+    "distinct": 2
+  },
+  {
+    "name": "T3-B",
+    "round": 2,
+    "source": "fresh",
+    "low": 3,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T3-B",
+    "round": 2,
+    "source": "fresh",
+    "low": 30,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T3-B",
+    "round": 2,
+    "source": "fresh",
+    "low": 40,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T3-B",
+    "round": 2,
+    "source": "fresh",
+    "low": 50,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T3-B",
+    "round": 2,
+    "source": "fresh",
+    "low": 60,
+    "eligible": 6330,
+    "count": 9833,
+    "distinct": 6330
+  },
+  {
+    "name": "T3-B",
+    "round": 2,
+    "source": "fresh",
+    "low": 70,
+    "eligible": 3116,
+    "count": 4813,
+    "distinct": 3116
+  },
+  {
+    "name": "T3-B",
+    "round": 2,
+    "source": "fresh",
+    "low": 80,
+    "eligible": 1049,
+    "count": 1625,
+    "distinct": 1049
+  },
+  {
+    "name": "T3-B",
+    "round": 2,
+    "source": "fresh",
+    "low": 100,
+    "eligible": 63,
+    "count": 102,
+    "distinct": 63
+  },
+  {
+    "name": "T3-B",
+    "round": 2,
+    "source": "fresh",
+    "low": 120,
+    "eligible": 9,
+    "count": 11,
+    "distinct": 9
+  },
+  {
+    "name": "T3-B",
+    "round": 2,
+    "source": "J2",
+    "low": 3,
+    "eligible": 28982,
+    "count": 24091,
+    "distinct": 22600
+  },
+  {
+    "name": "T3-B",
+    "round": 2,
+    "source": "J2",
+    "low": 30,
+    "eligible": 8849,
+    "count": 7363,
+    "distinct": 6896
+  },
+  {
+    "name": "T3-B",
+    "round": 2,
+    "source": "J2",
+    "low": 40,
+    "eligible": 8523,
+    "count": 7017,
+    "distinct": 6565
+  },
+  {
+    "name": "T3-B",
+    "round": 2,
+    "source": "J2",
+    "low": 50,
+    "eligible": 6652,
+    "count": 5495,
+    "distinct": 5137
+  },
+  {
+    "name": "T3-B",
+    "round": 2,
+    "source": "J2",
+    "low": 60,
+    "eligible": 4094,
+    "count": 3374,
+    "distinct": 3143
+  },
+  {
+    "name": "T3-B",
+    "round": 2,
+    "source": "J2",
+    "low": 70,
+    "eligible": 1637,
+    "count": 1335,
+    "distinct": 1251
+  },
+  {
+    "name": "T3-B",
+    "round": 2,
+    "source": "J2",
+    "low": 80,
+    "eligible": 552,
+    "count": 460,
+    "distinct": 436
+  },
+  {
+    "name": "T3-B",
+    "round": 2,
+    "source": "J2",
+    "low": 100,
+    "eligible": 22,
+    "count": 14,
+    "distinct": 14
+  },
+  {
+    "name": "T3-B",
+    "round": 2,
+    "source": "J2",
+    "low": 120,
+    "eligible": 2,
+    "count": 3,
+    "distinct": 2
+  },
+  {
+    "name": "T0-B",
+    "round": 3,
+    "source": "J2",
+    "low": 3,
+    "eligible": 47007,
+    "count": 34387,
+    "distinct": 34387
+  },
+  {
+    "name": "T0-B",
+    "round": 3,
+    "source": "J2",
+    "low": 30,
+    "eligible": 13299,
+    "count": 9637,
+    "distinct": 9637
+  },
+  {
+    "name": "T0-B",
+    "round": 3,
+    "source": "J2",
+    "low": 40,
+    "eligible": 12260,
+    "count": 8933,
+    "distinct": 8933
+  },
+  {
+    "name": "T0-B",
+    "round": 3,
+    "source": "J2",
+    "low": 50,
+    "eligible": 9247,
+    "count": 6700,
+    "distinct": 6700
+  },
+  {
+    "name": "T0-B",
+    "round": 3,
+    "source": "J2",
+    "low": 60,
+    "eligible": 5321,
+    "count": 3876,
+    "distinct": 3876
+  },
+  {
+    "name": "T0-B",
+    "round": 3,
+    "source": "J2",
+    "low": 70,
+    "eligible": 2050,
+    "count": 1517,
+    "distinct": 1517
+  },
+  {
+    "name": "T0-B",
+    "round": 3,
+    "source": "J2",
+    "low": 80,
+    "eligible": 651,
+    "count": 465,
+    "distinct": 465
+  },
+  {
+    "name": "T0-B",
+    "round": 3,
+    "source": "J2",
+    "low": 100,
+    "eligible": 23,
+    "count": 19,
+    "distinct": 19
+  },
+  {
+    "name": "T0-B",
+    "round": 3,
+    "source": "J2",
+    "low": 120,
+    "eligible": 2,
+    "count": 2,
+    "distinct": 2
+  },
+  {
+    "name": "T1-B",
+    "round": 3,
+    "source": "fresh",
+    "low": 3,
+    "eligible": 8023,
+    "count": 7379,
+    "distinct": 7379
+  },
+  {
+    "name": "T1-B",
+    "round": 3,
+    "source": "fresh",
+    "low": 30,
+    "eligible": 3173,
+    "count": 2899,
+    "distinct": 2899
+  },
+  {
+    "name": "T1-B",
+    "round": 3,
+    "source": "fresh",
+    "low": 40,
+    "eligible": 2791,
+    "count": 2572,
+    "distinct": 2572
+  },
+  {
+    "name": "T1-B",
+    "round": 3,
+    "source": "fresh",
+    "low": 50,
+    "eligible": 2091,
+    "count": 1924,
+    "distinct": 1924
+  },
+  {
+    "name": "T1-B",
+    "round": 3,
+    "source": "fresh",
+    "low": 60,
+    "eligible": 1083,
+    "count": 1009,
+    "distinct": 1009
+  },
+  {
+    "name": "T1-B",
+    "round": 3,
+    "source": "fresh",
+    "low": 70,
+    "eligible": 496,
+    "count": 446,
+    "distinct": 446
+  },
+  {
+    "name": "T1-B",
+    "round": 3,
+    "source": "fresh",
+    "low": 80,
+    "eligible": 152,
+    "count": 142,
+    "distinct": 142
+  },
+  {
+    "name": "T1-B",
+    "round": 3,
+    "source": "fresh",
+    "low": 100,
+    "eligible": 13,
+    "count": 11,
+    "distinct": 11
+  },
+  {
+    "name": "T1-B",
+    "round": 3,
+    "source": "fresh",
+    "low": 120,
+    "eligible": 2,
+    "count": 2,
+    "distinct": 2
+  },
+  {
+    "name": "T1-B",
+    "round": 3,
+    "source": "J2",
+    "low": 3,
+    "eligible": 47007,
+    "count": 25744,
+    "distinct": 25743
+  },
+  {
+    "name": "T1-B",
+    "round": 3,
+    "source": "J2",
+    "low": 30,
+    "eligible": 13299,
+    "count": 7295,
+    "distinct": 7295
+  },
+  {
+    "name": "T1-B",
+    "round": 3,
+    "source": "J2",
+    "low": 40,
+    "eligible": 12260,
+    "count": 6632,
+    "distinct": 6632
+  },
+  {
+    "name": "T1-B",
+    "round": 3,
+    "source": "J2",
+    "low": 50,
+    "eligible": 9247,
+    "count": 5072,
+    "distinct": 5072
+  },
+  {
+    "name": "T1-B",
+    "round": 3,
+    "source": "J2",
+    "low": 60,
+    "eligible": 5321,
+    "count": 2934,
+    "distinct": 2934
+  },
+  {
+    "name": "T1-B",
+    "round": 3,
+    "source": "J2",
+    "low": 70,
+    "eligible": 2050,
+    "count": 1128,
+    "distinct": 1128
+  },
+  {
+    "name": "T1-B",
+    "round": 3,
+    "source": "J2",
+    "low": 80,
+    "eligible": 651,
+    "count": 332,
+    "distinct": 332
+  },
+  {
+    "name": "T1-B",
+    "round": 3,
+    "source": "J2",
+    "low": 100,
+    "eligible": 23,
+    "count": 13,
+    "distinct": 13
+  },
+  {
+    "name": "T1-B",
+    "round": 3,
+    "source": "J2",
+    "low": 120,
+    "eligible": 2,
+    "count": 2,
+    "distinct": 2
+  },
+  {
+    "name": "T2-B",
+    "round": 3,
+    "source": "fresh",
+    "low": 3,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T2-B",
+    "round": 3,
+    "source": "fresh",
+    "low": 30,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T2-B",
+    "round": 3,
+    "source": "fresh",
+    "low": 40,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T2-B",
+    "round": 3,
+    "source": "fresh",
+    "low": 50,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T2-B",
+    "round": 3,
+    "source": "fresh",
+    "low": 60,
+    "eligible": 12414,
+    "count": 13321,
+    "distinct": 12414
+  },
+  {
+    "name": "T2-B",
+    "round": 3,
+    "source": "fresh",
+    "low": 70,
+    "eligible": 2306,
+    "count": 2468,
+    "distinct": 2306
+  },
+  {
+    "name": "T2-B",
+    "round": 3,
+    "source": "fresh",
+    "low": 80,
+    "eligible": 534,
+    "count": 570,
+    "distinct": 534
+  },
+  {
+    "name": "T2-B",
+    "round": 3,
+    "source": "fresh",
+    "low": 100,
+    "eligible": 21,
+    "count": 22,
+    "distinct": 21
+  },
+  {
+    "name": "T2-B",
+    "round": 3,
+    "source": "fresh",
+    "low": 120,
+    "eligible": 3,
+    "count": 3,
+    "distinct": 3
+  },
+  {
+    "name": "T2-B",
+    "round": 3,
+    "source": "J2",
+    "low": 3,
+    "eligible": 47007,
+    "count": 25744,
+    "distinct": 25743
+  },
+  {
+    "name": "T2-B",
+    "round": 3,
+    "source": "J2",
+    "low": 30,
+    "eligible": 13299,
+    "count": 7295,
+    "distinct": 7295
+  },
+  {
+    "name": "T2-B",
+    "round": 3,
+    "source": "J2",
+    "low": 40,
+    "eligible": 12260,
+    "count": 6632,
+    "distinct": 6632
+  },
+  {
+    "name": "T2-B",
+    "round": 3,
+    "source": "J2",
+    "low": 50,
+    "eligible": 9247,
+    "count": 5072,
+    "distinct": 5072
+  },
+  {
+    "name": "T2-B",
+    "round": 3,
+    "source": "J2",
+    "low": 60,
+    "eligible": 5321,
+    "count": 2934,
+    "distinct": 2934
+  },
+  {
+    "name": "T2-B",
+    "round": 3,
+    "source": "J2",
+    "low": 70,
+    "eligible": 2050,
+    "count": 1128,
+    "distinct": 1128
+  },
+  {
+    "name": "T2-B",
+    "round": 3,
+    "source": "J2",
+    "low": 80,
+    "eligible": 651,
+    "count": 332,
+    "distinct": 332
+  },
+  {
+    "name": "T2-B",
+    "round": 3,
+    "source": "J2",
+    "low": 100,
+    "eligible": 23,
+    "count": 13,
+    "distinct": 13
+  },
+  {
+    "name": "T2-B",
+    "round": 3,
+    "source": "J2",
+    "low": 120,
+    "eligible": 2,
+    "count": 2,
+    "distinct": 2
+  },
+  {
+    "name": "T3-B",
+    "round": 3,
+    "source": "fresh",
+    "low": 3,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T3-B",
+    "round": 3,
+    "source": "fresh",
+    "low": 30,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T3-B",
+    "round": 3,
+    "source": "fresh",
+    "low": 40,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T3-B",
+    "round": 3,
+    "source": "fresh",
+    "low": 50,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T3-B",
+    "round": 3,
+    "source": "fresh",
+    "low": 60,
+    "eligible": 8250,
+    "count": 9891,
+    "distinct": 8250
+  },
+  {
+    "name": "T3-B",
+    "round": 3,
+    "source": "fresh",
+    "low": 70,
+    "eligible": 4015,
+    "count": 4832,
+    "distinct": 4015
+  },
+  {
+    "name": "T3-B",
+    "round": 3,
+    "source": "fresh",
+    "low": 80,
+    "eligible": 1300,
+    "count": 1574,
+    "distinct": 1300
+  },
+  {
+    "name": "T3-B",
+    "round": 3,
+    "source": "fresh",
+    "low": 100,
+    "eligible": 67,
+    "count": 76,
+    "distinct": 67
+  },
+  {
+    "name": "T3-B",
+    "round": 3,
+    "source": "fresh",
+    "low": 120,
+    "eligible": 9,
+    "count": 11,
+    "distinct": 9
+  },
+  {
+    "name": "T3-B",
+    "round": 3,
+    "source": "J2",
+    "low": 3,
+    "eligible": 47007,
+    "count": 25744,
+    "distinct": 25743
+  },
+  {
+    "name": "T3-B",
+    "round": 3,
+    "source": "J2",
+    "low": 30,
+    "eligible": 13299,
+    "count": 7295,
+    "distinct": 7295
+  },
+  {
+    "name": "T3-B",
+    "round": 3,
+    "source": "J2",
+    "low": 40,
+    "eligible": 12260,
+    "count": 6632,
+    "distinct": 6632
+  },
+  {
+    "name": "T3-B",
+    "round": 3,
+    "source": "J2",
+    "low": 50,
+    "eligible": 9247,
+    "count": 5072,
+    "distinct": 5072
+  },
+  {
+    "name": "T3-B",
+    "round": 3,
+    "source": "J2",
+    "low": 60,
+    "eligible": 5321,
+    "count": 2934,
+    "distinct": 2934
+  },
+  {
+    "name": "T3-B",
+    "round": 3,
+    "source": "J2",
+    "low": 70,
+    "eligible": 2050,
+    "count": 1128,
+    "distinct": 1128
+  },
+  {
+    "name": "T3-B",
+    "round": 3,
+    "source": "J2",
+    "low": 80,
+    "eligible": 651,
+    "count": 332,
+    "distinct": 332
+  },
+  {
+    "name": "T3-B",
+    "round": 3,
+    "source": "J2",
+    "low": 100,
+    "eligible": 23,
+    "count": 13,
+    "distinct": 13
+  },
+  {
+    "name": "T3-B",
+    "round": 3,
+    "source": "J2",
+    "low": 120,
+    "eligible": 2,
+    "count": 2,
+    "distinct": 2
+  },
+  {
+    "name": "T0-C",
+    "round": 1,
+    "source": "J2",
+    "low": 3,
+    "eligible": 14381,
+    "count": 31865,
+    "distinct": 14381
+  },
+  {
+    "name": "T0-C",
+    "round": 1,
+    "source": "J2",
+    "low": 30,
+    "eligible": 4427,
+    "count": 9736,
+    "distinct": 4427
+  },
+  {
+    "name": "T0-C",
+    "round": 1,
+    "source": "J2",
+    "low": 40,
+    "eligible": 4277,
+    "count": 9468,
+    "distinct": 4277
+  },
+  {
+    "name": "T0-C",
+    "round": 1,
+    "source": "J2",
+    "low": 50,
+    "eligible": 3441,
+    "count": 7623,
+    "distinct": 3441
+  },
+  {
+    "name": "T0-C",
+    "round": 1,
+    "source": "J2",
+    "low": 60,
+    "eligible": 1977,
+    "count": 4360,
+    "distinct": 1977
+  },
+  {
+    "name": "T0-C",
+    "round": 1,
+    "source": "J2",
+    "low": 70,
+    "eligible": 823,
+    "count": 1817,
+    "distinct": 823
+  },
+  {
+    "name": "T0-C",
+    "round": 1,
+    "source": "J2",
+    "low": 80,
+    "eligible": 274,
+    "count": 598,
+    "distinct": 274
+  },
+  {
+    "name": "T0-C",
+    "round": 1,
+    "source": "J2",
+    "low": 100,
+    "eligible": 31,
+    "count": 69,
+    "distinct": 31
+  },
+  {
+    "name": "T0-C",
+    "round": 1,
+    "source": "J2",
+    "low": 120,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T1-C",
+    "round": 1,
+    "source": "fresh",
+    "low": 3,
+    "eligible": 2609,
+    "count": 7198,
+    "distinct": 2609
+  },
+  {
+    "name": "T1-C",
+    "round": 1,
+    "source": "fresh",
+    "low": 30,
+    "eligible": 990,
+    "count": 2739,
+    "distinct": 990
+  },
+  {
+    "name": "T1-C",
+    "round": 1,
+    "source": "fresh",
+    "low": 40,
+    "eligible": 967,
+    "count": 2666,
+    "distinct": 967
+  },
+  {
+    "name": "T1-C",
+    "round": 1,
+    "source": "fresh",
+    "low": 50,
+    "eligible": 727,
+    "count": 2004,
+    "distinct": 727
+  },
+  {
+    "name": "T1-C",
+    "round": 1,
+    "source": "fresh",
+    "low": 60,
+    "eligible": 384,
+    "count": 1060,
+    "distinct": 384
+  },
+  {
+    "name": "T1-C",
+    "round": 1,
+    "source": "fresh",
+    "low": 70,
+    "eligible": 173,
+    "count": 481,
+    "distinct": 173
+  },
+  {
+    "name": "T1-C",
+    "round": 1,
+    "source": "fresh",
+    "low": 80,
+    "eligible": 75,
+    "count": 208,
+    "distinct": 75
+  },
+  {
+    "name": "T1-C",
+    "round": 1,
+    "source": "fresh",
+    "low": 100,
+    "eligible": 10,
+    "count": 28,
+    "distinct": 10
+  },
+  {
+    "name": "T1-C",
+    "round": 1,
+    "source": "fresh",
+    "low": 120,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T1-C",
+    "round": 1,
+    "source": "J2",
+    "low": 3,
+    "eligible": 14381,
+    "count": 23828,
+    "distinct": 14381
+  },
+  {
+    "name": "T1-C",
+    "round": 1,
+    "source": "J2",
+    "low": 30,
+    "eligible": 4427,
+    "count": 7348,
+    "distinct": 4427
+  },
+  {
+    "name": "T1-C",
+    "round": 1,
+    "source": "J2",
+    "low": 40,
+    "eligible": 4277,
+    "count": 7109,
+    "distinct": 4277
+  },
+  {
+    "name": "T1-C",
+    "round": 1,
+    "source": "J2",
+    "low": 50,
+    "eligible": 3441,
+    "count": 5765,
+    "distinct": 3441
+  },
+  {
+    "name": "T1-C",
+    "round": 1,
+    "source": "J2",
+    "low": 60,
+    "eligible": 1977,
+    "count": 3272,
+    "distinct": 1977
+  },
+  {
+    "name": "T1-C",
+    "round": 1,
+    "source": "J2",
+    "low": 70,
+    "eligible": 823,
+    "count": 1332,
+    "distinct": 823
+  },
+  {
+    "name": "T1-C",
+    "round": 1,
+    "source": "J2",
+    "low": 80,
+    "eligible": 274,
+    "count": 448,
+    "distinct": 274
+  },
+  {
+    "name": "T1-C",
+    "round": 1,
+    "source": "J2",
+    "low": 100,
+    "eligible": 31,
+    "count": 50,
+    "distinct": 31
+  },
+  {
+    "name": "T1-C",
+    "round": 1,
+    "source": "J2",
+    "low": 120,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T2-C",
+    "round": 1,
+    "source": "fresh",
+    "low": 3,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T2-C",
+    "round": 1,
+    "source": "fresh",
+    "low": 30,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T2-C",
+    "round": 1,
+    "source": "fresh",
+    "low": 40,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T2-C",
+    "round": 1,
+    "source": "fresh",
+    "low": 50,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T2-C",
+    "round": 1,
+    "source": "fresh",
+    "low": 60,
+    "eligible": 3995,
+    "count": 13018,
+    "distinct": 3995
+  },
+  {
+    "name": "T2-C",
+    "round": 1,
+    "source": "fresh",
+    "low": 70,
+    "eligible": 806,
+    "count": 2616,
+    "distinct": 806
+  },
+  {
+    "name": "T2-C",
+    "round": 1,
+    "source": "fresh",
+    "low": 80,
+    "eligible": 213,
+    "count": 683,
+    "distinct": 213
+  },
+  {
+    "name": "T2-C",
+    "round": 1,
+    "source": "fresh",
+    "low": 100,
+    "eligible": 20,
+    "count": 67,
+    "distinct": 20
+  },
+  {
+    "name": "T2-C",
+    "round": 1,
+    "source": "fresh",
+    "low": 120,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T2-C",
+    "round": 1,
+    "source": "J2",
+    "low": 3,
+    "eligible": 14381,
+    "count": 23828,
+    "distinct": 14381
+  },
+  {
+    "name": "T2-C",
+    "round": 1,
+    "source": "J2",
+    "low": 30,
+    "eligible": 4427,
+    "count": 7348,
+    "distinct": 4427
+  },
+  {
+    "name": "T2-C",
+    "round": 1,
+    "source": "J2",
+    "low": 40,
+    "eligible": 4277,
+    "count": 7109,
+    "distinct": 4277
+  },
+  {
+    "name": "T2-C",
+    "round": 1,
+    "source": "J2",
+    "low": 50,
+    "eligible": 3441,
+    "count": 5765,
+    "distinct": 3441
+  },
+  {
+    "name": "T2-C",
+    "round": 1,
+    "source": "J2",
+    "low": 60,
+    "eligible": 1977,
+    "count": 3272,
+    "distinct": 1977
+  },
+  {
+    "name": "T2-C",
+    "round": 1,
+    "source": "J2",
+    "low": 70,
+    "eligible": 823,
+    "count": 1332,
+    "distinct": 823
+  },
+  {
+    "name": "T2-C",
+    "round": 1,
+    "source": "J2",
+    "low": 80,
+    "eligible": 274,
+    "count": 448,
+    "distinct": 274
+  },
+  {
+    "name": "T2-C",
+    "round": 1,
+    "source": "J2",
+    "low": 100,
+    "eligible": 31,
+    "count": 50,
+    "distinct": 31
+  },
+  {
+    "name": "T2-C",
+    "round": 1,
+    "source": "J2",
+    "low": 120,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T3-C",
+    "round": 1,
+    "source": "fresh",
+    "low": 3,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T3-C",
+    "round": 1,
+    "source": "fresh",
+    "low": 30,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T3-C",
+    "round": 1,
+    "source": "fresh",
+    "low": 40,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T3-C",
+    "round": 1,
+    "source": "fresh",
+    "low": 50,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T3-C",
+    "round": 1,
+    "source": "fresh",
+    "low": 60,
+    "eligible": 3168,
+    "count": 9645,
+    "distinct": 3168
+  },
+  {
+    "name": "T3-C",
+    "round": 1,
+    "source": "fresh",
+    "low": 70,
+    "eligible": 1605,
+    "count": 4882,
+    "distinct": 1605
+  },
+  {
+    "name": "T3-C",
+    "round": 1,
+    "source": "fresh",
+    "low": 80,
+    "eligible": 544,
+    "count": 1658,
+    "distinct": 544
+  },
+  {
+    "name": "T3-C",
+    "round": 1,
+    "source": "fresh",
+    "low": 100,
+    "eligible": 66,
+    "count": 199,
+    "distinct": 66
+  },
+  {
+    "name": "T3-C",
+    "round": 1,
+    "source": "fresh",
+    "low": 120,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T3-C",
+    "round": 1,
+    "source": "J2",
+    "low": 3,
+    "eligible": 14381,
+    "count": 23828,
+    "distinct": 14381
+  },
+  {
+    "name": "T3-C",
+    "round": 1,
+    "source": "J2",
+    "low": 30,
+    "eligible": 4427,
+    "count": 7348,
+    "distinct": 4427
+  },
+  {
+    "name": "T3-C",
+    "round": 1,
+    "source": "J2",
+    "low": 40,
+    "eligible": 4277,
+    "count": 7109,
+    "distinct": 4277
+  },
+  {
+    "name": "T3-C",
+    "round": 1,
+    "source": "J2",
+    "low": 50,
+    "eligible": 3441,
+    "count": 5765,
+    "distinct": 3441
+  },
+  {
+    "name": "T3-C",
+    "round": 1,
+    "source": "J2",
+    "low": 60,
+    "eligible": 1977,
+    "count": 3272,
+    "distinct": 1977
+  },
+  {
+    "name": "T3-C",
+    "round": 1,
+    "source": "J2",
+    "low": 70,
+    "eligible": 823,
+    "count": 1332,
+    "distinct": 823
+  },
+  {
+    "name": "T3-C",
+    "round": 1,
+    "source": "J2",
+    "low": 80,
+    "eligible": 274,
+    "count": 448,
+    "distinct": 274
+  },
+  {
+    "name": "T3-C",
+    "round": 1,
+    "source": "J2",
+    "low": 100,
+    "eligible": 31,
+    "count": 50,
+    "distinct": 31
+  },
+  {
+    "name": "T3-C",
+    "round": 1,
+    "source": "J2",
+    "low": 120,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T0-C",
+    "round": 2,
+    "source": "J2",
+    "low": 3,
+    "eligible": 29238,
+    "count": 32383,
+    "distinct": 29238
+  },
+  {
+    "name": "T0-C",
+    "round": 2,
+    "source": "J2",
+    "low": 30,
+    "eligible": 8942,
+    "count": 9887,
+    "distinct": 8942
+  },
+  {
+    "name": "T0-C",
+    "round": 2,
+    "source": "J2",
+    "low": 40,
+    "eligible": 8463,
+    "count": 9363,
+    "distinct": 8463
+  },
+  {
+    "name": "T0-C",
+    "round": 2,
+    "source": "J2",
+    "low": 50,
+    "eligible": 6650,
+    "count": 7369,
+    "distinct": 6650
+  },
+  {
+    "name": "T0-C",
+    "round": 2,
+    "source": "J2",
+    "low": 60,
+    "eligible": 3828,
+    "count": 4243,
+    "distinct": 3828
+  },
+  {
+    "name": "T0-C",
+    "round": 2,
+    "source": "J2",
+    "low": 70,
+    "eligible": 1554,
+    "count": 1721,
+    "distinct": 1554
+  },
+  {
+    "name": "T0-C",
+    "round": 2,
+    "source": "J2",
+    "low": 80,
+    "eligible": 483,
+    "count": 524,
+    "distinct": 483
+  },
+  {
+    "name": "T0-C",
+    "round": 2,
+    "source": "J2",
+    "low": 100,
+    "eligible": 38,
+    "count": 46,
+    "distinct": 38
+  },
+  {
+    "name": "T0-C",
+    "round": 2,
+    "source": "J2",
+    "low": 120,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T1-C",
+    "round": 2,
+    "source": "fresh",
+    "low": 3,
+    "eligible": 5227,
+    "count": 7235,
+    "distinct": 5227
+  },
+  {
+    "name": "T1-C",
+    "round": 2,
+    "source": "fresh",
+    "low": 30,
+    "eligible": 2023,
+    "count": 2807,
+    "distinct": 2023
+  },
+  {
+    "name": "T1-C",
+    "round": 2,
+    "source": "fresh",
+    "low": 40,
+    "eligible": 1856,
+    "count": 2547,
+    "distinct": 1856
+  },
+  {
+    "name": "T1-C",
+    "round": 2,
+    "source": "fresh",
+    "low": 50,
+    "eligible": 1448,
+    "count": 1995,
+    "distinct": 1448
+  },
+  {
+    "name": "T1-C",
+    "round": 2,
+    "source": "fresh",
+    "low": 60,
+    "eligible": 798,
+    "count": 1110,
+    "distinct": 798
+  },
+  {
+    "name": "T1-C",
+    "round": 2,
+    "source": "fresh",
+    "low": 70,
+    "eligible": 341,
+    "count": 474,
+    "distinct": 341
+  },
+  {
+    "name": "T1-C",
+    "round": 2,
+    "source": "fresh",
+    "low": 80,
+    "eligible": 139,
+    "count": 198,
+    "distinct": 139
+  },
+  {
+    "name": "T1-C",
+    "round": 2,
+    "source": "fresh",
+    "low": 100,
+    "eligible": 14,
+    "count": 18,
+    "distinct": 14
+  },
+  {
+    "name": "T1-C",
+    "round": 2,
+    "source": "fresh",
+    "low": 120,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T1-C",
+    "round": 2,
+    "source": "J2",
+    "low": 3,
+    "eligible": 29238,
+    "count": 24309,
+    "distinct": 22743
+  },
+  {
+    "name": "T1-C",
+    "round": 2,
+    "source": "J2",
+    "low": 30,
+    "eligible": 8942,
+    "count": 7441,
+    "distinct": 6941
+  },
+  {
+    "name": "T1-C",
+    "round": 2,
+    "source": "J2",
+    "low": 40,
+    "eligible": 8463,
+    "count": 7020,
+    "distinct": 6551
+  },
+  {
+    "name": "T1-C",
+    "round": 2,
+    "source": "J2",
+    "low": 50,
+    "eligible": 6650,
+    "count": 5511,
+    "distinct": 5147
+  },
+  {
+    "name": "T1-C",
+    "round": 2,
+    "source": "J2",
+    "low": 60,
+    "eligible": 3828,
+    "count": 3169,
+    "distinct": 2974
+  },
+  {
+    "name": "T1-C",
+    "round": 2,
+    "source": "J2",
+    "low": 70,
+    "eligible": 1554,
+    "count": 1302,
+    "distinct": 1213
+  },
+  {
+    "name": "T1-C",
+    "round": 2,
+    "source": "J2",
+    "low": 80,
+    "eligible": 483,
+    "count": 363,
+    "distinct": 344
+  },
+  {
+    "name": "T1-C",
+    "round": 2,
+    "source": "J2",
+    "low": 100,
+    "eligible": 38,
+    "count": 37,
+    "distinct": 31
+  },
+  {
+    "name": "T1-C",
+    "round": 2,
+    "source": "J2",
+    "low": 120,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T2-C",
+    "round": 2,
+    "source": "fresh",
+    "low": 3,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T2-C",
+    "round": 2,
+    "source": "fresh",
+    "low": 30,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T2-C",
+    "round": 2,
+    "source": "fresh",
+    "low": 40,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T2-C",
+    "round": 2,
+    "source": "fresh",
+    "low": 50,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T2-C",
+    "round": 2,
+    "source": "fresh",
+    "low": 60,
+    "eligible": 8080,
+    "count": 13143,
+    "distinct": 8080
+  },
+  {
+    "name": "T2-C",
+    "round": 2,
+    "source": "fresh",
+    "low": 70,
+    "eligible": 1607,
+    "count": 2617,
+    "distinct": 1607
+  },
+  {
+    "name": "T2-C",
+    "round": 2,
+    "source": "fresh",
+    "low": 80,
+    "eligible": 374,
+    "count": 583,
+    "distinct": 374
+  },
+  {
+    "name": "T2-C",
+    "round": 2,
+    "source": "fresh",
+    "low": 100,
+    "eligible": 25,
+    "count": 41,
+    "distinct": 25
+  },
+  {
+    "name": "T2-C",
+    "round": 2,
+    "source": "fresh",
+    "low": 120,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T2-C",
+    "round": 2,
+    "source": "J2",
+    "low": 3,
+    "eligible": 29238,
+    "count": 24309,
+    "distinct": 22743
+  },
+  {
+    "name": "T2-C",
+    "round": 2,
+    "source": "J2",
+    "low": 30,
+    "eligible": 8942,
+    "count": 7441,
+    "distinct": 6941
+  },
+  {
+    "name": "T2-C",
+    "round": 2,
+    "source": "J2",
+    "low": 40,
+    "eligible": 8463,
+    "count": 7020,
+    "distinct": 6551
+  },
+  {
+    "name": "T2-C",
+    "round": 2,
+    "source": "J2",
+    "low": 50,
+    "eligible": 6650,
+    "count": 5511,
+    "distinct": 5147
+  },
+  {
+    "name": "T2-C",
+    "round": 2,
+    "source": "J2",
+    "low": 60,
+    "eligible": 3828,
+    "count": 3169,
+    "distinct": 2974
+  },
+  {
+    "name": "T2-C",
+    "round": 2,
+    "source": "J2",
+    "low": 70,
+    "eligible": 1554,
+    "count": 1302,
+    "distinct": 1213
+  },
+  {
+    "name": "T2-C",
+    "round": 2,
+    "source": "J2",
+    "low": 80,
+    "eligible": 483,
+    "count": 363,
+    "distinct": 344
+  },
+  {
+    "name": "T2-C",
+    "round": 2,
+    "source": "J2",
+    "low": 100,
+    "eligible": 38,
+    "count": 37,
+    "distinct": 31
+  },
+  {
+    "name": "T2-C",
+    "round": 2,
+    "source": "J2",
+    "low": 120,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T3-C",
+    "round": 2,
+    "source": "fresh",
+    "low": 3,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T3-C",
+    "round": 2,
+    "source": "fresh",
+    "low": 30,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T3-C",
+    "round": 2,
+    "source": "fresh",
+    "low": 40,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T3-C",
+    "round": 2,
+    "source": "fresh",
+    "low": 50,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T3-C",
+    "round": 2,
+    "source": "fresh",
+    "low": 60,
+    "eligible": 6177,
+    "count": 9534,
+    "distinct": 6177
+  },
+  {
+    "name": "T3-C",
+    "round": 2,
+    "source": "fresh",
+    "low": 70,
+    "eligible": 3303,
+    "count": 5079,
+    "distinct": 3303
+  },
+  {
+    "name": "T3-C",
+    "round": 2,
+    "source": "fresh",
+    "low": 80,
+    "eligible": 1062,
+    "count": 1622,
+    "distinct": 1062
+  },
+  {
+    "name": "T3-C",
+    "round": 2,
+    "source": "fresh",
+    "low": 100,
+    "eligible": 92,
+    "count": 149,
+    "distinct": 92
+  },
+  {
+    "name": "T3-C",
+    "round": 2,
+    "source": "fresh",
+    "low": 120,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T3-C",
+    "round": 2,
+    "source": "J2",
+    "low": 3,
+    "eligible": 29238,
+    "count": 24309,
+    "distinct": 22743
+  },
+  {
+    "name": "T3-C",
+    "round": 2,
+    "source": "J2",
+    "low": 30,
+    "eligible": 8942,
+    "count": 7441,
+    "distinct": 6941
+  },
+  {
+    "name": "T3-C",
+    "round": 2,
+    "source": "J2",
+    "low": 40,
+    "eligible": 8463,
+    "count": 7020,
+    "distinct": 6551
+  },
+  {
+    "name": "T3-C",
+    "round": 2,
+    "source": "J2",
+    "low": 50,
+    "eligible": 6650,
+    "count": 5511,
+    "distinct": 5147
+  },
+  {
+    "name": "T3-C",
+    "round": 2,
+    "source": "J2",
+    "low": 60,
+    "eligible": 3828,
+    "count": 3169,
+    "distinct": 2974
+  },
+  {
+    "name": "T3-C",
+    "round": 2,
+    "source": "J2",
+    "low": 70,
+    "eligible": 1554,
+    "count": 1302,
+    "distinct": 1213
+  },
+  {
+    "name": "T3-C",
+    "round": 2,
+    "source": "J2",
+    "low": 80,
+    "eligible": 483,
+    "count": 363,
+    "distinct": 344
+  },
+  {
+    "name": "T3-C",
+    "round": 2,
+    "source": "J2",
+    "low": 100,
+    "eligible": 38,
+    "count": 37,
+    "distinct": 31
+  },
+  {
+    "name": "T3-C",
+    "round": 2,
+    "source": "J2",
+    "low": 120,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T0-C",
+    "round": 3,
+    "source": "J2",
+    "low": 3,
+    "eligible": 42388,
+    "count": 31364,
+    "distinct": 31364
+  },
+  {
+    "name": "T0-C",
+    "round": 3,
+    "source": "J2",
+    "low": 30,
+    "eligible": 13127,
+    "count": 9700,
+    "distinct": 9700
+  },
+  {
+    "name": "T0-C",
+    "round": 3,
+    "source": "J2",
+    "low": 40,
+    "eligible": 12958,
+    "count": 9614,
+    "distinct": 9614
+  },
+  {
+    "name": "T0-C",
+    "round": 3,
+    "source": "J2",
+    "low": 50,
+    "eligible": 10294,
+    "count": 7608,
+    "distinct": 7608
+  },
+  {
+    "name": "T0-C",
+    "round": 3,
+    "source": "J2",
+    "low": 60,
+    "eligible": 6195,
+    "count": 4628,
+    "distinct": 4628
+  },
+  {
+    "name": "T0-C",
+    "round": 3,
+    "source": "J2",
+    "low": 70,
+    "eligible": 2697,
+    "count": 1976,
+    "distinct": 1976
+  },
+  {
+    "name": "T0-C",
+    "round": 3,
+    "source": "J2",
+    "low": 80,
+    "eligible": 810,
+    "count": 602,
+    "distinct": 602
+  },
+  {
+    "name": "T0-C",
+    "round": 3,
+    "source": "J2",
+    "low": 100,
+    "eligible": 56,
+    "count": 44,
+    "distinct": 44
+  },
+  {
+    "name": "T0-C",
+    "round": 3,
+    "source": "J2",
+    "low": 120,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T1-C",
+    "round": 3,
+    "source": "fresh",
+    "low": 3,
+    "eligible": 7634,
+    "count": 7055,
+    "distinct": 7055
+  },
+  {
+    "name": "T1-C",
+    "round": 3,
+    "source": "fresh",
+    "low": 30,
+    "eligible": 2949,
+    "count": 2749,
+    "distinct": 2749
+  },
+  {
+    "name": "T1-C",
+    "round": 3,
+    "source": "fresh",
+    "low": 40,
+    "eligible": 2808,
+    "count": 2567,
+    "distinct": 2567
+  },
+  {
+    "name": "T1-C",
+    "round": 3,
+    "source": "fresh",
+    "low": 50,
+    "eligible": 2225,
+    "count": 2025,
+    "distinct": 2025
+  },
+  {
+    "name": "T1-C",
+    "round": 3,
+    "source": "fresh",
+    "low": 60,
+    "eligible": 1335,
+    "count": 1216,
+    "distinct": 1216
+  },
+  {
+    "name": "T1-C",
+    "round": 3,
+    "source": "fresh",
+    "low": 70,
+    "eligible": 576,
+    "count": 536,
+    "distinct": 536
+  },
+  {
+    "name": "T1-C",
+    "round": 3,
+    "source": "fresh",
+    "low": 80,
+    "eligible": 233,
+    "count": 223,
+    "distinct": 223
+  },
+  {
+    "name": "T1-C",
+    "round": 3,
+    "source": "fresh",
+    "low": 100,
+    "eligible": 15,
+    "count": 13,
+    "distinct": 13
+  },
+  {
+    "name": "T1-C",
+    "round": 3,
+    "source": "fresh",
+    "low": 120,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T1-C",
+    "round": 3,
+    "source": "J2",
+    "low": 3,
+    "eligible": 42388,
+    "count": 23522,
+    "distinct": 23522
+  },
+  {
+    "name": "T1-C",
+    "round": 3,
+    "source": "J2",
+    "low": 30,
+    "eligible": 13127,
+    "count": 7297,
+    "distinct": 7297
+  },
+  {
+    "name": "T1-C",
+    "round": 3,
+    "source": "J2",
+    "low": 40,
+    "eligible": 12958,
+    "count": 7145,
+    "distinct": 7145
+  },
+  {
+    "name": "T1-C",
+    "round": 3,
+    "source": "J2",
+    "low": 50,
+    "eligible": 10294,
+    "count": 5735,
+    "distinct": 5735
+  },
+  {
+    "name": "T1-C",
+    "round": 3,
+    "source": "J2",
+    "low": 60,
+    "eligible": 6195,
+    "count": 3460,
+    "distinct": 3460
+  },
+  {
+    "name": "T1-C",
+    "round": 3,
+    "source": "J2",
+    "low": 70,
+    "eligible": 2697,
+    "count": 1507,
+    "distinct": 1507
+  },
+  {
+    "name": "T1-C",
+    "round": 3,
+    "source": "J2",
+    "low": 80,
+    "eligible": 810,
+    "count": 455,
+    "distinct": 455
+  },
+  {
+    "name": "T1-C",
+    "round": 3,
+    "source": "J2",
+    "low": 100,
+    "eligible": 56,
+    "count": 31,
+    "distinct": 31
+  },
+  {
+    "name": "T1-C",
+    "round": 3,
+    "source": "J2",
+    "low": 120,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T2-C",
+    "round": 3,
+    "source": "fresh",
+    "low": 3,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T2-C",
+    "round": 3,
+    "source": "fresh",
+    "low": 30,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T2-C",
+    "round": 3,
+    "source": "fresh",
+    "low": 40,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T2-C",
+    "round": 3,
+    "source": "fresh",
+    "low": 50,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T2-C",
+    "round": 3,
+    "source": "fresh",
+    "low": 60,
+    "eligible": 11945,
+    "count": 12938,
+    "distinct": 11945
+  },
+  {
+    "name": "T2-C",
+    "round": 3,
+    "source": "fresh",
+    "low": 70,
+    "eligible": 2581,
+    "count": 2783,
+    "distinct": 2581
+  },
+  {
+    "name": "T2-C",
+    "round": 3,
+    "source": "fresh",
+    "low": 80,
+    "eligible": 587,
+    "count": 628,
+    "distinct": 587
+  },
+  {
+    "name": "T2-C",
+    "round": 3,
+    "source": "fresh",
+    "low": 100,
+    "eligible": 30,
+    "count": 35,
+    "distinct": 30
+  },
+  {
+    "name": "T2-C",
+    "round": 3,
+    "source": "fresh",
+    "low": 120,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T2-C",
+    "round": 3,
+    "source": "J2",
+    "low": 3,
+    "eligible": 42388,
+    "count": 23522,
+    "distinct": 23522
+  },
+  {
+    "name": "T2-C",
+    "round": 3,
+    "source": "J2",
+    "low": 30,
+    "eligible": 13127,
+    "count": 7297,
+    "distinct": 7297
+  },
+  {
+    "name": "T2-C",
+    "round": 3,
+    "source": "J2",
+    "low": 40,
+    "eligible": 12958,
+    "count": 7145,
+    "distinct": 7145
+  },
+  {
+    "name": "T2-C",
+    "round": 3,
+    "source": "J2",
+    "low": 50,
+    "eligible": 10294,
+    "count": 5735,
+    "distinct": 5735
+  },
+  {
+    "name": "T2-C",
+    "round": 3,
+    "source": "J2",
+    "low": 60,
+    "eligible": 6195,
+    "count": 3460,
+    "distinct": 3460
+  },
+  {
+    "name": "T2-C",
+    "round": 3,
+    "source": "J2",
+    "low": 70,
+    "eligible": 2697,
+    "count": 1507,
+    "distinct": 1507
+  },
+  {
+    "name": "T2-C",
+    "round": 3,
+    "source": "J2",
+    "low": 80,
+    "eligible": 810,
+    "count": 455,
+    "distinct": 455
+  },
+  {
+    "name": "T2-C",
+    "round": 3,
+    "source": "J2",
+    "low": 100,
+    "eligible": 56,
+    "count": 31,
+    "distinct": 31
+  },
+  {
+    "name": "T2-C",
+    "round": 3,
+    "source": "J2",
+    "low": 120,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T3-C",
+    "round": 3,
+    "source": "fresh",
+    "low": 3,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T3-C",
+    "round": 3,
+    "source": "fresh",
+    "low": 30,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T3-C",
+    "round": 3,
+    "source": "fresh",
+    "low": 40,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T3-C",
+    "round": 3,
+    "source": "fresh",
+    "low": 50,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T3-C",
+    "round": 3,
+    "source": "fresh",
+    "low": 60,
+    "eligible": 9265,
+    "count": 9572,
+    "distinct": 9265
+  },
+  {
+    "name": "T3-C",
+    "round": 3,
+    "source": "fresh",
+    "low": 70,
+    "eligible": 4925,
+    "count": 5094,
+    "distinct": 4925
+  },
+  {
+    "name": "T3-C",
+    "round": 3,
+    "source": "fresh",
+    "low": 80,
+    "eligible": 1556,
+    "count": 1605,
+    "distinct": 1556
+  },
+  {
+    "name": "T3-C",
+    "round": 3,
+    "source": "fresh",
+    "low": 100,
+    "eligible": 110,
+    "count": 113,
+    "distinct": 110
+  },
+  {
+    "name": "T3-C",
+    "round": 3,
+    "source": "fresh",
+    "low": 120,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T3-C",
+    "round": 3,
+    "source": "J2",
+    "low": 3,
+    "eligible": 42388,
+    "count": 23522,
+    "distinct": 23522
+  },
+  {
+    "name": "T3-C",
+    "round": 3,
+    "source": "J2",
+    "low": 30,
+    "eligible": 13127,
+    "count": 7297,
+    "distinct": 7297
+  },
+  {
+    "name": "T3-C",
+    "round": 3,
+    "source": "J2",
+    "low": 40,
+    "eligible": 12958,
+    "count": 7145,
+    "distinct": 7145
+  },
+  {
+    "name": "T3-C",
+    "round": 3,
+    "source": "J2",
+    "low": 50,
+    "eligible": 10294,
+    "count": 5735,
+    "distinct": 5735
+  },
+  {
+    "name": "T3-C",
+    "round": 3,
+    "source": "J2",
+    "low": 60,
+    "eligible": 6195,
+    "count": 3460,
+    "distinct": 3460
+  },
+  {
+    "name": "T3-C",
+    "round": 3,
+    "source": "J2",
+    "low": 70,
+    "eligible": 2697,
+    "count": 1507,
+    "distinct": 1507
+  },
+  {
+    "name": "T3-C",
+    "round": 3,
+    "source": "J2",
+    "low": 80,
+    "eligible": 810,
+    "count": 455,
+    "distinct": 455
+  },
+  {
+    "name": "T3-C",
+    "round": 3,
+    "source": "J2",
+    "low": 100,
+    "eligible": 56,
+    "count": 31,
+    "distinct": 31
+  },
+  {
+    "name": "T3-C",
+    "round": 3,
+    "source": "J2",
+    "low": 120,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T0-D",
+    "round": 1,
+    "source": "J2",
+    "low": 3,
+    "eligible": 14558,
+    "count": 32291,
+    "distinct": 14558
+  },
+  {
+    "name": "T0-D",
+    "round": 1,
+    "source": "J2",
+    "low": 30,
+    "eligible": 4365,
+    "count": 9581,
+    "distinct": 4365
+  },
+  {
+    "name": "T0-D",
+    "round": 1,
+    "source": "J2",
+    "low": 40,
+    "eligible": 4380,
+    "count": 9677,
+    "distinct": 4380
+  },
+  {
+    "name": "T0-D",
+    "round": 1,
+    "source": "J2",
+    "low": 50,
+    "eligible": 3350,
+    "count": 7417,
+    "distinct": 3350
+  },
+  {
+    "name": "T0-D",
+    "round": 1,
+    "source": "J2",
+    "low": 60,
+    "eligible": 1881,
+    "count": 4179,
+    "distinct": 1881
+  },
+  {
+    "name": "T0-D",
+    "round": 1,
+    "source": "J2",
+    "low": 70,
+    "eligible": 822,
+    "count": 1827,
+    "distinct": 822
+  },
+  {
+    "name": "T0-D",
+    "round": 1,
+    "source": "J2",
+    "low": 80,
+    "eligible": 250,
+    "count": 551,
+    "distinct": 250
+  },
+  {
+    "name": "T0-D",
+    "round": 1,
+    "source": "J2",
+    "low": 100,
+    "eligible": 6,
+    "count": 13,
+    "distinct": 6
+  },
+  {
+    "name": "T0-D",
+    "round": 1,
+    "source": "J2",
+    "low": 120,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T1-D",
+    "round": 1,
+    "source": "fresh",
+    "low": 3,
+    "eligible": 2575,
+    "count": 7119,
+    "distinct": 2575
+  },
+  {
+    "name": "T1-D",
+    "round": 1,
+    "source": "fresh",
+    "low": 30,
+    "eligible": 1043,
+    "count": 2878,
+    "distinct": 1043
+  },
+  {
+    "name": "T1-D",
+    "round": 1,
+    "source": "fresh",
+    "low": 40,
+    "eligible": 906,
+    "count": 2504,
+    "distinct": 906
+  },
+  {
+    "name": "T1-D",
+    "round": 1,
+    "source": "fresh",
+    "low": 50,
+    "eligible": 699,
+    "count": 1902,
+    "distinct": 699
+  },
+  {
+    "name": "T1-D",
+    "round": 1,
+    "source": "fresh",
+    "low": 60,
+    "eligible": 439,
+    "count": 1206,
+    "distinct": 439
+  },
+  {
+    "name": "T1-D",
+    "round": 1,
+    "source": "fresh",
+    "low": 70,
+    "eligible": 195,
+    "count": 547,
+    "distinct": 195
+  },
+  {
+    "name": "T1-D",
+    "round": 1,
+    "source": "fresh",
+    "low": 80,
+    "eligible": 84,
+    "count": 225,
+    "distinct": 84
+  },
+  {
+    "name": "T1-D",
+    "round": 1,
+    "source": "fresh",
+    "low": 100,
+    "eligible": 1,
+    "count": 3,
+    "distinct": 1
+  },
+  {
+    "name": "T1-D",
+    "round": 1,
+    "source": "fresh",
+    "low": 120,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T1-D",
+    "round": 1,
+    "source": "J2",
+    "low": 3,
+    "eligible": 14558,
+    "count": 24261,
+    "distinct": 14558
+  },
+  {
+    "name": "T1-D",
+    "round": 1,
+    "source": "J2",
+    "low": 30,
+    "eligible": 4365,
+    "count": 7202,
+    "distinct": 4365
+  },
+  {
+    "name": "T1-D",
+    "round": 1,
+    "source": "J2",
+    "low": 40,
+    "eligible": 4380,
+    "count": 7252,
+    "distinct": 4380
+  },
+  {
+    "name": "T1-D",
+    "round": 1,
+    "source": "J2",
+    "low": 50,
+    "eligible": 3350,
+    "count": 5547,
+    "distinct": 3350
+  },
+  {
+    "name": "T1-D",
+    "round": 1,
+    "source": "J2",
+    "low": 60,
+    "eligible": 1881,
+    "count": 3109,
+    "distinct": 1881
+  },
+  {
+    "name": "T1-D",
+    "round": 1,
+    "source": "J2",
+    "low": 70,
+    "eligible": 822,
+    "count": 1375,
+    "distinct": 822
+  },
+  {
+    "name": "T1-D",
+    "round": 1,
+    "source": "J2",
+    "low": 80,
+    "eligible": 250,
+    "count": 397,
+    "distinct": 250
+  },
+  {
+    "name": "T1-D",
+    "round": 1,
+    "source": "J2",
+    "low": 100,
+    "eligible": 6,
+    "count": 9,
+    "distinct": 6
+  },
+  {
+    "name": "T1-D",
+    "round": 1,
+    "source": "J2",
+    "low": 120,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T2-D",
+    "round": 1,
+    "source": "fresh",
+    "low": 3,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T2-D",
+    "round": 1,
+    "source": "fresh",
+    "low": 30,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T2-D",
+    "round": 1,
+    "source": "fresh",
+    "low": 40,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T2-D",
+    "round": 1,
+    "source": "fresh",
+    "low": 50,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T2-D",
+    "round": 1,
+    "source": "fresh",
+    "low": 60,
+    "eligible": 3986,
+    "count": 12856,
+    "distinct": 3986
+  },
+  {
+    "name": "T2-D",
+    "round": 1,
+    "source": "fresh",
+    "low": 70,
+    "eligible": 875,
+    "count": 2809,
+    "distinct": 875
+  },
+  {
+    "name": "T2-D",
+    "round": 1,
+    "source": "fresh",
+    "low": 80,
+    "eligible": 219,
+    "count": 706,
+    "distinct": 219
+  },
+  {
+    "name": "T2-D",
+    "round": 1,
+    "source": "fresh",
+    "low": 100,
+    "eligible": 4,
+    "count": 13,
+    "distinct": 4
+  },
+  {
+    "name": "T2-D",
+    "round": 1,
+    "source": "fresh",
+    "low": 120,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T2-D",
+    "round": 1,
+    "source": "J2",
+    "low": 3,
+    "eligible": 14558,
+    "count": 24261,
+    "distinct": 14558
+  },
+  {
+    "name": "T2-D",
+    "round": 1,
+    "source": "J2",
+    "low": 30,
+    "eligible": 4365,
+    "count": 7202,
+    "distinct": 4365
+  },
+  {
+    "name": "T2-D",
+    "round": 1,
+    "source": "J2",
+    "low": 40,
+    "eligible": 4380,
+    "count": 7252,
+    "distinct": 4380
+  },
+  {
+    "name": "T2-D",
+    "round": 1,
+    "source": "J2",
+    "low": 50,
+    "eligible": 3350,
+    "count": 5547,
+    "distinct": 3350
+  },
+  {
+    "name": "T2-D",
+    "round": 1,
+    "source": "J2",
+    "low": 60,
+    "eligible": 1881,
+    "count": 3109,
+    "distinct": 1881
+  },
+  {
+    "name": "T2-D",
+    "round": 1,
+    "source": "J2",
+    "low": 70,
+    "eligible": 822,
+    "count": 1375,
+    "distinct": 822
+  },
+  {
+    "name": "T2-D",
+    "round": 1,
+    "source": "J2",
+    "low": 80,
+    "eligible": 250,
+    "count": 397,
+    "distinct": 250
+  },
+  {
+    "name": "T2-D",
+    "round": 1,
+    "source": "J2",
+    "low": 100,
+    "eligible": 6,
+    "count": 9,
+    "distinct": 6
+  },
+  {
+    "name": "T2-D",
+    "round": 1,
+    "source": "J2",
+    "low": 120,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T3-D",
+    "round": 1,
+    "source": "fresh",
+    "low": 3,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T3-D",
+    "round": 1,
+    "source": "fresh",
+    "low": 30,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T3-D",
+    "round": 1,
+    "source": "fresh",
+    "low": 40,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T3-D",
+    "round": 1,
+    "source": "fresh",
+    "low": 50,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T3-D",
+    "round": 1,
+    "source": "fresh",
+    "low": 60,
+    "eligible": 3098,
+    "count": 9487,
+    "distinct": 3098
+  },
+  {
+    "name": "T3-D",
+    "round": 1,
+    "source": "fresh",
+    "low": 70,
+    "eligible": 1695,
+    "count": 5226,
+    "distinct": 1695
+  },
+  {
+    "name": "T3-D",
+    "round": 1,
+    "source": "fresh",
+    "low": 80,
+    "eligible": 529,
+    "count": 1613,
+    "distinct": 529
+  },
+  {
+    "name": "T3-D",
+    "round": 1,
+    "source": "fresh",
+    "low": 100,
+    "eligible": 19,
+    "count": 58,
+    "distinct": 19
+  },
+  {
+    "name": "T3-D",
+    "round": 1,
+    "source": "fresh",
+    "low": 120,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T3-D",
+    "round": 1,
+    "source": "J2",
+    "low": 3,
+    "eligible": 14558,
+    "count": 24261,
+    "distinct": 14558
+  },
+  {
+    "name": "T3-D",
+    "round": 1,
+    "source": "J2",
+    "low": 30,
+    "eligible": 4365,
+    "count": 7202,
+    "distinct": 4365
+  },
+  {
+    "name": "T3-D",
+    "round": 1,
+    "source": "J2",
+    "low": 40,
+    "eligible": 4380,
+    "count": 7252,
+    "distinct": 4380
+  },
+  {
+    "name": "T3-D",
+    "round": 1,
+    "source": "J2",
+    "low": 50,
+    "eligible": 3350,
+    "count": 5547,
+    "distinct": 3350
+  },
+  {
+    "name": "T3-D",
+    "round": 1,
+    "source": "J2",
+    "low": 60,
+    "eligible": 1881,
+    "count": 3109,
+    "distinct": 1881
+  },
+  {
+    "name": "T3-D",
+    "round": 1,
+    "source": "J2",
+    "low": 70,
+    "eligible": 822,
+    "count": 1375,
+    "distinct": 822
+  },
+  {
+    "name": "T3-D",
+    "round": 1,
+    "source": "J2",
+    "low": 80,
+    "eligible": 250,
+    "count": 397,
+    "distinct": 250
+  },
+  {
+    "name": "T3-D",
+    "round": 1,
+    "source": "J2",
+    "low": 100,
+    "eligible": 6,
+    "count": 9,
+    "distinct": 6
+  },
+  {
+    "name": "T3-D",
+    "round": 1,
+    "source": "J2",
+    "low": 120,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T0-D",
+    "round": 2,
+    "source": "J2",
+    "low": 3,
+    "eligible": 28654,
+    "count": 31796,
+    "distinct": 28654
+  },
+  {
+    "name": "T0-D",
+    "round": 2,
+    "source": "J2",
+    "low": 30,
+    "eligible": 8896,
+    "count": 9900,
+    "distinct": 8896
+  },
+  {
+    "name": "T0-D",
+    "round": 2,
+    "source": "J2",
+    "low": 40,
+    "eligible": 8597,
+    "count": 9558,
+    "distinct": 8597
+  },
+  {
+    "name": "T0-D",
+    "round": 2,
+    "source": "J2",
+    "low": 50,
+    "eligible": 6771,
+    "count": 7547,
+    "distinct": 6771
+  },
+  {
+    "name": "T0-D",
+    "round": 2,
+    "source": "J2",
+    "low": 60,
+    "eligible": 3901,
+    "count": 4325,
+    "distinct": 3901
+  },
+  {
+    "name": "T0-D",
+    "round": 2,
+    "source": "J2",
+    "low": 70,
+    "eligible": 1656,
+    "count": 1861,
+    "distinct": 1656
+  },
+  {
+    "name": "T0-D",
+    "round": 2,
+    "source": "J2",
+    "low": 80,
+    "eligible": 485,
+    "count": 543,
+    "distinct": 485
+  },
+  {
+    "name": "T0-D",
+    "round": 2,
+    "source": "J2",
+    "low": 100,
+    "eligible": 6,
+    "count": 6,
+    "distinct": 6
+  },
+  {
+    "name": "T0-D",
+    "round": 2,
+    "source": "J2",
+    "low": 120,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T1-D",
+    "round": 2,
+    "source": "fresh",
+    "low": 3,
+    "eligible": 5120,
+    "count": 7073,
+    "distinct": 5120
+  },
+  {
+    "name": "T1-D",
+    "round": 2,
+    "source": "fresh",
+    "low": 30,
+    "eligible": 2085,
+    "count": 2877,
+    "distinct": 2085
+  },
+  {
+    "name": "T1-D",
+    "round": 2,
+    "source": "fresh",
+    "low": 40,
+    "eligible": 1815,
+    "count": 2487,
+    "distinct": 1815
+  },
+  {
+    "name": "T1-D",
+    "round": 2,
+    "source": "fresh",
+    "low": 50,
+    "eligible": 1434,
+    "count": 1937,
+    "distinct": 1434
+  },
+  {
+    "name": "T1-D",
+    "round": 2,
+    "source": "fresh",
+    "low": 60,
+    "eligible": 884,
+    "count": 1257,
+    "distinct": 884
+  },
+  {
+    "name": "T1-D",
+    "round": 2,
+    "source": "fresh",
+    "low": 70,
+    "eligible": 399,
+    "count": 559,
+    "distinct": 399
+  },
+  {
+    "name": "T1-D",
+    "round": 2,
+    "source": "fresh",
+    "low": 80,
+    "eligible": 144,
+    "count": 193,
+    "distinct": 144
+  },
+  {
+    "name": "T1-D",
+    "round": 2,
+    "source": "fresh",
+    "low": 100,
+    "eligible": 1,
+    "count": 1,
+    "distinct": 1
+  },
+  {
+    "name": "T1-D",
+    "round": 2,
+    "source": "fresh",
+    "low": 120,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T1-D",
+    "round": 2,
+    "source": "J2",
+    "low": 3,
+    "eligible": 28654,
+    "count": 23886,
+    "distinct": 22323
+  },
+  {
+    "name": "T1-D",
+    "round": 2,
+    "source": "J2",
+    "low": 30,
+    "eligible": 8896,
+    "count": 7393,
+    "distinct": 6922
+  },
+  {
+    "name": "T1-D",
+    "round": 2,
+    "source": "J2",
+    "low": 40,
+    "eligible": 8597,
+    "count": 7197,
+    "distinct": 6704
+  },
+  {
+    "name": "T1-D",
+    "round": 2,
+    "source": "J2",
+    "low": 50,
+    "eligible": 6771,
+    "count": 5694,
+    "distinct": 5329
+  },
+  {
+    "name": "T1-D",
+    "round": 2,
+    "source": "J2",
+    "low": 60,
+    "eligible": 3901,
+    "count": 3201,
+    "distinct": 2987
+  },
+  {
+    "name": "T1-D",
+    "round": 2,
+    "source": "J2",
+    "low": 70,
+    "eligible": 1656,
+    "count": 1382,
+    "distinct": 1277
+  },
+  {
+    "name": "T1-D",
+    "round": 2,
+    "source": "J2",
+    "low": 80,
+    "eligible": 485,
+    "count": 394,
+    "distinct": 365
+  },
+  {
+    "name": "T1-D",
+    "round": 2,
+    "source": "J2",
+    "low": 100,
+    "eligible": 6,
+    "count": 5,
+    "distinct": 5
+  },
+  {
+    "name": "T1-D",
+    "round": 2,
+    "source": "J2",
+    "low": 120,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T2-D",
+    "round": 2,
+    "source": "fresh",
+    "low": 3,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T2-D",
+    "round": 2,
+    "source": "fresh",
+    "low": 30,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T2-D",
+    "round": 2,
+    "source": "fresh",
+    "low": 40,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T2-D",
+    "round": 2,
+    "source": "fresh",
+    "low": 50,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T2-D",
+    "round": 2,
+    "source": "fresh",
+    "low": 60,
+    "eligible": 7977,
+    "count": 12960,
+    "distinct": 7977
+  },
+  {
+    "name": "T2-D",
+    "round": 2,
+    "source": "fresh",
+    "low": 70,
+    "eligible": 1719,
+    "count": 2755,
+    "distinct": 1719
+  },
+  {
+    "name": "T2-D",
+    "round": 2,
+    "source": "fresh",
+    "low": 80,
+    "eligible": 395,
+    "count": 663,
+    "distinct": 395
+  },
+  {
+    "name": "T2-D",
+    "round": 2,
+    "source": "fresh",
+    "low": 100,
+    "eligible": 4,
+    "count": 6,
+    "distinct": 4
+  },
+  {
+    "name": "T2-D",
+    "round": 2,
+    "source": "fresh",
+    "low": 120,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T2-D",
+    "round": 2,
+    "source": "J2",
+    "low": 3,
+    "eligible": 28654,
+    "count": 23886,
+    "distinct": 22323
+  },
+  {
+    "name": "T2-D",
+    "round": 2,
+    "source": "J2",
+    "low": 30,
+    "eligible": 8896,
+    "count": 7393,
+    "distinct": 6922
+  },
+  {
+    "name": "T2-D",
+    "round": 2,
+    "source": "J2",
+    "low": 40,
+    "eligible": 8597,
+    "count": 7197,
+    "distinct": 6704
+  },
+  {
+    "name": "T2-D",
+    "round": 2,
+    "source": "J2",
+    "low": 50,
+    "eligible": 6771,
+    "count": 5694,
+    "distinct": 5329
+  },
+  {
+    "name": "T2-D",
+    "round": 2,
+    "source": "J2",
+    "low": 60,
+    "eligible": 3901,
+    "count": 3201,
+    "distinct": 2987
+  },
+  {
+    "name": "T2-D",
+    "round": 2,
+    "source": "J2",
+    "low": 70,
+    "eligible": 1656,
+    "count": 1382,
+    "distinct": 1277
+  },
+  {
+    "name": "T2-D",
+    "round": 2,
+    "source": "J2",
+    "low": 80,
+    "eligible": 485,
+    "count": 394,
+    "distinct": 365
+  },
+  {
+    "name": "T2-D",
+    "round": 2,
+    "source": "J2",
+    "low": 100,
+    "eligible": 6,
+    "count": 5,
+    "distinct": 5
+  },
+  {
+    "name": "T2-D",
+    "round": 2,
+    "source": "J2",
+    "low": 120,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T3-D",
+    "round": 2,
+    "source": "fresh",
+    "low": 3,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T3-D",
+    "round": 2,
+    "source": "fresh",
+    "low": 30,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T3-D",
+    "round": 2,
+    "source": "fresh",
+    "low": 40,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T3-D",
+    "round": 2,
+    "source": "fresh",
+    "low": 50,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T3-D",
+    "round": 2,
+    "source": "fresh",
+    "low": 60,
+    "eligible": 6236,
+    "count": 9627,
+    "distinct": 6236
+  },
+  {
+    "name": "T3-D",
+    "round": 2,
+    "source": "fresh",
+    "low": 70,
+    "eligible": 3289,
+    "count": 5090,
+    "distinct": 3289
+  },
+  {
+    "name": "T3-D",
+    "round": 2,
+    "source": "fresh",
+    "low": 80,
+    "eligible": 1083,
+    "count": 1636,
+    "distinct": 1083
+  },
+  {
+    "name": "T3-D",
+    "round": 2,
+    "source": "fresh",
+    "low": 100,
+    "eligible": 19,
+    "count": 31,
+    "distinct": 19
+  },
+  {
+    "name": "T3-D",
+    "round": 2,
+    "source": "fresh",
+    "low": 120,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T3-D",
+    "round": 2,
+    "source": "J2",
+    "low": 3,
+    "eligible": 28654,
+    "count": 23886,
+    "distinct": 22323
+  },
+  {
+    "name": "T3-D",
+    "round": 2,
+    "source": "J2",
+    "low": 30,
+    "eligible": 8896,
+    "count": 7393,
+    "distinct": 6922
+  },
+  {
+    "name": "T3-D",
+    "round": 2,
+    "source": "J2",
+    "low": 40,
+    "eligible": 8597,
+    "count": 7197,
+    "distinct": 6704
+  },
+  {
+    "name": "T3-D",
+    "round": 2,
+    "source": "J2",
+    "low": 50,
+    "eligible": 6771,
+    "count": 5694,
+    "distinct": 5329
+  },
+  {
+    "name": "T3-D",
+    "round": 2,
+    "source": "J2",
+    "low": 60,
+    "eligible": 3901,
+    "count": 3201,
+    "distinct": 2987
+  },
+  {
+    "name": "T3-D",
+    "round": 2,
+    "source": "J2",
+    "low": 70,
+    "eligible": 1656,
+    "count": 1382,
+    "distinct": 1277
+  },
+  {
+    "name": "T3-D",
+    "round": 2,
+    "source": "J2",
+    "low": 80,
+    "eligible": 485,
+    "count": 394,
+    "distinct": 365
+  },
+  {
+    "name": "T3-D",
+    "round": 2,
+    "source": "J2",
+    "low": 100,
+    "eligible": 6,
+    "count": 5,
+    "distinct": 5
+  },
+  {
+    "name": "T3-D",
+    "round": 2,
+    "source": "J2",
+    "low": 120,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T0-D",
+    "round": 3,
+    "source": "J2",
+    "low": 3,
+    "eligible": 42525,
+    "count": 31497,
+    "distinct": 31497
+  },
+  {
+    "name": "T0-D",
+    "round": 3,
+    "source": "J2",
+    "low": 30,
+    "eligible": 13244,
+    "count": 9847,
+    "distinct": 9847
+  },
+  {
+    "name": "T0-D",
+    "round": 3,
+    "source": "J2",
+    "low": 40,
+    "eligible": 12759,
+    "count": 9502,
+    "distinct": 9502
+  },
+  {
+    "name": "T0-D",
+    "round": 3,
+    "source": "J2",
+    "low": 50,
+    "eligible": 10152,
+    "count": 7489,
+    "distinct": 7489
+  },
+  {
+    "name": "T0-D",
+    "round": 3,
+    "source": "J2",
+    "low": 60,
+    "eligible": 6210,
+    "count": 4599,
+    "distinct": 4599
+  },
+  {
+    "name": "T0-D",
+    "round": 3,
+    "source": "J2",
+    "low": 70,
+    "eligible": 2647,
+    "count": 1937,
+    "distinct": 1937
+  },
+  {
+    "name": "T0-D",
+    "round": 3,
+    "source": "J2",
+    "low": 80,
+    "eligible": 888,
+    "count": 649,
+    "distinct": 649
+  },
+  {
+    "name": "T0-D",
+    "round": 3,
+    "source": "J2",
+    "low": 100,
+    "eligible": 21,
+    "count": 16,
+    "distinct": 16
+  },
+  {
+    "name": "T0-D",
+    "round": 3,
+    "source": "J2",
+    "low": 120,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T1-D",
+    "round": 3,
+    "source": "fresh",
+    "low": 3,
+    "eligible": 7597,
+    "count": 6999,
+    "distinct": 6999
+  },
+  {
+    "name": "T1-D",
+    "round": 3,
+    "source": "fresh",
+    "low": 30,
+    "eligible": 3086,
+    "count": 2816,
+    "distinct": 2816
+  },
+  {
+    "name": "T1-D",
+    "round": 3,
+    "source": "fresh",
+    "low": 40,
+    "eligible": 2759,
+    "count": 2534,
+    "distinct": 2534
+  },
+  {
+    "name": "T1-D",
+    "round": 3,
+    "source": "fresh",
+    "low": 50,
+    "eligible": 2111,
+    "count": 1952,
+    "distinct": 1952
+  },
+  {
+    "name": "T1-D",
+    "round": 3,
+    "source": "fresh",
+    "low": 60,
+    "eligible": 1374,
+    "count": 1280,
+    "distinct": 1280
+  },
+  {
+    "name": "T1-D",
+    "round": 3,
+    "source": "fresh",
+    "low": 70,
+    "eligible": 595,
+    "count": 554,
+    "distinct": 554
+  },
+  {
+    "name": "T1-D",
+    "round": 3,
+    "source": "fresh",
+    "low": 80,
+    "eligible": 260,
+    "count": 245,
+    "distinct": 245
+  },
+  {
+    "name": "T1-D",
+    "round": 3,
+    "source": "fresh",
+    "low": 100,
+    "eligible": 5,
+    "count": 4,
+    "distinct": 4
+  },
+  {
+    "name": "T1-D",
+    "round": 3,
+    "source": "fresh",
+    "low": 120,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T1-D",
+    "round": 3,
+    "source": "J2",
+    "low": 3,
+    "eligible": 42525,
+    "count": 23650,
+    "distinct": 23650
+  },
+  {
+    "name": "T1-D",
+    "round": 3,
+    "source": "J2",
+    "low": 30,
+    "eligible": 13244,
+    "count": 7437,
+    "distinct": 7437
+  },
+  {
+    "name": "T1-D",
+    "round": 3,
+    "source": "J2",
+    "low": 40,
+    "eligible": 12759,
+    "count": 7124,
+    "distinct": 7124
+  },
+  {
+    "name": "T1-D",
+    "round": 3,
+    "source": "J2",
+    "low": 50,
+    "eligible": 10152,
+    "count": 5536,
+    "distinct": 5536
+  },
+  {
+    "name": "T1-D",
+    "round": 3,
+    "source": "J2",
+    "low": 60,
+    "eligible": 6210,
+    "count": 3481,
+    "distinct": 3481
+  },
+  {
+    "name": "T1-D",
+    "round": 3,
+    "source": "J2",
+    "low": 70,
+    "eligible": 2647,
+    "count": 1420,
+    "distinct": 1420
+  },
+  {
+    "name": "T1-D",
+    "round": 3,
+    "source": "J2",
+    "low": 80,
+    "eligible": 888,
+    "count": 493,
+    "distinct": 493
+  },
+  {
+    "name": "T1-D",
+    "round": 3,
+    "source": "J2",
+    "low": 100,
+    "eligible": 21,
+    "count": 11,
+    "distinct": 11
+  },
+  {
+    "name": "T1-D",
+    "round": 3,
+    "source": "J2",
+    "low": 120,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T2-D",
+    "round": 3,
+    "source": "fresh",
+    "low": 3,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T2-D",
+    "round": 3,
+    "source": "fresh",
+    "low": 30,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T2-D",
+    "round": 3,
+    "source": "fresh",
+    "low": 40,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T2-D",
+    "round": 3,
+    "source": "fresh",
+    "low": 50,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T2-D",
+    "round": 3,
+    "source": "fresh",
+    "low": 60,
+    "eligible": 11844,
+    "count": 12812,
+    "distinct": 11844
+  },
+  {
+    "name": "T2-D",
+    "round": 3,
+    "source": "fresh",
+    "low": 70,
+    "eligible": 2618,
+    "count": 2848,
+    "distinct": 2618
+  },
+  {
+    "name": "T2-D",
+    "round": 3,
+    "source": "fresh",
+    "low": 80,
+    "eligible": 652,
+    "count": 712,
+    "distinct": 652
+  },
+  {
+    "name": "T2-D",
+    "round": 3,
+    "source": "fresh",
+    "low": 100,
+    "eligible": 12,
+    "count": 12,
+    "distinct": 12
+  },
+  {
+    "name": "T2-D",
+    "round": 3,
+    "source": "fresh",
+    "low": 120,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T2-D",
+    "round": 3,
+    "source": "J2",
+    "low": 3,
+    "eligible": 42525,
+    "count": 23650,
+    "distinct": 23650
+  },
+  {
+    "name": "T2-D",
+    "round": 3,
+    "source": "J2",
+    "low": 30,
+    "eligible": 13244,
+    "count": 7437,
+    "distinct": 7437
+  },
+  {
+    "name": "T2-D",
+    "round": 3,
+    "source": "J2",
+    "low": 40,
+    "eligible": 12759,
+    "count": 7124,
+    "distinct": 7124
+  },
+  {
+    "name": "T2-D",
+    "round": 3,
+    "source": "J2",
+    "low": 50,
+    "eligible": 10152,
+    "count": 5536,
+    "distinct": 5536
+  },
+  {
+    "name": "T2-D",
+    "round": 3,
+    "source": "J2",
+    "low": 60,
+    "eligible": 6210,
+    "count": 3481,
+    "distinct": 3481
+  },
+  {
+    "name": "T2-D",
+    "round": 3,
+    "source": "J2",
+    "low": 70,
+    "eligible": 2647,
+    "count": 1420,
+    "distinct": 1420
+  },
+  {
+    "name": "T2-D",
+    "round": 3,
+    "source": "J2",
+    "low": 80,
+    "eligible": 888,
+    "count": 493,
+    "distinct": 493
+  },
+  {
+    "name": "T2-D",
+    "round": 3,
+    "source": "J2",
+    "low": 100,
+    "eligible": 21,
+    "count": 11,
+    "distinct": 11
+  },
+  {
+    "name": "T2-D",
+    "round": 3,
+    "source": "J2",
+    "low": 120,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T3-D",
+    "round": 3,
+    "source": "fresh",
+    "low": 3,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T3-D",
+    "round": 3,
+    "source": "fresh",
+    "low": 30,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T3-D",
+    "round": 3,
+    "source": "fresh",
+    "low": 40,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T3-D",
+    "round": 3,
+    "source": "fresh",
+    "low": 50,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T3-D",
+    "round": 3,
+    "source": "fresh",
+    "low": 60,
+    "eligible": 9247,
+    "count": 9585,
+    "distinct": 9247
+  },
+  {
+    "name": "T3-D",
+    "round": 3,
+    "source": "fresh",
+    "low": 70,
+    "eligible": 4769,
+    "count": 4945,
+    "distinct": 4769
+  },
+  {
+    "name": "T3-D",
+    "round": 3,
+    "source": "fresh",
+    "low": 80,
+    "eligible": 1730,
+    "count": 1789,
+    "distinct": 1730
+  },
+  {
+    "name": "T3-D",
+    "round": 3,
+    "source": "fresh",
+    "low": 100,
+    "eligible": 64,
+    "count": 65,
+    "distinct": 64
+  },
+  {
+    "name": "T3-D",
+    "round": 3,
+    "source": "fresh",
+    "low": 120,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T3-D",
+    "round": 3,
+    "source": "J2",
+    "low": 3,
+    "eligible": 42525,
+    "count": 23650,
+    "distinct": 23650
+  },
+  {
+    "name": "T3-D",
+    "round": 3,
+    "source": "J2",
+    "low": 30,
+    "eligible": 13244,
+    "count": 7437,
+    "distinct": 7437
+  },
+  {
+    "name": "T3-D",
+    "round": 3,
+    "source": "J2",
+    "low": 40,
+    "eligible": 12759,
+    "count": 7124,
+    "distinct": 7124
+  },
+  {
+    "name": "T3-D",
+    "round": 3,
+    "source": "J2",
+    "low": 50,
+    "eligible": 10152,
+    "count": 5536,
+    "distinct": 5536
+  },
+  {
+    "name": "T3-D",
+    "round": 3,
+    "source": "J2",
+    "low": 60,
+    "eligible": 6210,
+    "count": 3481,
+    "distinct": 3481
+  },
+  {
+    "name": "T3-D",
+    "round": 3,
+    "source": "J2",
+    "low": 70,
+    "eligible": 2647,
+    "count": 1420,
+    "distinct": 1420
+  },
+  {
+    "name": "T3-D",
+    "round": 3,
+    "source": "J2",
+    "low": 80,
+    "eligible": 888,
+    "count": 493,
+    "distinct": 493
+  },
+  {
+    "name": "T3-D",
+    "round": 3,
+    "source": "J2",
+    "low": 100,
+    "eligible": 21,
+    "count": 11,
+    "distinct": 11
+  },
+  {
+    "name": "T3-D",
+    "round": 3,
+    "source": "J2",
+    "low": 120,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T0-E",
+    "round": 1,
+    "source": "J2",
+    "low": 3,
+    "eligible": 14827,
+    "count": 32467,
+    "distinct": 14827
+  },
+  {
+    "name": "T0-E",
+    "round": 1,
+    "source": "J2",
+    "low": 30,
+    "eligible": 4318,
+    "count": 9444,
+    "distinct": 4318
+  },
+  {
+    "name": "T0-E",
+    "round": 1,
+    "source": "J2",
+    "low": 40,
+    "eligible": 4236,
+    "count": 9280,
+    "distinct": 4236
+  },
+  {
+    "name": "T0-E",
+    "round": 1,
+    "source": "J2",
+    "low": 50,
+    "eligible": 3218,
+    "count": 7040,
+    "distinct": 3218
+  },
+  {
+    "name": "T0-E",
+    "round": 1,
+    "source": "J2",
+    "low": 60,
+    "eligible": 2022,
+    "count": 4419,
+    "distinct": 2022
+  },
+  {
+    "name": "T0-E",
+    "round": 1,
+    "source": "J2",
+    "low": 70,
+    "eligible": 942,
+    "count": 2049,
+    "distinct": 942
+  },
+  {
+    "name": "T0-E",
+    "round": 1,
+    "source": "J2",
+    "low": 80,
+    "eligible": 367,
+    "count": 799,
+    "distinct": 367
+  },
+  {
+    "name": "T0-E",
+    "round": 1,
+    "source": "J2",
+    "low": 100,
+    "eligible": 18,
+    "count": 38,
+    "distinct": 18
+  },
+  {
+    "name": "T0-E",
+    "round": 1,
+    "source": "J2",
+    "low": 120,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T1-E",
+    "round": 1,
+    "source": "fresh",
+    "low": 3,
+    "eligible": 2423,
+    "count": 6668,
+    "distinct": 2423
+  },
+  {
+    "name": "T1-E",
+    "round": 1,
+    "source": "fresh",
+    "low": 30,
+    "eligible": 1009,
+    "count": 2800,
+    "distinct": 1009
+  },
+  {
+    "name": "T1-E",
+    "round": 1,
+    "source": "fresh",
+    "low": 40,
+    "eligible": 975,
+    "count": 2663,
+    "distinct": 975
+  },
+  {
+    "name": "T1-E",
+    "round": 1,
+    "source": "fresh",
+    "low": 50,
+    "eligible": 699,
+    "count": 1940,
+    "distinct": 699
+  },
+  {
+    "name": "T1-E",
+    "round": 1,
+    "source": "fresh",
+    "low": 60,
+    "eligible": 480,
+    "count": 1313,
+    "distinct": 480
+  },
+  {
+    "name": "T1-E",
+    "round": 1,
+    "source": "fresh",
+    "low": 70,
+    "eligible": 241,
+    "count": 661,
+    "distinct": 241
+  },
+  {
+    "name": "T1-E",
+    "round": 1,
+    "source": "fresh",
+    "low": 80,
+    "eligible": 117,
+    "count": 320,
+    "distinct": 117
+  },
+  {
+    "name": "T1-E",
+    "round": 1,
+    "source": "fresh",
+    "low": 100,
+    "eligible": 7,
+    "count": 19,
+    "distinct": 7
+  },
+  {
+    "name": "T1-E",
+    "round": 1,
+    "source": "fresh",
+    "low": 120,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T1-E",
+    "round": 1,
+    "source": "J2",
+    "low": 3,
+    "eligible": 14827,
+    "count": 24394,
+    "distinct": 14827
+  },
+  {
+    "name": "T1-E",
+    "round": 1,
+    "source": "J2",
+    "low": 30,
+    "eligible": 4318,
+    "count": 7033,
+    "distinct": 4318
+  },
+  {
+    "name": "T1-E",
+    "round": 1,
+    "source": "J2",
+    "low": 40,
+    "eligible": 4236,
+    "count": 6959,
+    "distinct": 4236
+  },
+  {
+    "name": "T1-E",
+    "round": 1,
+    "source": "J2",
+    "low": 50,
+    "eligible": 3218,
+    "count": 5280,
+    "distinct": 3218
+  },
+  {
+    "name": "T1-E",
+    "round": 1,
+    "source": "J2",
+    "low": 60,
+    "eligible": 2022,
+    "count": 3327,
+    "distinct": 2022
+  },
+  {
+    "name": "T1-E",
+    "round": 1,
+    "source": "J2",
+    "low": 70,
+    "eligible": 942,
+    "count": 1531,
+    "distinct": 942
+  },
+  {
+    "name": "T1-E",
+    "round": 1,
+    "source": "J2",
+    "low": 80,
+    "eligible": 367,
+    "count": 603,
+    "distinct": 367
+  },
+  {
+    "name": "T1-E",
+    "round": 1,
+    "source": "J2",
+    "low": 100,
+    "eligible": 18,
+    "count": 25,
+    "distinct": 18
+  },
+  {
+    "name": "T1-E",
+    "round": 1,
+    "source": "J2",
+    "low": 120,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T2-E",
+    "round": 1,
+    "source": "fresh",
+    "low": 3,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T2-E",
+    "round": 1,
+    "source": "fresh",
+    "low": 30,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T2-E",
+    "round": 1,
+    "source": "fresh",
+    "low": 40,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T2-E",
+    "round": 1,
+    "source": "fresh",
+    "low": 50,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T2-E",
+    "round": 1,
+    "source": "fresh",
+    "low": 60,
+    "eligible": 3997,
+    "count": 12538,
+    "distinct": 3997
+  },
+  {
+    "name": "T2-E",
+    "round": 1,
+    "source": "fresh",
+    "low": 70,
+    "eligible": 939,
+    "count": 2950,
+    "distinct": 939
+  },
+  {
+    "name": "T2-E",
+    "round": 1,
+    "source": "fresh",
+    "low": 80,
+    "eligible": 279,
+    "count": 872,
+    "distinct": 279
+  },
+  {
+    "name": "T2-E",
+    "round": 1,
+    "source": "fresh",
+    "low": 100,
+    "eligible": 8,
+    "count": 24,
+    "distinct": 8
+  },
+  {
+    "name": "T2-E",
+    "round": 1,
+    "source": "fresh",
+    "low": 120,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T2-E",
+    "round": 1,
+    "source": "J2",
+    "low": 3,
+    "eligible": 14827,
+    "count": 24394,
+    "distinct": 14827
+  },
+  {
+    "name": "T2-E",
+    "round": 1,
+    "source": "J2",
+    "low": 30,
+    "eligible": 4318,
+    "count": 7033,
+    "distinct": 4318
+  },
+  {
+    "name": "T2-E",
+    "round": 1,
+    "source": "J2",
+    "low": 40,
+    "eligible": 4236,
+    "count": 6959,
+    "distinct": 4236
+  },
+  {
+    "name": "T2-E",
+    "round": 1,
+    "source": "J2",
+    "low": 50,
+    "eligible": 3218,
+    "count": 5280,
+    "distinct": 3218
+  },
+  {
+    "name": "T2-E",
+    "round": 1,
+    "source": "J2",
+    "low": 60,
+    "eligible": 2022,
+    "count": 3327,
+    "distinct": 2022
+  },
+  {
+    "name": "T2-E",
+    "round": 1,
+    "source": "J2",
+    "low": 70,
+    "eligible": 942,
+    "count": 1531,
+    "distinct": 942
+  },
+  {
+    "name": "T2-E",
+    "round": 1,
+    "source": "J2",
+    "low": 80,
+    "eligible": 367,
+    "count": 603,
+    "distinct": 367
+  },
+  {
+    "name": "T2-E",
+    "round": 1,
+    "source": "J2",
+    "low": 100,
+    "eligible": 18,
+    "count": 25,
+    "distinct": 18
+  },
+  {
+    "name": "T2-E",
+    "round": 1,
+    "source": "J2",
+    "low": 120,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T3-E",
+    "round": 1,
+    "source": "fresh",
+    "low": 3,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T3-E",
+    "round": 1,
+    "source": "fresh",
+    "low": 30,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T3-E",
+    "round": 1,
+    "source": "fresh",
+    "low": 40,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T3-E",
+    "round": 1,
+    "source": "fresh",
+    "low": 50,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T3-E",
+    "round": 1,
+    "source": "fresh",
+    "low": 60,
+    "eligible": 2867,
+    "count": 8899,
+    "distinct": 2867
+  },
+  {
+    "name": "T3-E",
+    "round": 1,
+    "source": "fresh",
+    "low": 70,
+    "eligible": 1609,
+    "count": 4983,
+    "distinct": 1609
+  },
+  {
+    "name": "T3-E",
+    "round": 1,
+    "source": "fresh",
+    "low": 80,
+    "eligible": 739,
+    "count": 2285,
+    "distinct": 739
+  },
+  {
+    "name": "T3-E",
+    "round": 1,
+    "source": "fresh",
+    "low": 100,
+    "eligible": 71,
+    "count": 217,
+    "distinct": 71
+  },
+  {
+    "name": "T3-E",
+    "round": 1,
+    "source": "fresh",
+    "low": 120,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T3-E",
+    "round": 1,
+    "source": "J2",
+    "low": 3,
+    "eligible": 14827,
+    "count": 24394,
+    "distinct": 14827
+  },
+  {
+    "name": "T3-E",
+    "round": 1,
+    "source": "J2",
+    "low": 30,
+    "eligible": 4318,
+    "count": 7033,
+    "distinct": 4318
+  },
+  {
+    "name": "T3-E",
+    "round": 1,
+    "source": "J2",
+    "low": 40,
+    "eligible": 4236,
+    "count": 6959,
+    "distinct": 4236
+  },
+  {
+    "name": "T3-E",
+    "round": 1,
+    "source": "J2",
+    "low": 50,
+    "eligible": 3218,
+    "count": 5280,
+    "distinct": 3218
+  },
+  {
+    "name": "T3-E",
+    "round": 1,
+    "source": "J2",
+    "low": 60,
+    "eligible": 2022,
+    "count": 3327,
+    "distinct": 2022
+  },
+  {
+    "name": "T3-E",
+    "round": 1,
+    "source": "J2",
+    "low": 70,
+    "eligible": 942,
+    "count": 1531,
+    "distinct": 942
+  },
+  {
+    "name": "T3-E",
+    "round": 1,
+    "source": "J2",
+    "low": 80,
+    "eligible": 367,
+    "count": 603,
+    "distinct": 367
+  },
+  {
+    "name": "T3-E",
+    "round": 1,
+    "source": "J2",
+    "low": 100,
+    "eligible": 18,
+    "count": 25,
+    "distinct": 18
+  },
+  {
+    "name": "T3-E",
+    "round": 1,
+    "source": "J2",
+    "low": 120,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T0-E",
+    "round": 2,
+    "source": "J2",
+    "low": 3,
+    "eligible": 28061,
+    "count": 30807,
+    "distinct": 28061
+  },
+  {
+    "name": "T0-E",
+    "round": 2,
+    "source": "J2",
+    "low": 30,
+    "eligible": 8349,
+    "count": 9176,
+    "distinct": 8349
+  },
+  {
+    "name": "T0-E",
+    "round": 2,
+    "source": "J2",
+    "low": 40,
+    "eligible": 8283,
+    "count": 9053,
+    "distinct": 8283
+  },
+  {
+    "name": "T0-E",
+    "round": 2,
+    "source": "J2",
+    "low": 50,
+    "eligible": 6952,
+    "count": 7646,
+    "distinct": 6952
+  },
+  {
+    "name": "T0-E",
+    "round": 2,
+    "source": "J2",
+    "low": 60,
+    "eligible": 4556,
+    "count": 5022,
+    "distinct": 4556
+  },
+  {
+    "name": "T0-E",
+    "round": 2,
+    "source": "J2",
+    "low": 70,
+    "eligible": 2378,
+    "count": 2632,
+    "distinct": 2378
+  },
+  {
+    "name": "T0-E",
+    "round": 2,
+    "source": "J2",
+    "low": 80,
+    "eligible": 1044,
+    "count": 1155,
+    "distinct": 1044
+  },
+  {
+    "name": "T0-E",
+    "round": 2,
+    "source": "J2",
+    "low": 100,
+    "eligible": 40,
+    "count": 42,
+    "distinct": 40
+  },
+  {
+    "name": "T0-E",
+    "round": 2,
+    "source": "J2",
+    "low": 120,
+    "eligible": 2,
+    "count": 3,
+    "distinct": 2
+  },
+  {
+    "name": "T1-E",
+    "round": 2,
+    "source": "fresh",
+    "low": 3,
+    "eligible": 4596,
+    "count": 6303,
+    "distinct": 4596
+  },
+  {
+    "name": "T1-E",
+    "round": 2,
+    "source": "fresh",
+    "low": 30,
+    "eligible": 1957,
+    "count": 2710,
+    "distinct": 1957
+  },
+  {
+    "name": "T1-E",
+    "round": 2,
+    "source": "fresh",
+    "low": 40,
+    "eligible": 1968,
+    "count": 2724,
+    "distinct": 1968
+  },
+  {
+    "name": "T1-E",
+    "round": 2,
+    "source": "fresh",
+    "low": 50,
+    "eligible": 1496,
+    "count": 2057,
+    "distinct": 1496
+  },
+  {
+    "name": "T1-E",
+    "round": 2,
+    "source": "fresh",
+    "low": 60,
+    "eligible": 1034,
+    "count": 1405,
+    "distinct": 1034
+  },
+  {
+    "name": "T1-E",
+    "round": 2,
+    "source": "fresh",
+    "low": 70,
+    "eligible": 553,
+    "count": 775,
+    "distinct": 553
+  },
+  {
+    "name": "T1-E",
+    "round": 2,
+    "source": "fresh",
+    "low": 80,
+    "eligible": 291,
+    "count": 390,
+    "distinct": 291
+  },
+  {
+    "name": "T1-E",
+    "round": 2,
+    "source": "fresh",
+    "low": 100,
+    "eligible": 17,
+    "count": 20,
+    "distinct": 17
+  },
+  {
+    "name": "T1-E",
+    "round": 2,
+    "source": "fresh",
+    "low": 120,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T1-E",
+    "round": 2,
+    "source": "J2",
+    "low": 3,
+    "eligible": 28061,
+    "count": 23091,
+    "distinct": 21692
+  },
+  {
+    "name": "T1-E",
+    "round": 2,
+    "source": "J2",
+    "low": 30,
+    "eligible": 8349,
+    "count": 6813,
+    "distinct": 6413
+  },
+  {
+    "name": "T1-E",
+    "round": 2,
+    "source": "J2",
+    "low": 40,
+    "eligible": 8283,
+    "count": 6805,
+    "distinct": 6416
+  },
+  {
+    "name": "T1-E",
+    "round": 2,
+    "source": "J2",
+    "low": 50,
+    "eligible": 6952,
+    "count": 5782,
+    "distinct": 5445
+  },
+  {
+    "name": "T1-E",
+    "round": 2,
+    "source": "J2",
+    "low": 60,
+    "eligible": 4556,
+    "count": 3763,
+    "distinct": 3523
+  },
+  {
+    "name": "T1-E",
+    "round": 2,
+    "source": "J2",
+    "low": 70,
+    "eligible": 2378,
+    "count": 1996,
+    "distinct": 1869
+  },
+  {
+    "name": "T1-E",
+    "round": 2,
+    "source": "J2",
+    "low": 80,
+    "eligible": 1044,
+    "count": 872,
+    "distinct": 818
+  },
+  {
+    "name": "T1-E",
+    "round": 2,
+    "source": "J2",
+    "low": 100,
+    "eligible": 40,
+    "count": 27,
+    "distinct": 26
+  },
+  {
+    "name": "T1-E",
+    "round": 2,
+    "source": "J2",
+    "low": 120,
+    "eligible": 2,
+    "count": 3,
+    "distinct": 2
+  },
+  {
+    "name": "T2-E",
+    "round": 2,
+    "source": "fresh",
+    "low": 3,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T2-E",
+    "round": 2,
+    "source": "fresh",
+    "low": 30,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T2-E",
+    "round": 2,
+    "source": "fresh",
+    "low": 40,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T2-E",
+    "round": 2,
+    "source": "fresh",
+    "low": 50,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T2-E",
+    "round": 2,
+    "source": "fresh",
+    "low": 60,
+    "eligible": 7698,
+    "count": 12007,
+    "distinct": 7698
+  },
+  {
+    "name": "T2-E",
+    "round": 2,
+    "source": "fresh",
+    "low": 70,
+    "eligible": 2118,
+    "count": 3297,
+    "distinct": 2118
+  },
+  {
+    "name": "T2-E",
+    "round": 2,
+    "source": "fresh",
+    "low": 80,
+    "eligible": 687,
+    "count": 1035,
+    "distinct": 687
+  },
+  {
+    "name": "T2-E",
+    "round": 2,
+    "source": "fresh",
+    "low": 100,
+    "eligible": 28,
+    "count": 45,
+    "distinct": 28
+  },
+  {
+    "name": "T2-E",
+    "round": 2,
+    "source": "fresh",
+    "low": 120,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T2-E",
+    "round": 2,
+    "source": "J2",
+    "low": 3,
+    "eligible": 28061,
+    "count": 23091,
+    "distinct": 21692
+  },
+  {
+    "name": "T2-E",
+    "round": 2,
+    "source": "J2",
+    "low": 30,
+    "eligible": 8349,
+    "count": 6813,
+    "distinct": 6413
+  },
+  {
+    "name": "T2-E",
+    "round": 2,
+    "source": "J2",
+    "low": 40,
+    "eligible": 8283,
+    "count": 6805,
+    "distinct": 6416
+  },
+  {
+    "name": "T2-E",
+    "round": 2,
+    "source": "J2",
+    "low": 50,
+    "eligible": 6952,
+    "count": 5782,
+    "distinct": 5445
+  },
+  {
+    "name": "T2-E",
+    "round": 2,
+    "source": "J2",
+    "low": 60,
+    "eligible": 4556,
+    "count": 3763,
+    "distinct": 3523
+  },
+  {
+    "name": "T2-E",
+    "round": 2,
+    "source": "J2",
+    "low": 70,
+    "eligible": 2378,
+    "count": 1996,
+    "distinct": 1869
+  },
+  {
+    "name": "T2-E",
+    "round": 2,
+    "source": "J2",
+    "low": 80,
+    "eligible": 1044,
+    "count": 872,
+    "distinct": 818
+  },
+  {
+    "name": "T2-E",
+    "round": 2,
+    "source": "J2",
+    "low": 100,
+    "eligible": 40,
+    "count": 27,
+    "distinct": 26
+  },
+  {
+    "name": "T2-E",
+    "round": 2,
+    "source": "J2",
+    "low": 120,
+    "eligible": 2,
+    "count": 3,
+    "distinct": 2
+  },
+  {
+    "name": "T3-E",
+    "round": 2,
+    "source": "fresh",
+    "low": 3,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T3-E",
+    "round": 2,
+    "source": "fresh",
+    "low": 30,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T3-E",
+    "round": 2,
+    "source": "fresh",
+    "low": 40,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T3-E",
+    "round": 2,
+    "source": "fresh",
+    "low": 50,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T3-E",
+    "round": 2,
+    "source": "fresh",
+    "low": 60,
+    "eligible": 5435,
+    "count": 8419,
+    "distinct": 5435
+  },
+  {
+    "name": "T3-E",
+    "round": 2,
+    "source": "fresh",
+    "low": 70,
+    "eligible": 3365,
+    "count": 5230,
+    "distinct": 3365
+  },
+  {
+    "name": "T3-E",
+    "round": 2,
+    "source": "fresh",
+    "low": 80,
+    "eligible": 1651,
+    "count": 2560,
+    "distinct": 1651
+  },
+  {
+    "name": "T3-E",
+    "round": 2,
+    "source": "fresh",
+    "low": 100,
+    "eligible": 113,
+    "count": 172,
+    "distinct": 113
+  },
+  {
+    "name": "T3-E",
+    "round": 2,
+    "source": "fresh",
+    "low": 120,
+    "eligible": 2,
+    "count": 3,
+    "distinct": 2
+  },
+  {
+    "name": "T3-E",
+    "round": 2,
+    "source": "J2",
+    "low": 3,
+    "eligible": 28061,
+    "count": 23091,
+    "distinct": 21692
+  },
+  {
+    "name": "T3-E",
+    "round": 2,
+    "source": "J2",
+    "low": 30,
+    "eligible": 8349,
+    "count": 6813,
+    "distinct": 6413
+  },
+  {
+    "name": "T3-E",
+    "round": 2,
+    "source": "J2",
+    "low": 40,
+    "eligible": 8283,
+    "count": 6805,
+    "distinct": 6416
+  },
+  {
+    "name": "T3-E",
+    "round": 2,
+    "source": "J2",
+    "low": 50,
+    "eligible": 6952,
+    "count": 5782,
+    "distinct": 5445
+  },
+  {
+    "name": "T3-E",
+    "round": 2,
+    "source": "J2",
+    "low": 60,
+    "eligible": 4556,
+    "count": 3763,
+    "distinct": 3523
+  },
+  {
+    "name": "T3-E",
+    "round": 2,
+    "source": "J2",
+    "low": 70,
+    "eligible": 2378,
+    "count": 1996,
+    "distinct": 1869
+  },
+  {
+    "name": "T3-E",
+    "round": 2,
+    "source": "J2",
+    "low": 80,
+    "eligible": 1044,
+    "count": 872,
+    "distinct": 818
+  },
+  {
+    "name": "T3-E",
+    "round": 2,
+    "source": "J2",
+    "low": 100,
+    "eligible": 40,
+    "count": 27,
+    "distinct": 26
+  },
+  {
+    "name": "T3-E",
+    "round": 2,
+    "source": "J2",
+    "low": 120,
+    "eligible": 2,
+    "count": 3,
+    "distinct": 2
+  },
+  {
+    "name": "T0-E",
+    "round": 3,
+    "source": "J2",
+    "low": 3,
+    "eligible": 40411,
+    "count": 29797,
+    "distinct": 29797
+  },
+  {
+    "name": "T0-E",
+    "round": 3,
+    "source": "J2",
+    "low": 30,
+    "eligible": 12324,
+    "count": 9024,
+    "distinct": 9024
+  },
+  {
+    "name": "T0-E",
+    "round": 3,
+    "source": "J2",
+    "low": 40,
+    "eligible": 12499,
+    "count": 9239,
+    "distinct": 9239
+  },
+  {
+    "name": "T0-E",
+    "round": 3,
+    "source": "J2",
+    "low": 50,
+    "eligible": 10598,
+    "count": 7817,
+    "distinct": 7817
+  },
+  {
+    "name": "T0-E",
+    "round": 3,
+    "source": "J2",
+    "low": 60,
+    "eligible": 7275,
+    "count": 5365,
+    "distinct": 5365
+  },
+  {
+    "name": "T0-E",
+    "round": 3,
+    "source": "J2",
+    "low": 70,
+    "eligible": 3981,
+    "count": 2969,
+    "distinct": 2969
+  },
+  {
+    "name": "T0-E",
+    "round": 3,
+    "source": "J2",
+    "low": 80,
+    "eligible": 1700,
+    "count": 1266,
+    "distinct": 1266
+  },
+  {
+    "name": "T0-E",
+    "round": 3,
+    "source": "J2",
+    "low": 100,
+    "eligible": 73,
+    "count": 56,
+    "distinct": 56
+  },
+  {
+    "name": "T0-E",
+    "round": 3,
+    "source": "J2",
+    "low": 120,
+    "eligible": 5,
+    "count": 3,
+    "distinct": 3
+  },
+  {
+    "name": "T1-E",
+    "round": 3,
+    "source": "fresh",
+    "low": 3,
+    "eligible": 6744,
+    "count": 6232,
+    "distinct": 6232
+  },
+  {
+    "name": "T1-E",
+    "round": 3,
+    "source": "fresh",
+    "low": 30,
+    "eligible": 2853,
+    "count": 2623,
+    "distinct": 2623
+  },
+  {
+    "name": "T1-E",
+    "round": 3,
+    "source": "fresh",
+    "low": 40,
+    "eligible": 2875,
+    "count": 2632,
+    "distinct": 2632
+  },
+  {
+    "name": "T1-E",
+    "round": 3,
+    "source": "fresh",
+    "low": 50,
+    "eligible": 2331,
+    "count": 2148,
+    "distinct": 2148
+  },
+  {
+    "name": "T1-E",
+    "round": 3,
+    "source": "fresh",
+    "low": 60,
+    "eligible": 1637,
+    "count": 1488,
+    "distinct": 1488
+  },
+  {
+    "name": "T1-E",
+    "round": 3,
+    "source": "fresh",
+    "low": 70,
+    "eligible": 877,
+    "count": 806,
+    "distinct": 806
+  },
+  {
+    "name": "T1-E",
+    "round": 3,
+    "source": "fresh",
+    "low": 80,
+    "eligible": 455,
+    "count": 426,
+    "distinct": 426
+  },
+  {
+    "name": "T1-E",
+    "round": 3,
+    "source": "fresh",
+    "low": 100,
+    "eligible": 30,
+    "count": 26,
+    "distinct": 26
+  },
+  {
+    "name": "T1-E",
+    "round": 3,
+    "source": "fresh",
+    "low": 120,
+    "eligible": 3,
+    "count": 3,
+    "distinct": 3
+  },
+  {
+    "name": "T1-E",
+    "round": 3,
+    "source": "J2",
+    "low": 3,
+    "eligible": 40411,
+    "count": 22308,
+    "distinct": 22308
+  },
+  {
+    "name": "T1-E",
+    "round": 3,
+    "source": "J2",
+    "low": 30,
+    "eligible": 12324,
+    "count": 6788,
+    "distinct": 6788
+  },
+  {
+    "name": "T1-E",
+    "round": 3,
+    "source": "J2",
+    "low": 40,
+    "eligible": 12499,
+    "count": 6906,
+    "distinct": 6906
+  },
+  {
+    "name": "T1-E",
+    "round": 3,
+    "source": "J2",
+    "low": 50,
+    "eligible": 10598,
+    "count": 5876,
+    "distinct": 5876
+  },
+  {
+    "name": "T1-E",
+    "round": 3,
+    "source": "J2",
+    "low": 60,
+    "eligible": 7275,
+    "count": 4038,
+    "distinct": 4038
+  },
+  {
+    "name": "T1-E",
+    "round": 3,
+    "source": "J2",
+    "low": 70,
+    "eligible": 3981,
+    "count": 2243,
+    "distinct": 2243
+  },
+  {
+    "name": "T1-E",
+    "round": 3,
+    "source": "J2",
+    "low": 80,
+    "eligible": 1700,
+    "count": 950,
+    "distinct": 950
+  },
+  {
+    "name": "T1-E",
+    "round": 3,
+    "source": "J2",
+    "low": 100,
+    "eligible": 73,
+    "count": 40,
+    "distinct": 40
+  },
+  {
+    "name": "T1-E",
+    "round": 3,
+    "source": "J2",
+    "low": 120,
+    "eligible": 5,
+    "count": 3,
+    "distinct": 3
+  },
+  {
+    "name": "T2-E",
+    "round": 3,
+    "source": "fresh",
+    "low": 3,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T2-E",
+    "round": 3,
+    "source": "fresh",
+    "low": 30,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T2-E",
+    "round": 3,
+    "source": "fresh",
+    "low": 40,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T2-E",
+    "round": 3,
+    "source": "fresh",
+    "low": 50,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T2-E",
+    "round": 3,
+    "source": "fresh",
+    "low": 60,
+    "eligible": 11358,
+    "count": 11864,
+    "distinct": 11358
+  },
+  {
+    "name": "T2-E",
+    "round": 3,
+    "source": "fresh",
+    "low": 70,
+    "eligible": 3285,
+    "count": 3408,
+    "distinct": 3285
+  },
+  {
+    "name": "T2-E",
+    "round": 3,
+    "source": "fresh",
+    "low": 80,
+    "eligible": 1022,
+    "count": 1060,
+    "distinct": 1022
+  },
+  {
+    "name": "T2-E",
+    "round": 3,
+    "source": "fresh",
+    "low": 100,
+    "eligible": 46,
+    "count": 49,
+    "distinct": 46
+  },
+  {
+    "name": "T2-E",
+    "round": 3,
+    "source": "fresh",
+    "low": 120,
+    "eligible": 2,
+    "count": 3,
+    "distinct": 2
+  },
+  {
+    "name": "T2-E",
+    "round": 3,
+    "source": "J2",
+    "low": 3,
+    "eligible": 40411,
+    "count": 22308,
+    "distinct": 22308
+  },
+  {
+    "name": "T2-E",
+    "round": 3,
+    "source": "J2",
+    "low": 30,
+    "eligible": 12324,
+    "count": 6788,
+    "distinct": 6788
+  },
+  {
+    "name": "T2-E",
+    "round": 3,
+    "source": "J2",
+    "low": 40,
+    "eligible": 12499,
+    "count": 6906,
+    "distinct": 6906
+  },
+  {
+    "name": "T2-E",
+    "round": 3,
+    "source": "J2",
+    "low": 50,
+    "eligible": 10598,
+    "count": 5876,
+    "distinct": 5876
+  },
+  {
+    "name": "T2-E",
+    "round": 3,
+    "source": "J2",
+    "low": 60,
+    "eligible": 7275,
+    "count": 4038,
+    "distinct": 4038
+  },
+  {
+    "name": "T2-E",
+    "round": 3,
+    "source": "J2",
+    "low": 70,
+    "eligible": 3981,
+    "count": 2243,
+    "distinct": 2243
+  },
+  {
+    "name": "T2-E",
+    "round": 3,
+    "source": "J2",
+    "low": 80,
+    "eligible": 1700,
+    "count": 950,
+    "distinct": 950
+  },
+  {
+    "name": "T2-E",
+    "round": 3,
+    "source": "J2",
+    "low": 100,
+    "eligible": 73,
+    "count": 40,
+    "distinct": 40
+  },
+  {
+    "name": "T2-E",
+    "round": 3,
+    "source": "J2",
+    "low": 120,
+    "eligible": 5,
+    "count": 3,
+    "distinct": 3
+  },
+  {
+    "name": "T3-E",
+    "round": 3,
+    "source": "fresh",
+    "low": 3,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T3-E",
+    "round": 3,
+    "source": "fresh",
+    "low": 30,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T3-E",
+    "round": 3,
+    "source": "fresh",
+    "low": 40,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T3-E",
+    "round": 3,
+    "source": "fresh",
+    "low": 50,
+    "eligible": 0,
+    "count": 0,
+    "distinct": 0
+  },
+  {
+    "name": "T3-E",
+    "round": 3,
+    "source": "fresh",
+    "low": 60,
+    "eligible": 8002,
+    "count": 8302,
+    "distinct": 8002
+  },
+  {
+    "name": "T3-E",
+    "round": 3,
+    "source": "fresh",
+    "low": 70,
+    "eligible": 5128,
+    "count": 5338,
+    "distinct": 5128
+  },
+  {
+    "name": "T3-E",
+    "round": 3,
+    "source": "fresh",
+    "low": 80,
+    "eligible": 2451,
+    "count": 2555,
+    "distinct": 2451
+  },
+  {
+    "name": "T3-E",
+    "round": 3,
+    "source": "fresh",
+    "low": 100,
+    "eligible": 168,
+    "count": 176,
+    "distinct": 168
+  },
+  {
+    "name": "T3-E",
+    "round": 3,
+    "source": "fresh",
+    "low": 120,
+    "eligible": 12,
+    "count": 13,
+    "distinct": 12
+  },
+  {
+    "name": "T3-E",
+    "round": 3,
+    "source": "J2",
+    "low": 3,
+    "eligible": 40411,
+    "count": 22308,
+    "distinct": 22308
+  },
+  {
+    "name": "T3-E",
+    "round": 3,
+    "source": "J2",
+    "low": 30,
+    "eligible": 12324,
+    "count": 6788,
+    "distinct": 6788
+  },
+  {
+    "name": "T3-E",
+    "round": 3,
+    "source": "J2",
+    "low": 40,
+    "eligible": 12499,
+    "count": 6906,
+    "distinct": 6906
+  },
+  {
+    "name": "T3-E",
+    "round": 3,
+    "source": "J2",
+    "low": 50,
+    "eligible": 10598,
+    "count": 5876,
+    "distinct": 5876
+  },
+  {
+    "name": "T3-E",
+    "round": 3,
+    "source": "J2",
+    "low": 60,
+    "eligible": 7275,
+    "count": 4038,
+    "distinct": 4038
+  },
+  {
+    "name": "T3-E",
+    "round": 3,
+    "source": "J2",
+    "low": 70,
+    "eligible": 3981,
+    "count": 2243,
+    "distinct": 2243
+  },
+  {
+    "name": "T3-E",
+    "round": 3,
+    "source": "J2",
+    "low": 80,
+    "eligible": 1700,
+    "count": 950,
+    "distinct": 950
+  },
+  {
+    "name": "T3-E",
+    "round": 3,
+    "source": "J2",
+    "low": 100,
+    "eligible": 73,
+    "count": 40,
+    "distinct": 40
+  },
+  {
+    "name": "T3-E",
+    "round": 3,
+    "source": "J2",
+    "low": 120,
+    "eligible": 5,
+    "count": 3,
+    "distinct": 3
+  }
+]

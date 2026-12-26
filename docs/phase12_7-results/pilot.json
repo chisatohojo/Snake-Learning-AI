@@ -1,0 +1,19 @@
+[
+  {
+    "steps": 4096,
+    "dev_seconds": 1.3302599999587983,
+    "dev_steps": 33370,
+    "warm_ms": 4.647867578114528,
+    "update_ms": 4.63972226560015,
+    "loss": 0.05118029937148094,
+    "grad": 0.9467366337776184,
+    "cpu_pct": 8.7,
+    "rss_mib": 1831.9921875,
+    "available_mib": 3426.28125,
+    "commit_mib": 24868.33203125,
+    "commit_free_mib": 7097.77734375,
+    "private_mib": 2860.12109375,
+    "vram_used_mib": 1489.5,
+    "peak_reserved_mib": 1196.0
+  }
+]

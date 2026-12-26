@@ -1,0 +1,51 @@
+[
+  {
+    "split": "fixed",
+    "metric": "steps",
+    "total": 511478,
+    "high": 84016,
+    "fraction": 0.1642612194463887
+  },
+  {
+    "split": "fixed",
+    "metric": "trapped",
+    "total": 356,
+    "high": 184,
+    "fraction": 0.5168539325842697
+  },
+  {
+    "split": "fixed",
+    "metric": "repeat",
+    "total": 436,
+    "high": 263,
+    "fraction": 0.6032110091743119
+  },
+  {
+    "split": "new",
+    "metric": "steps",
+    "total": 502094,
+    "high": 85402,
+    "fraction": 0.17009165614406865
+  },
+  {
+    "split": "new",
+    "metric": "trapped",
+    "total": 334,
+    "high": 182,
+    "fraction": 0.5449101796407185
+  },
+  {
+    "split": "new",
+    "metric": "repeat",
+    "total": 397,
+    "high": 253,
+    "fraction": 0.6372795969773299
+  },
+  {
+    "split": "training",
+    "metric": "draws",
+    "total": 983040,
+    "high": 100268,
+    "fraction": 0.10199788411458334
+  }
+]

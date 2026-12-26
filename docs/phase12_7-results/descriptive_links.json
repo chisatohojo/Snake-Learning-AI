@@ -1,0 +1,72 @@
+[
+  {
+    "split": "fixed",
+    "metric": "overall_acc",
+    "models": 20,
+    "pearson": 0.6078893200046526,
+    "within_seed": -0.048192738254450855
+  },
+  {
+    "split": "fixed",
+    "metric": "full_validation",
+    "models": 20,
+    "pearson": 0.5732553351446652,
+    "within_seed": 0.3795214307521201
+  },
+  {
+    "split": "fixed",
+    "metric": "high_share",
+    "models": 20,
+    "pearson": -0.16443162650269103,
+    "within_seed": -0.4552532729000171
+  },
+  {
+    "split": "fixed",
+    "metric": "repeat_retention",
+    "models": 20,
+    "pearson": 0.3177198376110087,
+    "within_seed": 0.12422102892354749
+  },
+  {
+    "split": "fixed",
+    "metric": "paired_original",
+    "models": 20,
+    "pearson": 0.380261173981673,
+    "within_seed": 0.2763988102716838
+  },
+  {
+    "split": "new",
+    "metric": "overall_acc",
+    "models": 20,
+    "pearson": 0.6785067497456972,
+    "within_seed": 0.34736031516860183
+  },
+  {
+    "split": "new",
+    "metric": "full_validation",
+    "models": 20,
+    "pearson": 0.6808811658888394,
+    "within_seed": 0.5717893816527394
+  },
+  {
+    "split": "new",
+    "metric": "high_share",
+    "models": 20,
+    "pearson": -0.13506359837881338,
+    "within_seed": -0.36113945996163505
+  },
+  {
+    "split": "new",
+    "metric": "repeat_retention",
+    "models": 20,
+    "pearson": 0.5194267262124062,
+    "within_seed": 0.38773453159192056
+  },
+  {
+    "split": "new",
+    "metric": "paired_original",
+    "models": 20,
+    "pearson": 0.38370110490712467,
+    "within_seed": 0.35482676769767485
+  }
+]

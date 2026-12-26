@@ -1,0 +1,107 @@
+[
+  {
+    "letter": "A",
+    "round": 1,
+    "t2": 274,
+    "t3": 261,
+    "paired": 261
+  },
+  {
+    "letter": "A",
+    "round": 2,
+    "t2": 577,
+    "t3": 547,
+    "paired": 547
+  },
+  {
+    "letter": "A",
+    "round": 3,
+    "t2": 880,
+    "t3": 830,
+    "paired": 830
+  },
+  {
+    "letter": "B",
+    "round": 1,
+    "t2": 349,
+    "t3": 333,
+    "paired": 333
+  },
+  {
+    "letter": "B",
+    "round": 2,
+    "t2": 764,
+    "t3": 739,
+    "paired": 736
+  },
+  {
+    "letter": "B",
+    "round": 3,
+    "t2": 989,
+    "t3": 945,
+    "paired": 942
+  },
+  {
+    "letter": "C",
+    "round": 1,
+    "t2": 385,
+    "t3": 369,
+    "paired": 369
+  },
+  {
+    "letter": "C",
+    "round": 2,
+    "t2": 745,
+    "t3": 715,
+    "paired": 714
+  },
+  {
+    "letter": "C",
+    "round": 3,
+    "t2": 1208,
+    "t3": 1166,
+    "paired": 1164
+  },
+  {
+    "letter": "D",
+    "round": 1,
+    "t2": 364,
+    "t3": 359,
+    "paired": 358
+  },
+  {
+    "letter": "D",
+    "round": 2,
+    "t2": 749,
+    "t3": 733,
+    "paired": 731
+  },
+  {
+    "letter": "D",
+    "round": 3,
+    "t2": 1185,
+    "t3": 1159,
+    "paired": 1156
+  },
+  {
+    "letter": "E",
+    "round": 1,
+    "t2": 394,
+    "t3": 370,
+    "paired": 370
+  },
+  {
+    "letter": "E",
+    "round": 2,
+    "t2": 887,
+    "t3": 850,
+    "paired": 849
+  },
+  {
+    "letter": "E",
+    "round": 3,
+    "t2": 1434,
+    "t3": 1385,
+    "paired": 1381
+  }
+]

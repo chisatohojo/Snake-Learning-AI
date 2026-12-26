@@ -1,0 +1,167 @@
+[
+  {
+    "key": "J2-A-1",
+    "episodes": 1024,
+    "steps": 773625,
+    "queried": 32664,
+    "valid": 30193,
+    "high": 76560,
+    "unique_high": 76560,
+    "focus": 6165,
+    "roll": "887055613d02624231d4c35414c1a4f7466d71532b022bd57b556ffe45128408"
+  },
+  {
+    "key": "J2-A-2",
+    "episodes": 1024,
+    "steps": 839920,
+    "queried": 32732,
+    "valid": 30298,
+    "high": 92855,
+    "unique_high": 92855,
+    "focus": 7106,
+    "roll": "e8ef6b56e5b73abc53b3376f8292ff834599b54c871f8c524c90110954d88794"
+  },
+  {
+    "key": "J2-A-3",
+    "episodes": 1024,
+    "steps": 841723,
+    "queried": 32736,
+    "valid": 29884,
+    "high": 81663,
+    "unique_high": 81663,
+    "focus": 6693,
+    "roll": "d984eeb80499516bb68594525affbd7a667d0fd237f79cba88900c00d9c3f61a"
+  },
+  {
+    "key": "J2-B-1",
+    "episodes": 1024,
+    "steps": 903938,
+    "queried": 32710,
+    "valid": 29837,
+    "high": 101329,
+    "unique_high": 101329,
+    "focus": 7803,
+    "roll": "1dcb92c138287574310e3c8752261c2d587a0f5a3b60038d292390a40e35f14d"
+  },
+  {
+    "key": "J2-B-2",
+    "episodes": 1024,
+    "steps": 984551,
+    "queried": 32754,
+    "valid": 29476,
+    "high": 144289,
+    "unique_high": 144289,
+    "focus": 8965,
+    "roll": "b8e5a2abbcdcc38fcc39305fa43818c7e182c4a0891ce3d6371bd388e42a1f9a"
+  },
+  {
+    "key": "J2-B-3",
+    "episodes": 1024,
+    "steps": 783994,
+    "queried": 32716,
+    "valid": 30547,
+    "high": 56366,
+    "unique_high": 56366,
+    "focus": 4426,
+    "roll": "4c59c2111904f9991668ae3497329570ace756bf694bb944d8d8c5136631c4ac"
+  },
+  {
+    "key": "J2-C-1",
+    "episodes": 1024,
+    "steps": 932281,
+    "queried": 32768,
+    "valid": 29631,
+    "high": 122271,
+    "unique_high": 122271,
+    "focus": 8361,
+    "roll": "aee0a0dcb1c9c7498211d89c6426274249d362873e12638e38b0667270f4a22b"
+  },
+  {
+    "key": "J2-C-2",
+    "episodes": 1024,
+    "steps": 900622,
+    "queried": 32764,
+    "valid": 29565,
+    "high": 109354,
+    "unique_high": 109354,
+    "focus": 7961,
+    "roll": "781a521cdaa5a43f728ab8c006718c1e011fe0d2d9ba2d33f15350aa379bd1b8"
+  },
+  {
+    "key": "J2-C-3",
+    "episodes": 1024,
+    "steps": 996642,
+    "queried": 32748,
+    "valid": 29329,
+    "high": 155744,
+    "unique_high": 155744,
+    "focus": 11024,
+    "roll": "10c7ac2c3632c48b8874e5faacae766a222f1ffa7d3ead298bdff96d3d53ee11"
+  },
+  {
+    "key": "J2-D-1",
+    "episodes": 1024,
+    "steps": 907592,
+    "queried": 32768,
+    "valid": 29612,
+    "high": 117347,
+    "unique_high": 117347,
+    "focus": 8492,
+    "roll": "ff81173db948c6c264567252dab1ad303e690acad580a1eedaf9c6941a134ca4"
+  },
+  {
+    "key": "J2-D-2",
+    "episodes": 1024,
+    "steps": 947167,
+    "queried": 32695,
+    "valid": 29354,
+    "high": 122222,
+    "unique_high": 122222,
+    "focus": 8662,
+    "roll": "b455ae95c1cba527203c6cb75577ef7f416dad113ec444a42204309c973b0785"
+  },
+  {
+    "key": "J2-D-3",
+    "episodes": 1024,
+    "steps": 972563,
+    "queried": 32754,
+    "valid": 29480,
+    "high": 148395,
+    "unique_high": 148395,
+    "focus": 10404,
+    "roll": "b6b0171c8f92b3298ca93f31f94aebdf1d80596577d4c4484d720ce64e09bc8d"
+  },
+  {
+    "key": "J2-E-1",
+    "episodes": 1024,
+    "steps": 917726,
+    "queried": 32691,
+    "valid": 29948,
+    "high": 132418,
+    "unique_high": 132418,
+    "focus": 8365,
+    "roll": "ffde0487fe06d097c39e2e90474bf996c11e7a9706a6970780ab6b08833759b9"
+  },
+  {
+    "key": "J2-E-2",
+    "episodes": 1024,
+    "steps": 1048781,
+    "queried": 32754,
+    "valid": 29717,
+    "high": 195652,
+    "unique_high": 195652,
+    "focus": 11342,
+    "roll": "ef4e0bba5bb75b2715b10684dbd85e80c9827da7179ba05df7bca0a9c59b080a"
+  },
+  {
+    "key": "J2-E-3",
+    "episodes": 1024,
+    "steps": 1072146,
+    "queried": 32734,
+    "valid": 29201,
+    "high": 207603,
+    "unique_high": 207603,
+    "focus": 12644,
+    "roll": "7d3e33d8b0a8137d2110340944b340675962337f2bf5318e4cf0a9de7ca0ff9c"
+  }
+]
