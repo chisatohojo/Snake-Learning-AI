@@ -931,6 +931,7 @@ function fieldSelect(){
   if(clip.mixture)area.nextElementSibling.textContent="K2 は追加学習前、L0 は既存 J2。L1 は J2 データ倍量、L2 は最新優先、L3 は両方。確率は補助前。青は静的退路、橙は分断領域、紫は遠方。B2 は同じ seed の保存済み独立プレイです。"
   if(clip.expansion)area.nextElementSibling.textContent="K2 は追加学習前、T0 は既存 L1。T1 は通常、T2 は体長60以上、T3 は高体長の退路喪失・閉じ込め前を追加。青は静的退路、橙は分断領域。確率は補助前。B2 は同じ seed の独立プレイです。"
   if(clip.decision)area.nextElementSibling.innerHTML='K2 は継続学習前、U0 は全時点で L1。U1 は固定教師、U2 は通常収集、U3 は退路の判断を重点学習。青は静的退路、橙は分断領域。確率は補助前。B2 は同じ seed の独立プレイ。<a style="color:#099ca0" href="branches.html">初手を変更した比較を見る</a>'
+  if(clip.dose)area.nextElementSibling.innerHTML='K2 は追加学習前。V0 は U2。V1、V2、V3 は退路喪失・教師不一致標本を順に1.25倍、1.50倍、2倍投入。青は静的退路、橙は分断領域。確率は補助前。B2 は同じ環境の独立プレイ。<a style="color:#099ca0" href="branches.html">教師と生徒で初手を変えた比較</a>'
  }
  const change=at=>{
   asStop()

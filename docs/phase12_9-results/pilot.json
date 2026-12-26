@@ -1,0 +1,15 @@
+[
+  {
+    "updates": 4096,
+    "seconds": 19.094229799928144,
+    "update_ms": 4.661677197248082,
+    "exact": true,
+    "rss_mib": 1727.11328125,
+    "available_mib": 3074.5859375,
+    "commit_mib": 25464.65234375,
+    "commit_free_mib": 6501.45703125,
+    "private_mib": 2686.37890625,
+    "vram_used_mib": 1447.5,
+    "peak_reserved_mib": 642.0
+  }
+]

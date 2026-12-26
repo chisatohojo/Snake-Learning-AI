@@ -1,0 +1,5402 @@
+[
+  {
+    "name": "V0-A",
+    "round": 1,
+    "axis": "length",
+    "level": 3,
+    "n": 16323,
+    "mixed": 745,
+    "focus": 181,
+    "disagree": 1206
+  },
+  {
+    "name": "V0-A",
+    "round": 1,
+    "axis": "length",
+    "level": 30,
+    "n": 4647,
+    "mixed": 1041,
+    "focus": 264,
+    "disagree": 653
+  },
+  {
+    "name": "V0-A",
+    "round": 1,
+    "axis": "length",
+    "level": 40,
+    "n": 4616,
+    "mixed": 1275,
+    "focus": 364,
+    "disagree": 845
+  },
+  {
+    "name": "V0-A",
+    "round": 1,
+    "axis": "length",
+    "level": 50,
+    "n": 3720,
+    "mixed": 1184,
+    "focus": 466,
+    "disagree": 966
+  },
+  {
+    "name": "V0-A",
+    "round": 1,
+    "axis": "length",
+    "level": 60,
+    "n": 2091,
+    "mixed": 734,
+    "focus": 364,
+    "disagree": 654
+  },
+  {
+    "name": "V0-A",
+    "round": 1,
+    "axis": "length",
+    "level": 70,
+    "n": 1003,
+    "mixed": 381,
+    "focus": 220,
+    "disagree": 364
+  },
+  {
+    "name": "V0-A",
+    "round": 1,
+    "axis": "length",
+    "level": 80,
+    "n": 368,
+    "mixed": 142,
+    "focus": 90,
+    "disagree": 159
+  },
+  {
+    "name": "V0-A",
+    "round": 1,
+    "axis": "origin",
+    "level": 1,
+    "n": 32768,
+    "mixed": 5502,
+    "focus": 1949,
+    "disagree": 4847
+  },
+  {
+    "name": "V1-A",
+    "round": 1,
+    "axis": "length",
+    "level": 3,
+    "n": 16323,
+    "mixed": 745,
+    "focus": 234,
+    "disagree": 1259
+  },
+  {
+    "name": "V1-A",
+    "round": 1,
+    "axis": "length",
+    "level": 30,
+    "n": 4647,
+    "mixed": 1041,
+    "focus": 324,
+    "disagree": 713
+  },
+  {
+    "name": "V1-A",
+    "round": 1,
+    "axis": "length",
+    "level": 40,
+    "n": 4616,
+    "mixed": 1275,
+    "focus": 460,
+    "disagree": 941
+  },
+  {
+    "name": "V1-A",
+    "round": 1,
+    "axis": "length",
+    "level": 50,
+    "n": 3720,
+    "mixed": 1184,
+    "focus": 580,
+    "disagree": 1080
+  },
+  {
+    "name": "V1-A",
+    "round": 1,
+    "axis": "length",
+    "level": 60,
+    "n": 2091,
+    "mixed": 734,
+    "focus": 458,
+    "disagree": 748
+  },
+  {
+    "name": "V1-A",
+    "round": 1,
+    "axis": "length",
+    "level": 70,
+    "n": 1003,
+    "mixed": 381,
+    "focus": 272,
+    "disagree": 416
+  },
+  {
+    "name": "V1-A",
+    "round": 1,
+    "axis": "length",
+    "level": 80,
+    "n": 368,
+    "mixed": 142,
+    "focus": 108,
+    "disagree": 177
+  },
+  {
+    "name": "V1-A",
+    "round": 1,
+    "axis": "origin",
+    "level": 1,
+    "n": 32768,
+    "mixed": 5502,
+    "focus": 2436,
+    "disagree": 5334
+  },
+  {
+    "name": "V2-A",
+    "round": 1,
+    "axis": "length",
+    "level": 3,
+    "n": 16323,
+    "mixed": 745,
+    "focus": 278,
+    "disagree": 1303
+  },
+  {
+    "name": "V2-A",
+    "round": 1,
+    "axis": "length",
+    "level": 30,
+    "n": 4647,
+    "mixed": 1041,
+    "focus": 380,
+    "disagree": 769
+  },
+  {
+    "name": "V2-A",
+    "round": 1,
+    "axis": "length",
+    "level": 40,
+    "n": 4616,
+    "mixed": 1275,
+    "focus": 550,
+    "disagree": 1031
+  },
+  {
+    "name": "V2-A",
+    "round": 1,
+    "axis": "length",
+    "level": 50,
+    "n": 3720,
+    "mixed": 1184,
+    "focus": 702,
+    "disagree": 1202
+  },
+  {
+    "name": "V2-A",
+    "round": 1,
+    "axis": "length",
+    "level": 60,
+    "n": 2091,
+    "mixed": 734,
+    "focus": 552,
+    "disagree": 842
+  },
+  {
+    "name": "V2-A",
+    "round": 1,
+    "axis": "length",
+    "level": 70,
+    "n": 1003,
+    "mixed": 381,
+    "focus": 332,
+    "disagree": 476
+  },
+  {
+    "name": "V2-A",
+    "round": 1,
+    "axis": "length",
+    "level": 80,
+    "n": 368,
+    "mixed": 142,
+    "focus": 130,
+    "disagree": 199
+  },
+  {
+    "name": "V2-A",
+    "round": 1,
+    "axis": "origin",
+    "level": 1,
+    "n": 32768,
+    "mixed": 5502,
+    "focus": 2924,
+    "disagree": 5822
+  },
+  {
+    "name": "V3-A",
+    "round": 1,
+    "axis": "length",
+    "level": 3,
+    "n": 16323,
+    "mixed": 745,
+    "focus": 384,
+    "disagree": 1409
+  },
+  {
+    "name": "V3-A",
+    "round": 1,
+    "axis": "length",
+    "level": 30,
+    "n": 4647,
+    "mixed": 1041,
+    "focus": 556,
+    "disagree": 945
+  },
+  {
+    "name": "V3-A",
+    "round": 1,
+    "axis": "length",
+    "level": 40,
+    "n": 4616,
+    "mixed": 1275,
+    "focus": 752,
+    "disagree": 1233
+  },
+  {
+    "name": "V3-A",
+    "round": 1,
+    "axis": "length",
+    "level": 50,
+    "n": 3720,
+    "mixed": 1184,
+    "focus": 955,
+    "disagree": 1455
+  },
+  {
+    "name": "V3-A",
+    "round": 1,
+    "axis": "length",
+    "level": 60,
+    "n": 2091,
+    "mixed": 734,
+    "focus": 730,
+    "disagree": 1020
+  },
+  {
+    "name": "V3-A",
+    "round": 1,
+    "axis": "length",
+    "level": 70,
+    "n": 1003,
+    "mixed": 381,
+    "focus": 380,
+    "disagree": 524
+  },
+  {
+    "name": "V3-A",
+    "round": 1,
+    "axis": "length",
+    "level": 80,
+    "n": 368,
+    "mixed": 142,
+    "focus": 141,
+    "disagree": 210
+  },
+  {
+    "name": "V3-A",
+    "round": 1,
+    "axis": "origin",
+    "level": 1,
+    "n": 32768,
+    "mixed": 5502,
+    "focus": 3898,
+    "disagree": 6796
+  },
+  {
+    "name": "V0-A",
+    "round": 2,
+    "axis": "length",
+    "level": 3,
+    "n": 15579,
+    "mixed": 632,
+    "focus": 159,
+    "disagree": 1054
+  },
+  {
+    "name": "V0-A",
+    "round": 2,
+    "axis": "length",
+    "level": 30,
+    "n": 4575,
+    "mixed": 1010,
+    "focus": 253,
+    "disagree": 579
+  },
+  {
+    "name": "V0-A",
+    "round": 2,
+    "axis": "length",
+    "level": 40,
+    "n": 4665,
+    "mixed": 1287,
+    "focus": 351,
+    "disagree": 828
+  },
+  {
+    "name": "V0-A",
+    "round": 2,
+    "axis": "length",
+    "level": 50,
+    "n": 3965,
+    "mixed": 1282,
+    "focus": 484,
+    "disagree": 954
+  },
+  {
+    "name": "V0-A",
+    "round": 2,
+    "axis": "length",
+    "level": 60,
+    "n": 2455,
+    "mixed": 882,
+    "focus": 430,
+    "disagree": 762
+  },
+  {
+    "name": "V0-A",
+    "round": 2,
+    "axis": "length",
+    "level": 70,
+    "n": 1094,
+    "mixed": 429,
+    "focus": 256,
+    "disagree": 400
+  },
+  {
+    "name": "V0-A",
+    "round": 2,
+    "axis": "length",
+    "level": 80,
+    "n": 435,
+    "mixed": 181,
+    "focus": 113,
+    "disagree": 163
+  },
+  {
+    "name": "V0-A",
+    "round": 2,
+    "axis": "origin",
+    "level": 1,
+    "n": 16471,
+    "mixed": 2753,
+    "focus": 979,
+    "disagree": 2424
+  },
+  {
+    "name": "V0-A",
+    "round": 2,
+    "axis": "origin",
+    "level": 2,
+    "n": 16297,
+    "mixed": 2950,
+    "focus": 1067,
+    "disagree": 2316
+  },
+  {
+    "name": "V1-A",
+    "round": 2,
+    "axis": "length",
+    "level": 3,
+    "n": 15579,
+    "mixed": 632,
+    "focus": 205,
+    "disagree": 1100
+  },
+  {
+    "name": "V1-A",
+    "round": 2,
+    "axis": "length",
+    "level": 30,
+    "n": 4575,
+    "mixed": 1010,
+    "focus": 318,
+    "disagree": 644
+  },
+  {
+    "name": "V1-A",
+    "round": 2,
+    "axis": "length",
+    "level": 40,
+    "n": 4665,
+    "mixed": 1287,
+    "focus": 461,
+    "disagree": 938
+  },
+  {
+    "name": "V1-A",
+    "round": 2,
+    "axis": "length",
+    "level": 50,
+    "n": 3965,
+    "mixed": 1282,
+    "focus": 604,
+    "disagree": 1074
+  },
+  {
+    "name": "V1-A",
+    "round": 2,
+    "axis": "length",
+    "level": 60,
+    "n": 2455,
+    "mixed": 882,
+    "focus": 530,
+    "disagree": 862
+  },
+  {
+    "name": "V1-A",
+    "round": 2,
+    "axis": "length",
+    "level": 70,
+    "n": 1094,
+    "mixed": 429,
+    "focus": 304,
+    "disagree": 448
+  },
+  {
+    "name": "V1-A",
+    "round": 2,
+    "axis": "length",
+    "level": 80,
+    "n": 435,
+    "mixed": 181,
+    "focus": 136,
+    "disagree": 186
+  },
+  {
+    "name": "V1-A",
+    "round": 2,
+    "axis": "origin",
+    "level": 1,
+    "n": 16471,
+    "mixed": 2753,
+    "focus": 1221,
+    "disagree": 2666
+  },
+  {
+    "name": "V1-A",
+    "round": 2,
+    "axis": "origin",
+    "level": 2,
+    "n": 16297,
+    "mixed": 2950,
+    "focus": 1337,
+    "disagree": 2586
+  },
+  {
+    "name": "V2-A",
+    "round": 2,
+    "axis": "length",
+    "level": 3,
+    "n": 15579,
+    "mixed": 632,
+    "focus": 252,
+    "disagree": 1147
+  },
+  {
+    "name": "V2-A",
+    "round": 2,
+    "axis": "length",
+    "level": 30,
+    "n": 4575,
+    "mixed": 1010,
+    "focus": 381,
+    "disagree": 707
+  },
+  {
+    "name": "V2-A",
+    "round": 2,
+    "axis": "length",
+    "level": 40,
+    "n": 4665,
+    "mixed": 1287,
+    "focus": 548,
+    "disagree": 1025
+  },
+  {
+    "name": "V2-A",
+    "round": 2,
+    "axis": "length",
+    "level": 50,
+    "n": 3965,
+    "mixed": 1282,
+    "focus": 725,
+    "disagree": 1195
+  },
+  {
+    "name": "V2-A",
+    "round": 2,
+    "axis": "length",
+    "level": 60,
+    "n": 2455,
+    "mixed": 882,
+    "focus": 641,
+    "disagree": 973
+  },
+  {
+    "name": "V2-A",
+    "round": 2,
+    "axis": "length",
+    "level": 70,
+    "n": 1094,
+    "mixed": 429,
+    "focus": 361,
+    "disagree": 505
+  },
+  {
+    "name": "V2-A",
+    "round": 2,
+    "axis": "length",
+    "level": 80,
+    "n": 435,
+    "mixed": 181,
+    "focus": 161,
+    "disagree": 211
+  },
+  {
+    "name": "V2-A",
+    "round": 2,
+    "axis": "origin",
+    "level": 1,
+    "n": 16471,
+    "mixed": 2753,
+    "focus": 1471,
+    "disagree": 2916
+  },
+  {
+    "name": "V2-A",
+    "round": 2,
+    "axis": "origin",
+    "level": 2,
+    "n": 16297,
+    "mixed": 2950,
+    "focus": 1598,
+    "disagree": 2847
+  },
+  {
+    "name": "V3-A",
+    "round": 2,
+    "axis": "length",
+    "level": 3,
+    "n": 15579,
+    "mixed": 632,
+    "focus": 339,
+    "disagree": 1234
+  },
+  {
+    "name": "V3-A",
+    "round": 2,
+    "axis": "length",
+    "level": 30,
+    "n": 4575,
+    "mixed": 1010,
+    "focus": 532,
+    "disagree": 858
+  },
+  {
+    "name": "V3-A",
+    "round": 2,
+    "axis": "length",
+    "level": 40,
+    "n": 4665,
+    "mixed": 1287,
+    "focus": 748,
+    "disagree": 1225
+  },
+  {
+    "name": "V3-A",
+    "round": 2,
+    "axis": "length",
+    "level": 50,
+    "n": 3965,
+    "mixed": 1282,
+    "focus": 1003,
+    "disagree": 1473
+  },
+  {
+    "name": "V3-A",
+    "round": 2,
+    "axis": "length",
+    "level": 60,
+    "n": 2455,
+    "mixed": 882,
+    "focus": 861,
+    "disagree": 1193
+  },
+  {
+    "name": "V3-A",
+    "round": 2,
+    "axis": "length",
+    "level": 70,
+    "n": 1094,
+    "mixed": 429,
+    "focus": 428,
+    "disagree": 572
+  },
+  {
+    "name": "V3-A",
+    "round": 2,
+    "axis": "length",
+    "level": 80,
+    "n": 435,
+    "mixed": 181,
+    "focus": 181,
+    "disagree": 231
+  },
+  {
+    "name": "V3-A",
+    "round": 2,
+    "axis": "origin",
+    "level": 1,
+    "n": 16482,
+    "mixed": 2764,
+    "focus": 1963,
+    "disagree": 3408
+  },
+  {
+    "name": "V3-A",
+    "round": 2,
+    "axis": "origin",
+    "level": 2,
+    "n": 16286,
+    "mixed": 2939,
+    "focus": 2129,
+    "disagree": 3378
+  },
+  {
+    "name": "V0-A",
+    "round": 3,
+    "axis": "length",
+    "level": 3,
+    "n": 15487,
+    "mixed": 621,
+    "focus": 168,
+    "disagree": 1095
+  },
+  {
+    "name": "V0-A",
+    "round": 3,
+    "axis": "length",
+    "level": 30,
+    "n": 4565,
+    "mixed": 989,
+    "focus": 251,
+    "disagree": 571
+  },
+  {
+    "name": "V0-A",
+    "round": 3,
+    "axis": "length",
+    "level": 40,
+    "n": 4603,
+    "mixed": 1251,
+    "focus": 379,
+    "disagree": 816
+  },
+  {
+    "name": "V0-A",
+    "round": 3,
+    "axis": "length",
+    "level": 50,
+    "n": 4000,
+    "mixed": 1290,
+    "focus": 483,
+    "disagree": 940
+  },
+  {
+    "name": "V0-A",
+    "round": 3,
+    "axis": "length",
+    "level": 60,
+    "n": 2547,
+    "mixed": 899,
+    "focus": 430,
+    "disagree": 762
+  },
+  {
+    "name": "V0-A",
+    "round": 3,
+    "axis": "length",
+    "level": 70,
+    "n": 1100,
+    "mixed": 426,
+    "focus": 249,
+    "disagree": 413
+  },
+  {
+    "name": "V0-A",
+    "round": 3,
+    "axis": "length",
+    "level": 80,
+    "n": 466,
+    "mixed": 193,
+    "focus": 125,
+    "disagree": 187
+  },
+  {
+    "name": "V0-A",
+    "round": 3,
+    "axis": "origin",
+    "level": 1,
+    "n": 10995,
+    "mixed": 1844,
+    "focus": 699,
+    "disagree": 1703
+  },
+  {
+    "name": "V0-A",
+    "round": 3,
+    "axis": "origin",
+    "level": 2,
+    "n": 10842,
+    "mixed": 1936,
+    "focus": 689,
+    "disagree": 1511
+  },
+  {
+    "name": "V0-A",
+    "round": 3,
+    "axis": "origin",
+    "level": 3,
+    "n": 10931,
+    "mixed": 1889,
+    "focus": 697,
+    "disagree": 1570
+  },
+  {
+    "name": "V1-A",
+    "round": 3,
+    "axis": "length",
+    "level": 3,
+    "n": 15487,
+    "mixed": 621,
+    "focus": 208,
+    "disagree": 1135
+  },
+  {
+    "name": "V1-A",
+    "round": 3,
+    "axis": "length",
+    "level": 30,
+    "n": 4565,
+    "mixed": 989,
+    "focus": 321,
+    "disagree": 641
+  },
+  {
+    "name": "V1-A",
+    "round": 3,
+    "axis": "length",
+    "level": 40,
+    "n": 4603,
+    "mixed": 1251,
+    "focus": 476,
+    "disagree": 913
+  },
+  {
+    "name": "V1-A",
+    "round": 3,
+    "axis": "length",
+    "level": 50,
+    "n": 4000,
+    "mixed": 1290,
+    "focus": 605,
+    "disagree": 1062
+  },
+  {
+    "name": "V1-A",
+    "round": 3,
+    "axis": "length",
+    "level": 60,
+    "n": 2547,
+    "mixed": 899,
+    "focus": 541,
+    "disagree": 873
+  },
+  {
+    "name": "V1-A",
+    "round": 3,
+    "axis": "length",
+    "level": 70,
+    "n": 1100,
+    "mixed": 426,
+    "focus": 310,
+    "disagree": 474
+  },
+  {
+    "name": "V1-A",
+    "round": 3,
+    "axis": "length",
+    "level": 80,
+    "n": 466,
+    "mixed": 193,
+    "focus": 145,
+    "disagree": 207
+  },
+  {
+    "name": "V1-A",
+    "round": 3,
+    "axis": "origin",
+    "level": 1,
+    "n": 10995,
+    "mixed": 1844,
+    "focus": 864,
+    "disagree": 1868
+  },
+  {
+    "name": "V1-A",
+    "round": 3,
+    "axis": "origin",
+    "level": 2,
+    "n": 10842,
+    "mixed": 1936,
+    "focus": 883,
+    "disagree": 1705
+  },
+  {
+    "name": "V1-A",
+    "round": 3,
+    "axis": "origin",
+    "level": 3,
+    "n": 10931,
+    "mixed": 1889,
+    "focus": 859,
+    "disagree": 1732
+  },
+  {
+    "name": "V2-A",
+    "round": 3,
+    "axis": "length",
+    "level": 3,
+    "n": 15487,
+    "mixed": 621,
+    "focus": 249,
+    "disagree": 1176
+  },
+  {
+    "name": "V2-A",
+    "round": 3,
+    "axis": "length",
+    "level": 30,
+    "n": 4565,
+    "mixed": 989,
+    "focus": 390,
+    "disagree": 710
+  },
+  {
+    "name": "V2-A",
+    "round": 3,
+    "axis": "length",
+    "level": 40,
+    "n": 4603,
+    "mixed": 1251,
+    "focus": 565,
+    "disagree": 1002
+  },
+  {
+    "name": "V2-A",
+    "round": 3,
+    "axis": "length",
+    "level": 50,
+    "n": 4000,
+    "mixed": 1290,
+    "focus": 717,
+    "disagree": 1174
+  },
+  {
+    "name": "V2-A",
+    "round": 3,
+    "axis": "length",
+    "level": 60,
+    "n": 2547,
+    "mixed": 899,
+    "focus": 650,
+    "disagree": 982
+  },
+  {
+    "name": "V2-A",
+    "round": 3,
+    "axis": "length",
+    "level": 70,
+    "n": 1100,
+    "mixed": 426,
+    "focus": 380,
+    "disagree": 544
+  },
+  {
+    "name": "V2-A",
+    "round": 3,
+    "axis": "length",
+    "level": 80,
+    "n": 466,
+    "mixed": 193,
+    "focus": 177,
+    "disagree": 239
+  },
+  {
+    "name": "V2-A",
+    "round": 3,
+    "axis": "origin",
+    "level": 1,
+    "n": 10995,
+    "mixed": 1844,
+    "focus": 1029,
+    "disagree": 2033
+  },
+  {
+    "name": "V2-A",
+    "round": 3,
+    "axis": "origin",
+    "level": 2,
+    "n": 10841,
+    "mixed": 1935,
+    "focus": 1062,
+    "disagree": 1884
+  },
+  {
+    "name": "V2-A",
+    "round": 3,
+    "axis": "origin",
+    "level": 3,
+    "n": 10932,
+    "mixed": 1890,
+    "focus": 1037,
+    "disagree": 1910
+  },
+  {
+    "name": "V3-A",
+    "round": 3,
+    "axis": "length",
+    "level": 3,
+    "n": 15487,
+    "mixed": 621,
+    "focus": 341,
+    "disagree": 1268
+  },
+  {
+    "name": "V3-A",
+    "round": 3,
+    "axis": "length",
+    "level": 30,
+    "n": 4565,
+    "mixed": 989,
+    "focus": 554,
+    "disagree": 874
+  },
+  {
+    "name": "V3-A",
+    "round": 3,
+    "axis": "length",
+    "level": 40,
+    "n": 4603,
+    "mixed": 1251,
+    "focus": 776,
+    "disagree": 1213
+  },
+  {
+    "name": "V3-A",
+    "round": 3,
+    "axis": "length",
+    "level": 50,
+    "n": 4000,
+    "mixed": 1290,
+    "focus": 1001,
+    "disagree": 1458
+  },
+  {
+    "name": "V3-A",
+    "round": 3,
+    "axis": "length",
+    "level": 60,
+    "n": 2547,
+    "mixed": 899,
+    "focus": 886,
+    "disagree": 1218
+  },
+  {
+    "name": "V3-A",
+    "round": 3,
+    "axis": "length",
+    "level": 70,
+    "n": 1100,
+    "mixed": 426,
+    "focus": 422,
+    "disagree": 586
+  },
+  {
+    "name": "V3-A",
+    "round": 3,
+    "axis": "length",
+    "level": 80,
+    "n": 466,
+    "mixed": 193,
+    "focus": 190,
+    "disagree": 252
+  },
+  {
+    "name": "V3-A",
+    "round": 3,
+    "axis": "origin",
+    "level": 1,
+    "n": 10998,
+    "mixed": 1847,
+    "focus": 1365,
+    "disagree": 2369
+  },
+  {
+    "name": "V3-A",
+    "round": 3,
+    "axis": "origin",
+    "level": 2,
+    "n": 10837,
+    "mixed": 1931,
+    "focus": 1437,
+    "disagree": 2259
+  },
+  {
+    "name": "V3-A",
+    "round": 3,
+    "axis": "origin",
+    "level": 3,
+    "n": 10933,
+    "mixed": 1891,
+    "focus": 1368,
+    "disagree": 2241
+  },
+  {
+    "name": "V0-B",
+    "round": 1,
+    "axis": "length",
+    "level": 3,
+    "n": 15900,
+    "mixed": 614,
+    "focus": 150,
+    "disagree": 824
+  },
+  {
+    "name": "V0-B",
+    "round": 1,
+    "axis": "length",
+    "level": 30,
+    "n": 4882,
+    "mixed": 1105,
+    "focus": 244,
+    "disagree": 562
+  },
+  {
+    "name": "V0-B",
+    "round": 1,
+    "axis": "length",
+    "level": 40,
+    "n": 4577,
+    "mixed": 1339,
+    "focus": 367,
+    "disagree": 802
+  },
+  {
+    "name": "V0-B",
+    "round": 1,
+    "axis": "length",
+    "level": 50,
+    "n": 3680,
+    "mixed": 1164,
+    "focus": 412,
+    "disagree": 794
+  },
+  {
+    "name": "V0-B",
+    "round": 1,
+    "axis": "length",
+    "level": 60,
+    "n": 2351,
+    "mixed": 781,
+    "focus": 376,
+    "disagree": 688
+  },
+  {
+    "name": "V0-B",
+    "round": 1,
+    "axis": "length",
+    "level": 70,
+    "n": 1009,
+    "mixed": 368,
+    "focus": 203,
+    "disagree": 326
+  },
+  {
+    "name": "V0-B",
+    "round": 1,
+    "axis": "length",
+    "level": 80,
+    "n": 369,
+    "mixed": 141,
+    "focus": 89,
+    "disagree": 143
+  },
+  {
+    "name": "V0-B",
+    "round": 1,
+    "axis": "origin",
+    "level": 1,
+    "n": 32768,
+    "mixed": 5512,
+    "focus": 1841,
+    "disagree": 4139
+  },
+  {
+    "name": "V1-B",
+    "round": 1,
+    "axis": "length",
+    "level": 3,
+    "n": 15900,
+    "mixed": 614,
+    "focus": 190,
+    "disagree": 864
+  },
+  {
+    "name": "V1-B",
+    "round": 1,
+    "axis": "length",
+    "level": 30,
+    "n": 4882,
+    "mixed": 1105,
+    "focus": 300,
+    "disagree": 618
+  },
+  {
+    "name": "V1-B",
+    "round": 1,
+    "axis": "length",
+    "level": 40,
+    "n": 4577,
+    "mixed": 1339,
+    "focus": 458,
+    "disagree": 893
+  },
+  {
+    "name": "V1-B",
+    "round": 1,
+    "axis": "length",
+    "level": 50,
+    "n": 3680,
+    "mixed": 1164,
+    "focus": 504,
+    "disagree": 886
+  },
+  {
+    "name": "V1-B",
+    "round": 1,
+    "axis": "length",
+    "level": 60,
+    "n": 2351,
+    "mixed": 781,
+    "focus": 478,
+    "disagree": 790
+  },
+  {
+    "name": "V1-B",
+    "round": 1,
+    "axis": "length",
+    "level": 70,
+    "n": 1009,
+    "mixed": 368,
+    "focus": 257,
+    "disagree": 380
+  },
+  {
+    "name": "V1-B",
+    "round": 1,
+    "axis": "length",
+    "level": 80,
+    "n": 369,
+    "mixed": 141,
+    "focus": 114,
+    "disagree": 168
+  },
+  {
+    "name": "V1-B",
+    "round": 1,
+    "axis": "origin",
+    "level": 1,
+    "n": 32768,
+    "mixed": 5512,
+    "focus": 2301,
+    "disagree": 4599
+  },
+  {
+    "name": "V2-B",
+    "round": 1,
+    "axis": "length",
+    "level": 3,
+    "n": 15900,
+    "mixed": 614,
+    "focus": 226,
+    "disagree": 900
+  },
+  {
+    "name": "V2-B",
+    "round": 1,
+    "axis": "length",
+    "level": 30,
+    "n": 4882,
+    "mixed": 1105,
+    "focus": 353,
+    "disagree": 671
+  },
+  {
+    "name": "V2-B",
+    "round": 1,
+    "axis": "length",
+    "level": 40,
+    "n": 4577,
+    "mixed": 1339,
+    "focus": 543,
+    "disagree": 978
+  },
+  {
+    "name": "V2-B",
+    "round": 1,
+    "axis": "length",
+    "level": 50,
+    "n": 3680,
+    "mixed": 1164,
+    "focus": 626,
+    "disagree": 1008
+  },
+  {
+    "name": "V2-B",
+    "round": 1,
+    "axis": "length",
+    "level": 60,
+    "n": 2351,
+    "mixed": 781,
+    "focus": 570,
+    "disagree": 882
+  },
+  {
+    "name": "V2-B",
+    "round": 1,
+    "axis": "length",
+    "level": 70,
+    "n": 1009,
+    "mixed": 368,
+    "focus": 311,
+    "disagree": 434
+  },
+  {
+    "name": "V2-B",
+    "round": 1,
+    "axis": "length",
+    "level": 80,
+    "n": 369,
+    "mixed": 141,
+    "focus": 133,
+    "disagree": 187
+  },
+  {
+    "name": "V2-B",
+    "round": 1,
+    "axis": "origin",
+    "level": 1,
+    "n": 32768,
+    "mixed": 5512,
+    "focus": 2762,
+    "disagree": 5060
+  },
+  {
+    "name": "V3-B",
+    "round": 1,
+    "axis": "length",
+    "level": 3,
+    "n": 15900,
+    "mixed": 614,
+    "focus": 294,
+    "disagree": 968
+  },
+  {
+    "name": "V3-B",
+    "round": 1,
+    "axis": "length",
+    "level": 30,
+    "n": 4882,
+    "mixed": 1105,
+    "focus": 515,
+    "disagree": 833
+  },
+  {
+    "name": "V3-B",
+    "round": 1,
+    "axis": "length",
+    "level": 40,
+    "n": 4577,
+    "mixed": 1339,
+    "focus": 768,
+    "disagree": 1203
+  },
+  {
+    "name": "V3-B",
+    "round": 1,
+    "axis": "length",
+    "level": 50,
+    "n": 3680,
+    "mixed": 1164,
+    "focus": 828,
+    "disagree": 1210
+  },
+  {
+    "name": "V3-B",
+    "round": 1,
+    "axis": "length",
+    "level": 60,
+    "n": 2351,
+    "mixed": 781,
+    "focus": 772,
+    "disagree": 1084
+  },
+  {
+    "name": "V3-B",
+    "round": 1,
+    "axis": "length",
+    "level": 70,
+    "n": 1009,
+    "mixed": 368,
+    "focus": 364,
+    "disagree": 487
+  },
+  {
+    "name": "V3-B",
+    "round": 1,
+    "axis": "length",
+    "level": 80,
+    "n": 369,
+    "mixed": 141,
+    "focus": 141,
+    "disagree": 195
+  },
+  {
+    "name": "V3-B",
+    "round": 1,
+    "axis": "origin",
+    "level": 1,
+    "n": 32768,
+    "mixed": 5512,
+    "focus": 3682,
+    "disagree": 5980
+  },
+  {
+    "name": "V0-B",
+    "round": 2,
+    "axis": "length",
+    "level": 3,
+    "n": 14820,
+    "mixed": 588,
+    "focus": 157,
+    "disagree": 902
+  },
+  {
+    "name": "V0-B",
+    "round": 2,
+    "axis": "length",
+    "level": 30,
+    "n": 4800,
+    "mixed": 1050,
+    "focus": 222,
+    "disagree": 527
+  },
+  {
+    "name": "V0-B",
+    "round": 2,
+    "axis": "length",
+    "level": 40,
+    "n": 4651,
+    "mixed": 1334,
+    "focus": 322,
+    "disagree": 692
+  },
+  {
+    "name": "V0-B",
+    "round": 2,
+    "axis": "length",
+    "level": 50,
+    "n": 3905,
+    "mixed": 1209,
+    "focus": 412,
+    "disagree": 810
+  },
+  {
+    "name": "V0-B",
+    "round": 2,
+    "axis": "length",
+    "level": 60,
+    "n": 2629,
+    "mixed": 883,
+    "focus": 414,
+    "disagree": 738
+  },
+  {
+    "name": "V0-B",
+    "round": 2,
+    "axis": "length",
+    "level": 70,
+    "n": 1351,
+    "mixed": 481,
+    "focus": 275,
+    "disagree": 451
+  },
+  {
+    "name": "V0-B",
+    "round": 2,
+    "axis": "length",
+    "level": 80,
+    "n": 612,
+    "mixed": 236,
+    "focus": 127,
+    "disagree": 196
+  },
+  {
+    "name": "V0-B",
+    "round": 2,
+    "axis": "origin",
+    "level": 1,
+    "n": 16380,
+    "mixed": 2758,
+    "focus": 928,
+    "disagree": 2038
+  },
+  {
+    "name": "V0-B",
+    "round": 2,
+    "axis": "origin",
+    "level": 2,
+    "n": 16388,
+    "mixed": 3023,
+    "focus": 1001,
+    "disagree": 2278
+  },
+  {
+    "name": "V1-B",
+    "round": 2,
+    "axis": "length",
+    "level": 3,
+    "n": 14820,
+    "mixed": 588,
+    "focus": 187,
+    "disagree": 932
+  },
+  {
+    "name": "V1-B",
+    "round": 2,
+    "axis": "length",
+    "level": 30,
+    "n": 4800,
+    "mixed": 1050,
+    "focus": 287,
+    "disagree": 592
+  },
+  {
+    "name": "V1-B",
+    "round": 2,
+    "axis": "length",
+    "level": 40,
+    "n": 4651,
+    "mixed": 1334,
+    "focus": 404,
+    "disagree": 774
+  },
+  {
+    "name": "V1-B",
+    "round": 2,
+    "axis": "length",
+    "level": 50,
+    "n": 3905,
+    "mixed": 1209,
+    "focus": 517,
+    "disagree": 915
+  },
+  {
+    "name": "V1-B",
+    "round": 2,
+    "axis": "length",
+    "level": 60,
+    "n": 2629,
+    "mixed": 883,
+    "focus": 515,
+    "disagree": 839
+  },
+  {
+    "name": "V1-B",
+    "round": 2,
+    "axis": "length",
+    "level": 70,
+    "n": 1351,
+    "mixed": 481,
+    "focus": 341,
+    "disagree": 517
+  },
+  {
+    "name": "V1-B",
+    "round": 2,
+    "axis": "length",
+    "level": 80,
+    "n": 612,
+    "mixed": 236,
+    "focus": 160,
+    "disagree": 229
+  },
+  {
+    "name": "V1-B",
+    "round": 2,
+    "axis": "origin",
+    "level": 1,
+    "n": 16380,
+    "mixed": 2758,
+    "focus": 1149,
+    "disagree": 2259
+  },
+  {
+    "name": "V1-B",
+    "round": 2,
+    "axis": "origin",
+    "level": 2,
+    "n": 16388,
+    "mixed": 3023,
+    "focus": 1262,
+    "disagree": 2539
+  },
+  {
+    "name": "V2-B",
+    "round": 2,
+    "axis": "length",
+    "level": 3,
+    "n": 14820,
+    "mixed": 588,
+    "focus": 211,
+    "disagree": 956
+  },
+  {
+    "name": "V2-B",
+    "round": 2,
+    "axis": "length",
+    "level": 30,
+    "n": 4800,
+    "mixed": 1050,
+    "focus": 339,
+    "disagree": 644
+  },
+  {
+    "name": "V2-B",
+    "round": 2,
+    "axis": "length",
+    "level": 40,
+    "n": 4651,
+    "mixed": 1334,
+    "focus": 492,
+    "disagree": 862
+  },
+  {
+    "name": "V2-B",
+    "round": 2,
+    "axis": "length",
+    "level": 50,
+    "n": 3905,
+    "mixed": 1209,
+    "focus": 622,
+    "disagree": 1020
+  },
+  {
+    "name": "V2-B",
+    "round": 2,
+    "axis": "length",
+    "level": 60,
+    "n": 2629,
+    "mixed": 883,
+    "focus": 629,
+    "disagree": 953
+  },
+  {
+    "name": "V2-B",
+    "round": 2,
+    "axis": "length",
+    "level": 70,
+    "n": 1351,
+    "mixed": 481,
+    "focus": 409,
+    "disagree": 585
+  },
+  {
+    "name": "V2-B",
+    "round": 2,
+    "axis": "length",
+    "level": 80,
+    "n": 612,
+    "mixed": 236,
+    "focus": 191,
+    "disagree": 260
+  },
+  {
+    "name": "V2-B",
+    "round": 2,
+    "axis": "origin",
+    "level": 1,
+    "n": 16380,
+    "mixed": 2758,
+    "focus": 1361,
+    "disagree": 2471
+  },
+  {
+    "name": "V2-B",
+    "round": 2,
+    "axis": "origin",
+    "level": 2,
+    "n": 16388,
+    "mixed": 3023,
+    "focus": 1532,
+    "disagree": 2809
+  },
+  {
+    "name": "V3-B",
+    "round": 2,
+    "axis": "length",
+    "level": 3,
+    "n": 14820,
+    "mixed": 588,
+    "focus": 292,
+    "disagree": 1037
+  },
+  {
+    "name": "V3-B",
+    "round": 2,
+    "axis": "length",
+    "level": 30,
+    "n": 4800,
+    "mixed": 1050,
+    "focus": 467,
+    "disagree": 772
+  },
+  {
+    "name": "V3-B",
+    "round": 2,
+    "axis": "length",
+    "level": 40,
+    "n": 4651,
+    "mixed": 1334,
+    "focus": 683,
+    "disagree": 1053
+  },
+  {
+    "name": "V3-B",
+    "round": 2,
+    "axis": "length",
+    "level": 50,
+    "n": 3905,
+    "mixed": 1209,
+    "focus": 857,
+    "disagree": 1255
+  },
+  {
+    "name": "V3-B",
+    "round": 2,
+    "axis": "length",
+    "level": 60,
+    "n": 2629,
+    "mixed": 883,
+    "focus": 848,
+    "disagree": 1172
+  },
+  {
+    "name": "V3-B",
+    "round": 2,
+    "axis": "length",
+    "level": 70,
+    "n": 1351,
+    "mixed": 481,
+    "focus": 477,
+    "disagree": 653
+  },
+  {
+    "name": "V3-B",
+    "round": 2,
+    "axis": "length",
+    "level": 80,
+    "n": 612,
+    "mixed": 236,
+    "focus": 234,
+    "disagree": 303
+  },
+  {
+    "name": "V3-B",
+    "round": 2,
+    "axis": "origin",
+    "level": 1,
+    "n": 16384,
+    "mixed": 2762,
+    "focus": 1816,
+    "disagree": 2926
+  },
+  {
+    "name": "V3-B",
+    "round": 2,
+    "axis": "origin",
+    "level": 2,
+    "n": 16384,
+    "mixed": 3019,
+    "focus": 2042,
+    "disagree": 3319
+  },
+  {
+    "name": "V0-B",
+    "round": 3,
+    "axis": "length",
+    "level": 3,
+    "n": 14432,
+    "mixed": 615,
+    "focus": 154,
+    "disagree": 866
+  },
+  {
+    "name": "V0-B",
+    "round": 3,
+    "axis": "length",
+    "level": 30,
+    "n": 4717,
+    "mixed": 1029,
+    "focus": 217,
+    "disagree": 532
+  },
+  {
+    "name": "V0-B",
+    "round": 3,
+    "axis": "length",
+    "level": 40,
+    "n": 4685,
+    "mixed": 1354,
+    "focus": 346,
+    "disagree": 746
+  },
+  {
+    "name": "V0-B",
+    "round": 3,
+    "axis": "length",
+    "level": 50,
+    "n": 4031,
+    "mixed": 1270,
+    "focus": 415,
+    "disagree": 848
+  },
+  {
+    "name": "V0-B",
+    "round": 3,
+    "axis": "length",
+    "level": 60,
+    "n": 2825,
+    "mixed": 970,
+    "focus": 444,
+    "disagree": 782
+  },
+  {
+    "name": "V0-B",
+    "round": 3,
+    "axis": "length",
+    "level": 70,
+    "n": 1403,
+    "mixed": 516,
+    "focus": 276,
+    "disagree": 431
+  },
+  {
+    "name": "V0-B",
+    "round": 3,
+    "axis": "length",
+    "level": 80,
+    "n": 675,
+    "mixed": 245,
+    "focus": 136,
+    "disagree": 234
+  },
+  {
+    "name": "V0-B",
+    "round": 3,
+    "axis": "origin",
+    "level": 1,
+    "n": 10975,
+    "mixed": 1806,
+    "focus": 622,
+    "disagree": 1397
+  },
+  {
+    "name": "V0-B",
+    "round": 3,
+    "axis": "origin",
+    "level": 2,
+    "n": 10984,
+    "mixed": 2059,
+    "focus": 690,
+    "disagree": 1515
+  },
+  {
+    "name": "V0-B",
+    "round": 3,
+    "axis": "origin",
+    "level": 3,
+    "n": 10809,
+    "mixed": 2134,
+    "focus": 676,
+    "disagree": 1527
+  },
+  {
+    "name": "V1-B",
+    "round": 3,
+    "axis": "length",
+    "level": 3,
+    "n": 14432,
+    "mixed": 615,
+    "focus": 196,
+    "disagree": 908
+  },
+  {
+    "name": "V1-B",
+    "round": 3,
+    "axis": "length",
+    "level": 30,
+    "n": 4717,
+    "mixed": 1029,
+    "focus": 264,
+    "disagree": 579
+  },
+  {
+    "name": "V1-B",
+    "round": 3,
+    "axis": "length",
+    "level": 40,
+    "n": 4685,
+    "mixed": 1354,
+    "focus": 441,
+    "disagree": 841
+  },
+  {
+    "name": "V1-B",
+    "round": 3,
+    "axis": "length",
+    "level": 50,
+    "n": 4031,
+    "mixed": 1270,
+    "focus": 517,
+    "disagree": 950
+  },
+  {
+    "name": "V1-B",
+    "round": 3,
+    "axis": "length",
+    "level": 60,
+    "n": 2825,
+    "mixed": 970,
+    "focus": 536,
+    "disagree": 874
+  },
+  {
+    "name": "V1-B",
+    "round": 3,
+    "axis": "length",
+    "level": 70,
+    "n": 1403,
+    "mixed": 516,
+    "focus": 357,
+    "disagree": 512
+  },
+  {
+    "name": "V1-B",
+    "round": 3,
+    "axis": "length",
+    "level": 80,
+    "n": 675,
+    "mixed": 245,
+    "focus": 174,
+    "disagree": 272
+  },
+  {
+    "name": "V1-B",
+    "round": 3,
+    "axis": "origin",
+    "level": 1,
+    "n": 10975,
+    "mixed": 1806,
+    "focus": 776,
+    "disagree": 1551
+  },
+  {
+    "name": "V1-B",
+    "round": 3,
+    "axis": "origin",
+    "level": 2,
+    "n": 10984,
+    "mixed": 2059,
+    "focus": 861,
+    "disagree": 1686
+  },
+  {
+    "name": "V1-B",
+    "round": 3,
+    "axis": "origin",
+    "level": 3,
+    "n": 10809,
+    "mixed": 2134,
+    "focus": 848,
+    "disagree": 1699
+  },
+  {
+    "name": "V2-B",
+    "round": 3,
+    "axis": "length",
+    "level": 3,
+    "n": 14432,
+    "mixed": 615,
+    "focus": 230,
+    "disagree": 942
+  },
+  {
+    "name": "V2-B",
+    "round": 3,
+    "axis": "length",
+    "level": 30,
+    "n": 4717,
+    "mixed": 1029,
+    "focus": 324,
+    "disagree": 639
+  },
+  {
+    "name": "V2-B",
+    "round": 3,
+    "axis": "length",
+    "level": 40,
+    "n": 4685,
+    "mixed": 1354,
+    "focus": 527,
+    "disagree": 927
+  },
+  {
+    "name": "V2-B",
+    "round": 3,
+    "axis": "length",
+    "level": 50,
+    "n": 4031,
+    "mixed": 1270,
+    "focus": 636,
+    "disagree": 1069
+  },
+  {
+    "name": "V2-B",
+    "round": 3,
+    "axis": "length",
+    "level": 60,
+    "n": 2825,
+    "mixed": 970,
+    "focus": 636,
+    "disagree": 974
+  },
+  {
+    "name": "V2-B",
+    "round": 3,
+    "axis": "length",
+    "level": 70,
+    "n": 1403,
+    "mixed": 516,
+    "focus": 414,
+    "disagree": 569
+  },
+  {
+    "name": "V2-B",
+    "round": 3,
+    "axis": "length",
+    "level": 80,
+    "n": 675,
+    "mixed": 245,
+    "focus": 215,
+    "disagree": 313
+  },
+  {
+    "name": "V2-B",
+    "round": 3,
+    "axis": "origin",
+    "level": 1,
+    "n": 10975,
+    "mixed": 1806,
+    "focus": 932,
+    "disagree": 1707
+  },
+  {
+    "name": "V2-B",
+    "round": 3,
+    "axis": "origin",
+    "level": 2,
+    "n": 10984,
+    "mixed": 2059,
+    "focus": 1046,
+    "disagree": 1871
+  },
+  {
+    "name": "V2-B",
+    "round": 3,
+    "axis": "origin",
+    "level": 3,
+    "n": 10809,
+    "mixed": 2134,
+    "focus": 1004,
+    "disagree": 1855
+  },
+  {
+    "name": "V3-B",
+    "round": 3,
+    "axis": "length",
+    "level": 3,
+    "n": 14432,
+    "mixed": 615,
+    "focus": 312,
+    "disagree": 1024
+  },
+  {
+    "name": "V3-B",
+    "round": 3,
+    "axis": "length",
+    "level": 30,
+    "n": 4717,
+    "mixed": 1029,
+    "focus": 447,
+    "disagree": 762
+  },
+  {
+    "name": "V3-B",
+    "round": 3,
+    "axis": "length",
+    "level": 40,
+    "n": 4685,
+    "mixed": 1354,
+    "focus": 728,
+    "disagree": 1128
+  },
+  {
+    "name": "V3-B",
+    "round": 3,
+    "axis": "length",
+    "level": 50,
+    "n": 4031,
+    "mixed": 1270,
+    "focus": 877,
+    "disagree": 1310
+  },
+  {
+    "name": "V3-B",
+    "round": 3,
+    "axis": "length",
+    "level": 60,
+    "n": 2825,
+    "mixed": 970,
+    "focus": 861,
+    "disagree": 1199
+  },
+  {
+    "name": "V3-B",
+    "round": 3,
+    "axis": "length",
+    "level": 70,
+    "n": 1403,
+    "mixed": 516,
+    "focus": 508,
+    "disagree": 663
+  },
+  {
+    "name": "V3-B",
+    "round": 3,
+    "axis": "length",
+    "level": 80,
+    "n": 675,
+    "mixed": 245,
+    "focus": 243,
+    "disagree": 341
+  },
+  {
+    "name": "V3-B",
+    "round": 3,
+    "axis": "origin",
+    "level": 1,
+    "n": 10975,
+    "mixed": 1806,
+    "focus": 1267,
+    "disagree": 2042
+  },
+  {
+    "name": "V3-B",
+    "round": 3,
+    "axis": "origin",
+    "level": 2,
+    "n": 10992,
+    "mixed": 2067,
+    "focus": 1393,
+    "disagree": 2218
+  },
+  {
+    "name": "V3-B",
+    "round": 3,
+    "axis": "origin",
+    "level": 3,
+    "n": 10801,
+    "mixed": 2126,
+    "focus": 1316,
+    "disagree": 2167
+  },
+  {
+    "name": "V0-C",
+    "round": 1,
+    "axis": "length",
+    "level": 3,
+    "n": 13897,
+    "mixed": 612,
+    "focus": 135,
+    "disagree": 797
+  },
+  {
+    "name": "V0-C",
+    "round": 1,
+    "axis": "length",
+    "level": 30,
+    "n": 4541,
+    "mixed": 982,
+    "focus": 244,
+    "disagree": 504
+  },
+  {
+    "name": "V0-C",
+    "round": 1,
+    "axis": "length",
+    "level": 40,
+    "n": 5068,
+    "mixed": 1434,
+    "focus": 382,
+    "disagree": 801
+  },
+  {
+    "name": "V0-C",
+    "round": 1,
+    "axis": "length",
+    "level": 50,
+    "n": 4365,
+    "mixed": 1425,
+    "focus": 489,
+    "disagree": 945
+  },
+  {
+    "name": "V0-C",
+    "round": 1,
+    "axis": "length",
+    "level": 60,
+    "n": 3055,
+    "mixed": 1052,
+    "focus": 482,
+    "disagree": 830
+  },
+  {
+    "name": "V0-C",
+    "round": 1,
+    "axis": "length",
+    "level": 70,
+    "n": 1299,
+    "mixed": 500,
+    "focus": 278,
+    "disagree": 449
+  },
+  {
+    "name": "V0-C",
+    "round": 1,
+    "axis": "length",
+    "level": 80,
+    "n": 543,
+    "mixed": 218,
+    "focus": 130,
+    "disagree": 199
+  },
+  {
+    "name": "V0-C",
+    "round": 1,
+    "axis": "origin",
+    "level": 1,
+    "n": 32768,
+    "mixed": 6223,
+    "focus": 2140,
+    "disagree": 4525
+  },
+  {
+    "name": "V1-C",
+    "round": 1,
+    "axis": "length",
+    "level": 3,
+    "n": 13897,
+    "mixed": 612,
+    "focus": 168,
+    "disagree": 830
+  },
+  {
+    "name": "V1-C",
+    "round": 1,
+    "axis": "length",
+    "level": 30,
+    "n": 4541,
+    "mixed": 982,
+    "focus": 301,
+    "disagree": 561
+  },
+  {
+    "name": "V1-C",
+    "round": 1,
+    "axis": "length",
+    "level": 40,
+    "n": 5068,
+    "mixed": 1434,
+    "focus": 489,
+    "disagree": 908
+  },
+  {
+    "name": "V1-C",
+    "round": 1,
+    "axis": "length",
+    "level": 50,
+    "n": 4365,
+    "mixed": 1425,
+    "focus": 604,
+    "disagree": 1060
+  },
+  {
+    "name": "V1-C",
+    "round": 1,
+    "axis": "length",
+    "level": 60,
+    "n": 3055,
+    "mixed": 1052,
+    "focus": 608,
+    "disagree": 956
+  },
+  {
+    "name": "V1-C",
+    "round": 1,
+    "axis": "length",
+    "level": 70,
+    "n": 1299,
+    "mixed": 500,
+    "focus": 352,
+    "disagree": 523
+  },
+  {
+    "name": "V1-C",
+    "round": 1,
+    "axis": "length",
+    "level": 80,
+    "n": 543,
+    "mixed": 218,
+    "focus": 153,
+    "disagree": 222
+  },
+  {
+    "name": "V1-C",
+    "round": 1,
+    "axis": "origin",
+    "level": 1,
+    "n": 32768,
+    "mixed": 6223,
+    "focus": 2675,
+    "disagree": 5060
+  },
+  {
+    "name": "V2-C",
+    "round": 1,
+    "axis": "length",
+    "level": 3,
+    "n": 13897,
+    "mixed": 612,
+    "focus": 195,
+    "disagree": 857
+  },
+  {
+    "name": "V2-C",
+    "round": 1,
+    "axis": "length",
+    "level": 30,
+    "n": 4541,
+    "mixed": 982,
+    "focus": 362,
+    "disagree": 622
+  },
+  {
+    "name": "V2-C",
+    "round": 1,
+    "axis": "length",
+    "level": 40,
+    "n": 5068,
+    "mixed": 1434,
+    "focus": 574,
+    "disagree": 993
+  },
+  {
+    "name": "V2-C",
+    "round": 1,
+    "axis": "length",
+    "level": 50,
+    "n": 4365,
+    "mixed": 1425,
+    "focus": 734,
+    "disagree": 1190
+  },
+  {
+    "name": "V2-C",
+    "round": 1,
+    "axis": "length",
+    "level": 60,
+    "n": 3055,
+    "mixed": 1052,
+    "focus": 730,
+    "disagree": 1078
+  },
+  {
+    "name": "V2-C",
+    "round": 1,
+    "axis": "length",
+    "level": 70,
+    "n": 1299,
+    "mixed": 500,
+    "focus": 424,
+    "disagree": 595
+  },
+  {
+    "name": "V2-C",
+    "round": 1,
+    "axis": "length",
+    "level": 80,
+    "n": 543,
+    "mixed": 218,
+    "focus": 191,
+    "disagree": 260
+  },
+  {
+    "name": "V2-C",
+    "round": 1,
+    "axis": "origin",
+    "level": 1,
+    "n": 32768,
+    "mixed": 6223,
+    "focus": 3210,
+    "disagree": 5595
+  },
+  {
+    "name": "V3-C",
+    "round": 1,
+    "axis": "length",
+    "level": 3,
+    "n": 13897,
+    "mixed": 612,
+    "focus": 272,
+    "disagree": 934
+  },
+  {
+    "name": "V3-C",
+    "round": 1,
+    "axis": "length",
+    "level": 30,
+    "n": 4541,
+    "mixed": 982,
+    "focus": 514,
+    "disagree": 774
+  },
+  {
+    "name": "V3-C",
+    "round": 1,
+    "axis": "length",
+    "level": 40,
+    "n": 5068,
+    "mixed": 1434,
+    "focus": 782,
+    "disagree": 1201
+  },
+  {
+    "name": "V3-C",
+    "round": 1,
+    "axis": "length",
+    "level": 50,
+    "n": 4365,
+    "mixed": 1425,
+    "focus": 1023,
+    "disagree": 1479
+  },
+  {
+    "name": "V3-C",
+    "round": 1,
+    "axis": "length",
+    "level": 60,
+    "n": 3055,
+    "mixed": 1052,
+    "focus": 979,
+    "disagree": 1327
+  },
+  {
+    "name": "V3-C",
+    "round": 1,
+    "axis": "length",
+    "level": 70,
+    "n": 1299,
+    "mixed": 500,
+    "focus": 496,
+    "disagree": 667
+  },
+  {
+    "name": "V3-C",
+    "round": 1,
+    "axis": "length",
+    "level": 80,
+    "n": 543,
+    "mixed": 218,
+    "focus": 214,
+    "disagree": 283
+  },
+  {
+    "name": "V3-C",
+    "round": 1,
+    "axis": "origin",
+    "level": 1,
+    "n": 32768,
+    "mixed": 6223,
+    "focus": 4280,
+    "disagree": 6665
+  },
+  {
+    "name": "V0-C",
+    "round": 2,
+    "axis": "length",
+    "level": 3,
+    "n": 13831,
+    "mixed": 610,
+    "focus": 156,
+    "disagree": 826
+  },
+  {
+    "name": "V0-C",
+    "round": 2,
+    "axis": "length",
+    "level": 30,
+    "n": 4755,
+    "mixed": 1026,
+    "focus": 237,
+    "disagree": 506
+  },
+  {
+    "name": "V0-C",
+    "round": 2,
+    "axis": "length",
+    "level": 40,
+    "n": 5028,
+    "mixed": 1440,
+    "focus": 406,
+    "disagree": 785
+  },
+  {
+    "name": "V0-C",
+    "round": 2,
+    "axis": "length",
+    "level": 50,
+    "n": 4274,
+    "mixed": 1408,
+    "focus": 523,
+    "disagree": 949
+  },
+  {
+    "name": "V0-C",
+    "round": 2,
+    "axis": "length",
+    "level": 60,
+    "n": 2848,
+    "mixed": 1018,
+    "focus": 459,
+    "disagree": 758
+  },
+  {
+    "name": "V0-C",
+    "round": 2,
+    "axis": "length",
+    "level": 70,
+    "n": 1464,
+    "mixed": 574,
+    "focus": 334,
+    "disagree": 511
+  },
+  {
+    "name": "V0-C",
+    "round": 2,
+    "axis": "length",
+    "level": 80,
+    "n": 568,
+    "mixed": 243,
+    "focus": 159,
+    "disagree": 219
+  },
+  {
+    "name": "V0-C",
+    "round": 2,
+    "axis": "origin",
+    "level": 1,
+    "n": 16379,
+    "mixed": 3147,
+    "focus": 1096,
+    "disagree": 2284
+  },
+  {
+    "name": "V0-C",
+    "round": 2,
+    "axis": "origin",
+    "level": 2,
+    "n": 16389,
+    "mixed": 3172,
+    "focus": 1178,
+    "disagree": 2270
+  },
+  {
+    "name": "V1-C",
+    "round": 2,
+    "axis": "length",
+    "level": 3,
+    "n": 13831,
+    "mixed": 610,
+    "focus": 195,
+    "disagree": 865
+  },
+  {
+    "name": "V1-C",
+    "round": 2,
+    "axis": "length",
+    "level": 30,
+    "n": 4755,
+    "mixed": 1026,
+    "focus": 314,
+    "disagree": 583
+  },
+  {
+    "name": "V1-C",
+    "round": 2,
+    "axis": "length",
+    "level": 40,
+    "n": 5028,
+    "mixed": 1440,
+    "focus": 506,
+    "disagree": 885
+  },
+  {
+    "name": "V1-C",
+    "round": 2,
+    "axis": "length",
+    "level": 50,
+    "n": 4274,
+    "mixed": 1408,
+    "focus": 653,
+    "disagree": 1079
+  },
+  {
+    "name": "V1-C",
+    "round": 2,
+    "axis": "length",
+    "level": 60,
+    "n": 2848,
+    "mixed": 1018,
+    "focus": 568,
+    "disagree": 867
+  },
+  {
+    "name": "V1-C",
+    "round": 2,
+    "axis": "length",
+    "level": 70,
+    "n": 1464,
+    "mixed": 574,
+    "focus": 407,
+    "disagree": 584
+  },
+  {
+    "name": "V1-C",
+    "round": 2,
+    "axis": "length",
+    "level": 80,
+    "n": 568,
+    "mixed": 243,
+    "focus": 200,
+    "disagree": 260
+  },
+  {
+    "name": "V1-C",
+    "round": 2,
+    "axis": "origin",
+    "level": 1,
+    "n": 16379,
+    "mixed": 3147,
+    "focus": 1363,
+    "disagree": 2551
+  },
+  {
+    "name": "V1-C",
+    "round": 2,
+    "axis": "origin",
+    "level": 2,
+    "n": 16389,
+    "mixed": 3172,
+    "focus": 1480,
+    "disagree": 2572
+  },
+  {
+    "name": "V2-C",
+    "round": 2,
+    "axis": "length",
+    "level": 3,
+    "n": 13831,
+    "mixed": 610,
+    "focus": 225,
+    "disagree": 895
+  },
+  {
+    "name": "V2-C",
+    "round": 2,
+    "axis": "length",
+    "level": 30,
+    "n": 4755,
+    "mixed": 1026,
+    "focus": 392,
+    "disagree": 661
+  },
+  {
+    "name": "V2-C",
+    "round": 2,
+    "axis": "length",
+    "level": 40,
+    "n": 5028,
+    "mixed": 1440,
+    "focus": 601,
+    "disagree": 980
+  },
+  {
+    "name": "V2-C",
+    "round": 2,
+    "axis": "length",
+    "level": 50,
+    "n": 4274,
+    "mixed": 1408,
+    "focus": 779,
+    "disagree": 1205
+  },
+  {
+    "name": "V2-C",
+    "round": 2,
+    "axis": "length",
+    "level": 60,
+    "n": 2848,
+    "mixed": 1018,
+    "focus": 692,
+    "disagree": 991
+  },
+  {
+    "name": "V2-C",
+    "round": 2,
+    "axis": "length",
+    "level": 70,
+    "n": 1464,
+    "mixed": 574,
+    "focus": 487,
+    "disagree": 664
+  },
+  {
+    "name": "V2-C",
+    "round": 2,
+    "axis": "length",
+    "level": 80,
+    "n": 568,
+    "mixed": 243,
+    "focus": 235,
+    "disagree": 295
+  },
+  {
+    "name": "V2-C",
+    "round": 2,
+    "axis": "origin",
+    "level": 1,
+    "n": 16373,
+    "mixed": 3141,
+    "focus": 1631,
+    "disagree": 2819
+  },
+  {
+    "name": "V2-C",
+    "round": 2,
+    "axis": "origin",
+    "level": 2,
+    "n": 16395,
+    "mixed": 3178,
+    "focus": 1780,
+    "disagree": 2872
+  },
+  {
+    "name": "V3-C",
+    "round": 2,
+    "axis": "length",
+    "level": 3,
+    "n": 13831,
+    "mixed": 610,
+    "focus": 295,
+    "disagree": 965
+  },
+  {
+    "name": "V3-C",
+    "round": 2,
+    "axis": "length",
+    "level": 30,
+    "n": 4755,
+    "mixed": 1026,
+    "focus": 554,
+    "disagree": 823
+  },
+  {
+    "name": "V3-C",
+    "round": 2,
+    "axis": "length",
+    "level": 40,
+    "n": 5028,
+    "mixed": 1440,
+    "focus": 838,
+    "disagree": 1217
+  },
+  {
+    "name": "V3-C",
+    "round": 2,
+    "axis": "length",
+    "level": 50,
+    "n": 4274,
+    "mixed": 1408,
+    "focus": 1084,
+    "disagree": 1510
+  },
+  {
+    "name": "V3-C",
+    "round": 2,
+    "axis": "length",
+    "level": 60,
+    "n": 2848,
+    "mixed": 1018,
+    "focus": 967,
+    "disagree": 1266
+  },
+  {
+    "name": "V3-C",
+    "round": 2,
+    "axis": "length",
+    "level": 70,
+    "n": 1464,
+    "mixed": 574,
+    "focus": 569,
+    "disagree": 746
+  },
+  {
+    "name": "V3-C",
+    "round": 2,
+    "axis": "length",
+    "level": 80,
+    "n": 568,
+    "mixed": 243,
+    "focus": 241,
+    "disagree": 301
+  },
+  {
+    "name": "V3-C",
+    "round": 2,
+    "axis": "origin",
+    "level": 1,
+    "n": 16371,
+    "mixed": 3139,
+    "focus": 2199,
+    "disagree": 3387
+  },
+  {
+    "name": "V3-C",
+    "round": 2,
+    "axis": "origin",
+    "level": 2,
+    "n": 16397,
+    "mixed": 3180,
+    "focus": 2349,
+    "disagree": 3441
+  },
+  {
+    "name": "V0-C",
+    "round": 3,
+    "axis": "length",
+    "level": 3,
+    "n": 14088,
+    "mixed": 605,
+    "focus": 151,
+    "disagree": 910
+  },
+  {
+    "name": "V0-C",
+    "round": 3,
+    "axis": "length",
+    "level": 30,
+    "n": 4711,
+    "mixed": 1041,
+    "focus": 266,
+    "disagree": 535
+  },
+  {
+    "name": "V0-C",
+    "round": 3,
+    "axis": "length",
+    "level": 40,
+    "n": 4952,
+    "mixed": 1407,
+    "focus": 395,
+    "disagree": 761
+  },
+  {
+    "name": "V0-C",
+    "round": 3,
+    "axis": "length",
+    "level": 50,
+    "n": 4238,
+    "mixed": 1393,
+    "focus": 533,
+    "disagree": 971
+  },
+  {
+    "name": "V0-C",
+    "round": 3,
+    "axis": "length",
+    "level": 60,
+    "n": 2768,
+    "mixed": 996,
+    "focus": 431,
+    "disagree": 727
+  },
+  {
+    "name": "V0-C",
+    "round": 3,
+    "axis": "length",
+    "level": 70,
+    "n": 1410,
+    "mixed": 548,
+    "focus": 311,
+    "disagree": 483
+  },
+  {
+    "name": "V0-C",
+    "round": 3,
+    "axis": "length",
+    "level": 80,
+    "n": 601,
+    "mixed": 240,
+    "focus": 147,
+    "disagree": 218
+  },
+  {
+    "name": "V0-C",
+    "round": 3,
+    "axis": "origin",
+    "level": 1,
+    "n": 10990,
+    "mixed": 2087,
+    "focus": 754,
+    "disagree": 1562
+  },
+  {
+    "name": "V0-C",
+    "round": 3,
+    "axis": "origin",
+    "level": 2,
+    "n": 10914,
+    "mixed": 2100,
+    "focus": 749,
+    "disagree": 1466
+  },
+  {
+    "name": "V0-C",
+    "round": 3,
+    "axis": "origin",
+    "level": 3,
+    "n": 10864,
+    "mixed": 2043,
+    "focus": 731,
+    "disagree": 1577
+  },
+  {
+    "name": "V1-C",
+    "round": 3,
+    "axis": "length",
+    "level": 3,
+    "n": 14088,
+    "mixed": 605,
+    "focus": 182,
+    "disagree": 941
+  },
+  {
+    "name": "V1-C",
+    "round": 3,
+    "axis": "length",
+    "level": 30,
+    "n": 4711,
+    "mixed": 1041,
+    "focus": 328,
+    "disagree": 597
+  },
+  {
+    "name": "V1-C",
+    "round": 3,
+    "axis": "length",
+    "level": 40,
+    "n": 4952,
+    "mixed": 1407,
+    "focus": 494,
+    "disagree": 860
+  },
+  {
+    "name": "V1-C",
+    "round": 3,
+    "axis": "length",
+    "level": 50,
+    "n": 4238,
+    "mixed": 1393,
+    "focus": 654,
+    "disagree": 1092
+  },
+  {
+    "name": "V1-C",
+    "round": 3,
+    "axis": "length",
+    "level": 60,
+    "n": 2768,
+    "mixed": 996,
+    "focus": 562,
+    "disagree": 858
+  },
+  {
+    "name": "V1-C",
+    "round": 3,
+    "axis": "length",
+    "level": 70,
+    "n": 1410,
+    "mixed": 548,
+    "focus": 387,
+    "disagree": 559
+  },
+  {
+    "name": "V1-C",
+    "round": 3,
+    "axis": "length",
+    "level": 80,
+    "n": 601,
+    "mixed": 240,
+    "focus": 186,
+    "disagree": 257
+  },
+  {
+    "name": "V1-C",
+    "round": 3,
+    "axis": "origin",
+    "level": 1,
+    "n": 10990,
+    "mixed": 2087,
+    "focus": 929,
+    "disagree": 1737
+  },
+  {
+    "name": "V1-C",
+    "round": 3,
+    "axis": "origin",
+    "level": 2,
+    "n": 10914,
+    "mixed": 2100,
+    "focus": 945,
+    "disagree": 1662
+  },
+  {
+    "name": "V1-C",
+    "round": 3,
+    "axis": "origin",
+    "level": 3,
+    "n": 10864,
+    "mixed": 2043,
+    "focus": 919,
+    "disagree": 1765
+  },
+  {
+    "name": "V2-C",
+    "round": 3,
+    "axis": "length",
+    "level": 3,
+    "n": 14088,
+    "mixed": 605,
+    "focus": 213,
+    "disagree": 972
+  },
+  {
+    "name": "V2-C",
+    "round": 3,
+    "axis": "length",
+    "level": 30,
+    "n": 4711,
+    "mixed": 1041,
+    "focus": 391,
+    "disagree": 660
+  },
+  {
+    "name": "V2-C",
+    "round": 3,
+    "axis": "length",
+    "level": 40,
+    "n": 4952,
+    "mixed": 1407,
+    "focus": 596,
+    "disagree": 962
+  },
+  {
+    "name": "V2-C",
+    "round": 3,
+    "axis": "length",
+    "level": 50,
+    "n": 4238,
+    "mixed": 1393,
+    "focus": 779,
+    "disagree": 1217
+  },
+  {
+    "name": "V2-C",
+    "round": 3,
+    "axis": "length",
+    "level": 60,
+    "n": 2768,
+    "mixed": 996,
+    "focus": 682,
+    "disagree": 978
+  },
+  {
+    "name": "V2-C",
+    "round": 3,
+    "axis": "length",
+    "level": 70,
+    "n": 1410,
+    "mixed": 548,
+    "focus": 466,
+    "disagree": 638
+  },
+  {
+    "name": "V2-C",
+    "round": 3,
+    "axis": "length",
+    "level": 80,
+    "n": 601,
+    "mixed": 240,
+    "focus": 224,
+    "disagree": 295
+  },
+  {
+    "name": "V2-C",
+    "round": 3,
+    "axis": "origin",
+    "level": 1,
+    "n": 10994,
+    "mixed": 2091,
+    "focus": 1108,
+    "disagree": 1916
+  },
+  {
+    "name": "V2-C",
+    "round": 3,
+    "axis": "origin",
+    "level": 2,
+    "n": 10914,
+    "mixed": 2100,
+    "focus": 1151,
+    "disagree": 1868
+  },
+  {
+    "name": "V2-C",
+    "round": 3,
+    "axis": "origin",
+    "level": 3,
+    "n": 10860,
+    "mixed": 2039,
+    "focus": 1092,
+    "disagree": 1938
+  },
+  {
+    "name": "V3-C",
+    "round": 3,
+    "axis": "length",
+    "level": 3,
+    "n": 14088,
+    "mixed": 605,
+    "focus": 312,
+    "disagree": 1071
+  },
+  {
+    "name": "V3-C",
+    "round": 3,
+    "axis": "length",
+    "level": 30,
+    "n": 4711,
+    "mixed": 1041,
+    "focus": 541,
+    "disagree": 810
+  },
+  {
+    "name": "V3-C",
+    "round": 3,
+    "axis": "length",
+    "level": 40,
+    "n": 4952,
+    "mixed": 1407,
+    "focus": 809,
+    "disagree": 1175
+  },
+  {
+    "name": "V3-C",
+    "round": 3,
+    "axis": "length",
+    "level": 50,
+    "n": 4238,
+    "mixed": 1393,
+    "focus": 1063,
+    "disagree": 1501
+  },
+  {
+    "name": "V3-C",
+    "round": 3,
+    "axis": "length",
+    "level": 60,
+    "n": 2768,
+    "mixed": 996,
+    "focus": 961,
+    "disagree": 1257
+  },
+  {
+    "name": "V3-C",
+    "round": 3,
+    "axis": "length",
+    "level": 70,
+    "n": 1410,
+    "mixed": 548,
+    "focus": 545,
+    "disagree": 717
+  },
+  {
+    "name": "V3-C",
+    "round": 3,
+    "axis": "length",
+    "level": 80,
+    "n": 601,
+    "mixed": 240,
+    "focus": 237,
+    "disagree": 308
+  },
+  {
+    "name": "V3-C",
+    "round": 3,
+    "axis": "origin",
+    "level": 1,
+    "n": 10988,
+    "mixed": 2085,
+    "focus": 1481,
+    "disagree": 2289
+  },
+  {
+    "name": "V3-C",
+    "round": 3,
+    "axis": "origin",
+    "level": 2,
+    "n": 10915,
+    "mixed": 2101,
+    "focus": 1545,
+    "disagree": 2262
+  },
+  {
+    "name": "V3-C",
+    "round": 3,
+    "axis": "origin",
+    "level": 3,
+    "n": 10865,
+    "mixed": 2044,
+    "focus": 1442,
+    "disagree": 2288
+  },
+  {
+    "name": "V0-D",
+    "round": 1,
+    "axis": "length",
+    "level": 3,
+    "n": 15054,
+    "mixed": 626,
+    "focus": 128,
+    "disagree": 951
+  },
+  {
+    "name": "V0-D",
+    "round": 1,
+    "axis": "length",
+    "level": 30,
+    "n": 4550,
+    "mixed": 1001,
+    "focus": 208,
+    "disagree": 548
+  },
+  {
+    "name": "V0-D",
+    "round": 1,
+    "axis": "length",
+    "level": 40,
+    "n": 4471,
+    "mixed": 1249,
+    "focus": 328,
+    "disagree": 719
+  },
+  {
+    "name": "V0-D",
+    "round": 1,
+    "axis": "length",
+    "level": 50,
+    "n": 3930,
+    "mixed": 1213,
+    "focus": 410,
+    "disagree": 836
+  },
+  {
+    "name": "V0-D",
+    "round": 1,
+    "axis": "length",
+    "level": 60,
+    "n": 2761,
+    "mixed": 903,
+    "focus": 405,
+    "disagree": 729
+  },
+  {
+    "name": "V0-D",
+    "round": 1,
+    "axis": "length",
+    "level": 70,
+    "n": 1458,
+    "mixed": 509,
+    "focus": 277,
+    "disagree": 473
+  },
+  {
+    "name": "V0-D",
+    "round": 1,
+    "axis": "length",
+    "level": 80,
+    "n": 544,
+    "mixed": 209,
+    "focus": 126,
+    "disagree": 202
+  },
+  {
+    "name": "V0-D",
+    "round": 1,
+    "axis": "origin",
+    "level": 1,
+    "n": 32768,
+    "mixed": 5710,
+    "focus": 1882,
+    "disagree": 4458
+  },
+  {
+    "name": "V1-D",
+    "round": 1,
+    "axis": "length",
+    "level": 3,
+    "n": 15054,
+    "mixed": 626,
+    "focus": 159,
+    "disagree": 982
+  },
+  {
+    "name": "V1-D",
+    "round": 1,
+    "axis": "length",
+    "level": 30,
+    "n": 4550,
+    "mixed": 1001,
+    "focus": 266,
+    "disagree": 606
+  },
+  {
+    "name": "V1-D",
+    "round": 1,
+    "axis": "length",
+    "level": 40,
+    "n": 4471,
+    "mixed": 1249,
+    "focus": 401,
+    "disagree": 792
+  },
+  {
+    "name": "V1-D",
+    "round": 1,
+    "axis": "length",
+    "level": 50,
+    "n": 3930,
+    "mixed": 1213,
+    "focus": 511,
+    "disagree": 937
+  },
+  {
+    "name": "V1-D",
+    "round": 1,
+    "axis": "length",
+    "level": 60,
+    "n": 2761,
+    "mixed": 903,
+    "focus": 511,
+    "disagree": 835
+  },
+  {
+    "name": "V1-D",
+    "round": 1,
+    "axis": "length",
+    "level": 70,
+    "n": 1458,
+    "mixed": 509,
+    "focus": 347,
+    "disagree": 543
+  },
+  {
+    "name": "V1-D",
+    "round": 1,
+    "axis": "length",
+    "level": 80,
+    "n": 544,
+    "mixed": 209,
+    "focus": 158,
+    "disagree": 234
+  },
+  {
+    "name": "V1-D",
+    "round": 1,
+    "axis": "origin",
+    "level": 1,
+    "n": 32768,
+    "mixed": 5710,
+    "focus": 2353,
+    "disagree": 4929
+  },
+  {
+    "name": "V2-D",
+    "round": 1,
+    "axis": "length",
+    "level": 3,
+    "n": 15054,
+    "mixed": 626,
+    "focus": 179,
+    "disagree": 1002
+  },
+  {
+    "name": "V2-D",
+    "round": 1,
+    "axis": "length",
+    "level": 30,
+    "n": 4550,
+    "mixed": 1001,
+    "focus": 318,
+    "disagree": 658
+  },
+  {
+    "name": "V2-D",
+    "round": 1,
+    "axis": "length",
+    "level": 40,
+    "n": 4471,
+    "mixed": 1249,
+    "focus": 489,
+    "disagree": 880
+  },
+  {
+    "name": "V2-D",
+    "round": 1,
+    "axis": "length",
+    "level": 50,
+    "n": 3930,
+    "mixed": 1213,
+    "focus": 606,
+    "disagree": 1032
+  },
+  {
+    "name": "V2-D",
+    "round": 1,
+    "axis": "length",
+    "level": 60,
+    "n": 2761,
+    "mixed": 903,
+    "focus": 627,
+    "disagree": 951
+  },
+  {
+    "name": "V2-D",
+    "round": 1,
+    "axis": "length",
+    "level": 70,
+    "n": 1458,
+    "mixed": 509,
+    "focus": 410,
+    "disagree": 606
+  },
+  {
+    "name": "V2-D",
+    "round": 1,
+    "axis": "length",
+    "level": 80,
+    "n": 544,
+    "mixed": 209,
+    "focus": 194,
+    "disagree": 270
+  },
+  {
+    "name": "V2-D",
+    "round": 1,
+    "axis": "origin",
+    "level": 1,
+    "n": 32768,
+    "mixed": 5710,
+    "focus": 2823,
+    "disagree": 5399
+  },
+  {
+    "name": "V3-D",
+    "round": 1,
+    "axis": "length",
+    "level": 3,
+    "n": 15054,
+    "mixed": 626,
+    "focus": 259,
+    "disagree": 1082
+  },
+  {
+    "name": "V3-D",
+    "round": 1,
+    "axis": "length",
+    "level": 30,
+    "n": 4550,
+    "mixed": 1001,
+    "focus": 446,
+    "disagree": 786
+  },
+  {
+    "name": "V3-D",
+    "round": 1,
+    "axis": "length",
+    "level": 40,
+    "n": 4471,
+    "mixed": 1249,
+    "focus": 670,
+    "disagree": 1061
+  },
+  {
+    "name": "V3-D",
+    "round": 1,
+    "axis": "length",
+    "level": 50,
+    "n": 3930,
+    "mixed": 1213,
+    "focus": 825,
+    "disagree": 1251
+  },
+  {
+    "name": "V3-D",
+    "round": 1,
+    "axis": "length",
+    "level": 60,
+    "n": 2761,
+    "mixed": 903,
+    "focus": 848,
+    "disagree": 1172
+  },
+  {
+    "name": "V3-D",
+    "round": 1,
+    "axis": "length",
+    "level": 70,
+    "n": 1458,
+    "mixed": 509,
+    "focus": 508,
+    "disagree": 704
+  },
+  {
+    "name": "V3-D",
+    "round": 1,
+    "axis": "length",
+    "level": 80,
+    "n": 544,
+    "mixed": 209,
+    "focus": 208,
+    "disagree": 284
+  },
+  {
+    "name": "V3-D",
+    "round": 1,
+    "axis": "origin",
+    "level": 1,
+    "n": 32768,
+    "mixed": 5710,
+    "focus": 3764,
+    "disagree": 6340
+  },
+  {
+    "name": "V0-D",
+    "round": 2,
+    "axis": "length",
+    "level": 3,
+    "n": 15331,
+    "mixed": 656,
+    "focus": 165,
+    "disagree": 1026
+  },
+  {
+    "name": "V0-D",
+    "round": 2,
+    "axis": "length",
+    "level": 30,
+    "n": 4637,
+    "mixed": 992,
+    "focus": 233,
+    "disagree": 559
+  },
+  {
+    "name": "V0-D",
+    "round": 2,
+    "axis": "length",
+    "level": 40,
+    "n": 4500,
+    "mixed": 1286,
+    "focus": 350,
+    "disagree": 734
+  },
+  {
+    "name": "V0-D",
+    "round": 2,
+    "axis": "length",
+    "level": 50,
+    "n": 3890,
+    "mixed": 1244,
+    "focus": 434,
+    "disagree": 839
+  },
+  {
+    "name": "V0-D",
+    "round": 2,
+    "axis": "length",
+    "level": 60,
+    "n": 2599,
+    "mixed": 871,
+    "focus": 402,
+    "disagree": 701
+  },
+  {
+    "name": "V0-D",
+    "round": 2,
+    "axis": "length",
+    "level": 70,
+    "n": 1289,
+    "mixed": 456,
+    "focus": 239,
+    "disagree": 404
+  },
+  {
+    "name": "V0-D",
+    "round": 2,
+    "axis": "length",
+    "level": 80,
+    "n": 522,
+    "mixed": 206,
+    "focus": 131,
+    "disagree": 204
+  },
+  {
+    "name": "V0-D",
+    "round": 2,
+    "axis": "origin",
+    "level": 1,
+    "n": 16249,
+    "mixed": 2850,
+    "focus": 960,
+    "disagree": 2233
+  },
+  {
+    "name": "V0-D",
+    "round": 2,
+    "axis": "origin",
+    "level": 2,
+    "n": 16519,
+    "mixed": 2861,
+    "focus": 994,
+    "disagree": 2234
+  },
+  {
+    "name": "V1-D",
+    "round": 2,
+    "axis": "length",
+    "level": 3,
+    "n": 15331,
+    "mixed": 656,
+    "focus": 205,
+    "disagree": 1066
+  },
+  {
+    "name": "V1-D",
+    "round": 2,
+    "axis": "length",
+    "level": 30,
+    "n": 4637,
+    "mixed": 992,
+    "focus": 291,
+    "disagree": 617
+  },
+  {
+    "name": "V1-D",
+    "round": 2,
+    "axis": "length",
+    "level": 40,
+    "n": 4500,
+    "mixed": 1286,
+    "focus": 448,
+    "disagree": 832
+  },
+  {
+    "name": "V1-D",
+    "round": 2,
+    "axis": "length",
+    "level": 50,
+    "n": 3890,
+    "mixed": 1244,
+    "focus": 544,
+    "disagree": 949
+  },
+  {
+    "name": "V1-D",
+    "round": 2,
+    "axis": "length",
+    "level": 60,
+    "n": 2599,
+    "mixed": 871,
+    "focus": 505,
+    "disagree": 804
+  },
+  {
+    "name": "V1-D",
+    "round": 2,
+    "axis": "length",
+    "level": 70,
+    "n": 1289,
+    "mixed": 456,
+    "focus": 292,
+    "disagree": 457
+  },
+  {
+    "name": "V1-D",
+    "round": 2,
+    "axis": "length",
+    "level": 80,
+    "n": 522,
+    "mixed": 206,
+    "focus": 158,
+    "disagree": 231
+  },
+  {
+    "name": "V1-D",
+    "round": 2,
+    "axis": "origin",
+    "level": 1,
+    "n": 16249,
+    "mixed": 2850,
+    "focus": 1216,
+    "disagree": 2489
+  },
+  {
+    "name": "V1-D",
+    "round": 2,
+    "axis": "origin",
+    "level": 2,
+    "n": 16519,
+    "mixed": 2861,
+    "focus": 1227,
+    "disagree": 2467
+  },
+  {
+    "name": "V2-D",
+    "round": 2,
+    "axis": "length",
+    "level": 3,
+    "n": 15331,
+    "mixed": 656,
+    "focus": 241,
+    "disagree": 1102
+  },
+  {
+    "name": "V2-D",
+    "round": 2,
+    "axis": "length",
+    "level": 30,
+    "n": 4637,
+    "mixed": 992,
+    "focus": 365,
+    "disagree": 691
+  },
+  {
+    "name": "V2-D",
+    "round": 2,
+    "axis": "length",
+    "level": 40,
+    "n": 4500,
+    "mixed": 1286,
+    "focus": 517,
+    "disagree": 901
+  },
+  {
+    "name": "V2-D",
+    "round": 2,
+    "axis": "length",
+    "level": 50,
+    "n": 3890,
+    "mixed": 1244,
+    "focus": 649,
+    "disagree": 1054
+  },
+  {
+    "name": "V2-D",
+    "round": 2,
+    "axis": "length",
+    "level": 60,
+    "n": 2599,
+    "mixed": 871,
+    "focus": 612,
+    "disagree": 911
+  },
+  {
+    "name": "V2-D",
+    "round": 2,
+    "axis": "length",
+    "level": 70,
+    "n": 1289,
+    "mixed": 456,
+    "focus": 358,
+    "disagree": 523
+  },
+  {
+    "name": "V2-D",
+    "round": 2,
+    "axis": "length",
+    "level": 80,
+    "n": 522,
+    "mixed": 206,
+    "focus": 189,
+    "disagree": 262
+  },
+  {
+    "name": "V2-D",
+    "round": 2,
+    "axis": "origin",
+    "level": 1,
+    "n": 16249,
+    "mixed": 2850,
+    "focus": 1453,
+    "disagree": 2726
+  },
+  {
+    "name": "V2-D",
+    "round": 2,
+    "axis": "origin",
+    "level": 2,
+    "n": 16519,
+    "mixed": 2861,
+    "focus": 1478,
+    "disagree": 2718
+  },
+  {
+    "name": "V3-D",
+    "round": 2,
+    "axis": "length",
+    "level": 3,
+    "n": 15331,
+    "mixed": 656,
+    "focus": 321,
+    "disagree": 1182
+  },
+  {
+    "name": "V3-D",
+    "round": 2,
+    "axis": "length",
+    "level": 30,
+    "n": 4637,
+    "mixed": 992,
+    "focus": 491,
+    "disagree": 817
+  },
+  {
+    "name": "V3-D",
+    "round": 2,
+    "axis": "length",
+    "level": 40,
+    "n": 4500,
+    "mixed": 1286,
+    "focus": 711,
+    "disagree": 1095
+  },
+  {
+    "name": "V3-D",
+    "round": 2,
+    "axis": "length",
+    "level": 50,
+    "n": 3890,
+    "mixed": 1244,
+    "focus": 885,
+    "disagree": 1290
+  },
+  {
+    "name": "V3-D",
+    "round": 2,
+    "axis": "length",
+    "level": 60,
+    "n": 2599,
+    "mixed": 871,
+    "focus": 839,
+    "disagree": 1138
+  },
+  {
+    "name": "V3-D",
+    "round": 2,
+    "axis": "length",
+    "level": 70,
+    "n": 1289,
+    "mixed": 456,
+    "focus": 456,
+    "disagree": 621
+  },
+  {
+    "name": "V3-D",
+    "round": 2,
+    "axis": "length",
+    "level": 80,
+    "n": 522,
+    "mixed": 206,
+    "focus": 205,
+    "disagree": 278
+  },
+  {
+    "name": "V3-D",
+    "round": 2,
+    "axis": "origin",
+    "level": 1,
+    "n": 16258,
+    "mixed": 2859,
+    "focus": 1940,
+    "disagree": 3213
+  },
+  {
+    "name": "V3-D",
+    "round": 2,
+    "axis": "origin",
+    "level": 2,
+    "n": 16510,
+    "mixed": 2852,
+    "focus": 1968,
+    "disagree": 3208
+  },
+  {
+    "name": "V0-D",
+    "round": 3,
+    "axis": "length",
+    "level": 3,
+    "n": 15149,
+    "mixed": 674,
+    "focus": 146,
+    "disagree": 967
+  },
+  {
+    "name": "V0-D",
+    "round": 3,
+    "axis": "length",
+    "level": 30,
+    "n": 4707,
+    "mixed": 1042,
+    "focus": 255,
+    "disagree": 539
+  },
+  {
+    "name": "V0-D",
+    "round": 3,
+    "axis": "length",
+    "level": 40,
+    "n": 4523,
+    "mixed": 1291,
+    "focus": 335,
+    "disagree": 706
+  },
+  {
+    "name": "V0-D",
+    "round": 3,
+    "axis": "length",
+    "level": 50,
+    "n": 3829,
+    "mixed": 1232,
+    "focus": 429,
+    "disagree": 848
+  },
+  {
+    "name": "V0-D",
+    "round": 3,
+    "axis": "length",
+    "level": 60,
+    "n": 2666,
+    "mixed": 955,
+    "focus": 439,
+    "disagree": 742
+  },
+  {
+    "name": "V0-D",
+    "round": 3,
+    "axis": "length",
+    "level": 70,
+    "n": 1365,
+    "mixed": 483,
+    "focus": 254,
+    "disagree": 429
+  },
+  {
+    "name": "V0-D",
+    "round": 3,
+    "axis": "length",
+    "level": 80,
+    "n": 529,
+    "mixed": 209,
+    "focus": 123,
+    "disagree": 192
+  },
+  {
+    "name": "V0-D",
+    "round": 3,
+    "axis": "origin",
+    "level": 1,
+    "n": 10946,
+    "mixed": 1978,
+    "focus": 638,
+    "disagree": 1477
+  },
+  {
+    "name": "V0-D",
+    "round": 3,
+    "axis": "origin",
+    "level": 2,
+    "n": 10910,
+    "mixed": 1902,
+    "focus": 652,
+    "disagree": 1448
+  },
+  {
+    "name": "V0-D",
+    "round": 3,
+    "axis": "origin",
+    "level": 3,
+    "n": 10912,
+    "mixed": 2006,
+    "focus": 691,
+    "disagree": 1498
+  },
+  {
+    "name": "V1-D",
+    "round": 3,
+    "axis": "length",
+    "level": 3,
+    "n": 15149,
+    "mixed": 674,
+    "focus": 175,
+    "disagree": 996
+  },
+  {
+    "name": "V1-D",
+    "round": 3,
+    "axis": "length",
+    "level": 30,
+    "n": 4707,
+    "mixed": 1042,
+    "focus": 305,
+    "disagree": 589
+  },
+  {
+    "name": "V1-D",
+    "round": 3,
+    "axis": "length",
+    "level": 40,
+    "n": 4523,
+    "mixed": 1291,
+    "focus": 428,
+    "disagree": 799
+  },
+  {
+    "name": "V1-D",
+    "round": 3,
+    "axis": "length",
+    "level": 50,
+    "n": 3829,
+    "mixed": 1232,
+    "focus": 535,
+    "disagree": 954
+  },
+  {
+    "name": "V1-D",
+    "round": 3,
+    "axis": "length",
+    "level": 60,
+    "n": 2666,
+    "mixed": 955,
+    "focus": 553,
+    "disagree": 856
+  },
+  {
+    "name": "V1-D",
+    "round": 3,
+    "axis": "length",
+    "level": 70,
+    "n": 1365,
+    "mixed": 483,
+    "focus": 325,
+    "disagree": 500
+  },
+  {
+    "name": "V1-D",
+    "round": 3,
+    "axis": "length",
+    "level": 80,
+    "n": 529,
+    "mixed": 209,
+    "focus": 155,
+    "disagree": 224
+  },
+  {
+    "name": "V1-D",
+    "round": 3,
+    "axis": "origin",
+    "level": 1,
+    "n": 10946,
+    "mixed": 1978,
+    "focus": 796,
+    "disagree": 1635
+  },
+  {
+    "name": "V1-D",
+    "round": 3,
+    "axis": "origin",
+    "level": 2,
+    "n": 10910,
+    "mixed": 1902,
+    "focus": 814,
+    "disagree": 1610
+  },
+  {
+    "name": "V1-D",
+    "round": 3,
+    "axis": "origin",
+    "level": 3,
+    "n": 10912,
+    "mixed": 2006,
+    "focus": 866,
+    "disagree": 1673
+  },
+  {
+    "name": "V2-D",
+    "round": 3,
+    "axis": "length",
+    "level": 3,
+    "n": 15149,
+    "mixed": 674,
+    "focus": 214,
+    "disagree": 1035
+  },
+  {
+    "name": "V2-D",
+    "round": 3,
+    "axis": "length",
+    "level": 30,
+    "n": 4707,
+    "mixed": 1042,
+    "focus": 364,
+    "disagree": 648
+  },
+  {
+    "name": "V2-D",
+    "round": 3,
+    "axis": "length",
+    "level": 40,
+    "n": 4523,
+    "mixed": 1291,
+    "focus": 515,
+    "disagree": 886
+  },
+  {
+    "name": "V2-D",
+    "round": 3,
+    "axis": "length",
+    "level": 50,
+    "n": 3829,
+    "mixed": 1232,
+    "focus": 646,
+    "disagree": 1065
+  },
+  {
+    "name": "V2-D",
+    "round": 3,
+    "axis": "length",
+    "level": 60,
+    "n": 2666,
+    "mixed": 955,
+    "focus": 659,
+    "disagree": 962
+  },
+  {
+    "name": "V2-D",
+    "round": 3,
+    "axis": "length",
+    "level": 70,
+    "n": 1365,
+    "mixed": 483,
+    "focus": 391,
+    "disagree": 566
+  },
+  {
+    "name": "V2-D",
+    "round": 3,
+    "axis": "length",
+    "level": 80,
+    "n": 529,
+    "mixed": 209,
+    "focus": 182,
+    "disagree": 251
+  },
+  {
+    "name": "V2-D",
+    "round": 3,
+    "axis": "origin",
+    "level": 1,
+    "n": 10946,
+    "mixed": 1978,
+    "focus": 951,
+    "disagree": 1790
+  },
+  {
+    "name": "V2-D",
+    "round": 3,
+    "axis": "origin",
+    "level": 2,
+    "n": 10910,
+    "mixed": 1902,
+    "focus": 981,
+    "disagree": 1777
+  },
+  {
+    "name": "V2-D",
+    "round": 3,
+    "axis": "origin",
+    "level": 3,
+    "n": 10912,
+    "mixed": 2006,
+    "focus": 1039,
+    "disagree": 1846
+  },
+  {
+    "name": "V3-D",
+    "round": 3,
+    "axis": "length",
+    "level": 3,
+    "n": 15149,
+    "mixed": 674,
+    "focus": 305,
+    "disagree": 1126
+  },
+  {
+    "name": "V3-D",
+    "round": 3,
+    "axis": "length",
+    "level": 30,
+    "n": 4707,
+    "mixed": 1042,
+    "focus": 486,
+    "disagree": 770
+  },
+  {
+    "name": "V3-D",
+    "round": 3,
+    "axis": "length",
+    "level": 40,
+    "n": 4523,
+    "mixed": 1291,
+    "focus": 714,
+    "disagree": 1085
+  },
+  {
+    "name": "V3-D",
+    "round": 3,
+    "axis": "length",
+    "level": 50,
+    "n": 3829,
+    "mixed": 1232,
+    "focus": 898,
+    "disagree": 1317
+  },
+  {
+    "name": "V3-D",
+    "round": 3,
+    "axis": "length",
+    "level": 60,
+    "n": 2666,
+    "mixed": 955,
+    "focus": 869,
+    "disagree": 1172
+  },
+  {
+    "name": "V3-D",
+    "round": 3,
+    "axis": "length",
+    "level": 70,
+    "n": 1365,
+    "mixed": 483,
+    "focus": 482,
+    "disagree": 657
+  },
+  {
+    "name": "V3-D",
+    "round": 3,
+    "axis": "length",
+    "level": 80,
+    "n": 529,
+    "mixed": 209,
+    "focus": 208,
+    "disagree": 277
+  },
+  {
+    "name": "V3-D",
+    "round": 3,
+    "axis": "origin",
+    "level": 1,
+    "n": 10934,
+    "mixed": 1966,
+    "focus": 1266,
+    "disagree": 2105
+  },
+  {
+    "name": "V3-D",
+    "round": 3,
+    "axis": "origin",
+    "level": 2,
+    "n": 10903,
+    "mixed": 1895,
+    "focus": 1305,
+    "disagree": 2101
+  },
+  {
+    "name": "V3-D",
+    "round": 3,
+    "axis": "origin",
+    "level": 3,
+    "n": 10931,
+    "mixed": 2025,
+    "focus": 1391,
+    "disagree": 2198
+  },
+  {
+    "name": "V0-E",
+    "round": 1,
+    "axis": "length",
+    "level": 3,
+    "n": 14344,
+    "mixed": 587,
+    "focus": 143,
+    "disagree": 759
+  },
+  {
+    "name": "V0-E",
+    "round": 1,
+    "axis": "length",
+    "level": 30,
+    "n": 4534,
+    "mixed": 1002,
+    "focus": 200,
+    "disagree": 451
+  },
+  {
+    "name": "V0-E",
+    "round": 1,
+    "axis": "length",
+    "level": 40,
+    "n": 4861,
+    "mixed": 1381,
+    "focus": 356,
+    "disagree": 704
+  },
+  {
+    "name": "V0-E",
+    "round": 1,
+    "axis": "length",
+    "level": 50,
+    "n": 4328,
+    "mixed": 1329,
+    "focus": 463,
+    "disagree": 888
+  },
+  {
+    "name": "V0-E",
+    "round": 1,
+    "axis": "length",
+    "level": 60,
+    "n": 2690,
+    "mixed": 896,
+    "focus": 390,
+    "disagree": 715
+  },
+  {
+    "name": "V0-E",
+    "round": 1,
+    "axis": "length",
+    "level": 70,
+    "n": 1351,
+    "mixed": 479,
+    "focus": 240,
+    "disagree": 426
+  },
+  {
+    "name": "V0-E",
+    "round": 1,
+    "axis": "length",
+    "level": 80,
+    "n": 660,
+    "mixed": 230,
+    "focus": 142,
+    "disagree": 233
+  },
+  {
+    "name": "V0-E",
+    "round": 1,
+    "axis": "origin",
+    "level": 1,
+    "n": 32768,
+    "mixed": 5904,
+    "focus": 1934,
+    "disagree": 4176
+  },
+  {
+    "name": "V1-E",
+    "round": 1,
+    "axis": "length",
+    "level": 3,
+    "n": 14344,
+    "mixed": 587,
+    "focus": 187,
+    "disagree": 803
+  },
+  {
+    "name": "V1-E",
+    "round": 1,
+    "axis": "length",
+    "level": 30,
+    "n": 4534,
+    "mixed": 1002,
+    "focus": 245,
+    "disagree": 496
+  },
+  {
+    "name": "V1-E",
+    "round": 1,
+    "axis": "length",
+    "level": 40,
+    "n": 4861,
+    "mixed": 1381,
+    "focus": 428,
+    "disagree": 776
+  },
+  {
+    "name": "V1-E",
+    "round": 1,
+    "axis": "length",
+    "level": 50,
+    "n": 4328,
+    "mixed": 1329,
+    "focus": 572,
+    "disagree": 997
+  },
+  {
+    "name": "V1-E",
+    "round": 1,
+    "axis": "length",
+    "level": 60,
+    "n": 2690,
+    "mixed": 896,
+    "focus": 506,
+    "disagree": 831
+  },
+  {
+    "name": "V1-E",
+    "round": 1,
+    "axis": "length",
+    "level": 70,
+    "n": 1351,
+    "mixed": 479,
+    "focus": 297,
+    "disagree": 483
+  },
+  {
+    "name": "V1-E",
+    "round": 1,
+    "axis": "length",
+    "level": 80,
+    "n": 660,
+    "mixed": 230,
+    "focus": 182,
+    "disagree": 273
+  },
+  {
+    "name": "V1-E",
+    "round": 1,
+    "axis": "origin",
+    "level": 1,
+    "n": 32768,
+    "mixed": 5904,
+    "focus": 2417,
+    "disagree": 4659
+  },
+  {
+    "name": "V2-E",
+    "round": 1,
+    "axis": "length",
+    "level": 3,
+    "n": 14344,
+    "mixed": 587,
+    "focus": 220,
+    "disagree": 836
+  },
+  {
+    "name": "V2-E",
+    "round": 1,
+    "axis": "length",
+    "level": 30,
+    "n": 4534,
+    "mixed": 1002,
+    "focus": 289,
+    "disagree": 540
+  },
+  {
+    "name": "V2-E",
+    "round": 1,
+    "axis": "length",
+    "level": 40,
+    "n": 4861,
+    "mixed": 1381,
+    "focus": 516,
+    "disagree": 864
+  },
+  {
+    "name": "V2-E",
+    "round": 1,
+    "axis": "length",
+    "level": 50,
+    "n": 4328,
+    "mixed": 1329,
+    "focus": 704,
+    "disagree": 1129
+  },
+  {
+    "name": "V2-E",
+    "round": 1,
+    "axis": "length",
+    "level": 60,
+    "n": 2690,
+    "mixed": 896,
+    "focus": 599,
+    "disagree": 924
+  },
+  {
+    "name": "V2-E",
+    "round": 1,
+    "axis": "length",
+    "level": 70,
+    "n": 1351,
+    "mixed": 479,
+    "focus": 352,
+    "disagree": 538
+  },
+  {
+    "name": "V2-E",
+    "round": 1,
+    "axis": "length",
+    "level": 80,
+    "n": 660,
+    "mixed": 230,
+    "focus": 221,
+    "disagree": 312
+  },
+  {
+    "name": "V2-E",
+    "round": 1,
+    "axis": "origin",
+    "level": 1,
+    "n": 32768,
+    "mixed": 5904,
+    "focus": 2901,
+    "disagree": 5143
+  },
+  {
+    "name": "V3-E",
+    "round": 1,
+    "axis": "length",
+    "level": 3,
+    "n": 14344,
+    "mixed": 587,
+    "focus": 298,
+    "disagree": 914
+  },
+  {
+    "name": "V3-E",
+    "round": 1,
+    "axis": "length",
+    "level": 30,
+    "n": 4534,
+    "mixed": 1002,
+    "focus": 398,
+    "disagree": 649
+  },
+  {
+    "name": "V3-E",
+    "round": 1,
+    "axis": "length",
+    "level": 40,
+    "n": 4861,
+    "mixed": 1381,
+    "focus": 723,
+    "disagree": 1071
+  },
+  {
+    "name": "V3-E",
+    "round": 1,
+    "axis": "length",
+    "level": 50,
+    "n": 4328,
+    "mixed": 1329,
+    "focus": 949,
+    "disagree": 1374
+  },
+  {
+    "name": "V3-E",
+    "round": 1,
+    "axis": "length",
+    "level": 60,
+    "n": 2690,
+    "mixed": 896,
+    "focus": 801,
+    "disagree": 1126
+  },
+  {
+    "name": "V3-E",
+    "round": 1,
+    "axis": "length",
+    "level": 70,
+    "n": 1351,
+    "mixed": 479,
+    "focus": 472,
+    "disagree": 658
+  },
+  {
+    "name": "V3-E",
+    "round": 1,
+    "axis": "length",
+    "level": 80,
+    "n": 660,
+    "mixed": 230,
+    "focus": 227,
+    "disagree": 318
+  },
+  {
+    "name": "V3-E",
+    "round": 1,
+    "axis": "origin",
+    "level": 1,
+    "n": 32768,
+    "mixed": 5904,
+    "focus": 3868,
+    "disagree": 6110
+  },
+  {
+    "name": "V0-E",
+    "round": 2,
+    "axis": "length",
+    "level": 3,
+    "n": 14397,
+    "mixed": 613,
+    "focus": 135,
+    "disagree": 761
+  },
+  {
+    "name": "V0-E",
+    "round": 2,
+    "axis": "length",
+    "level": 30,
+    "n": 4498,
+    "mixed": 963,
+    "focus": 186,
+    "disagree": 423
+  },
+  {
+    "name": "V0-E",
+    "round": 2,
+    "axis": "length",
+    "level": 40,
+    "n": 4754,
+    "mixed": 1331,
+    "focus": 346,
+    "disagree": 727
+  },
+  {
+    "name": "V0-E",
+    "round": 2,
+    "axis": "length",
+    "level": 50,
+    "n": 4135,
+    "mixed": 1237,
+    "focus": 402,
+    "disagree": 834
+  },
+  {
+    "name": "V0-E",
+    "round": 2,
+    "axis": "length",
+    "level": 60,
+    "n": 2799,
+    "mixed": 923,
+    "focus": 413,
+    "disagree": 746
+  },
+  {
+    "name": "V0-E",
+    "round": 2,
+    "axis": "length",
+    "level": 70,
+    "n": 1469,
+    "mixed": 518,
+    "focus": 254,
+    "disagree": 433
+  },
+  {
+    "name": "V0-E",
+    "round": 2,
+    "axis": "length",
+    "level": 80,
+    "n": 716,
+    "mixed": 265,
+    "focus": 161,
+    "disagree": 230
+  },
+  {
+    "name": "V0-E",
+    "round": 2,
+    "axis": "origin",
+    "level": 1,
+    "n": 16436,
+    "mixed": 2927,
+    "focus": 959,
+    "disagree": 2087
+  },
+  {
+    "name": "V0-E",
+    "round": 2,
+    "axis": "origin",
+    "level": 2,
+    "n": 16332,
+    "mixed": 2923,
+    "focus": 938,
+    "disagree": 2067
+  },
+  {
+    "name": "V1-E",
+    "round": 2,
+    "axis": "length",
+    "level": 3,
+    "n": 14397,
+    "mixed": 613,
+    "focus": 168,
+    "disagree": 794
+  },
+  {
+    "name": "V1-E",
+    "round": 2,
+    "axis": "length",
+    "level": 30,
+    "n": 4498,
+    "mixed": 963,
+    "focus": 235,
+    "disagree": 472
+  },
+  {
+    "name": "V1-E",
+    "round": 2,
+    "axis": "length",
+    "level": 40,
+    "n": 4754,
+    "mixed": 1331,
+    "focus": 436,
+    "disagree": 817
+  },
+  {
+    "name": "V1-E",
+    "round": 2,
+    "axis": "length",
+    "level": 50,
+    "n": 4135,
+    "mixed": 1237,
+    "focus": 517,
+    "disagree": 949
+  },
+  {
+    "name": "V1-E",
+    "round": 2,
+    "axis": "length",
+    "level": 60,
+    "n": 2799,
+    "mixed": 923,
+    "focus": 505,
+    "disagree": 838
+  },
+  {
+    "name": "V1-E",
+    "round": 2,
+    "axis": "length",
+    "level": 70,
+    "n": 1469,
+    "mixed": 518,
+    "focus": 312,
+    "disagree": 491
+  },
+  {
+    "name": "V1-E",
+    "round": 2,
+    "axis": "length",
+    "level": 80,
+    "n": 716,
+    "mixed": 265,
+    "focus": 198,
+    "disagree": 267
+  },
+  {
+    "name": "V1-E",
+    "round": 2,
+    "axis": "origin",
+    "level": 1,
+    "n": 16436,
+    "mixed": 2927,
+    "focus": 1200,
+    "disagree": 2328
+  },
+  {
+    "name": "V1-E",
+    "round": 2,
+    "axis": "origin",
+    "level": 2,
+    "n": 16332,
+    "mixed": 2923,
+    "focus": 1171,
+    "disagree": 2300
+  },
+  {
+    "name": "V2-E",
+    "round": 2,
+    "axis": "length",
+    "level": 3,
+    "n": 14397,
+    "mixed": 613,
+    "focus": 202,
+    "disagree": 828
+  },
+  {
+    "name": "V2-E",
+    "round": 2,
+    "axis": "length",
+    "level": 30,
+    "n": 4498,
+    "mixed": 963,
+    "focus": 287,
+    "disagree": 524
+  },
+  {
+    "name": "V2-E",
+    "round": 2,
+    "axis": "length",
+    "level": 40,
+    "n": 4754,
+    "mixed": 1331,
+    "focus": 509,
+    "disagree": 890
+  },
+  {
+    "name": "V2-E",
+    "round": 2,
+    "axis": "length",
+    "level": 50,
+    "n": 4135,
+    "mixed": 1237,
+    "focus": 631,
+    "disagree": 1063
+  },
+  {
+    "name": "V2-E",
+    "round": 2,
+    "axis": "length",
+    "level": 60,
+    "n": 2799,
+    "mixed": 923,
+    "focus": 600,
+    "disagree": 933
+  },
+  {
+    "name": "V2-E",
+    "round": 2,
+    "axis": "length",
+    "level": 70,
+    "n": 1469,
+    "mixed": 518,
+    "focus": 372,
+    "disagree": 551
+  },
+  {
+    "name": "V2-E",
+    "round": 2,
+    "axis": "length",
+    "level": 80,
+    "n": 716,
+    "mixed": 265,
+    "focus": 244,
+    "disagree": 313
+  },
+  {
+    "name": "V2-E",
+    "round": 2,
+    "axis": "origin",
+    "level": 1,
+    "n": 16436,
+    "mixed": 2927,
+    "focus": 1432,
+    "disagree": 2560
+  },
+  {
+    "name": "V2-E",
+    "round": 2,
+    "axis": "origin",
+    "level": 2,
+    "n": 16332,
+    "mixed": 2923,
+    "focus": 1413,
+    "disagree": 2542
+  },
+  {
+    "name": "V3-E",
+    "round": 2,
+    "axis": "length",
+    "level": 3,
+    "n": 14397,
+    "mixed": 613,
+    "focus": 263,
+    "disagree": 889
+  },
+  {
+    "name": "V3-E",
+    "round": 2,
+    "axis": "length",
+    "level": 30,
+    "n": 4498,
+    "mixed": 963,
+    "focus": 383,
+    "disagree": 620
+  },
+  {
+    "name": "V3-E",
+    "round": 2,
+    "axis": "length",
+    "level": 40,
+    "n": 4754,
+    "mixed": 1331,
+    "focus": 695,
+    "disagree": 1076
+  },
+  {
+    "name": "V3-E",
+    "round": 2,
+    "axis": "length",
+    "level": 50,
+    "n": 4135,
+    "mixed": 1237,
+    "focus": 862,
+    "disagree": 1294
+  },
+  {
+    "name": "V3-E",
+    "round": 2,
+    "axis": "length",
+    "level": 60,
+    "n": 2799,
+    "mixed": 923,
+    "focus": 818,
+    "disagree": 1151
+  },
+  {
+    "name": "V3-E",
+    "round": 2,
+    "axis": "length",
+    "level": 70,
+    "n": 1469,
+    "mixed": 518,
+    "focus": 510,
+    "disagree": 689
+  },
+  {
+    "name": "V3-E",
+    "round": 2,
+    "axis": "length",
+    "level": 80,
+    "n": 716,
+    "mixed": 265,
+    "focus": 263,
+    "disagree": 332
+  },
+  {
+    "name": "V3-E",
+    "round": 2,
+    "axis": "origin",
+    "level": 1,
+    "n": 16444,
+    "mixed": 2935,
+    "focus": 1942,
+    "disagree": 3070
+  },
+  {
+    "name": "V3-E",
+    "round": 2,
+    "axis": "origin",
+    "level": 2,
+    "n": 16324,
+    "mixed": 2915,
+    "focus": 1852,
+    "disagree": 2981
+  },
+  {
+    "name": "V0-E",
+    "round": 3,
+    "axis": "length",
+    "level": 3,
+    "n": 14389,
+    "mixed": 574,
+    "focus": 131,
+    "disagree": 759
+  },
+  {
+    "name": "V0-E",
+    "round": 3,
+    "axis": "length",
+    "level": 30,
+    "n": 4468,
+    "mixed": 949,
+    "focus": 205,
+    "disagree": 465
+  },
+  {
+    "name": "V0-E",
+    "round": 3,
+    "axis": "length",
+    "level": 40,
+    "n": 4633,
+    "mixed": 1306,
+    "focus": 352,
+    "disagree": 715
+  },
+  {
+    "name": "V0-E",
+    "round": 3,
+    "axis": "length",
+    "level": 50,
+    "n": 4146,
+    "mixed": 1280,
+    "focus": 401,
+    "disagree": 812
+  },
+  {
+    "name": "V0-E",
+    "round": 3,
+    "axis": "length",
+    "level": 60,
+    "n": 2831,
+    "mixed": 939,
+    "focus": 404,
+    "disagree": 701
+  },
+  {
+    "name": "V0-E",
+    "round": 3,
+    "axis": "length",
+    "level": 70,
+    "n": 1526,
+    "mixed": 537,
+    "focus": 291,
+    "disagree": 494
+  },
+  {
+    "name": "V0-E",
+    "round": 3,
+    "axis": "length",
+    "level": 80,
+    "n": 775,
+    "mixed": 282,
+    "focus": 158,
+    "disagree": 239
+  },
+  {
+    "name": "V0-E",
+    "round": 3,
+    "axis": "origin",
+    "level": 1,
+    "n": 10930,
+    "mixed": 1973,
+    "focus": 643,
+    "disagree": 1392
+  },
+  {
+    "name": "V0-E",
+    "round": 3,
+    "axis": "origin",
+    "level": 2,
+    "n": 10951,
+    "mixed": 1946,
+    "focus": 623,
+    "disagree": 1441
+  },
+  {
+    "name": "V0-E",
+    "round": 3,
+    "axis": "origin",
+    "level": 3,
+    "n": 10887,
+    "mixed": 1948,
+    "focus": 676,
+    "disagree": 1352
+  },
+  {
+    "name": "V1-E",
+    "round": 3,
+    "axis": "length",
+    "level": 3,
+    "n": 14389,
+    "mixed": 574,
+    "focus": 166,
+    "disagree": 794
+  },
+  {
+    "name": "V1-E",
+    "round": 3,
+    "axis": "length",
+    "level": 30,
+    "n": 4468,
+    "mixed": 949,
+    "focus": 251,
+    "disagree": 511
+  },
+  {
+    "name": "V1-E",
+    "round": 3,
+    "axis": "length",
+    "level": 40,
+    "n": 4633,
+    "mixed": 1306,
+    "focus": 447,
+    "disagree": 810
+  },
+  {
+    "name": "V1-E",
+    "round": 3,
+    "axis": "length",
+    "level": 50,
+    "n": 4146,
+    "mixed": 1280,
+    "focus": 493,
+    "disagree": 904
+  },
+  {
+    "name": "V1-E",
+    "round": 3,
+    "axis": "length",
+    "level": 60,
+    "n": 2831,
+    "mixed": 939,
+    "focus": 492,
+    "disagree": 789
+  },
+  {
+    "name": "V1-E",
+    "round": 3,
+    "axis": "length",
+    "level": 70,
+    "n": 1526,
+    "mixed": 537,
+    "focus": 366,
+    "disagree": 569
+  },
+  {
+    "name": "V1-E",
+    "round": 3,
+    "axis": "length",
+    "level": 80,
+    "n": 775,
+    "mixed": 282,
+    "focus": 212,
+    "disagree": 293
+  },
+  {
+    "name": "V1-E",
+    "round": 3,
+    "axis": "origin",
+    "level": 1,
+    "n": 10930,
+    "mixed": 1973,
+    "focus": 817,
+    "disagree": 1566
+  },
+  {
+    "name": "V1-E",
+    "round": 3,
+    "axis": "origin",
+    "level": 2,
+    "n": 10951,
+    "mixed": 1946,
+    "focus": 779,
+    "disagree": 1597
+  },
+  {
+    "name": "V1-E",
+    "round": 3,
+    "axis": "origin",
+    "level": 3,
+    "n": 10887,
+    "mixed": 1948,
+    "focus": 831,
+    "disagree": 1507
+  },
+  {
+    "name": "V2-E",
+    "round": 3,
+    "axis": "length",
+    "level": 3,
+    "n": 14389,
+    "mixed": 574,
+    "focus": 195,
+    "disagree": 823
+  },
+  {
+    "name": "V2-E",
+    "round": 3,
+    "axis": "length",
+    "level": 30,
+    "n": 4468,
+    "mixed": 949,
+    "focus": 296,
+    "disagree": 556
+  },
+  {
+    "name": "V2-E",
+    "round": 3,
+    "axis": "length",
+    "level": 40,
+    "n": 4633,
+    "mixed": 1306,
+    "focus": 531,
+    "disagree": 894
+  },
+  {
+    "name": "V2-E",
+    "round": 3,
+    "axis": "length",
+    "level": 50,
+    "n": 4146,
+    "mixed": 1280,
+    "focus": 607,
+    "disagree": 1018
+  },
+  {
+    "name": "V2-E",
+    "round": 3,
+    "axis": "length",
+    "level": 60,
+    "n": 2831,
+    "mixed": 939,
+    "focus": 590,
+    "disagree": 887
+  },
+  {
+    "name": "V2-E",
+    "round": 3,
+    "axis": "length",
+    "level": 70,
+    "n": 1526,
+    "mixed": 537,
+    "focus": 436,
+    "disagree": 639
+  },
+  {
+    "name": "V2-E",
+    "round": 3,
+    "axis": "length",
+    "level": 80,
+    "n": 775,
+    "mixed": 282,
+    "focus": 258,
+    "disagree": 339
+  },
+  {
+    "name": "V2-E",
+    "round": 3,
+    "axis": "origin",
+    "level": 1,
+    "n": 10930,
+    "mixed": 1973,
+    "focus": 991,
+    "disagree": 1740
+  },
+  {
+    "name": "V2-E",
+    "round": 3,
+    "axis": "origin",
+    "level": 2,
+    "n": 10951,
+    "mixed": 1946,
+    "focus": 952,
+    "disagree": 1770
+  },
+  {
+    "name": "V2-E",
+    "round": 3,
+    "axis": "origin",
+    "level": 3,
+    "n": 10887,
+    "mixed": 1948,
+    "focus": 970,
+    "disagree": 1646
+  },
+  {
+    "name": "V3-E",
+    "round": 3,
+    "axis": "length",
+    "level": 3,
+    "n": 14389,
+    "mixed": 574,
+    "focus": 276,
+    "disagree": 904
+  },
+  {
+    "name": "V3-E",
+    "round": 3,
+    "axis": "length",
+    "level": 30,
+    "n": 4468,
+    "mixed": 949,
+    "focus": 414,
+    "disagree": 674
+  },
+  {
+    "name": "V3-E",
+    "round": 3,
+    "axis": "length",
+    "level": 40,
+    "n": 4633,
+    "mixed": 1306,
+    "focus": 713,
+    "disagree": 1076
+  },
+  {
+    "name": "V3-E",
+    "round": 3,
+    "axis": "length",
+    "level": 50,
+    "n": 4146,
+    "mixed": 1280,
+    "focus": 850,
+    "disagree": 1261
+  },
+  {
+    "name": "V3-E",
+    "round": 3,
+    "axis": "length",
+    "level": 60,
+    "n": 2831,
+    "mixed": 939,
+    "focus": 823,
+    "disagree": 1120
+  },
+  {
+    "name": "V3-E",
+    "round": 3,
+    "axis": "length",
+    "level": 70,
+    "n": 1526,
+    "mixed": 537,
+    "focus": 528,
+    "disagree": 731
+  },
+  {
+    "name": "V3-E",
+    "round": 3,
+    "axis": "length",
+    "level": 80,
+    "n": 775,
+    "mixed": 282,
+    "focus": 280,
+    "disagree": 361
+  },
+  {
+    "name": "V3-E",
+    "round": 3,
+    "axis": "origin",
+    "level": 1,
+    "n": 10939,
+    "mixed": 1982,
+    "focus": 1308,
+    "disagree": 2057
+  },
+  {
+    "name": "V3-E",
+    "round": 3,
+    "axis": "origin",
+    "level": 2,
+    "n": 10957,
+    "mixed": 1952,
+    "focus": 1270,
+    "disagree": 2088
+  },
+  {
+    "name": "V3-E",
+    "round": 3,
+    "axis": "origin",
+    "level": 3,
+    "n": 10872,
+    "mixed": 1933,
+    "focus": 1306,
+    "disagree": 1982
+  }
+]

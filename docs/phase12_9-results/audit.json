@@ -1,0 +1,602 @@
+[
+  {
+    "name": "V0-A",
+    "round": 1,
+    "rows": 120150,
+    "max_row": 5,
+    "batches": 4096,
+    "target": 1949,
+    "matched": 0,
+    "verified": true
+  },
+  {
+    "name": "V1-A",
+    "round": 1,
+    "rows": 120150,
+    "max_row": 5,
+    "batches": 4096,
+    "target": 2436,
+    "matched": 487,
+    "verified": true
+  },
+  {
+    "name": "V2-A",
+    "round": 1,
+    "rows": 120150,
+    "max_row": 5,
+    "batches": 4096,
+    "target": 2924,
+    "matched": 975,
+    "verified": true
+  },
+  {
+    "name": "V3-A",
+    "round": 1,
+    "rows": 120150,
+    "max_row": 5,
+    "batches": 4096,
+    "target": 3898,
+    "matched": 1949,
+    "verified": true
+  },
+  {
+    "name": "V0-A",
+    "round": 2,
+    "rows": 149668,
+    "max_row": 5,
+    "batches": 4096,
+    "target": 2046,
+    "matched": 0,
+    "verified": true
+  },
+  {
+    "name": "V1-A",
+    "round": 2,
+    "rows": 149668,
+    "max_row": 5,
+    "batches": 4096,
+    "target": 2558,
+    "matched": 512,
+    "verified": true
+  },
+  {
+    "name": "V2-A",
+    "round": 2,
+    "rows": 149668,
+    "max_row": 5,
+    "batches": 4096,
+    "target": 3069,
+    "matched": 1023,
+    "verified": true
+  },
+  {
+    "name": "V3-A",
+    "round": 2,
+    "rows": 149668,
+    "max_row": 5,
+    "batches": 4096,
+    "target": 4092,
+    "matched": 2046,
+    "verified": true
+  },
+  {
+    "name": "V0-A",
+    "round": 3,
+    "rows": 179533,
+    "max_row": 5,
+    "batches": 4096,
+    "target": 2085,
+    "matched": 0,
+    "verified": true
+  },
+  {
+    "name": "V1-A",
+    "round": 3,
+    "rows": 179533,
+    "max_row": 5,
+    "batches": 4096,
+    "target": 2606,
+    "matched": 521,
+    "verified": true
+  },
+  {
+    "name": "V2-A",
+    "round": 3,
+    "rows": 179533,
+    "max_row": 5,
+    "batches": 4096,
+    "target": 3128,
+    "matched": 1043,
+    "verified": true
+  },
+  {
+    "name": "V3-A",
+    "round": 3,
+    "rows": 179533,
+    "max_row": 5,
+    "batches": 4096,
+    "target": 4170,
+    "matched": 2085,
+    "verified": true
+  },
+  {
+    "name": "V0-B",
+    "round": 1,
+    "rows": 119470,
+    "max_row": 5,
+    "batches": 4096,
+    "target": 1841,
+    "matched": 0,
+    "verified": true
+  },
+  {
+    "name": "V1-B",
+    "round": 1,
+    "rows": 119470,
+    "max_row": 5,
+    "batches": 4096,
+    "target": 2301,
+    "matched": 460,
+    "verified": true
+  },
+  {
+    "name": "V2-B",
+    "round": 1,
+    "rows": 119470,
+    "max_row": 5,
+    "batches": 4096,
+    "target": 2762,
+    "matched": 921,
+    "verified": true
+  },
+  {
+    "name": "V3-B",
+    "round": 1,
+    "rows": 119470,
+    "max_row": 5,
+    "batches": 4096,
+    "target": 3682,
+    "matched": 1841,
+    "verified": true
+  },
+  {
+    "name": "V0-B",
+    "round": 2,
+    "rows": 148857,
+    "max_row": 5,
+    "batches": 4096,
+    "target": 1929,
+    "matched": 0,
+    "verified": true
+  },
+  {
+    "name": "V1-B",
+    "round": 2,
+    "rows": 148857,
+    "max_row": 5,
+    "batches": 4096,
+    "target": 2411,
+    "matched": 482,
+    "verified": true
+  },
+  {
+    "name": "V2-B",
+    "round": 2,
+    "rows": 148857,
+    "max_row": 5,
+    "batches": 4096,
+    "target": 2893,
+    "matched": 964,
+    "verified": true
+  },
+  {
+    "name": "V3-B",
+    "round": 2,
+    "rows": 148857,
+    "max_row": 5,
+    "batches": 4096,
+    "target": 3858,
+    "matched": 1929,
+    "verified": true
+  },
+  {
+    "name": "V0-B",
+    "round": 3,
+    "rows": 178234,
+    "max_row": 5,
+    "batches": 4096,
+    "target": 1988,
+    "matched": 0,
+    "verified": true
+  },
+  {
+    "name": "V1-B",
+    "round": 3,
+    "rows": 178234,
+    "max_row": 5,
+    "batches": 4096,
+    "target": 2485,
+    "matched": 497,
+    "verified": true
+  },
+  {
+    "name": "V2-B",
+    "round": 3,
+    "rows": 178234,
+    "max_row": 5,
+    "batches": 4096,
+    "target": 2982,
+    "matched": 994,
+    "verified": true
+  },
+  {
+    "name": "V3-B",
+    "round": 3,
+    "rows": 178234,
+    "max_row": 5,
+    "batches": 4096,
+    "target": 3976,
+    "matched": 1988,
+    "verified": true
+  },
+  {
+    "name": "V0-C",
+    "round": 1,
+    "rows": 117646,
+    "max_row": 7,
+    "batches": 4096,
+    "target": 2140,
+    "matched": 0,
+    "verified": true
+  },
+  {
+    "name": "V1-C",
+    "round": 1,
+    "rows": 117646,
+    "max_row": 7,
+    "batches": 4096,
+    "target": 2675,
+    "matched": 535,
+    "verified": true
+  },
+  {
+    "name": "V2-C",
+    "round": 1,
+    "rows": 117646,
+    "max_row": 7,
+    "batches": 4096,
+    "target": 3210,
+    "matched": 1070,
+    "verified": true
+  },
+  {
+    "name": "V3-C",
+    "round": 1,
+    "rows": 117646,
+    "max_row": 7,
+    "batches": 4096,
+    "target": 4280,
+    "matched": 2140,
+    "verified": true
+  },
+  {
+    "name": "V0-C",
+    "round": 2,
+    "rows": 146919,
+    "max_row": 5,
+    "batches": 4096,
+    "target": 2274,
+    "matched": 0,
+    "verified": true
+  },
+  {
+    "name": "V1-C",
+    "round": 2,
+    "rows": 146919,
+    "max_row": 5,
+    "batches": 4096,
+    "target": 2843,
+    "matched": 569,
+    "verified": true
+  },
+  {
+    "name": "V2-C",
+    "round": 2,
+    "rows": 146919,
+    "max_row": 5,
+    "batches": 4096,
+    "target": 3411,
+    "matched": 1137,
+    "verified": true
+  },
+  {
+    "name": "V3-C",
+    "round": 2,
+    "rows": 146919,
+    "max_row": 5,
+    "batches": 4096,
+    "target": 4548,
+    "matched": 2274,
+    "verified": true
+  },
+  {
+    "name": "V0-C",
+    "round": 3,
+    "rows": 176294,
+    "max_row": 5,
+    "batches": 4096,
+    "target": 2234,
+    "matched": 0,
+    "verified": true
+  },
+  {
+    "name": "V1-C",
+    "round": 3,
+    "rows": 176294,
+    "max_row": 5,
+    "batches": 4096,
+    "target": 2793,
+    "matched": 559,
+    "verified": true
+  },
+  {
+    "name": "V2-C",
+    "round": 3,
+    "rows": 176294,
+    "max_row": 5,
+    "batches": 4096,
+    "target": 3351,
+    "matched": 1117,
+    "verified": true
+  },
+  {
+    "name": "V3-C",
+    "round": 3,
+    "rows": 176294,
+    "max_row": 5,
+    "batches": 4096,
+    "target": 4468,
+    "matched": 2234,
+    "verified": true
+  },
+  {
+    "name": "V0-D",
+    "round": 1,
+    "rows": 118087,
+    "max_row": 5,
+    "batches": 4096,
+    "target": 1882,
+    "matched": 0,
+    "verified": true
+  },
+  {
+    "name": "V1-D",
+    "round": 1,
+    "rows": 118087,
+    "max_row": 5,
+    "batches": 4096,
+    "target": 2353,
+    "matched": 471,
+    "verified": true
+  },
+  {
+    "name": "V2-D",
+    "round": 1,
+    "rows": 118087,
+    "max_row": 5,
+    "batches": 4096,
+    "target": 2823,
+    "matched": 941,
+    "verified": true
+  },
+  {
+    "name": "V3-D",
+    "round": 1,
+    "rows": 118087,
+    "max_row": 5,
+    "batches": 4096,
+    "target": 3764,
+    "matched": 1882,
+    "verified": true
+  },
+  {
+    "name": "V0-D",
+    "round": 2,
+    "rows": 147828,
+    "max_row": 5,
+    "batches": 4096,
+    "target": 1954,
+    "matched": 0,
+    "verified": true
+  },
+  {
+    "name": "V1-D",
+    "round": 2,
+    "rows": 147828,
+    "max_row": 5,
+    "batches": 4096,
+    "target": 2443,
+    "matched": 489,
+    "verified": true
+  },
+  {
+    "name": "V2-D",
+    "round": 2,
+    "rows": 147828,
+    "max_row": 5,
+    "batches": 4096,
+    "target": 2931,
+    "matched": 977,
+    "verified": true
+  },
+  {
+    "name": "V3-D",
+    "round": 2,
+    "rows": 147828,
+    "max_row": 5,
+    "batches": 4096,
+    "target": 3908,
+    "matched": 1954,
+    "verified": true
+  },
+  {
+    "name": "V0-D",
+    "round": 3,
+    "rows": 177211,
+    "max_row": 5,
+    "batches": 4096,
+    "target": 1981,
+    "matched": 0,
+    "verified": true
+  },
+  {
+    "name": "V1-D",
+    "round": 3,
+    "rows": 177211,
+    "max_row": 5,
+    "batches": 4096,
+    "target": 2476,
+    "matched": 495,
+    "verified": true
+  },
+  {
+    "name": "V2-D",
+    "round": 3,
+    "rows": 177211,
+    "max_row": 5,
+    "batches": 4096,
+    "target": 2971,
+    "matched": 990,
+    "verified": true
+  },
+  {
+    "name": "V3-D",
+    "round": 3,
+    "rows": 177211,
+    "max_row": 5,
+    "batches": 4096,
+    "target": 3962,
+    "matched": 1981,
+    "verified": true
+  },
+  {
+    "name": "V0-E",
+    "round": 1,
+    "rows": 118423,
+    "max_row": 5,
+    "batches": 4096,
+    "target": 1934,
+    "matched": 0,
+    "verified": true
+  },
+  {
+    "name": "V1-E",
+    "round": 1,
+    "rows": 118423,
+    "max_row": 5,
+    "batches": 4096,
+    "target": 2417,
+    "matched": 483,
+    "verified": true
+  },
+  {
+    "name": "V2-E",
+    "round": 1,
+    "rows": 118423,
+    "max_row": 5,
+    "batches": 4096,
+    "target": 2901,
+    "matched": 967,
+    "verified": true
+  },
+  {
+    "name": "V3-E",
+    "round": 1,
+    "rows": 118423,
+    "max_row": 5,
+    "batches": 4096,
+    "target": 3868,
+    "matched": 1934,
+    "verified": true
+  },
+  {
+    "name": "V0-E",
+    "round": 2,
+    "rows": 148052,
+    "max_row": 5,
+    "batches": 4096,
+    "target": 1897,
+    "matched": 0,
+    "verified": true
+  },
+  {
+    "name": "V1-E",
+    "round": 2,
+    "rows": 148052,
+    "max_row": 5,
+    "batches": 4096,
+    "target": 2371,
+    "matched": 474,
+    "verified": true
+  },
+  {
+    "name": "V2-E",
+    "round": 2,
+    "rows": 148052,
+    "max_row": 5,
+    "batches": 4096,
+    "target": 2845,
+    "matched": 948,
+    "verified": true
+  },
+  {
+    "name": "V3-E",
+    "round": 2,
+    "rows": 148052,
+    "max_row": 5,
+    "batches": 4096,
+    "target": 3794,
+    "matched": 1897,
+    "verified": true
+  },
+  {
+    "name": "V0-E",
+    "round": 3,
+    "rows": 177538,
+    "max_row": 5,
+    "batches": 4096,
+    "target": 1942,
+    "matched": 0,
+    "verified": true
+  },
+  {
+    "name": "V1-E",
+    "round": 3,
+    "rows": 177538,
+    "max_row": 5,
+    "batches": 4096,
+    "target": 2427,
+    "matched": 485,
+    "verified": true
+  },
+  {
+    "name": "V2-E",
+    "round": 3,
+    "rows": 177538,
+    "max_row": 5,
+    "batches": 4096,
+    "target": 2913,
+    "matched": 971,
+    "verified": true
+  },
+  {
+    "name": "V3-E",
+    "round": 3,
+    "rows": 177538,
+    "max_row": 5,
+    "batches": 4096,
+    "target": 3884,
+    "matched": 1942,
+    "verified": true
+  }
+]

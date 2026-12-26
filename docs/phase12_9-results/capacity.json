@@ -1,0 +1,137 @@
+[
+  {
+    "letter": "A",
+    "round": 1,
+    "base": 1949,
+    "available": 29775,
+    "eligible": 1779,
+    "matched_capacity": 3489,
+    "required": 1949
+  },
+  {
+    "letter": "A",
+    "round": 2,
+    "base": 2046,
+    "available": 59293,
+    "eligible": 3700,
+    "matched_capacity": 3593,
+    "required": 2046
+  },
+  {
+    "letter": "A",
+    "round": 3,
+    "base": 2085,
+    "available": 89158,
+    "eligible": 5543,
+    "matched_capacity": 3523,
+    "required": 2085
+  },
+  {
+    "letter": "B",
+    "round": 1,
+    "base": 1841,
+    "available": 29610,
+    "eligible": 1659,
+    "matched_capacity": 3624,
+    "required": 1841
+  },
+  {
+    "letter": "B",
+    "round": 2,
+    "base": 1929,
+    "available": 58997,
+    "eligible": 3518,
+    "matched_capacity": 3803,
+    "required": 1929
+  },
+  {
+    "letter": "B",
+    "round": 3,
+    "base": 1988,
+    "available": 88374,
+    "eligible": 5288,
+    "matched_capacity": 3963,
+    "required": 1988
+  },
+  {
+    "letter": "C",
+    "round": 1,
+    "base": 2140,
+    "available": 29121,
+    "eligible": 1912,
+    "matched_capacity": 4038,
+    "required": 2140
+  },
+  {
+    "letter": "C",
+    "round": 2,
+    "base": 2274,
+    "available": 58394,
+    "eligible": 3964,
+    "matched_capacity": 3999,
+    "required": 2274
+  },
+  {
+    "letter": "C",
+    "round": 3,
+    "base": 2234,
+    "available": 87769,
+    "eligible": 5824,
+    "matched_capacity": 3945,
+    "required": 2234
+  },
+  {
+    "letter": "D",
+    "round": 1,
+    "base": 1882,
+    "available": 29641,
+    "eligible": 1730,
+    "matched_capacity": 3786,
+    "required": 1882
+  },
+  {
+    "letter": "D",
+    "round": 2,
+    "base": 1954,
+    "available": 59382,
+    "eligible": 3482,
+    "matched_capacity": 3714,
+    "required": 1954
+  },
+  {
+    "letter": "D",
+    "round": 3,
+    "base": 1981,
+    "available": 88765,
+    "eligible": 5365,
+    "matched_capacity": 3860,
+    "required": 1981
+  },
+  {
+    "letter": "E",
+    "round": 1,
+    "base": 1934,
+    "available": 29557,
+    "eligible": 1737,
+    "matched_capacity": 3905,
+    "required": 1934
+  },
+  {
+    "letter": "E",
+    "round": 2,
+    "base": 1897,
+    "available": 59186,
+    "eligible": 3408,
+    "matched_capacity": 3893,
+    "required": 1897
+  },
+  {
+    "letter": "E",
+    "round": 3,
+    "base": 1942,
+    "available": 88672,
+    "eligible": 5206,
+    "matched_capacity": 3862,
+    "required": 1942
+  }
+]

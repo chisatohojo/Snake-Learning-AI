@@ -1,0 +1,65 @@
+[
+  {
+    "source": "K2",
+    "n": 21590,
+    "excluded": 469,
+    "clean": 21121,
+    "rows": "e2e08362f1caa72087ef0453d4625adb996d9b08db0841da64895e56c7134102",
+    "body": "5257a36dab84a45e0b5ec2f832c8c6208bc98e8544cfa66e602dd2131a5c467b",
+    "heldout": "cdc5904888c903b3bb7f0a17eb044f97f5944d750fc92ed5999d7b6d6229b972"
+  },
+  {
+    "source": "D2",
+    "n": 11346,
+    "excluded": 247,
+    "clean": 11099,
+    "rows": "dbedd99fa096cd3a57dd1977497cd3c238c83edb62e602a359119b0f6c9cf5c2",
+    "body": "783613fa4f49e405b7ac6dc22ffc8b253d5553e583c66b41ba17675aae0068ea",
+    "heldout": "6f208ecf62d36e955ea6a054a9f47fdbc80eefb68092540ae065ac2c4e80d12a"
+  },
+  {
+    "source": "B2",
+    "n": 12175,
+    "excluded": 1,
+    "clean": 12174,
+    "rows": "888d5251fe3566df020340d71361ec764eaf268963b4d781622c6d18a82cf8bb",
+    "body": "679f929835693e4f1a181973542d82f0410aab2d285624dc280ef8797d81efa0",
+    "heldout": "3feb598338cf6e6d6fda49d58d4c010f63cfe5105b6d2192265e52208bea7030"
+  },
+  {
+    "source": "L1",
+    "n": 21713,
+    "excluded": 278,
+    "clean": 21435,
+    "rows": "794f49f0140695b0624e168cbd02daabc7d12690fddc6873bd0be08f23182571",
+    "body": "3136d1293ea06ae6f9c26d97874a5bba2b5c429ca218506b0aadea1fb6d78013",
+    "heldout": "a5a3240c3684270877f51a94fb7119da1739789daddb42b07c0651f8f73d31e2"
+  },
+  {
+    "source": "original",
+    "n": 2700,
+    "excluded": 0,
+    "clean": 2700,
+    "rows": "a77e08c86dbc787997eb2b8db1b034acd9b92e4b6a416827877ec011457f1e29",
+    "body": "df981cfb57c24b753220ac733cda9736a67f7fe57632290bf7dc97ff93fd34ba",
+    "heldout": "68baa553832963da72bdf8f7c345b1d356238a1a3c9ba0c07e3d7b2465791aac"
+  },
+  {
+    "source": "wall",
+    "n": 1344,
+    "excluded": 0,
+    "clean": 1344,
+    "rows": "6abe625564c4e8f877afe1b1eca5a9eea99df6b56bbc3b40d5fcbb678fcb33c6",
+    "body": "50d6a498928edfd64315b9c22a751f6cc06342ae793f6a8f3664e781db3a94dc",
+    "heldout": "d49015a303e3fccca6957e9a27445c4762a954130ee0d79abb2ca361c2d6351c"
+  },
+  {
+    "source": "interior",
+    "n": 864,
+    "excluded": 0,
+    "clean": 864,
+    "rows": "e5c8c847b703ce6885e86828549c761ce808ea122a891705bda14f58a0474ef2",
+    "body": "b4cdf59c3f916d79e5622ff6014fbb6c20b258d494bb306a1ba3b03c3d0d3eb6",
+    "heldout": "821eb62fd7c75d025e6da260f7e66350edc66d630f627007e751f2e622472baf"
+  }
+]

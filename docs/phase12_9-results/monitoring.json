@@ -1,0 +1,146 @@
+[
+  {
+    "stage": "inventory",
+    "probes": 1983,
+    "seconds": 397.11,
+    "cpu_seconds": 0.5,
+    "min_free_mib": 7498.09,
+    "drop_mib": 921.92,
+    "exitcode": 0
+  },
+  {
+    "stage": "plan",
+    "probes": 892,
+    "seconds": 178.641,
+    "cpu_seconds": 0.25,
+    "min_free_mib": 7987.37,
+    "drop_mib": 975.09,
+    "exitcode": 0
+  },
+  {
+    "stage": "pilot",
+    "probes": 150,
+    "seconds": 30.047,
+    "cpu_seconds": 0.04688,
+    "min_free_mib": 5584.59,
+    "drop_mib": 1797.97,
+    "exitcode": 0
+  },
+  {
+    "stage": "study",
+    "probes": 4844,
+    "seconds": 970.094,
+    "cpu_seconds": 1.04688,
+    "min_free_mib": 6167.27,
+    "drop_mib": 2036.91,
+    "exitcode": 0
+  },
+  {
+    "stage": "verify",
+    "probes": 412,
+    "seconds": 82.515,
+    "cpu_seconds": 0.07812,
+    "min_free_mib": 6367.18,
+    "drop_mib": 2039.27,
+    "exitcode": 0
+  },
+  {
+    "stage": "evaluate",
+    "probes": 8090,
+    "seconds": 1620.109,
+    "cpu_seconds": 1.54688,
+    "min_free_mib": 7187.68,
+    "drop_mib": 1662.77,
+    "exitcode": 0
+  },
+  {
+    "stage": "recheck",
+    "probes": 10649,
+    "seconds": 2132.578,
+    "cpu_seconds": 2.48438,
+    "min_free_mib": 7261.27,
+    "drop_mib": 1723.68,
+    "exitcode": 0
+  },
+  {
+    "stage": "analyze",
+    "probes": 3712,
+    "seconds": 743.375,
+    "cpu_seconds": 0.76562,
+    "min_free_mib": 7994.09,
+    "drop_mib": 1091.08,
+    "exitcode": 0
+  },
+  {
+    "stage": "diagnostic",
+    "probes": 4328,
+    "seconds": 866.843,
+    "cpu_seconds": 1.0,
+    "min_free_mib": 6235.9,
+    "drop_mib": 1589.38,
+    "exitcode": 0
+  },
+  {
+    "stage": "correction",
+    "probes": 496,
+    "seconds": 99.329,
+    "cpu_seconds": 0.07812,
+    "min_free_mib": 6493.53,
+    "drop_mib": 1338.88,
+    "exitcode": 0
+  },
+  {
+    "stage": "contrast",
+    "probes": 777,
+    "seconds": 155.594,
+    "cpu_seconds": 0.17188,
+    "min_free_mib": 7566.66,
+    "drop_mib": 1497.12,
+    "exitcode": 0
+  },
+  {
+    "stage": "media",
+    "probes": 14,
+    "seconds": 2.812,
+    "cpu_seconds": 0.0,
+    "min_free_mib": 8309.25,
+    "drop_mib": 994.71,
+    "exitcode": 1
+  },
+  {
+    "stage": "media",
+    "probes": 31,
+    "seconds": 6.218,
+    "cpu_seconds": 0.0,
+    "min_free_mib": 8057.27,
+    "drop_mib": 1091.98,
+    "exitcode": 1
+  },
+  {
+    "stage": "media",
+    "probes": 3011,
+    "seconds": 603.0,
+    "cpu_seconds": 0.71875,
+    "min_free_mib": 7292.55,
+    "drop_mib": 1083.98,
+    "exitcode": 0
+  },
+  {
+    "stage": "qa",
+    "probes": 386,
+    "seconds": 77.313,
+    "cpu_seconds": 0.0625,
+    "min_free_mib": 5253.89,
+    "drop_mib": 2709.39,
+    "exitcode": 0
+  },
+  {
+    "stage": "inventory",
+    "probes": 1954,
+    "seconds": 391.296,
+    "cpu_seconds": 0.42188,
+    "min_free_mib": 8022.96,
+    "drop_mib": 1033.44,
+    "exitcode": 0
+  }
+]

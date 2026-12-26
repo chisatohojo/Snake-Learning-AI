@@ -1,0 +1,2 @@
+updates,seconds,update_ms,exact,rss_mib,available_mib,commit_mib,commit_free_mib,private_mib,vram_used_mib,peak_reserved_mib
+4096,19.094229799928144,4.661677197248082,True,1727.11328125,3074.5859375,25464.65234375,6501.45703125,2686.37890625,1447.5,642.0
