@@ -1,0 +1,152 @@
+[
+  {
+    "divergence": null,
+    "trial": "B",
+    "seed": 2000059,
+    "scores": [
+      48,
+      7,
+      64,
+      82
+    ],
+    "change": 75,
+    "wall": false,
+    "example": "W3 \u5bfe W1 \u6539\u5584",
+    "public": true
+  },
+  {
+    "divergence": null,
+    "trial": "C",
+    "seed": 2000007,
+    "scores": [
+      66,
+      93,
+      21,
+      21
+    ],
+    "change": -72,
+    "wall": false,
+    "example": "W3 \u5bfe W1 \u4f4e\u4e0b",
+    "public": true
+  },
+  {
+    "divergence": null,
+    "trial": "E",
+    "seed": 2000013,
+    "scores": [
+      118,
+      60,
+      76,
+      85
+    ],
+    "change": 25,
+    "wall": false,
+    "example": "\u56fa\u5b9a M0 \u6700\u9ad8\u70b9",
+    "public": true
+  },
+  {
+    "divergence": 259,
+    "trial": "B",
+    "seed": 2000088,
+    "scores": [
+      66,
+      52,
+      53,
+      75
+    ],
+    "change": 23,
+    "wall": false,
+    "example": "\u521d\u5206\u5c90259\u624b\u76ee W3\u9000\u8def\u7dad\u6301",
+    "public": true
+  },
+  {
+    "divergence": 375,
+    "trial": "B",
+    "seed": 2000029,
+    "scores": [
+      27,
+      62,
+      51,
+      61
+    ],
+    "change": -1,
+    "wall": false,
+    "example": "\u521d\u5206\u5c90375\u624b\u76ee W3\u9000\u8def\u7dad\u6301\u30fb\u5f97\u70b9\u4f4e\u4e0b",
+    "public": true
+  },
+  {
+    "divergence": null,
+    "trial": "A",
+    "seed": 2000005,
+    "scores": [
+      34,
+      74,
+      74,
+      72
+    ],
+    "change": -2,
+    "wall": false,
+    "example": "M2 \u5236\u8987",
+    "public": true
+  },
+  {
+    "divergence": null,
+    "trial": "B",
+    "seed": 2000003,
+    "scores": [
+      71,
+      51,
+      89,
+      51
+    ],
+    "change": 0,
+    "wall": false,
+    "example": "M2 \u5236\u8987",
+    "public": false
+  },
+  {
+    "divergence": null,
+    "trial": "C",
+    "seed": 2000000,
+    "scores": [
+      79,
+      69,
+      63,
+      52
+    ],
+    "change": -17,
+    "wall": false,
+    "example": "M2 \u5236\u8987",
+    "public": false
+  },
+  {
+    "divergence": null,
+    "trial": "D",
+    "seed": 2000001,
+    "scores": [
+      57,
+      57,
+      59,
+      83
+    ],
+    "change": 26,
+    "wall": false,
+    "example": "M2 \u5236\u8987",
+    "public": false
+  },
+  {
+    "divergence": null,
+    "trial": "E",
+    "seed": 2000001,
+    "scores": [
+      51,
+      57,
+      72,
+      57
+    ],
+    "change": 0,
+    "wall": false,
+    "example": "M2 \u5236\u8987",
+    "public": false
+  }
+]

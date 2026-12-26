@@ -1,0 +1,4 @@
+name,round,source,pool,n,unique_rows,boards,max_board,max_row,high,episodes,disagree,multiple,times_0,times_1,times_2,times_3,times_4,times_5,times_6,times_7,times_8,mixed,lost
+W2-A,1,J2,90375,32768,32768,32710,3,1,2469,3072,4716,32271,57607,32768,0,0,0,0,0,0,0,4955,1811
+W2-A,1,U2,89158,16384,16384,16372,2,1,2149,3065,2395,16156,72774,16384,0,0,0,0,0,0,0,2841,1011
+W2-A,1,current,29536,16384,16384,16374,2,1,1851,1024,2293,16167,13152,16384,0,0,0,0,0,0,0,2846,1009

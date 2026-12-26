@@ -1,0 +1,32 @@
+[
+  {
+    "group": "all",
+    "n": 1000,
+    "alive100": 1,
+    "points": -10
+  },
+  {
+    "group": "drop_keep",
+    "n": 58,
+    "alive100": 15,
+    "points": 41
+  },
+  {
+    "group": "keep_drop",
+    "n": 38,
+    "alive100": -15,
+    "points": -53
+  },
+  {
+    "group": "keep_keep",
+    "n": 3,
+    "alive100": 1,
+    "points": 2
+  },
+  {
+    "group": "same",
+    "n": 901,
+    "alive100": 0,
+    "points": 0
+  }
+]

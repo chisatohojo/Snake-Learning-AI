@@ -1,0 +1,11 @@
+[
+  {
+    "b2": 6245241,
+    "unique": 6244503,
+    "offline_unique": 536658,
+    "repeated_spatial": 1156,
+    "repeated_input": 738,
+    "different_action": 0,
+    "changed_plan": 0
+  }
+]

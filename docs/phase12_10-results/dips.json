@@ -1,0 +1,23 @@
+[
+  {
+    "stage": "study",
+    "observed": 1798296740.08,
+    "free_mib": 4012.82,
+    "alarm_mib": 4992.0,
+    "drop_mib": 1021.27
+  },
+  {
+    "stage": "frozen",
+    "observed": 1798299123.8,
+    "free_mib": 3962.29,
+    "alarm_mib": 5248.0,
+    "drop_mib": 1128.23
+  },
+  {
+    "stage": "frozen",
+    "observed": 1798299123.87,
+    "free_mib": 4000.23,
+    "alarm_mib": 5248.0,
+    "drop_mib": 1187.1
+  }
+]

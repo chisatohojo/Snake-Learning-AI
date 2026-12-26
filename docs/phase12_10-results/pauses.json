@@ -1,0 +1,387 @@
+[
+  {
+    "worker": "inventory",
+    "paused_at": 1798291379.569,
+    "free_mib": 7902.258,
+    "threshold_mib": 5632.0,
+    "after_exit_mib": 5846.5
+  },
+  {
+    "worker": "pilot",
+    "paused_at": 1798293901.055,
+    "free_mib": 7122.062,
+    "threshold_mib": 7132.0,
+    "after_exit_mib": 8831.7
+  },
+  {
+    "worker": "pilot",
+    "paused_at": 1798293930.34,
+    "free_mib": 7865.723,
+    "threshold_mib": 7132.0,
+    "after_exit_mib": 8906.5
+  },
+  {
+    "worker": "pilot",
+    "paused_at": 1798294013.656,
+    "free_mib": 7608.852,
+    "threshold_mib": 7132.0,
+    "after_exit_mib": 8686.5
+  },
+  {
+    "worker": "pilot",
+    "paused_at": 1798294036.996,
+    "free_mib": 6940.555,
+    "threshold_mib": 7132.0,
+    "after_exit_mib": 7933.4
+  },
+  {
+    "worker": "pilot",
+    "paused_at": 1798295984.678,
+    "free_mib": 6503.875,
+    "threshold_mib": 4864.0,
+    "after_exit_mib": 7534.2
+  },
+  {
+    "worker": "study",
+    "paused_at": 1798296077.442,
+    "free_mib": 5993.648,
+    "threshold_mib": 4608.0,
+    "after_exit_mib": 6586.3
+  },
+  {
+    "worker": "study",
+    "paused_at": 1798296194.988,
+    "free_mib": 5916.133,
+    "threshold_mib": 6058.0,
+    "after_exit_mib": 7857.6
+  },
+  {
+    "worker": "study",
+    "paused_at": 1798296278.755,
+    "free_mib": 5259.184,
+    "threshold_mib": 4608.0,
+    "after_exit_mib": 6897.5
+  },
+  {
+    "worker": "study",
+    "paused_at": 1798296313.406,
+    "free_mib": 6107.828,
+    "threshold_mib": 4608.0,
+    "after_exit_mib": 6791.2
+  },
+  {
+    "worker": "study",
+    "paused_at": 1798296385.848,
+    "free_mib": 6054.094,
+    "threshold_mib": 4608.0,
+    "after_exit_mib": 6852.6
+  },
+  {
+    "worker": "study",
+    "paused_at": 1798296674.092,
+    "free_mib": 5208.562,
+    "threshold_mib": 4608.0,
+    "after_exit_mib": 7825.1
+  },
+  {
+    "worker": "study",
+    "paused_at": 1798296705.612,
+    "free_mib": 5113.777,
+    "threshold_mib": 6058.0,
+    "after_exit_mib": 6486.2
+  },
+  {
+    "worker": "study",
+    "paused_at": 1798296740.492,
+    "free_mib": 5130.266,
+    "threshold_mib": 4608.0,
+    "after_exit_mib": 6787.0
+  },
+  {
+    "worker": "study",
+    "paused_at": 1798296804.136,
+    "free_mib": 4110.496,
+    "threshold_mib": 4608.0,
+    "after_exit_mib": 6466.3
+  },
+  {
+    "worker": "study",
+    "paused_at": 1798296997.015,
+    "free_mib": 4883.133,
+    "threshold_mib": 4608.0,
+    "after_exit_mib": 6839.2
+  },
+  {
+    "worker": "study",
+    "paused_at": 1798297327.313,
+    "free_mib": 5235.348,
+    "threshold_mib": 4608.0,
+    "after_exit_mib": 7977.7
+  },
+  {
+    "worker": "study",
+    "paused_at": 1798298154.972,
+    "free_mib": 5229.805,
+    "threshold_mib": 4864.0,
+    "after_exit_mib": 6933.7
+  },
+  {
+    "worker": "frozen",
+    "paused_at": 1798298694.965,
+    "free_mib": 4923.895,
+    "threshold_mib": 4608.0,
+    "after_exit_mib": 6624.4
+  },
+  {
+    "worker": "frozen",
+    "paused_at": 1798298710.355,
+    "free_mib": 5524.875,
+    "threshold_mib": 4864.0,
+    "after_exit_mib": 6478.6
+  },
+  {
+    "worker": "frozen",
+    "paused_at": 1798298775.135,
+    "free_mib": 5565.656,
+    "threshold_mib": 4864.0,
+    "after_exit_mib": 6500.9
+  },
+  {
+    "worker": "frozen",
+    "paused_at": 1798298844.367,
+    "free_mib": 5449.441,
+    "threshold_mib": 4864.0,
+    "after_exit_mib": 6434.1
+  },
+  {
+    "worker": "frozen",
+    "paused_at": 1798298879.052,
+    "free_mib": 5585.438,
+    "threshold_mib": 4864.0,
+    "after_exit_mib": 6527.0
+  },
+  {
+    "worker": "frozen",
+    "paused_at": 1798298895.718,
+    "free_mib": 5543.984,
+    "threshold_mib": 4864.0,
+    "after_exit_mib": 6490.1
+  },
+  {
+    "worker": "frozen",
+    "paused_at": 1798298942.414,
+    "free_mib": 5530.562,
+    "threshold_mib": 4864.0,
+    "after_exit_mib": 6506.8
+  },
+  {
+    "worker": "frozen",
+    "paused_at": 1798298959.088,
+    "free_mib": 5576.766,
+    "threshold_mib": 4864.0,
+    "after_exit_mib": 6522.2
+  },
+  {
+    "worker": "frozen",
+    "paused_at": 1798298986.156,
+    "free_mib": 4901.711,
+    "threshold_mib": 4608.0,
+    "after_exit_mib": 6630.0
+  },
+  {
+    "worker": "frozen",
+    "paused_at": 1798299001.017,
+    "free_mib": 6592.719,
+    "threshold_mib": 6448.0,
+    "after_exit_mib": 5454.8
+  },
+  {
+    "worker": "frozen",
+    "paused_at": 1798299108.01,
+    "free_mib": 4944.594,
+    "threshold_mib": 4608.0,
+    "after_exit_mib": 6484.0
+  },
+  {
+    "worker": "frozen",
+    "paused_at": 1798299124.002,
+    "free_mib": 5680.555,
+    "threshold_mib": 4864.0,
+    "after_exit_mib": 5593.0
+  },
+  {
+    "worker": "frozen",
+    "paused_at": 1798299323.675,
+    "free_mib": 4990.656,
+    "threshold_mib": 4608.0,
+    "after_exit_mib": 6609.8
+  },
+  {
+    "worker": "frozen",
+    "paused_at": 1798299399.701,
+    "free_mib": 5008.098,
+    "threshold_mib": 4608.0,
+    "after_exit_mib": 6572.2
+  },
+  {
+    "worker": "frozen",
+    "paused_at": 1798299418.123,
+    "free_mib": 5514.844,
+    "threshold_mib": 4864.0,
+    "after_exit_mib": 5350.2
+  },
+  {
+    "worker": "frozen",
+    "paused_at": 1798299445.19,
+    "free_mib": 6584.902,
+    "threshold_mib": 6448.0,
+    "after_exit_mib": 6028.3
+  },
+  {
+    "worker": "frozen",
+    "paused_at": 1798299525.673,
+    "free_mib": 5591.215,
+    "threshold_mib": 4608.0,
+    "after_exit_mib": 6468.0
+  },
+  {
+    "worker": "frozen",
+    "paused_at": 1798299540.881,
+    "free_mib": 5524.18,
+    "threshold_mib": 4864.0,
+    "after_exit_mib": 6451.2
+  },
+  {
+    "worker": "frozen",
+    "paused_at": 1798299556.073,
+    "free_mib": 5512.137,
+    "threshold_mib": 4864.0,
+    "after_exit_mib": 6440.3
+  },
+  {
+    "worker": "frozen",
+    "paused_at": 1798299577.331,
+    "free_mib": 5490.402,
+    "threshold_mib": 4864.0,
+    "after_exit_mib": 6425.6
+  },
+  {
+    "worker": "frozen",
+    "paused_at": 1798299801.132,
+    "free_mib": 4899.836,
+    "threshold_mib": 4608.0,
+    "after_exit_mib": 6648.8
+  },
+  {
+    "worker": "frozen",
+    "paused_at": 1798299917.727,
+    "free_mib": 4888.902,
+    "threshold_mib": 4608.0,
+    "after_exit_mib": 6684.4
+  },
+  {
+    "worker": "frozen",
+    "paused_at": 1798300110.27,
+    "free_mib": 4906.781,
+    "threshold_mib": 4608.0,
+    "after_exit_mib": 6707.4
+  },
+  {
+    "worker": "frozen",
+    "paused_at": 1798300166.588,
+    "free_mib": 4949.504,
+    "threshold_mib": 4608.0,
+    "after_exit_mib": 6704.4
+  },
+  {
+    "worker": "frozen",
+    "paused_at": 1798300249.531,
+    "free_mib": 4961.422,
+    "threshold_mib": 4608.0,
+    "after_exit_mib": 6697.2
+  },
+  {
+    "worker": "early",
+    "paused_at": 1798300549.334,
+    "free_mib": 5701.445,
+    "threshold_mib": 4608.0,
+    "after_exit_mib": 6658.9
+  },
+  {
+    "worker": "early",
+    "paused_at": 1798300658.117,
+    "free_mib": 4924.652,
+    "threshold_mib": 4608.0,
+    "after_exit_mib": 6738.0
+  },
+  {
+    "worker": "early",
+    "paused_at": 1798300769.601,
+    "free_mib": 4906.336,
+    "threshold_mib": 4608.0,
+    "after_exit_mib": 6726.3
+  },
+  {
+    "worker": "early",
+    "paused_at": 1798300883.337,
+    "free_mib": 4884.18,
+    "threshold_mib": 4608.0,
+    "after_exit_mib": 6727.8
+  },
+  {
+    "worker": "early",
+    "paused_at": 1798300990.273,
+    "free_mib": 4930.031,
+    "threshold_mib": 4608.0,
+    "after_exit_mib": 6619.2
+  },
+  {
+    "worker": "early",
+    "paused_at": 1798301007.404,
+    "free_mib": 5628.102,
+    "threshold_mib": 4608.0,
+    "after_exit_mib": 6533.8
+  },
+  {
+    "worker": "early",
+    "paused_at": 1798301118.506,
+    "free_mib": 4900.633,
+    "threshold_mib": 4608.0,
+    "after_exit_mib": 6703.3
+  },
+  {
+    "worker": "early",
+    "paused_at": 1798301225.925,
+    "free_mib": 4933.086,
+    "threshold_mib": 4608.0,
+    "after_exit_mib": 6795.1
+  },
+  {
+    "worker": "early",
+    "paused_at": 1798301341.636,
+    "free_mib": 4914.641,
+    "threshold_mib": 4608.0,
+    "after_exit_mib": 6728.8
+  },
+  {
+    "worker": "stream_test",
+    "paused_at": 1798307301.143,
+    "free_mib": 5936.477,
+    "threshold_mib": 4608.0,
+    "after_exit_mib": 6720.0
+  },
+  {
+    "worker": "stream_test",
+    "paused_at": 1798307324.629,
+    "free_mib": 5936.477,
+    "threshold_mib": 4608.0,
+    "after_exit_mib": 6712.0
+  },
+  {
+    "worker": "qa",
+    "paused_at": 1798314105.164,
+    "free_mib": 6388.34,
+    "threshold_mib": 5728.0,
+    "after_exit_mib": 7248.8
+  }
+]

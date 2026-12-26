@@ -1,0 +1,366 @@
+[
+  {
+    "stage": "inventory",
+    "waiting_at": 1798291379.5791476,
+    "resumed_at": 1798293104.218546,
+    "required_mib": 6500.0,
+    "free_mib": 9090.6953125
+  },
+  {
+    "stage": "pilot",
+    "waiting_at": 1798293901.0711722,
+    "resumed_at": 1798293913.1014261,
+    "required_mib": 8400.0,
+    "free_mib": 8879.3984375
+  },
+  {
+    "stage": "pilot",
+    "waiting_at": 1798293930.3517559,
+    "resumed_at": 1798293996.4169273,
+    "required_mib": 8400.0,
+    "free_mib": 8826.01953125
+  },
+  {
+    "stage": "pilot",
+    "waiting_at": 1798294013.6608324,
+    "resumed_at": 1798294025.6719654,
+    "required_mib": 8400.0,
+    "free_mib": 8615.98046875
+  },
+  {
+    "stage": "pilot",
+    "waiting_at": 1798295984.6867604,
+    "resumed_at": 1798295996.7009373,
+    "required_mib": 7324.0,
+    "free_mib": 7745.4921875
+  },
+  {
+    "stage": "study",
+    "waiting_at": 1798296077.4559236,
+    "resumed_at": 1798296143.5150328,
+    "required_mib": 7552.0,
+    "free_mib": 7908.05859375
+  },
+  {
+    "stage": "study",
+    "waiting_at": 1798296194.9964612,
+    "resumed_at": 1798296207.0055552,
+    "required_mib": 7552.0,
+    "free_mib": 7913.0625
+  },
+  {
+    "stage": "study",
+    "waiting_at": 1798296278.7580276,
+    "resumed_at": 1798296296.7779756,
+    "required_mib": 7552.0,
+    "free_mib": 7992.32421875
+  },
+  {
+    "stage": "study",
+    "waiting_at": 1798296313.4141898,
+    "resumed_at": 1798296331.4343383,
+    "required_mib": 7552.0,
+    "free_mib": 7993.58984375
+  },
+  {
+    "stage": "study",
+    "waiting_at": 1798296385.8568501,
+    "resumed_at": 1798296487.8871138,
+    "required_mib": 7552.0,
+    "free_mib": 7985.35546875
+  },
+  {
+    "stage": "study",
+    "waiting_at": 1798296674.0954647,
+    "resumed_at": 1798296698.104221,
+    "required_mib": 7552.0,
+    "free_mib": 7665.9921875
+  },
+  {
+    "stage": "study",
+    "waiting_at": 1798296705.6157677,
+    "resumed_at": 1798296723.620472,
+    "required_mib": 7552.0,
+    "free_mib": 7749.7265625
+  },
+  {
+    "stage": "study",
+    "waiting_at": 1798296740.4960692,
+    "resumed_at": 1798296788.5298276,
+    "required_mib": 7552.0,
+    "free_mib": 7836.21875
+  },
+  {
+    "stage": "study",
+    "waiting_at": 1798296804.1400912,
+    "resumed_at": 1798296938.6365368,
+    "required_mib": 7552.0,
+    "free_mib": 8091.765625
+  },
+  {
+    "stage": "study",
+    "waiting_at": 1798296997.020993,
+    "resumed_at": 1798297027.0379047,
+    "required_mib": 7552.0,
+    "free_mib": 8057.890625
+  },
+  {
+    "stage": "frozen",
+    "waiting_at": 1798298694.9693053,
+    "resumed_at": 1798298706.972701,
+    "required_mib": 6448.0,
+    "free_mib": 6468.8828125
+  },
+  {
+    "stage": "frozen",
+    "waiting_at": 1798298710.3589747,
+    "resumed_at": 1798298770.4111767,
+    "required_mib": 6448.0,
+    "free_mib": 6518.13671875
+  },
+  {
+    "stage": "frozen",
+    "waiting_at": 1798298775.1387908,
+    "resumed_at": 1798298841.1868887,
+    "required_mib": 6448.0,
+    "free_mib": 6494.87890625
+  },
+  {
+    "stage": "frozen",
+    "waiting_at": 1798298844.3770444,
+    "resumed_at": 1798298874.3999052,
+    "required_mib": 6448.0,
+    "free_mib": 6527.796875
+  },
+  {
+    "stage": "frozen",
+    "waiting_at": 1798298879.0557842,
+    "resumed_at": 1798298891.067669,
+    "required_mib": 6448.0,
+    "free_mib": 6452.74609375
+  },
+  {
+    "stage": "frozen",
+    "waiting_at": 1798298895.7277834,
+    "resumed_at": 1798298937.753981,
+    "required_mib": 6448.0,
+    "free_mib": 6500.59375
+  },
+  {
+    "stage": "frozen",
+    "waiting_at": 1798298942.427098,
+    "resumed_at": 1798298954.4342837,
+    "required_mib": 6448.0,
+    "free_mib": 6546.875
+  },
+  {
+    "stage": "frozen",
+    "waiting_at": 1798298959.0961392,
+    "resumed_at": 1798298971.1039658,
+    "required_mib": 6448.0,
+    "free_mib": 6580.17578125
+  },
+  {
+    "stage": "frozen",
+    "waiting_at": 1798298986.1603417,
+    "resumed_at": 1798298998.171524,
+    "required_mib": 6448.0,
+    "free_mib": 6592.71875
+  },
+  {
+    "stage": "frozen",
+    "waiting_at": 1798299001.0213115,
+    "resumed_at": 1798299091.0745785,
+    "required_mib": 6448.0,
+    "free_mib": 6655.95703125
+  },
+  {
+    "stage": "frozen",
+    "waiting_at": 1798299108.0141208,
+    "resumed_at": 1798299120.0199833,
+    "required_mib": 6448.0,
+    "free_mib": 6620.44140625
+  },
+  {
+    "stage": "frozen",
+    "waiting_at": 1798299124.0055976,
+    "resumed_at": 1798299232.0497372,
+    "required_mib": 6448.0,
+    "free_mib": 6647.23828125
+  },
+  {
+    "stage": "frozen",
+    "waiting_at": 1798299323.6826007,
+    "resumed_at": 1798299335.6897435,
+    "required_mib": 6448.0,
+    "free_mib": 6717.84765625
+  },
+  {
+    "stage": "frozen",
+    "waiting_at": 1798299399.704984,
+    "resumed_at": 1798299411.7089908,
+    "required_mib": 6448.0,
+    "free_mib": 6465.0703125
+  },
+  {
+    "stage": "frozen",
+    "waiting_at": 1798299418.1258054,
+    "resumed_at": 1798299442.1340578,
+    "required_mib": 6448.0,
+    "free_mib": 6584.90234375
+  },
+  {
+    "stage": "frozen",
+    "waiting_at": 1798299445.1934578,
+    "resumed_at": 1798299501.753384,
+    "required_mib": 6448.0,
+    "free_mib": 6572.26171875
+  },
+  {
+    "stage": "frozen",
+    "waiting_at": 1798299525.676534,
+    "resumed_at": 1798299537.6853423,
+    "required_mib": 6448.0,
+    "free_mib": 6524.640625
+  },
+  {
+    "stage": "frozen",
+    "waiting_at": 1798299540.8837554,
+    "resumed_at": 1798299552.888536,
+    "required_mib": 6448.0,
+    "free_mib": 6467.02734375
+  },
+  {
+    "stage": "frozen",
+    "waiting_at": 1798299556.0766795,
+    "resumed_at": 1798299574.0873935,
+    "required_mib": 6448.0,
+    "free_mib": 6492.3203125
+  },
+  {
+    "stage": "frozen",
+    "waiting_at": 1798299577.3353462,
+    "resumed_at": 1798299625.3609483,
+    "required_mib": 6448.0,
+    "free_mib": 6728.58984375
+  },
+  {
+    "stage": "frozen",
+    "waiting_at": 1798299801.1437354,
+    "resumed_at": 1798299813.15747,
+    "required_mib": 6448.0,
+    "free_mib": 6635.01171875
+  },
+  {
+    "stage": "frozen",
+    "waiting_at": 1798299917.735944,
+    "resumed_at": 1798299929.7425563,
+    "required_mib": 6448.0,
+    "free_mib": 6695.0625
+  },
+  {
+    "stage": "frozen",
+    "waiting_at": 1798300110.2726605,
+    "resumed_at": 1798300122.2873726,
+    "required_mib": 6448.0,
+    "free_mib": 6703.16015625
+  },
+  {
+    "stage": "frozen",
+    "waiting_at": 1798300166.5915127,
+    "resumed_at": 1798300178.6030881,
+    "required_mib": 6448.0,
+    "free_mib": 6744.73046875
+  },
+  {
+    "stage": "frozen",
+    "waiting_at": 1798300249.5400908,
+    "resumed_at": 1798300261.5491042,
+    "required_mib": 6448.0,
+    "free_mib": 6687.6953125
+  },
+  {
+    "stage": "early",
+    "waiting_at": 1798300549.3373106,
+    "resumed_at": 1798300561.3469815,
+    "required_mib": 6538.0,
+    "free_mib": 6647.3828125
+  },
+  {
+    "stage": "early",
+    "waiting_at": 1798300658.1256337,
+    "resumed_at": 1798300670.1342394,
+    "required_mib": 6538.0,
+    "free_mib": 6731.05078125
+  },
+  {
+    "stage": "early",
+    "waiting_at": 1798300769.6041114,
+    "resumed_at": 1798300781.619166,
+    "required_mib": 6538.0,
+    "free_mib": 6730.01171875
+  },
+  {
+    "stage": "early",
+    "waiting_at": 1798300883.3403308,
+    "resumed_at": 1798300895.3521135,
+    "required_mib": 6538.0,
+    "free_mib": 6712.51953125
+  },
+  {
+    "stage": "early",
+    "waiting_at": 1798300990.2812793,
+    "resumed_at": 1798301002.2877538,
+    "required_mib": 6538.0,
+    "free_mib": 6566.39453125
+  },
+  {
+    "stage": "early",
+    "waiting_at": 1798301007.4134955,
+    "resumed_at": 1798301025.426793,
+    "required_mib": 6538.0,
+    "free_mib": 6566.62890625
+  },
+  {
+    "stage": "early",
+    "waiting_at": 1798301118.510349,
+    "resumed_at": 1798301130.51759,
+    "required_mib": 6538.0,
+    "free_mib": 6727.55078125
+  },
+  {
+    "stage": "early",
+    "waiting_at": 1798301225.9288998,
+    "resumed_at": 1798301237.9419055,
+    "required_mib": 6538.0,
+    "free_mib": 6787.99609375
+  },
+  {
+    "stage": "early",
+    "waiting_at": 1798301341.639657,
+    "resumed_at": 1798301353.64751,
+    "required_mib": 6538.0,
+    "free_mib": 6750.62109375
+  },
+  {
+    "stage": "window",
+    "waiting_at": 1798307805.5334475,
+    "resumed_at": 1798308003.6693475,
+    "required_mib": 7288.0,
+    "free_mib": 7300.74609375
+  },
+  {
+    "stage": "window",
+    "waiting_at": 1798308115.8181322,
+    "resumed_at": 1798308133.829199,
+    "required_mib": 7032.0,
+    "free_mib": 7332.10546875
+  },
+  {
+    "stage": "qa",
+    "waiting_at": 1798314105.1726263,
+    "resumed_at": 1798314117.184115,
+    "required_mib": 6508.0,
+    "free_mib": 7279.17578125
+  }
+]

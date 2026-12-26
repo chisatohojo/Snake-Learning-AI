@@ -1,0 +1,362 @@
+[
+  {
+    "name": "W1-A",
+    "round": 1,
+    "rows": 179533,
+    "max_row": 5,
+    "batches": 4096,
+    "verified": true
+  },
+  {
+    "name": "W2-A",
+    "round": 1,
+    "rows": 209098,
+    "max_row": 5,
+    "batches": 4096,
+    "verified": true
+  },
+  {
+    "name": "W3-A",
+    "round": 1,
+    "rows": 209098,
+    "max_row": 5,
+    "batches": 4096,
+    "verified": true
+  },
+  {
+    "name": "W1-A",
+    "round": 2,
+    "rows": 179533,
+    "max_row": 5,
+    "batches": 4096,
+    "verified": true
+  },
+  {
+    "name": "W2-A",
+    "round": 2,
+    "rows": 238679,
+    "max_row": 5,
+    "batches": 4096,
+    "verified": true
+  },
+  {
+    "name": "W3-A",
+    "round": 2,
+    "rows": 239204,
+    "max_row": 5,
+    "batches": 4096,
+    "verified": true
+  },
+  {
+    "name": "W1-A",
+    "round": 3,
+    "rows": 179533,
+    "max_row": 5,
+    "batches": 4096,
+    "verified": true
+  },
+  {
+    "name": "W2-A",
+    "round": 3,
+    "rows": 268264,
+    "max_row": 5,
+    "batches": 4096,
+    "verified": true
+  },
+  {
+    "name": "W3-A",
+    "round": 3,
+    "rows": 269003,
+    "max_row": 5,
+    "batches": 4096,
+    "verified": true
+  },
+  {
+    "name": "W1-B",
+    "round": 1,
+    "rows": 178234,
+    "max_row": 5,
+    "batches": 4096,
+    "verified": true
+  },
+  {
+    "name": "W2-B",
+    "round": 1,
+    "rows": 207834,
+    "max_row": 5,
+    "batches": 4096,
+    "verified": true
+  },
+  {
+    "name": "W3-B",
+    "round": 1,
+    "rows": 207834,
+    "max_row": 5,
+    "batches": 4096,
+    "verified": true
+  },
+  {
+    "name": "W1-B",
+    "round": 2,
+    "rows": 178234,
+    "max_row": 5,
+    "batches": 4096,
+    "verified": true
+  },
+  {
+    "name": "W2-B",
+    "round": 2,
+    "rows": 237408,
+    "max_row": 5,
+    "batches": 4096,
+    "verified": true
+  },
+  {
+    "name": "W3-B",
+    "round": 2,
+    "rows": 237700,
+    "max_row": 5,
+    "batches": 4096,
+    "verified": true
+  },
+  {
+    "name": "W1-B",
+    "round": 3,
+    "rows": 178234,
+    "max_row": 6,
+    "batches": 4096,
+    "verified": true
+  },
+  {
+    "name": "W2-B",
+    "round": 3,
+    "rows": 267058,
+    "max_row": 6,
+    "batches": 4096,
+    "verified": true
+  },
+  {
+    "name": "W3-B",
+    "round": 3,
+    "rows": 267116,
+    "max_row": 6,
+    "batches": 4096,
+    "verified": true
+  },
+  {
+    "name": "W1-C",
+    "round": 1,
+    "rows": 176294,
+    "max_row": 5,
+    "batches": 4096,
+    "verified": true
+  },
+  {
+    "name": "W2-C",
+    "round": 1,
+    "rows": 205755,
+    "max_row": 5,
+    "batches": 4096,
+    "verified": true
+  },
+  {
+    "name": "W3-C",
+    "round": 1,
+    "rows": 205755,
+    "max_row": 5,
+    "batches": 4096,
+    "verified": true
+  },
+  {
+    "name": "W1-C",
+    "round": 2,
+    "rows": 176294,
+    "max_row": 5,
+    "batches": 4096,
+    "verified": true
+  },
+  {
+    "name": "W2-C",
+    "round": 2,
+    "rows": 235149,
+    "max_row": 5,
+    "batches": 4096,
+    "verified": true
+  },
+  {
+    "name": "W3-C",
+    "round": 2,
+    "rows": 235133,
+    "max_row": 5,
+    "batches": 4096,
+    "verified": true
+  },
+  {
+    "name": "W1-C",
+    "round": 3,
+    "rows": 176294,
+    "max_row": 5,
+    "batches": 4096,
+    "verified": true
+  },
+  {
+    "name": "W2-C",
+    "round": 3,
+    "rows": 264592,
+    "max_row": 5,
+    "batches": 4096,
+    "verified": true
+  },
+  {
+    "name": "W3-C",
+    "round": 3,
+    "rows": 264471,
+    "max_row": 5,
+    "batches": 4096,
+    "verified": true
+  },
+  {
+    "name": "W1-D",
+    "round": 1,
+    "rows": 177211,
+    "max_row": 5,
+    "batches": 4096,
+    "verified": true
+  },
+  {
+    "name": "W2-D",
+    "round": 1,
+    "rows": 207027,
+    "max_row": 5,
+    "batches": 4096,
+    "verified": true
+  },
+  {
+    "name": "W3-D",
+    "round": 1,
+    "rows": 207027,
+    "max_row": 5,
+    "batches": 4096,
+    "verified": true
+  },
+  {
+    "name": "W1-D",
+    "round": 2,
+    "rows": 177211,
+    "max_row": 5,
+    "batches": 4096,
+    "verified": true
+  },
+  {
+    "name": "W2-D",
+    "round": 2,
+    "rows": 236682,
+    "max_row": 5,
+    "batches": 4096,
+    "verified": true
+  },
+  {
+    "name": "W3-D",
+    "round": 2,
+    "rows": 236231,
+    "max_row": 5,
+    "batches": 4096,
+    "verified": true
+  },
+  {
+    "name": "W1-D",
+    "round": 3,
+    "rows": 177211,
+    "max_row": 5,
+    "batches": 4096,
+    "verified": true
+  },
+  {
+    "name": "W2-D",
+    "round": 3,
+    "rows": 266330,
+    "max_row": 5,
+    "batches": 4096,
+    "verified": true
+  },
+  {
+    "name": "W3-D",
+    "round": 3,
+    "rows": 265954,
+    "max_row": 5,
+    "batches": 4096,
+    "verified": true
+  },
+  {
+    "name": "W1-E",
+    "round": 1,
+    "rows": 177538,
+    "max_row": 5,
+    "batches": 4096,
+    "verified": true
+  },
+  {
+    "name": "W2-E",
+    "round": 1,
+    "rows": 207178,
+    "max_row": 5,
+    "batches": 4096,
+    "verified": true
+  },
+  {
+    "name": "W3-E",
+    "round": 1,
+    "rows": 207178,
+    "max_row": 5,
+    "batches": 4096,
+    "verified": true
+  },
+  {
+    "name": "W1-E",
+    "round": 2,
+    "rows": 177538,
+    "max_row": 5,
+    "batches": 4096,
+    "verified": true
+  },
+  {
+    "name": "W2-E",
+    "round": 2,
+    "rows": 236761,
+    "max_row": 5,
+    "batches": 4096,
+    "verified": true
+  },
+  {
+    "name": "W3-E",
+    "round": 2,
+    "rows": 236887,
+    "max_row": 5,
+    "batches": 4096,
+    "verified": true
+  },
+  {
+    "name": "W1-E",
+    "round": 3,
+    "rows": 177538,
+    "max_row": 5,
+    "batches": 4096,
+    "verified": true
+  },
+  {
+    "name": "W2-E",
+    "round": 3,
+    "rows": 266355,
+    "max_row": 5,
+    "batches": 4096,
+    "verified": true
+  },
+  {
+    "name": "W3-E",
+    "round": 3,
+    "rows": 266151,
+    "max_row": 5,
+    "batches": 4096,
+    "verified": true
+  }
+]

@@ -1,0 +1,6 @@
+group,n,alive100,points
+all,1000,1,-10
+drop_keep,58,15,41
+keep_drop,38,-15,-53
+keep_keep,3,1,2
+same,901,0,0
