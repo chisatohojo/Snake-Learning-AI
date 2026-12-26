@@ -1,0 +1,57 @@
+﻿<!doctype html>
+<html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>最初の一手を変更 | Phase 12.8</title>
+<style>
+body{margin:3vw auto;background:#f1f5f9;color:#132539;font:16px/1.6 system-ui;max-width:1220px;padding:0 16px}
+h1{margin:.4em 0;font-size:1.6rem}h2{font-size:1.12rem;margin:0}
+small,a{color:#08655f;font-weight:bold}button,select{border-radius:6px;padding:8px;font:inherit;max-width:100%}
+button{background:#154361;color:white;border:none;cursor:pointer}input{width:42%;vertical-align:middle;accent-color:#047871}
+main{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:12px}
+article{background:white;padding:16px;border-radius:12px}canvas{width:100%;display:block;margin:.8em 0}
+p{margin:10px 0}strong{color:#bf4f1a}footer{margin-top:1rem;color:#466074;font-size:14px}
+</style>
+<small>PHASE 12.8　／　固定環境 M0　　<a href="viewer.html">並列リプレイへ</a></small>
+<h1>最初の一手で、その後はどう変わるか</h1>
+<select aria-label="事例" id="choose"></select>
+<p id="intro"></p>
+<p><button id="play">再生</button> <button id="reset">初手</button> <input id="cursor" type="range" aria-label="手数" min="0" value="0"><output id="tick"></output></p>
+<main id="cards"></main>
+<footer>各フレームは行動直前。黄は頭、緑は身体、紫は尻尾、赤は餌。確率は介入前の生徒の出力。初手だけを指定し、以降は同じ生徒が自律行動します。表示中の退路は移動後の静的判定です。衝突や無餌終了で再生が先に止まった列は最終判断を表示します。</footer>
+<script type="application/json" id="data">__DATA__</script>
+<script>
+const $=id=>document.getElementById(id), data=JSON.parse($('data').textContent)
+const names=['直進','左折','右折'], ends={self_collision:'自己衝突',wall_collision:'壁に衝突',no_food_limit:'無餌終了',horizon:'100手生存',cleared:'完全制覇'}
+let timer, group
+data.forEach(([m,s,title],i)=>$('choose').add(new Option(m+'　'+s+'　'+title,i)))
+function draw(){
+ const n=+$('cursor').value
+ $('tick').value=(n+1)+' / '+(1+Number($('cursor').max))
+ group.forEach((x,i)=>{
+  const col=$('cards').children[i], z=x.frames[Math.min(n,x.duration-1)]
+  const ctx=col.querySelector('canvas').getContext('2d')
+  ctx.fillStyle='#172d42';ctx.fillRect(0,0,400,400)
+  function cell(v,c){ctx.fillStyle=c;ctx.fillRect(v%20*20+1,Math.floor(v/20)*20+1,18,18)}
+  z.b.forEach((v,j)=>cell(v,'hsl(165 52% '+(36+34*j/z.b.length)+'%)'))
+  cell(z.b[0],'#ffc952');cell(z.b.at(-1),'#b397ff');cell(z.f,'#ff5947')
+  col.querySelector('div').innerHTML='体長 '+z.b.length+'　'+names[z.a]+'　'+(!z.safe?'<strong>衝突</strong>':z.path?'退路あり':'<strong>退路なし</strong>')+'<br>'+z.p.map((a,j)=>names[j]+(100*a).toFixed(1)+'%').join('　')+(n>=x.duration?'　終了済み':'')
+ })
+}
+function stop(){clearInterval(timer);timer=null;$('play').textContent='再生'}
+function reset(){stop();$('cursor').value=0;draw()}
+function change(){
+ group=data[+$('choose').value][3]
+ const x=group[0]
+ $('intro').textContent='開始 '+(x.at+1)+'手目　体長 '+x.length+'　生徒 '+names[x.student]+'　教師 '+names[x.teacher]+'　生徒の確信度 '+(100*Math.max(...x.probabilities)).toFixed(2)+'%'
+ $('cards').innerHTML=group.map(v=>'<article><h2>'+names[v.action]+(v.action===v.student?' ・生徒':'')+(v.action===v.teacher?' ・教師':'')+'</h2>追加 +'+v.score+'点　'+v.duration+'手　'+(ends[v.end]||v.end)+'<canvas width="400" height="400"></canvas><div></div></article>').join('')
+ $('cursor').max=Math.max(...group.map(v=>v.duration))-1
+ reset()
+}
+$('choose').onchange=change;$('reset').onclick=reset;$('cursor').oninput=draw
+$('play').onclick=()=>{
+ if(timer)return stop()
+ if($('cursor').value===$('cursor').max)reset()
+ timer=setInterval(()=>{if($('cursor').value===$('cursor').max)return stop();$('cursor').stepUp();draw()},110)
+ $('play').textContent='停止'
+}
+change()
+</script></html>

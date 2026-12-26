@@ -1,0 +1,44 @@
+[
+  {
+    "batch": 256,
+    "forward_ms": 7.684770833293442,
+    "per_second": 33312.6394466973,
+    "logit_min": -9.657623291015625,
+    "logit_max": 11.181190490722656,
+    "rss_mib": 1827.1875,
+    "available_mib": 2662.80078125,
+    "commit_mib": 26177.4453125,
+    "commit_free_mib": 5788.6640625,
+    "private_mib": 2950.859375,
+    "vram_used_mib": 1565.5,
+    "peak_reserved_mib": 610.0
+  },
+  {
+    "batch": 512,
+    "forward_ms": 13.686831249894263,
+    "per_second": 37408.22040192506,
+    "logit_min": -10.284469604492188,
+    "logit_max": 16.170297622680664,
+    "rss_mib": 1827.64453125,
+    "available_mib": 2659.69921875,
+    "commit_mib": 26394.7734375,
+    "commit_free_mib": 5571.3359375,
+    "private_mib": 3173.7890625,
+    "vram_used_mib": 1787.5,
+    "peak_reserved_mib": 752.0
+  },
+  {
+    "batch": 1024,
+    "forward_ms": 26.99035000114236,
+    "per_second": 37939.48577757085,
+    "logit_min": -11.289325714111328,
+    "logit_max": 16.170297622680664,
+    "rss_mib": 1827.80859375,
+    "available_mib": 2648.39453125,
+    "commit_mib": 26841.75,
+    "commit_free_mib": 5124.359375,
+    "private_mib": 3610.7734375,
+    "vram_used_mib": 2223.5,
+    "peak_reserved_mib": 1188.0
+  }
+]

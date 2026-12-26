@@ -1,0 +1,128 @@
+[
+  {
+    "trial": "C",
+    "seed": 2000063,
+    "scores": [
+      94,
+      88,
+      5,
+      83
+    ],
+    "change": 78,
+    "wall": true,
+    "example": "U3 \u5bfe U2 \u6539\u5584\u30fb\u58c1\u885d\u7a81",
+    "public": true
+  },
+  {
+    "trial": "C",
+    "seed": 2000094,
+    "scores": [
+      65,
+      2,
+      89,
+      2
+    ],
+    "change": -87,
+    "wall": true,
+    "example": "U3 \u5bfe U2 \u4f4e\u4e0b",
+    "public": true
+  },
+  {
+    "trial": "C",
+    "seed": 2000057,
+    "scores": [
+      120,
+      39,
+      64,
+      46
+    ],
+    "change": -18,
+    "wall": false,
+    "example": "\u56fa\u5b9a M0 \u6700\u9ad8\u70b9",
+    "public": true
+  },
+  {
+    "trial": "C",
+    "seed": 2000062,
+    "scores": [
+      90,
+      76,
+      49,
+      103
+    ],
+    "change": 54,
+    "wall": false,
+    "example": "\u9000\u8def\u55aa\u5931\u3092\u9078\u629e\u30fb\u9000\u8def\u7dad\u6301\u6210\u529f",
+    "public": true
+  },
+  {
+    "trial": "A",
+    "seed": 2000000,
+    "scores": [
+      62,
+      8,
+      46,
+      53
+    ],
+    "change": 7,
+    "wall": false,
+    "example": "M2 \u5236\u8987",
+    "public": true
+  },
+  {
+    "trial": "B",
+    "seed": 2000003,
+    "scores": [
+      58,
+      39,
+      71,
+      56
+    ],
+    "change": -15,
+    "wall": false,
+    "example": "M2 \u5236\u8987",
+    "public": false
+  },
+  {
+    "trial": "C",
+    "seed": 2000000,
+    "scores": [
+      89,
+      31,
+      79,
+      9
+    ],
+    "change": -70,
+    "wall": true,
+    "example": "M2 \u5236\u8987",
+    "public": false
+  },
+  {
+    "trial": "D",
+    "seed": 2000004,
+    "scores": [
+      48,
+      59,
+      57,
+      74
+    ],
+    "change": 17,
+    "wall": false,
+    "example": "M2 \u5236\u8987",
+    "public": false
+  },
+  {
+    "trial": "E",
+    "seed": 2000000,
+    "scores": [
+      46,
+      51,
+      50,
+      68
+    ],
+    "change": 18,
+    "wall": false,
+    "example": "M2 \u5236\u8987",
+    "public": false
+  }
+]

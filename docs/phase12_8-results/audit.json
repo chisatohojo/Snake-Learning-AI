@@ -1,0 +1,407 @@
+[
+  {
+    "name": "U1-A",
+    "round": 1,
+    "rows": 90375,
+    "max_row": 5,
+    "batches": 4096,
+    "prefix": "321a5338c2f6b751728608cb1ef764f22dabd72ac5aca046ded9c16369fffea8",
+    "verified": true
+  },
+  {
+    "name": "U2-A",
+    "round": 1,
+    "rows": 120150,
+    "max_row": 5,
+    "batches": 4096,
+    "prefix": "321a5338c2f6b751728608cb1ef764f22dabd72ac5aca046ded9c16369fffea8",
+    "verified": true
+  },
+  {
+    "name": "U3-A",
+    "round": 1,
+    "rows": 120229,
+    "max_row": 5,
+    "batches": 4096,
+    "prefix": "321a5338c2f6b751728608cb1ef764f22dabd72ac5aca046ded9c16369fffea8",
+    "verified": true
+  },
+  {
+    "name": "U1-A",
+    "round": 2,
+    "rows": 90375,
+    "max_row": 5,
+    "batches": 4096,
+    "prefix": "7d463ee61f350e8ab00376dab730700e38af0dba9585ce423e455ccbf1af35b6",
+    "verified": true
+  },
+  {
+    "name": "U2-A",
+    "round": 2,
+    "rows": 149668,
+    "max_row": 5,
+    "batches": 4096,
+    "prefix": "7d463ee61f350e8ab00376dab730700e38af0dba9585ce423e455ccbf1af35b6",
+    "verified": true
+  },
+  {
+    "name": "U3-A",
+    "round": 2,
+    "rows": 150270,
+    "max_row": 5,
+    "batches": 4096,
+    "prefix": "7d463ee61f350e8ab00376dab730700e38af0dba9585ce423e455ccbf1af35b6",
+    "verified": true
+  },
+  {
+    "name": "U1-A",
+    "round": 3,
+    "rows": 90375,
+    "max_row": 5,
+    "batches": 4096,
+    "prefix": "10a777c84c56c2ba1bd1b016c6983255f04d403d1e20a7785c050b739fff77c0",
+    "verified": true
+  },
+  {
+    "name": "U2-A",
+    "round": 3,
+    "rows": 179533,
+    "max_row": 5,
+    "batches": 4096,
+    "prefix": "10a777c84c56c2ba1bd1b016c6983255f04d403d1e20a7785c050b739fff77c0",
+    "verified": true
+  },
+  {
+    "name": "U3-A",
+    "round": 3,
+    "rows": 180191,
+    "max_row": 5,
+    "batches": 4096,
+    "prefix": "10a777c84c56c2ba1bd1b016c6983255f04d403d1e20a7785c050b739fff77c0",
+    "verified": true
+  },
+  {
+    "name": "U1-B",
+    "round": 1,
+    "rows": 89860,
+    "max_row": 5,
+    "batches": 4096,
+    "prefix": "c7ef93156d8274ed5272e45f0336a3ba6a6d8fe94267d97d3425dad376d8c02c",
+    "verified": true
+  },
+  {
+    "name": "U2-B",
+    "round": 1,
+    "rows": 119470,
+    "max_row": 5,
+    "batches": 4096,
+    "prefix": "c7ef93156d8274ed5272e45f0336a3ba6a6d8fe94267d97d3425dad376d8c02c",
+    "verified": true
+  },
+  {
+    "name": "U3-B",
+    "round": 1,
+    "rows": 119572,
+    "max_row": 5,
+    "batches": 4096,
+    "prefix": "c7ef93156d8274ed5272e45f0336a3ba6a6d8fe94267d97d3425dad376d8c02c",
+    "verified": true
+  },
+  {
+    "name": "U1-B",
+    "round": 2,
+    "rows": 89860,
+    "max_row": 5,
+    "batches": 4096,
+    "prefix": "0db955db2db0e82c004d9b39880d588324dbc5ece72ae65b01add6f388112881",
+    "verified": true
+  },
+  {
+    "name": "U2-B",
+    "round": 2,
+    "rows": 148857,
+    "max_row": 5,
+    "batches": 4096,
+    "prefix": "0db955db2db0e82c004d9b39880d588324dbc5ece72ae65b01add6f388112881",
+    "verified": true
+  },
+  {
+    "name": "U3-B",
+    "round": 2,
+    "rows": 149044,
+    "max_row": 5,
+    "batches": 4096,
+    "prefix": "0db955db2db0e82c004d9b39880d588324dbc5ece72ae65b01add6f388112881",
+    "verified": true
+  },
+  {
+    "name": "U1-B",
+    "round": 3,
+    "rows": 89860,
+    "max_row": 5,
+    "batches": 4096,
+    "prefix": "146938ccd413939269c6953f6b49de0158d48cce29f31b0a6ec3e17591548448",
+    "verified": true
+  },
+  {
+    "name": "U2-B",
+    "round": 3,
+    "rows": 178234,
+    "max_row": 5,
+    "batches": 4096,
+    "prefix": "146938ccd413939269c6953f6b49de0158d48cce29f31b0a6ec3e17591548448",
+    "verified": true
+  },
+  {
+    "name": "U3-B",
+    "round": 3,
+    "rows": 178489,
+    "max_row": 5,
+    "batches": 4096,
+    "prefix": "146938ccd413939269c6953f6b49de0158d48cce29f31b0a6ec3e17591548448",
+    "verified": true
+  },
+  {
+    "name": "U1-C",
+    "round": 1,
+    "rows": 88525,
+    "max_row": 7,
+    "batches": 4096,
+    "prefix": "c674d69a7ed68f02e859affbfe2fb6aec241329a498be3d33cbb3338bd55827f",
+    "verified": true
+  },
+  {
+    "name": "U2-C",
+    "round": 1,
+    "rows": 117646,
+    "max_row": 7,
+    "batches": 4096,
+    "prefix": "c674d69a7ed68f02e859affbfe2fb6aec241329a498be3d33cbb3338bd55827f",
+    "verified": true
+  },
+  {
+    "name": "U3-C",
+    "round": 1,
+    "rows": 117806,
+    "max_row": 7,
+    "batches": 4096,
+    "prefix": "c674d69a7ed68f02e859affbfe2fb6aec241329a498be3d33cbb3338bd55827f",
+    "verified": true
+  },
+  {
+    "name": "U1-C",
+    "round": 2,
+    "rows": 88525,
+    "max_row": 5,
+    "batches": 4096,
+    "prefix": "e4324a20ca554dbe9666b267f8bc84d88658a10046b662d163345139d8df1421",
+    "verified": true
+  },
+  {
+    "name": "U2-C",
+    "round": 2,
+    "rows": 146919,
+    "max_row": 5,
+    "batches": 4096,
+    "prefix": "e4324a20ca554dbe9666b267f8bc84d88658a10046b662d163345139d8df1421",
+    "verified": true
+  },
+  {
+    "name": "U3-C",
+    "round": 2,
+    "rows": 147355,
+    "max_row": 5,
+    "batches": 4096,
+    "prefix": "e4324a20ca554dbe9666b267f8bc84d88658a10046b662d163345139d8df1421",
+    "verified": true
+  },
+  {
+    "name": "U1-C",
+    "round": 3,
+    "rows": 88525,
+    "max_row": 5,
+    "batches": 4096,
+    "prefix": "05fbb81fb3bbd70d98e1a872c25ff939e0bea0fc8e169171547e8b86879d9f95",
+    "verified": true
+  },
+  {
+    "name": "U2-C",
+    "round": 3,
+    "rows": 176294,
+    "max_row": 5,
+    "batches": 4096,
+    "prefix": "05fbb81fb3bbd70d98e1a872c25ff939e0bea0fc8e169171547e8b86879d9f95",
+    "verified": true
+  },
+  {
+    "name": "U3-C",
+    "round": 3,
+    "rows": 176917,
+    "max_row": 5,
+    "batches": 4096,
+    "prefix": "05fbb81fb3bbd70d98e1a872c25ff939e0bea0fc8e169171547e8b86879d9f95",
+    "verified": true
+  },
+  {
+    "name": "U1-D",
+    "round": 1,
+    "rows": 88446,
+    "max_row": 5,
+    "batches": 4096,
+    "prefix": "c7a5c1b76cc45c42541d518e17c432527a0f396bf590ab44b6ae1513a6fda8e6",
+    "verified": true
+  },
+  {
+    "name": "U2-D",
+    "round": 1,
+    "rows": 118087,
+    "max_row": 5,
+    "batches": 4096,
+    "prefix": "c7a5c1b76cc45c42541d518e17c432527a0f396bf590ab44b6ae1513a6fda8e6",
+    "verified": true
+  },
+  {
+    "name": "U3-D",
+    "round": 1,
+    "rows": 118198,
+    "max_row": 5,
+    "batches": 4096,
+    "prefix": "c7a5c1b76cc45c42541d518e17c432527a0f396bf590ab44b6ae1513a6fda8e6",
+    "verified": true
+  },
+  {
+    "name": "U1-D",
+    "round": 2,
+    "rows": 88446,
+    "max_row": 5,
+    "batches": 4096,
+    "prefix": "5d9b154040e3422b583653a0ba885454f66c5bb6ff8c0785f1d6a1c8a8b1dc7f",
+    "verified": true
+  },
+  {
+    "name": "U2-D",
+    "round": 2,
+    "rows": 147828,
+    "max_row": 5,
+    "batches": 4096,
+    "prefix": "5d9b154040e3422b583653a0ba885454f66c5bb6ff8c0785f1d6a1c8a8b1dc7f",
+    "verified": true
+  },
+  {
+    "name": "U3-D",
+    "round": 2,
+    "rows": 147884,
+    "max_row": 5,
+    "batches": 4096,
+    "prefix": "5d9b154040e3422b583653a0ba885454f66c5bb6ff8c0785f1d6a1c8a8b1dc7f",
+    "verified": true
+  },
+  {
+    "name": "U1-D",
+    "round": 3,
+    "rows": 88446,
+    "max_row": 5,
+    "batches": 4096,
+    "prefix": "27d80c0871f353475ab441bb755f259e809af80df387443ac4ab31adf0b0a704",
+    "verified": true
+  },
+  {
+    "name": "U2-D",
+    "round": 3,
+    "rows": 177211,
+    "max_row": 5,
+    "batches": 4096,
+    "prefix": "27d80c0871f353475ab441bb755f259e809af80df387443ac4ab31adf0b0a704",
+    "verified": true
+  },
+  {
+    "name": "U3-D",
+    "round": 3,
+    "rows": 177205,
+    "max_row": 5,
+    "batches": 4096,
+    "prefix": "27d80c0871f353475ab441bb755f259e809af80df387443ac4ab31adf0b0a704",
+    "verified": true
+  },
+  {
+    "name": "U1-E",
+    "round": 1,
+    "rows": 88866,
+    "max_row": 5,
+    "batches": 4096,
+    "prefix": "1c9d122c2d455184df0e1a97a6d981b3ee9e9d787297b45d00ff3f8e25dd9312",
+    "verified": true
+  },
+  {
+    "name": "U2-E",
+    "round": 1,
+    "rows": 118423,
+    "max_row": 5,
+    "batches": 4096,
+    "prefix": "1c9d122c2d455184df0e1a97a6d981b3ee9e9d787297b45d00ff3f8e25dd9312",
+    "verified": true
+  },
+  {
+    "name": "U3-E",
+    "round": 1,
+    "rows": 118518,
+    "max_row": 5,
+    "batches": 4096,
+    "prefix": "1c9d122c2d455184df0e1a97a6d981b3ee9e9d787297b45d00ff3f8e25dd9312",
+    "verified": true
+  },
+  {
+    "name": "U1-E",
+    "round": 2,
+    "rows": 88866,
+    "max_row": 5,
+    "batches": 4096,
+    "prefix": "732480e7472196af1aeb1a6f0846ca1a030a651c1d5c61ca19fbb9741be13ee5",
+    "verified": true
+  },
+  {
+    "name": "U2-E",
+    "round": 2,
+    "rows": 148052,
+    "max_row": 5,
+    "batches": 4096,
+    "prefix": "732480e7472196af1aeb1a6f0846ca1a030a651c1d5c61ca19fbb9741be13ee5",
+    "verified": true
+  },
+  {
+    "name": "U3-E",
+    "round": 2,
+    "rows": 148091,
+    "max_row": 5,
+    "batches": 4096,
+    "prefix": "732480e7472196af1aeb1a6f0846ca1a030a651c1d5c61ca19fbb9741be13ee5",
+    "verified": true
+  },
+  {
+    "name": "U1-E",
+    "round": 3,
+    "rows": 88866,
+    "max_row": 5,
+    "batches": 4096,
+    "prefix": "f4f5f803d7df570446eca384e80545d802cafba7124b6015d21639ee0260a3c1",
+    "verified": true
+  },
+  {
+    "name": "U2-E",
+    "round": 3,
+    "rows": 177538,
+    "max_row": 5,
+    "batches": 4096,
+    "prefix": "f4f5f803d7df570446eca384e80545d802cafba7124b6015d21639ee0260a3c1",
+    "verified": true
+  },
+  {
+    "name": "U3-E",
+    "round": 3,
+    "rows": 177808,
+    "max_row": 5,
+    "batches": 4096,
+    "prefix": "f4f5f803d7df570446eca384e80545d802cafba7124b6015d21639ee0260a3c1",
+    "verified": true
+  }
+]

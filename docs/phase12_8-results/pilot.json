@@ -1,0 +1,15 @@
+[
+  {
+    "steps": 1024,
+    "seconds": 3.91815859999042,
+    "update_ms": 5.101769010404193,
+    "loss": 0.051131632179021835,
+    "rss_mib": 1843.88671875,
+    "available_mib": 2604.5546875,
+    "commit_mib": 26144.97265625,
+    "commit_free_mib": 5821.13671875,
+    "private_mib": 2879.9453125,
+    "vram_used_mib": 1503.5,
+    "peak_reserved_mib": 1198.0
+  }
+]

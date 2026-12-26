@@ -1,0 +1,34 @@
+[
+  {
+    "method": "T0",
+    "expansion_queries": 0,
+    "valid": 0,
+    "mixed": 0,
+    "draws": 983040,
+    "disagreements": 134312
+  },
+  {
+    "method": "T1",
+    "expansion_queries": 91046,
+    "valid": 88980,
+    "mixed": 414,
+    "draws": 983040,
+    "disagreements": 115179
+  },
+  {
+    "method": "T2",
+    "expansion_queries": 92160,
+    "valid": 76425,
+    "mixed": 950,
+    "draws": 983040,
+    "disagreements": 130475
+  },
+  {
+    "method": "T3",
+    "expansion_queries": 90386,
+    "valid": 75172,
+    "mixed": 650,
+    "draws": 983040,
+    "disagreements": 144821
+  }
+]

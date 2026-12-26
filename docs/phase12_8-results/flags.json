@@ -1,0 +1,2402 @@
+[
+  {
+    "name": "U2-A",
+    "round": 1,
+    "flag": "A",
+    "draws": 5502,
+    "unique_rows": 4996,
+    "disagree": 2013
+  },
+  {
+    "name": "U2-A",
+    "round": 1,
+    "flag": "B",
+    "draws": 1949,
+    "unique_rows": 1779,
+    "disagree": 1949
+  },
+  {
+    "name": "U2-A",
+    "round": 1,
+    "flag": "C",
+    "draws": 3540,
+    "unique_rows": 3206,
+    "disagree": 51
+  },
+  {
+    "name": "U2-A",
+    "round": 1,
+    "flag": "D",
+    "draws": 984,
+    "unique_rows": 896,
+    "disagree": 984
+  },
+  {
+    "name": "U2-A",
+    "round": 1,
+    "flag": "E",
+    "draws": 946,
+    "unique_rows": 864,
+    "disagree": 946
+  },
+  {
+    "name": "U2-A",
+    "round": 1,
+    "flag": "F",
+    "draws": 2662,
+    "unique_rows": 2413,
+    "disagree": 966
+  },
+  {
+    "name": "U2-A",
+    "round": 1,
+    "flag": "G",
+    "draws": 1120,
+    "unique_rows": 1024,
+    "disagree": 1120
+  },
+  {
+    "name": "U2-A",
+    "round": 1,
+    "flag": "H",
+    "draws": 230,
+    "unique_rows": 206,
+    "disagree": 230
+  },
+  {
+    "name": "U2-A",
+    "round": 1,
+    "flag": "I",
+    "draws": 2301,
+    "unique_rows": 2091,
+    "disagree": 975
+  },
+  {
+    "name": "U2-A",
+    "round": 1,
+    "flag": "J",
+    "draws": 12,
+    "unique_rows": 11,
+    "disagree": 0
+  },
+  {
+    "name": "U2-A",
+    "round": 2,
+    "flag": "A",
+    "draws": 5703,
+    "unique_rows": 5703,
+    "disagree": 2110
+  },
+  {
+    "name": "U2-A",
+    "round": 2,
+    "flag": "B",
+    "draws": 2046,
+    "unique_rows": 2046,
+    "disagree": 2046
+  },
+  {
+    "name": "U2-A",
+    "round": 2,
+    "flag": "C",
+    "draws": 3648,
+    "unique_rows": 3648,
+    "disagree": 55
+  },
+  {
+    "name": "U2-A",
+    "round": 2,
+    "flag": "D",
+    "draws": 1005,
+    "unique_rows": 1005,
+    "disagree": 1005
+  },
+  {
+    "name": "U2-A",
+    "round": 2,
+    "flag": "E",
+    "draws": 1021,
+    "unique_rows": 1021,
+    "disagree": 1021
+  },
+  {
+    "name": "U2-A",
+    "round": 2,
+    "flag": "F",
+    "draws": 2683,
+    "unique_rows": 2683,
+    "disagree": 1005
+  },
+  {
+    "name": "U2-A",
+    "round": 2,
+    "flag": "G",
+    "draws": 1027,
+    "unique_rows": 1027,
+    "disagree": 1027
+  },
+  {
+    "name": "U2-A",
+    "round": 2,
+    "flag": "H",
+    "draws": 207,
+    "unique_rows": 207,
+    "disagree": 207
+  },
+  {
+    "name": "U2-A",
+    "round": 2,
+    "flag": "I",
+    "draws": 2252,
+    "unique_rows": 2252,
+    "disagree": 951
+  },
+  {
+    "name": "U2-A",
+    "round": 2,
+    "flag": "J",
+    "draws": 12,
+    "unique_rows": 12,
+    "disagree": 1
+  },
+  {
+    "name": "U2-A",
+    "round": 3,
+    "flag": "A",
+    "draws": 5669,
+    "unique_rows": 5669,
+    "disagree": 2146
+  },
+  {
+    "name": "U2-A",
+    "round": 3,
+    "flag": "B",
+    "draws": 2085,
+    "unique_rows": 2085,
+    "disagree": 2085
+  },
+  {
+    "name": "U2-A",
+    "round": 3,
+    "flag": "C",
+    "draws": 3572,
+    "unique_rows": 3572,
+    "disagree": 49
+  },
+  {
+    "name": "U2-A",
+    "round": 3,
+    "flag": "D",
+    "draws": 1022,
+    "unique_rows": 1022,
+    "disagree": 1022
+  },
+  {
+    "name": "U2-A",
+    "round": 3,
+    "flag": "E",
+    "draws": 1046,
+    "unique_rows": 1046,
+    "disagree": 1046
+  },
+  {
+    "name": "U2-A",
+    "round": 3,
+    "flag": "F",
+    "draws": 2599,
+    "unique_rows": 2599,
+    "disagree": 1030
+  },
+  {
+    "name": "U2-A",
+    "round": 3,
+    "flag": "G",
+    "draws": 926,
+    "unique_rows": 926,
+    "disagree": 926
+  },
+  {
+    "name": "U2-A",
+    "round": 3,
+    "flag": "H",
+    "draws": 208,
+    "unique_rows": 208,
+    "disagree": 208
+  },
+  {
+    "name": "U2-A",
+    "round": 3,
+    "flag": "I",
+    "draws": 2207,
+    "unique_rows": 2207,
+    "disagree": 971
+  },
+  {
+    "name": "U2-A",
+    "round": 3,
+    "flag": "J",
+    "draws": 9,
+    "unique_rows": 9,
+    "disagree": 0
+  },
+  {
+    "name": "U3-A",
+    "round": 1,
+    "flag": "A",
+    "draws": 8192,
+    "unique_rows": 8192,
+    "disagree": 1794
+  },
+  {
+    "name": "U3-A",
+    "round": 1,
+    "flag": "B",
+    "draws": 1684,
+    "unique_rows": 1684,
+    "disagree": 1684
+  },
+  {
+    "name": "U3-A",
+    "round": 1,
+    "flag": "C",
+    "draws": 6497,
+    "unique_rows": 6497,
+    "disagree": 99
+  },
+  {
+    "name": "U3-A",
+    "round": 1,
+    "flag": "D",
+    "draws": 828,
+    "unique_rows": 828,
+    "disagree": 828
+  },
+  {
+    "name": "U3-A",
+    "round": 1,
+    "flag": "E",
+    "draws": 816,
+    "unique_rows": 816,
+    "disagree": 816
+  },
+  {
+    "name": "U3-A",
+    "round": 1,
+    "flag": "F",
+    "draws": 4006,
+    "unique_rows": 4006,
+    "disagree": 840
+  },
+  {
+    "name": "U3-A",
+    "round": 1,
+    "flag": "G",
+    "draws": 954,
+    "unique_rows": 886,
+    "disagree": 954
+  },
+  {
+    "name": "U3-A",
+    "round": 1,
+    "flag": "H",
+    "draws": 234,
+    "unique_rows": 202,
+    "disagree": 234
+  },
+  {
+    "name": "U3-A",
+    "round": 1,
+    "flag": "I",
+    "draws": 2241,
+    "unique_rows": 2045,
+    "disagree": 880
+  },
+  {
+    "name": "U3-A",
+    "round": 1,
+    "flag": "J",
+    "draws": 13,
+    "unique_rows": 12,
+    "disagree": 0
+  },
+  {
+    "name": "U3-A",
+    "round": 2,
+    "flag": "A",
+    "draws": 8192,
+    "unique_rows": 8192,
+    "disagree": 1763
+  },
+  {
+    "name": "U3-A",
+    "round": 2,
+    "flag": "B",
+    "draws": 1659,
+    "unique_rows": 1659,
+    "disagree": 1659
+  },
+  {
+    "name": "U3-A",
+    "round": 2,
+    "flag": "C",
+    "draws": 6517,
+    "unique_rows": 6517,
+    "disagree": 88
+  },
+  {
+    "name": "U3-A",
+    "round": 2,
+    "flag": "D",
+    "draws": 838,
+    "unique_rows": 838,
+    "disagree": 838
+  },
+  {
+    "name": "U3-A",
+    "round": 2,
+    "flag": "E",
+    "draws": 784,
+    "unique_rows": 784,
+    "disagree": 784
+  },
+  {
+    "name": "U3-A",
+    "round": 2,
+    "flag": "F",
+    "draws": 3835,
+    "unique_rows": 3835,
+    "disagree": 802
+  },
+  {
+    "name": "U3-A",
+    "round": 2,
+    "flag": "G",
+    "draws": 1016,
+    "unique_rows": 1005,
+    "disagree": 1016
+  },
+  {
+    "name": "U3-A",
+    "round": 2,
+    "flag": "H",
+    "draws": 274,
+    "unique_rows": 270,
+    "disagree": 274
+  },
+  {
+    "name": "U3-A",
+    "round": 2,
+    "flag": "I",
+    "draws": 2459,
+    "unique_rows": 2445,
+    "disagree": 1006
+  },
+  {
+    "name": "U3-A",
+    "round": 2,
+    "flag": "J",
+    "draws": 22,
+    "unique_rows": 22,
+    "disagree": 1
+  },
+  {
+    "name": "U3-A",
+    "round": 3,
+    "flag": "A",
+    "draws": 8192,
+    "unique_rows": 8192,
+    "disagree": 1794
+  },
+  {
+    "name": "U3-A",
+    "round": 3,
+    "flag": "B",
+    "draws": 1705,
+    "unique_rows": 1705,
+    "disagree": 1705
+  },
+  {
+    "name": "U3-A",
+    "round": 3,
+    "flag": "C",
+    "draws": 6478,
+    "unique_rows": 6478,
+    "disagree": 80
+  },
+  {
+    "name": "U3-A",
+    "round": 3,
+    "flag": "D",
+    "draws": 852,
+    "unique_rows": 852,
+    "disagree": 852
+  },
+  {
+    "name": "U3-A",
+    "round": 3,
+    "flag": "E",
+    "draws": 821,
+    "unique_rows": 821,
+    "disagree": 821
+  },
+  {
+    "name": "U3-A",
+    "round": 3,
+    "flag": "F",
+    "draws": 3781,
+    "unique_rows": 3781,
+    "disagree": 814
+  },
+  {
+    "name": "U3-A",
+    "round": 3,
+    "flag": "G",
+    "draws": 933,
+    "unique_rows": 933,
+    "disagree": 933
+  },
+  {
+    "name": "U3-A",
+    "round": 3,
+    "flag": "H",
+    "draws": 250,
+    "unique_rows": 250,
+    "disagree": 250
+  },
+  {
+    "name": "U3-A",
+    "round": 3,
+    "flag": "I",
+    "draws": 2472,
+    "unique_rows": 2472,
+    "disagree": 1006
+  },
+  {
+    "name": "U3-A",
+    "round": 3,
+    "flag": "J",
+    "draws": 23,
+    "unique_rows": 23,
+    "disagree": 2
+  },
+  {
+    "name": "U2-B",
+    "round": 1,
+    "flag": "A",
+    "draws": 5512,
+    "unique_rows": 4955,
+    "disagree": 1888
+  },
+  {
+    "name": "U2-B",
+    "round": 1,
+    "flag": "B",
+    "draws": 1841,
+    "unique_rows": 1659,
+    "disagree": 1841
+  },
+  {
+    "name": "U2-B",
+    "round": 1,
+    "flag": "C",
+    "draws": 3656,
+    "unique_rows": 3285,
+    "disagree": 32
+  },
+  {
+    "name": "U2-B",
+    "round": 1,
+    "flag": "D",
+    "draws": 991,
+    "unique_rows": 893,
+    "disagree": 991
+  },
+  {
+    "name": "U2-B",
+    "round": 1,
+    "flag": "E",
+    "draws": 845,
+    "unique_rows": 761,
+    "disagree": 845
+  },
+  {
+    "name": "U2-B",
+    "round": 1,
+    "flag": "F",
+    "draws": 2750,
+    "unique_rows": 2478,
+    "disagree": 941
+  },
+  {
+    "name": "U2-B",
+    "round": 1,
+    "flag": "G",
+    "draws": 860,
+    "unique_rows": 776,
+    "disagree": 860
+  },
+  {
+    "name": "U2-B",
+    "round": 1,
+    "flag": "H",
+    "draws": 234,
+    "unique_rows": 204,
+    "disagree": 234
+  },
+  {
+    "name": "U2-B",
+    "round": 1,
+    "flag": "I",
+    "draws": 2220,
+    "unique_rows": 2012,
+    "disagree": 971
+  },
+  {
+    "name": "U2-B",
+    "round": 1,
+    "flag": "J",
+    "draws": 2,
+    "unique_rows": 2,
+    "disagree": 0
+  },
+  {
+    "name": "U2-B",
+    "round": 2,
+    "flag": "A",
+    "draws": 5781,
+    "unique_rows": 5781,
+    "disagree": 1978
+  },
+  {
+    "name": "U2-B",
+    "round": 2,
+    "flag": "B",
+    "draws": 1929,
+    "unique_rows": 1929,
+    "disagree": 1929
+  },
+  {
+    "name": "U2-B",
+    "round": 2,
+    "flag": "C",
+    "draws": 3834,
+    "unique_rows": 3834,
+    "disagree": 31
+  },
+  {
+    "name": "U2-B",
+    "round": 2,
+    "flag": "D",
+    "draws": 990,
+    "unique_rows": 990,
+    "disagree": 990
+  },
+  {
+    "name": "U2-B",
+    "round": 2,
+    "flag": "E",
+    "draws": 930,
+    "unique_rows": 930,
+    "disagree": 930
+  },
+  {
+    "name": "U2-B",
+    "round": 2,
+    "flag": "F",
+    "draws": 3004,
+    "unique_rows": 3004,
+    "disagree": 1026
+  },
+  {
+    "name": "U2-B",
+    "round": 2,
+    "flag": "G",
+    "draws": 863,
+    "unique_rows": 863,
+    "disagree": 863
+  },
+  {
+    "name": "U2-B",
+    "round": 2,
+    "flag": "H",
+    "draws": 170,
+    "unique_rows": 170,
+    "disagree": 170
+  },
+  {
+    "name": "U2-B",
+    "round": 2,
+    "flag": "I",
+    "draws": 2148,
+    "unique_rows": 2148,
+    "disagree": 882
+  },
+  {
+    "name": "U2-B",
+    "round": 2,
+    "flag": "J",
+    "draws": 39,
+    "unique_rows": 39,
+    "disagree": 2
+  },
+  {
+    "name": "U2-B",
+    "round": 3,
+    "flag": "A",
+    "draws": 5999,
+    "unique_rows": 5999,
+    "disagree": 2036
+  },
+  {
+    "name": "U2-B",
+    "round": 3,
+    "flag": "B",
+    "draws": 1988,
+    "unique_rows": 1988,
+    "disagree": 1988
+  },
+  {
+    "name": "U2-B",
+    "round": 3,
+    "flag": "C",
+    "draws": 4003,
+    "unique_rows": 4003,
+    "disagree": 40
+  },
+  {
+    "name": "U2-B",
+    "round": 3,
+    "flag": "D",
+    "draws": 1041,
+    "unique_rows": 1041,
+    "disagree": 1041
+  },
+  {
+    "name": "U2-B",
+    "round": 3,
+    "flag": "E",
+    "draws": 937,
+    "unique_rows": 937,
+    "disagree": 937
+  },
+  {
+    "name": "U2-B",
+    "round": 3,
+    "flag": "F",
+    "draws": 3050,
+    "unique_rows": 3050,
+    "disagree": 1020
+  },
+  {
+    "name": "U2-B",
+    "round": 3,
+    "flag": "G",
+    "draws": 927,
+    "unique_rows": 927,
+    "disagree": 927
+  },
+  {
+    "name": "U2-B",
+    "round": 3,
+    "flag": "H",
+    "draws": 144,
+    "unique_rows": 144,
+    "disagree": 144
+  },
+  {
+    "name": "U2-B",
+    "round": 3,
+    "flag": "I",
+    "draws": 2145,
+    "unique_rows": 2145,
+    "disagree": 898
+  },
+  {
+    "name": "U2-B",
+    "round": 3,
+    "flag": "J",
+    "draws": 41,
+    "unique_rows": 41,
+    "disagree": 4
+  },
+  {
+    "name": "U3-B",
+    "round": 1,
+    "flag": "A",
+    "draws": 8192,
+    "unique_rows": 8192,
+    "disagree": 1622
+  },
+  {
+    "name": "U3-B",
+    "round": 1,
+    "flag": "B",
+    "draws": 1563,
+    "unique_rows": 1563,
+    "disagree": 1563
+  },
+  {
+    "name": "U3-B",
+    "round": 1,
+    "flag": "C",
+    "draws": 6620,
+    "unique_rows": 6620,
+    "disagree": 50
+  },
+  {
+    "name": "U3-B",
+    "round": 1,
+    "flag": "D",
+    "draws": 820,
+    "unique_rows": 820,
+    "disagree": 820
+  },
+  {
+    "name": "U3-B",
+    "round": 1,
+    "flag": "E",
+    "draws": 726,
+    "unique_rows": 726,
+    "disagree": 726
+  },
+  {
+    "name": "U3-B",
+    "round": 1,
+    "flag": "F",
+    "draws": 4090,
+    "unique_rows": 4090,
+    "disagree": 806
+  },
+  {
+    "name": "U3-B",
+    "round": 1,
+    "flag": "G",
+    "draws": 727,
+    "unique_rows": 686,
+    "disagree": 727
+  },
+  {
+    "name": "U3-B",
+    "round": 1,
+    "flag": "H",
+    "draws": 231,
+    "unique_rows": 202,
+    "disagree": 231
+  },
+  {
+    "name": "U3-B",
+    "round": 1,
+    "flag": "I",
+    "draws": 2171,
+    "unique_rows": 1988,
+    "disagree": 884
+  },
+  {
+    "name": "U3-B",
+    "round": 1,
+    "flag": "J",
+    "draws": 2,
+    "unique_rows": 2,
+    "disagree": 0
+  },
+  {
+    "name": "U3-B",
+    "round": 2,
+    "flag": "A",
+    "draws": 8192,
+    "unique_rows": 8192,
+    "disagree": 1561
+  },
+  {
+    "name": "U3-B",
+    "round": 2,
+    "flag": "B",
+    "draws": 1488,
+    "unique_rows": 1488,
+    "disagree": 1488
+  },
+  {
+    "name": "U3-B",
+    "round": 2,
+    "flag": "C",
+    "draws": 6696,
+    "unique_rows": 6696,
+    "disagree": 65
+  },
+  {
+    "name": "U3-B",
+    "round": 2,
+    "flag": "D",
+    "draws": 776,
+    "unique_rows": 776,
+    "disagree": 776
+  },
+  {
+    "name": "U3-B",
+    "round": 2,
+    "flag": "E",
+    "draws": 692,
+    "unique_rows": 692,
+    "disagree": 692
+  },
+  {
+    "name": "U3-B",
+    "round": 2,
+    "flag": "F",
+    "draws": 4255,
+    "unique_rows": 4255,
+    "disagree": 767
+  },
+  {
+    "name": "U3-B",
+    "round": 2,
+    "flag": "G",
+    "draws": 842,
+    "unique_rows": 842,
+    "disagree": 842
+  },
+  {
+    "name": "U3-B",
+    "round": 2,
+    "flag": "H",
+    "draws": 204,
+    "unique_rows": 204,
+    "disagree": 204
+  },
+  {
+    "name": "U3-B",
+    "round": 2,
+    "flag": "I",
+    "draws": 2220,
+    "unique_rows": 2220,
+    "disagree": 823
+  },
+  {
+    "name": "U3-B",
+    "round": 2,
+    "flag": "J",
+    "draws": 28,
+    "unique_rows": 28,
+    "disagree": 1
+  },
+  {
+    "name": "U3-B",
+    "round": 3,
+    "flag": "A",
+    "draws": 8192,
+    "unique_rows": 8192,
+    "disagree": 1515
+  },
+  {
+    "name": "U3-B",
+    "round": 3,
+    "flag": "B",
+    "draws": 1434,
+    "unique_rows": 1434,
+    "disagree": 1434
+  },
+  {
+    "name": "U3-B",
+    "round": 3,
+    "flag": "C",
+    "draws": 6753,
+    "unique_rows": 6753,
+    "disagree": 76
+  },
+  {
+    "name": "U3-B",
+    "round": 3,
+    "flag": "D",
+    "draws": 737,
+    "unique_rows": 737,
+    "disagree": 737
+  },
+  {
+    "name": "U3-B",
+    "round": 3,
+    "flag": "E",
+    "draws": 675,
+    "unique_rows": 675,
+    "disagree": 675
+  },
+  {
+    "name": "U3-B",
+    "round": 3,
+    "flag": "F",
+    "draws": 4180,
+    "unique_rows": 4180,
+    "disagree": 688
+  },
+  {
+    "name": "U3-B",
+    "round": 3,
+    "flag": "G",
+    "draws": 870,
+    "unique_rows": 870,
+    "disagree": 870
+  },
+  {
+    "name": "U3-B",
+    "round": 3,
+    "flag": "H",
+    "draws": 176,
+    "unique_rows": 176,
+    "disagree": 176
+  },
+  {
+    "name": "U3-B",
+    "round": 3,
+    "flag": "I",
+    "draws": 2207,
+    "unique_rows": 2207,
+    "disagree": 854
+  },
+  {
+    "name": "U3-B",
+    "round": 3,
+    "flag": "J",
+    "draws": 36,
+    "unique_rows": 36,
+    "disagree": 1
+  },
+  {
+    "name": "U2-C",
+    "round": 1,
+    "flag": "A",
+    "draws": 6223,
+    "unique_rows": 5535,
+    "disagree": 2185
+  },
+  {
+    "name": "U2-C",
+    "round": 1,
+    "flag": "B",
+    "draws": 2140,
+    "unique_rows": 1912,
+    "disagree": 2140
+  },
+  {
+    "name": "U2-C",
+    "round": 1,
+    "flag": "C",
+    "draws": 4077,
+    "unique_rows": 3617,
+    "disagree": 39
+  },
+  {
+    "name": "U2-C",
+    "round": 1,
+    "flag": "D",
+    "draws": 1078,
+    "unique_rows": 962,
+    "disagree": 1078
+  },
+  {
+    "name": "U2-C",
+    "round": 1,
+    "flag": "E",
+    "draws": 1046,
+    "unique_rows": 935,
+    "disagree": 1046
+  },
+  {
+    "name": "U2-C",
+    "round": 1,
+    "flag": "F",
+    "draws": 3117,
+    "unique_rows": 2756,
+    "disagree": 1105
+  },
+  {
+    "name": "U2-C",
+    "round": 1,
+    "flag": "G",
+    "draws": 973,
+    "unique_rows": 879,
+    "disagree": 973
+  },
+  {
+    "name": "U2-C",
+    "round": 1,
+    "flag": "H",
+    "draws": 122,
+    "unique_rows": 106,
+    "disagree": 122
+  },
+  {
+    "name": "U2-C",
+    "round": 1,
+    "flag": "I",
+    "draws": 1925,
+    "unique_rows": 1716,
+    "disagree": 840
+  },
+  {
+    "name": "U2-C",
+    "round": 1,
+    "flag": "J",
+    "draws": 18,
+    "unique_rows": 16,
+    "disagree": 1
+  },
+  {
+    "name": "U2-C",
+    "round": 2,
+    "flag": "A",
+    "draws": 6319,
+    "unique_rows": 6319,
+    "disagree": 2320
+  },
+  {
+    "name": "U2-C",
+    "round": 2,
+    "flag": "B",
+    "draws": 2274,
+    "unique_rows": 2274,
+    "disagree": 2274
+  },
+  {
+    "name": "U2-C",
+    "round": 2,
+    "flag": "C",
+    "draws": 4036,
+    "unique_rows": 4036,
+    "disagree": 37
+  },
+  {
+    "name": "U2-C",
+    "round": 2,
+    "flag": "D",
+    "draws": 1078,
+    "unique_rows": 1078,
+    "disagree": 1078
+  },
+  {
+    "name": "U2-C",
+    "round": 2,
+    "flag": "E",
+    "draws": 1180,
+    "unique_rows": 1180,
+    "disagree": 1180
+  },
+  {
+    "name": "U2-C",
+    "round": 2,
+    "flag": "F",
+    "draws": 3201,
+    "unique_rows": 3201,
+    "disagree": 1198
+  },
+  {
+    "name": "U2-C",
+    "round": 2,
+    "flag": "G",
+    "draws": 945,
+    "unique_rows": 945,
+    "disagree": 945
+  },
+  {
+    "name": "U2-C",
+    "round": 2,
+    "flag": "H",
+    "draws": 131,
+    "unique_rows": 131,
+    "disagree": 131
+  },
+  {
+    "name": "U2-C",
+    "round": 2,
+    "flag": "I",
+    "draws": 2080,
+    "unique_rows": 2080,
+    "disagree": 911
+  },
+  {
+    "name": "U2-C",
+    "round": 2,
+    "flag": "J",
+    "draws": 23,
+    "unique_rows": 23,
+    "disagree": 2
+  },
+  {
+    "name": "U2-C",
+    "round": 3,
+    "flag": "A",
+    "draws": 6230,
+    "unique_rows": 6230,
+    "disagree": 2285
+  },
+  {
+    "name": "U2-C",
+    "round": 3,
+    "flag": "B",
+    "draws": 2234,
+    "unique_rows": 2234,
+    "disagree": 2234
+  },
+  {
+    "name": "U2-C",
+    "round": 3,
+    "flag": "C",
+    "draws": 3991,
+    "unique_rows": 3991,
+    "disagree": 46
+  },
+  {
+    "name": "U2-C",
+    "round": 3,
+    "flag": "D",
+    "draws": 1115,
+    "unique_rows": 1115,
+    "disagree": 1115
+  },
+  {
+    "name": "U2-C",
+    "round": 3,
+    "flag": "E",
+    "draws": 1100,
+    "unique_rows": 1100,
+    "disagree": 1100
+  },
+  {
+    "name": "U2-C",
+    "round": 3,
+    "flag": "F",
+    "draws": 3107,
+    "unique_rows": 3107,
+    "disagree": 1150
+  },
+  {
+    "name": "U2-C",
+    "round": 3,
+    "flag": "G",
+    "draws": 934,
+    "unique_rows": 934,
+    "disagree": 934
+  },
+  {
+    "name": "U2-C",
+    "round": 3,
+    "flag": "H",
+    "draws": 141,
+    "unique_rows": 141,
+    "disagree": 141
+  },
+  {
+    "name": "U2-C",
+    "round": 3,
+    "flag": "I",
+    "draws": 2133,
+    "unique_rows": 2133,
+    "disagree": 942
+  },
+  {
+    "name": "U2-C",
+    "round": 3,
+    "flag": "J",
+    "draws": 23,
+    "unique_rows": 23,
+    "disagree": 2
+  },
+  {
+    "name": "U3-C",
+    "round": 1,
+    "flag": "A",
+    "draws": 8192,
+    "unique_rows": 8192,
+    "disagree": 1592
+  },
+  {
+    "name": "U3-C",
+    "round": 1,
+    "flag": "B",
+    "draws": 1530,
+    "unique_rows": 1530,
+    "disagree": 1530
+  },
+  {
+    "name": "U3-C",
+    "round": 1,
+    "flag": "C",
+    "draws": 6656,
+    "unique_rows": 6656,
+    "disagree": 56
+  },
+  {
+    "name": "U3-C",
+    "round": 1,
+    "flag": "D",
+    "draws": 757,
+    "unique_rows": 757,
+    "disagree": 757
+  },
+  {
+    "name": "U3-C",
+    "round": 1,
+    "flag": "E",
+    "draws": 753,
+    "unique_rows": 753,
+    "disagree": 753
+  },
+  {
+    "name": "U3-C",
+    "round": 1,
+    "flag": "F",
+    "draws": 4094,
+    "unique_rows": 4094,
+    "disagree": 795
+  },
+  {
+    "name": "U3-C",
+    "round": 1,
+    "flag": "G",
+    "draws": 883,
+    "unique_rows": 717,
+    "disagree": 883
+  },
+  {
+    "name": "U3-C",
+    "round": 1,
+    "flag": "H",
+    "draws": 146,
+    "unique_rows": 106,
+    "disagree": 146
+  },
+  {
+    "name": "U3-C",
+    "round": 1,
+    "flag": "I",
+    "draws": 1993,
+    "unique_rows": 1611,
+    "disagree": 736
+  },
+  {
+    "name": "U3-C",
+    "round": 1,
+    "flag": "J",
+    "draws": 18,
+    "unique_rows": 16,
+    "disagree": 1
+  },
+  {
+    "name": "U3-C",
+    "round": 2,
+    "flag": "A",
+    "draws": 8192,
+    "unique_rows": 8192,
+    "disagree": 1586
+  },
+  {
+    "name": "U3-C",
+    "round": 2,
+    "flag": "B",
+    "draws": 1518,
+    "unique_rows": 1518,
+    "disagree": 1518
+  },
+  {
+    "name": "U3-C",
+    "round": 2,
+    "flag": "C",
+    "draws": 6664,
+    "unique_rows": 6664,
+    "disagree": 58
+  },
+  {
+    "name": "U3-C",
+    "round": 2,
+    "flag": "D",
+    "draws": 735,
+    "unique_rows": 735,
+    "disagree": 735
+  },
+  {
+    "name": "U3-C",
+    "round": 2,
+    "flag": "E",
+    "draws": 753,
+    "unique_rows": 753,
+    "disagree": 753
+  },
+  {
+    "name": "U3-C",
+    "round": 2,
+    "flag": "F",
+    "draws": 4131,
+    "unique_rows": 4131,
+    "disagree": 767
+  },
+  {
+    "name": "U3-C",
+    "round": 2,
+    "flag": "G",
+    "draws": 794,
+    "unique_rows": 794,
+    "disagree": 794
+  },
+  {
+    "name": "U3-C",
+    "round": 2,
+    "flag": "H",
+    "draws": 150,
+    "unique_rows": 150,
+    "disagree": 150
+  },
+  {
+    "name": "U3-C",
+    "round": 2,
+    "flag": "I",
+    "draws": 2098,
+    "unique_rows": 2098,
+    "disagree": 737
+  },
+  {
+    "name": "U3-C",
+    "round": 2,
+    "flag": "J",
+    "draws": 16,
+    "unique_rows": 16,
+    "disagree": 1
+  },
+  {
+    "name": "U3-C",
+    "round": 3,
+    "flag": "A",
+    "draws": 8192,
+    "unique_rows": 8192,
+    "disagree": 1612
+  },
+  {
+    "name": "U3-C",
+    "round": 3,
+    "flag": "B",
+    "draws": 1529,
+    "unique_rows": 1529,
+    "disagree": 1529
+  },
+  {
+    "name": "U3-C",
+    "round": 3,
+    "flag": "C",
+    "draws": 6651,
+    "unique_rows": 6651,
+    "disagree": 71
+  },
+  {
+    "name": "U3-C",
+    "round": 3,
+    "flag": "D",
+    "draws": 707,
+    "unique_rows": 707,
+    "disagree": 707
+  },
+  {
+    "name": "U3-C",
+    "round": 3,
+    "flag": "E",
+    "draws": 794,
+    "unique_rows": 794,
+    "disagree": 794
+  },
+  {
+    "name": "U3-C",
+    "round": 3,
+    "flag": "F",
+    "draws": 4021,
+    "unique_rows": 4021,
+    "disagree": 788
+  },
+  {
+    "name": "U3-C",
+    "round": 3,
+    "flag": "G",
+    "draws": 816,
+    "unique_rows": 816,
+    "disagree": 816
+  },
+  {
+    "name": "U3-C",
+    "round": 3,
+    "flag": "H",
+    "draws": 185,
+    "unique_rows": 185,
+    "disagree": 185
+  },
+  {
+    "name": "U3-C",
+    "round": 3,
+    "flag": "I",
+    "draws": 2022,
+    "unique_rows": 2022,
+    "disagree": 705
+  },
+  {
+    "name": "U3-C",
+    "round": 3,
+    "flag": "J",
+    "draws": 13,
+    "unique_rows": 13,
+    "disagree": 2
+  },
+  {
+    "name": "U2-D",
+    "round": 1,
+    "flag": "A",
+    "draws": 5710,
+    "unique_rows": 5204,
+    "disagree": 1924
+  },
+  {
+    "name": "U2-D",
+    "round": 1,
+    "flag": "B",
+    "draws": 1882,
+    "unique_rows": 1730,
+    "disagree": 1882
+  },
+  {
+    "name": "U2-D",
+    "round": 1,
+    "flag": "C",
+    "draws": 3823,
+    "unique_rows": 3469,
+    "disagree": 37
+  },
+  {
+    "name": "U2-D",
+    "round": 1,
+    "flag": "D",
+    "draws": 987,
+    "unique_rows": 905,
+    "disagree": 987
+  },
+  {
+    "name": "U2-D",
+    "round": 1,
+    "flag": "E",
+    "draws": 889,
+    "unique_rows": 819,
+    "disagree": 889
+  },
+  {
+    "name": "U2-D",
+    "round": 1,
+    "flag": "F",
+    "draws": 2656,
+    "unique_rows": 2422,
+    "disagree": 907
+  },
+  {
+    "name": "U2-D",
+    "round": 1,
+    "flag": "G",
+    "draws": 1105,
+    "unique_rows": 999,
+    "disagree": 1105
+  },
+  {
+    "name": "U2-D",
+    "round": 1,
+    "flag": "H",
+    "draws": 210,
+    "unique_rows": 189,
+    "disagree": 210
+  },
+  {
+    "name": "U2-D",
+    "round": 1,
+    "flag": "I",
+    "draws": 2253,
+    "unique_rows": 2046,
+    "disagree": 909
+  },
+  {
+    "name": "U2-D",
+    "round": 1,
+    "flag": "J",
+    "draws": 15,
+    "unique_rows": 13,
+    "disagree": 0
+  },
+  {
+    "name": "U2-D",
+    "round": 2,
+    "flag": "A",
+    "draws": 5711,
+    "unique_rows": 5711,
+    "disagree": 1997
+  },
+  {
+    "name": "U2-D",
+    "round": 2,
+    "flag": "B",
+    "draws": 1954,
+    "unique_rows": 1954,
+    "disagree": 1954
+  },
+  {
+    "name": "U2-D",
+    "round": 2,
+    "flag": "C",
+    "draws": 3751,
+    "unique_rows": 3751,
+    "disagree": 37
+  },
+  {
+    "name": "U2-D",
+    "round": 2,
+    "flag": "D",
+    "draws": 1016,
+    "unique_rows": 1016,
+    "disagree": 1016
+  },
+  {
+    "name": "U2-D",
+    "round": 2,
+    "flag": "E",
+    "draws": 929,
+    "unique_rows": 929,
+    "disagree": 929
+  },
+  {
+    "name": "U2-D",
+    "round": 2,
+    "flag": "F",
+    "draws": 2659,
+    "unique_rows": 2659,
+    "disagree": 965
+  },
+  {
+    "name": "U2-D",
+    "round": 2,
+    "flag": "G",
+    "draws": 926,
+    "unique_rows": 926,
+    "disagree": 926
+  },
+  {
+    "name": "U2-D",
+    "round": 2,
+    "flag": "H",
+    "draws": 204,
+    "unique_rows": 204,
+    "disagree": 204
+  },
+  {
+    "name": "U2-D",
+    "round": 2,
+    "flag": "I",
+    "draws": 2455,
+    "unique_rows": 2455,
+    "disagree": 1025
+  },
+  {
+    "name": "U2-D",
+    "round": 2,
+    "flag": "J",
+    "draws": 11,
+    "unique_rows": 11,
+    "disagree": 0
+  },
+  {
+    "name": "U2-D",
+    "round": 3,
+    "flag": "A",
+    "draws": 5886,
+    "unique_rows": 5886,
+    "disagree": 2026
+  },
+  {
+    "name": "U2-D",
+    "round": 3,
+    "flag": "B",
+    "draws": 1981,
+    "unique_rows": 1981,
+    "disagree": 1981
+  },
+  {
+    "name": "U2-D",
+    "round": 3,
+    "flag": "C",
+    "draws": 3897,
+    "unique_rows": 3897,
+    "disagree": 37
+  },
+  {
+    "name": "U2-D",
+    "round": 3,
+    "flag": "D",
+    "draws": 994,
+    "unique_rows": 994,
+    "disagree": 994
+  },
+  {
+    "name": "U2-D",
+    "round": 3,
+    "flag": "E",
+    "draws": 974,
+    "unique_rows": 974,
+    "disagree": 974
+  },
+  {
+    "name": "U2-D",
+    "round": 3,
+    "flag": "F",
+    "draws": 2716,
+    "unique_rows": 2716,
+    "disagree": 989
+  },
+  {
+    "name": "U2-D",
+    "round": 3,
+    "flag": "G",
+    "draws": 902,
+    "unique_rows": 902,
+    "disagree": 902
+  },
+  {
+    "name": "U2-D",
+    "round": 3,
+    "flag": "H",
+    "draws": 183,
+    "unique_rows": 183,
+    "disagree": 183
+  },
+  {
+    "name": "U2-D",
+    "round": 3,
+    "flag": "I",
+    "draws": 2305,
+    "unique_rows": 2305,
+    "disagree": 963
+  },
+  {
+    "name": "U2-D",
+    "round": 3,
+    "flag": "J",
+    "draws": 16,
+    "unique_rows": 16,
+    "disagree": 0
+  },
+  {
+    "name": "U3-D",
+    "round": 1,
+    "flag": "A",
+    "draws": 8192,
+    "unique_rows": 8192,
+    "disagree": 1496
+  },
+  {
+    "name": "U3-D",
+    "round": 1,
+    "flag": "B",
+    "draws": 1426,
+    "unique_rows": 1426,
+    "disagree": 1426
+  },
+  {
+    "name": "U3-D",
+    "round": 1,
+    "flag": "C",
+    "draws": 6763,
+    "unique_rows": 6763,
+    "disagree": 67
+  },
+  {
+    "name": "U3-D",
+    "round": 1,
+    "flag": "D",
+    "draws": 741,
+    "unique_rows": 741,
+    "disagree": 741
+  },
+  {
+    "name": "U3-D",
+    "round": 1,
+    "flag": "E",
+    "draws": 671,
+    "unique_rows": 671,
+    "disagree": 671
+  },
+  {
+    "name": "U3-D",
+    "round": 1,
+    "flag": "F",
+    "draws": 3808,
+    "unique_rows": 3808,
+    "disagree": 693
+  },
+  {
+    "name": "U3-D",
+    "round": 1,
+    "flag": "G",
+    "draws": 946,
+    "unique_rows": 812,
+    "disagree": 946
+  },
+  {
+    "name": "U3-D",
+    "round": 1,
+    "flag": "H",
+    "draws": 230,
+    "unique_rows": 187,
+    "disagree": 230
+  },
+  {
+    "name": "U3-D",
+    "round": 1,
+    "flag": "I",
+    "draws": 2295,
+    "unique_rows": 1946,
+    "disagree": 799
+  },
+  {
+    "name": "U3-D",
+    "round": 1,
+    "flag": "J",
+    "draws": 14,
+    "unique_rows": 13,
+    "disagree": 0
+  },
+  {
+    "name": "U3-D",
+    "round": 2,
+    "flag": "A",
+    "draws": 8192,
+    "unique_rows": 8192,
+    "disagree": 1484
+  },
+  {
+    "name": "U3-D",
+    "round": 2,
+    "flag": "B",
+    "draws": 1409,
+    "unique_rows": 1409,
+    "disagree": 1409
+  },
+  {
+    "name": "U3-D",
+    "round": 2,
+    "flag": "C",
+    "draws": 6782,
+    "unique_rows": 6782,
+    "disagree": 74
+  },
+  {
+    "name": "U3-D",
+    "round": 2,
+    "flag": "D",
+    "draws": 702,
+    "unique_rows": 702,
+    "disagree": 702
+  },
+  {
+    "name": "U3-D",
+    "round": 2,
+    "flag": "E",
+    "draws": 687,
+    "unique_rows": 687,
+    "disagree": 687
+  },
+  {
+    "name": "U3-D",
+    "round": 2,
+    "flag": "F",
+    "draws": 3716,
+    "unique_rows": 3716,
+    "disagree": 666
+  },
+  {
+    "name": "U3-D",
+    "round": 2,
+    "flag": "G",
+    "draws": 824,
+    "unique_rows": 824,
+    "disagree": 824
+  },
+  {
+    "name": "U3-D",
+    "round": 2,
+    "flag": "H",
+    "draws": 217,
+    "unique_rows": 217,
+    "disagree": 217
+  },
+  {
+    "name": "U3-D",
+    "round": 2,
+    "flag": "I",
+    "draws": 2234,
+    "unique_rows": 2234,
+    "disagree": 828
+  },
+  {
+    "name": "U3-D",
+    "round": 2,
+    "flag": "J",
+    "draws": 10,
+    "unique_rows": 10,
+    "disagree": 0
+  },
+  {
+    "name": "U3-D",
+    "round": 3,
+    "flag": "A",
+    "draws": 8192,
+    "unique_rows": 8192,
+    "disagree": 1511
+  },
+  {
+    "name": "U3-D",
+    "round": 3,
+    "flag": "B",
+    "draws": 1444,
+    "unique_rows": 1444,
+    "disagree": 1444
+  },
+  {
+    "name": "U3-D",
+    "round": 3,
+    "flag": "C",
+    "draws": 6745,
+    "unique_rows": 6745,
+    "disagree": 64
+  },
+  {
+    "name": "U3-D",
+    "round": 3,
+    "flag": "D",
+    "draws": 748,
+    "unique_rows": 748,
+    "disagree": 748
+  },
+  {
+    "name": "U3-D",
+    "round": 3,
+    "flag": "E",
+    "draws": 677,
+    "unique_rows": 677,
+    "disagree": 677
+  },
+  {
+    "name": "U3-D",
+    "round": 3,
+    "flag": "F",
+    "draws": 3861,
+    "unique_rows": 3861,
+    "disagree": 725
+  },
+  {
+    "name": "U3-D",
+    "round": 3,
+    "flag": "G",
+    "draws": 810,
+    "unique_rows": 810,
+    "disagree": 810
+  },
+  {
+    "name": "U3-D",
+    "round": 3,
+    "flag": "H",
+    "draws": 194,
+    "unique_rows": 194,
+    "disagree": 194
+  },
+  {
+    "name": "U3-D",
+    "round": 3,
+    "flag": "I",
+    "draws": 2276,
+    "unique_rows": 2276,
+    "disagree": 858
+  },
+  {
+    "name": "U3-D",
+    "round": 3,
+    "flag": "J",
+    "draws": 12,
+    "unique_rows": 12,
+    "disagree": 1
+  },
+  {
+    "name": "U2-E",
+    "round": 1,
+    "flag": "A",
+    "draws": 5904,
+    "unique_rows": 5318,
+    "disagree": 1999
+  },
+  {
+    "name": "U2-E",
+    "round": 1,
+    "flag": "B",
+    "draws": 1934,
+    "unique_rows": 1737,
+    "disagree": 1934
+  },
+  {
+    "name": "U2-E",
+    "round": 1,
+    "flag": "C",
+    "draws": 3943,
+    "unique_rows": 3557,
+    "disagree": 38
+  },
+  {
+    "name": "U2-E",
+    "round": 1,
+    "flag": "D",
+    "draws": 1025,
+    "unique_rows": 904,
+    "disagree": 1025
+  },
+  {
+    "name": "U2-E",
+    "round": 1,
+    "flag": "E",
+    "draws": 893,
+    "unique_rows": 818,
+    "disagree": 893
+  },
+  {
+    "name": "U2-E",
+    "round": 1,
+    "flag": "F",
+    "draws": 2854,
+    "unique_rows": 2569,
+    "disagree": 981
+  },
+  {
+    "name": "U2-E",
+    "round": 1,
+    "flag": "G",
+    "draws": 855,
+    "unique_rows": 774,
+    "disagree": 855
+  },
+  {
+    "name": "U2-E",
+    "round": 1,
+    "flag": "H",
+    "draws": 212,
+    "unique_rows": 196,
+    "disagree": 212
+  },
+  {
+    "name": "U2-E",
+    "round": 1,
+    "flag": "I",
+    "draws": 2034,
+    "unique_rows": 1826,
+    "disagree": 838
+  },
+  {
+    "name": "U2-E",
+    "round": 1,
+    "flag": "J",
+    "draws": 13,
+    "unique_rows": 11,
+    "disagree": 1
+  },
+  {
+    "name": "U2-E",
+    "round": 2,
+    "flag": "A",
+    "draws": 5850,
+    "unique_rows": 5850,
+    "disagree": 1957
+  },
+  {
+    "name": "U2-E",
+    "round": 2,
+    "flag": "B",
+    "draws": 1897,
+    "unique_rows": 1897,
+    "disagree": 1897
+  },
+  {
+    "name": "U2-E",
+    "round": 2,
+    "flag": "C",
+    "draws": 3932,
+    "unique_rows": 3932,
+    "disagree": 39
+  },
+  {
+    "name": "U2-E",
+    "round": 2,
+    "flag": "D",
+    "draws": 992,
+    "unique_rows": 992,
+    "disagree": 992
+  },
+  {
+    "name": "U2-E",
+    "round": 2,
+    "flag": "E",
+    "draws": 897,
+    "unique_rows": 897,
+    "disagree": 897
+  },
+  {
+    "name": "U2-E",
+    "round": 2,
+    "flag": "F",
+    "draws": 2849,
+    "unique_rows": 2849,
+    "disagree": 902
+  },
+  {
+    "name": "U2-E",
+    "round": 2,
+    "flag": "G",
+    "draws": 833,
+    "unique_rows": 833,
+    "disagree": 833
+  },
+  {
+    "name": "U2-E",
+    "round": 2,
+    "flag": "H",
+    "draws": 192,
+    "unique_rows": 192,
+    "disagree": 192
+  },
+  {
+    "name": "U2-E",
+    "round": 2,
+    "flag": "I",
+    "draws": 2310,
+    "unique_rows": 2310,
+    "disagree": 928
+  },
+  {
+    "name": "U2-E",
+    "round": 2,
+    "flag": "J",
+    "draws": 19,
+    "unique_rows": 19,
+    "disagree": 2
+  },
+  {
+    "name": "U2-E",
+    "round": 3,
+    "flag": "A",
+    "draws": 5867,
+    "unique_rows": 5867,
+    "disagree": 2005
+  },
+  {
+    "name": "U2-E",
+    "round": 3,
+    "flag": "B",
+    "draws": 1942,
+    "unique_rows": 1942,
+    "disagree": 1942
+  },
+  {
+    "name": "U2-E",
+    "round": 3,
+    "flag": "C",
+    "draws": 3907,
+    "unique_rows": 3907,
+    "disagree": 45
+  },
+  {
+    "name": "U2-E",
+    "round": 3,
+    "flag": "D",
+    "draws": 1030,
+    "unique_rows": 1030,
+    "disagree": 1030
+  },
+  {
+    "name": "U2-E",
+    "round": 3,
+    "flag": "E",
+    "draws": 896,
+    "unique_rows": 896,
+    "disagree": 896
+  },
+  {
+    "name": "U2-E",
+    "round": 3,
+    "flag": "F",
+    "draws": 2860,
+    "unique_rows": 2860,
+    "disagree": 938
+  },
+  {
+    "name": "U2-E",
+    "round": 3,
+    "flag": "G",
+    "draws": 814,
+    "unique_rows": 814,
+    "disagree": 814
+  },
+  {
+    "name": "U2-E",
+    "round": 3,
+    "flag": "H",
+    "draws": 209,
+    "unique_rows": 209,
+    "disagree": 209
+  },
+  {
+    "name": "U2-E",
+    "round": 3,
+    "flag": "I",
+    "draws": 2309,
+    "unique_rows": 2309,
+    "disagree": 925
+  },
+  {
+    "name": "U2-E",
+    "round": 3,
+    "flag": "J",
+    "draws": 16,
+    "unique_rows": 16,
+    "disagree": 2
+  },
+  {
+    "name": "U3-E",
+    "round": 1,
+    "flag": "A",
+    "draws": 8192,
+    "unique_rows": 8192,
+    "disagree": 1544
+  },
+  {
+    "name": "U3-E",
+    "round": 1,
+    "flag": "B",
+    "draws": 1464,
+    "unique_rows": 1464,
+    "disagree": 1464
+  },
+  {
+    "name": "U3-E",
+    "round": 1,
+    "flag": "C",
+    "draws": 6710,
+    "unique_rows": 6710,
+    "disagree": 62
+  },
+  {
+    "name": "U3-E",
+    "round": 1,
+    "flag": "D",
+    "draws": 751,
+    "unique_rows": 751,
+    "disagree": 751
+  },
+  {
+    "name": "U3-E",
+    "round": 1,
+    "flag": "E",
+    "draws": 685,
+    "unique_rows": 685,
+    "disagree": 685
+  },
+  {
+    "name": "U3-E",
+    "round": 1,
+    "flag": "F",
+    "draws": 3978,
+    "unique_rows": 3978,
+    "disagree": 723
+  },
+  {
+    "name": "U3-E",
+    "round": 1,
+    "flag": "G",
+    "draws": 734,
+    "unique_rows": 638,
+    "disagree": 734
+  },
+  {
+    "name": "U3-E",
+    "round": 1,
+    "flag": "H",
+    "draws": 226,
+    "unique_rows": 190,
+    "disagree": 226
+  },
+  {
+    "name": "U3-E",
+    "round": 1,
+    "flag": "I",
+    "draws": 2019,
+    "unique_rows": 1756,
+    "disagree": 729
+  },
+  {
+    "name": "U3-E",
+    "round": 1,
+    "flag": "J",
+    "draws": 16,
+    "unique_rows": 13,
+    "disagree": 2
+  },
+  {
+    "name": "U3-E",
+    "round": 2,
+    "flag": "A",
+    "draws": 8192,
+    "unique_rows": 8192,
+    "disagree": 1411
+  },
+  {
+    "name": "U3-E",
+    "round": 2,
+    "flag": "B",
+    "draws": 1333,
+    "unique_rows": 1333,
+    "disagree": 1333
+  },
+  {
+    "name": "U3-E",
+    "round": 2,
+    "flag": "C",
+    "draws": 6845,
+    "unique_rows": 6845,
+    "disagree": 64
+  },
+  {
+    "name": "U3-E",
+    "round": 2,
+    "flag": "D",
+    "draws": 698,
+    "unique_rows": 698,
+    "disagree": 698
+  },
+  {
+    "name": "U3-E",
+    "round": 2,
+    "flag": "E",
+    "draws": 610,
+    "unique_rows": 610,
+    "disagree": 610
+  },
+  {
+    "name": "U3-E",
+    "round": 2,
+    "flag": "F",
+    "draws": 4123,
+    "unique_rows": 4123,
+    "disagree": 660
+  },
+  {
+    "name": "U3-E",
+    "round": 2,
+    "flag": "G",
+    "draws": 742,
+    "unique_rows": 742,
+    "disagree": 742
+  },
+  {
+    "name": "U3-E",
+    "round": 2,
+    "flag": "H",
+    "draws": 199,
+    "unique_rows": 199,
+    "disagree": 199
+  },
+  {
+    "name": "U3-E",
+    "round": 2,
+    "flag": "I",
+    "draws": 2216,
+    "unique_rows": 2216,
+    "disagree": 764
+  },
+  {
+    "name": "U3-E",
+    "round": 2,
+    "flag": "J",
+    "draws": 17,
+    "unique_rows": 17,
+    "disagree": 2
+  },
+  {
+    "name": "U3-E",
+    "round": 3,
+    "flag": "A",
+    "draws": 8192,
+    "unique_rows": 8192,
+    "disagree": 1448
+  },
+  {
+    "name": "U3-E",
+    "round": 3,
+    "flag": "B",
+    "draws": 1366,
+    "unique_rows": 1366,
+    "disagree": 1366
+  },
+  {
+    "name": "U3-E",
+    "round": 3,
+    "flag": "C",
+    "draws": 6812,
+    "unique_rows": 6812,
+    "disagree": 68
+  },
+  {
+    "name": "U3-E",
+    "round": 3,
+    "flag": "D",
+    "draws": 726,
+    "unique_rows": 726,
+    "disagree": 726
+  },
+  {
+    "name": "U3-E",
+    "round": 3,
+    "flag": "E",
+    "draws": 618,
+    "unique_rows": 618,
+    "disagree": 618
+  },
+  {
+    "name": "U3-E",
+    "round": 3,
+    "flag": "F",
+    "draws": 4064,
+    "unique_rows": 4064,
+    "disagree": 651
+  },
+  {
+    "name": "U3-E",
+    "round": 3,
+    "flag": "G",
+    "draws": 773,
+    "unique_rows": 773,
+    "disagree": 773
+  },
+  {
+    "name": "U3-E",
+    "round": 3,
+    "flag": "H",
+    "draws": 206,
+    "unique_rows": 206,
+    "disagree": 206
+  },
+  {
+    "name": "U3-E",
+    "round": 3,
+    "flag": "I",
+    "draws": 2256,
+    "unique_rows": 2256,
+    "disagree": 785
+  },
+  {
+    "name": "U3-E",
+    "round": 3,
+    "flag": "J",
+    "draws": 15,
+    "unique_rows": 15,
+    "disagree": 1
+  }
+]

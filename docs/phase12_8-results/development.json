@@ -1,0 +1,272 @@
+[
+  {
+    "name": "U1-A",
+    "round": 1,
+    "score": 53.46,
+    "life": 949.4
+  },
+  {
+    "name": "U1-A",
+    "round": 2,
+    "score": 47.2,
+    "life": 845.72
+  },
+  {
+    "name": "U1-A",
+    "round": 3,
+    "score": 57.62,
+    "life": 1080.6
+  },
+  {
+    "name": "U2-A",
+    "round": 1,
+    "score": 48.88,
+    "life": 882.84
+  },
+  {
+    "name": "U2-A",
+    "round": 2,
+    "score": 52.18,
+    "life": 934.42
+  },
+  {
+    "name": "U2-A",
+    "round": 3,
+    "score": 52.48,
+    "life": 965.02
+  },
+  {
+    "name": "U3-A",
+    "round": 1,
+    "score": 47.76,
+    "life": 840.56
+  },
+  {
+    "name": "U3-A",
+    "round": 2,
+    "score": 51.74,
+    "life": 933.7
+  },
+  {
+    "name": "U3-A",
+    "round": 3,
+    "score": 55.58,
+    "life": 1027.58
+  },
+  {
+    "name": "U1-B",
+    "round": 1,
+    "score": 55.66,
+    "life": 1022.44
+  },
+  {
+    "name": "U1-B",
+    "round": 2,
+    "score": 55.88,
+    "life": 1040.5
+  },
+  {
+    "name": "U1-B",
+    "round": 3,
+    "score": 60.7,
+    "life": 1103.48
+  },
+  {
+    "name": "U2-B",
+    "round": 1,
+    "score": 58.88,
+    "life": 1110.8
+  },
+  {
+    "name": "U2-B",
+    "round": 2,
+    "score": 59.96,
+    "life": 1151.18
+  },
+  {
+    "name": "U2-B",
+    "round": 3,
+    "score": 59.24,
+    "life": 1119.46
+  },
+  {
+    "name": "U3-B",
+    "round": 1,
+    "score": 57.3,
+    "life": 1107.24
+  },
+  {
+    "name": "U3-B",
+    "round": 2,
+    "score": 58.08,
+    "life": 1134.6
+  },
+  {
+    "name": "U3-B",
+    "round": 3,
+    "score": 61.18,
+    "life": 1147
+  },
+  {
+    "name": "U1-C",
+    "round": 1,
+    "score": 57.14,
+    "life": 1014.12
+  },
+  {
+    "name": "U1-C",
+    "round": 2,
+    "score": 55.82,
+    "life": 994.8
+  },
+  {
+    "name": "U1-C",
+    "round": 3,
+    "score": 57.88,
+    "life": 1048.54
+  },
+  {
+    "name": "U2-C",
+    "round": 1,
+    "score": 56.74,
+    "life": 1036.38
+  },
+  {
+    "name": "U2-C",
+    "round": 2,
+    "score": 53.34,
+    "life": 971.78
+  },
+  {
+    "name": "U2-C",
+    "round": 3,
+    "score": 57.82,
+    "life": 1059.46
+  },
+  {
+    "name": "U3-C",
+    "round": 1,
+    "score": 58.62,
+    "life": 1072.68
+  },
+  {
+    "name": "U3-C",
+    "round": 2,
+    "score": 55.18,
+    "life": 1020.42
+  },
+  {
+    "name": "U3-C",
+    "round": 3,
+    "score": 57.88,
+    "life": 1089.56
+  },
+  {
+    "name": "U1-D",
+    "round": 1,
+    "score": 48.82,
+    "life": 857.22
+  },
+  {
+    "name": "U1-D",
+    "round": 2,
+    "score": 51.4,
+    "life": 956.56
+  },
+  {
+    "name": "U1-D",
+    "round": 3,
+    "score": 54.14,
+    "life": 930.96
+  },
+  {
+    "name": "U2-D",
+    "round": 1,
+    "score": 49.36,
+    "life": 869.94
+  },
+  {
+    "name": "U2-D",
+    "round": 2,
+    "score": 51.56,
+    "life": 944.62
+  },
+  {
+    "name": "U2-D",
+    "round": 3,
+    "score": 51.56,
+    "life": 898.18
+  },
+  {
+    "name": "U3-D",
+    "round": 1,
+    "score": 57.4,
+    "life": 1049.46
+  },
+  {
+    "name": "U3-D",
+    "round": 2,
+    "score": 54.88,
+    "life": 981.2
+  },
+  {
+    "name": "U3-D",
+    "round": 3,
+    "score": 56.02,
+    "life": 979.7
+  },
+  {
+    "name": "U1-E",
+    "round": 1,
+    "score": 57.92,
+    "life": 1074.08
+  },
+  {
+    "name": "U1-E",
+    "round": 2,
+    "score": 54.12,
+    "life": 961.52
+  },
+  {
+    "name": "U1-E",
+    "round": 3,
+    "score": 51.22,
+    "life": 950.9
+  },
+  {
+    "name": "U2-E",
+    "round": 1,
+    "score": 57.04,
+    "life": 1082.26
+  },
+  {
+    "name": "U2-E",
+    "round": 2,
+    "score": 60.88,
+    "life": 1122.3
+  },
+  {
+    "name": "U2-E",
+    "round": 3,
+    "score": 59.26,
+    "life": 1118.66
+  },
+  {
+    "name": "U3-E",
+    "round": 1,
+    "score": 56.4,
+    "life": 1008.24
+  },
+  {
+    "name": "U3-E",
+    "round": 2,
+    "score": 58.42,
+    "life": 1050.74
+  },
+  {
+    "name": "U3-E",
+    "round": 3,
+    "score": 60.4,
+    "life": 1146.48
+  }
+]

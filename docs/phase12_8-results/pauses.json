@@ -1,0 +1,93 @@
+[
+  {
+    "worker": "pilot",
+    "paused_at": 1798259673.782,
+    "free_mib": 5104.078,
+    "threshold_mib": 5120.0,
+    "after_exit_mib": 8708.9
+  },
+  {
+    "worker": "pilot",
+    "paused_at": 1798259703.962,
+    "free_mib": 4957.32,
+    "threshold_mib": 5120.0,
+    "after_exit_mib": 8619.0
+  },
+  {
+    "worker": "study",
+    "paused_at": 1798261242.565,
+    "free_mib": 5012.637,
+    "threshold_mib": 5120.0,
+    "after_exit_mib": 7974.6
+  },
+  {
+    "worker": "study",
+    "paused_at": 1798261642.351,
+    "free_mib": 5055.02,
+    "threshold_mib": 5120.0,
+    "after_exit_mib": 8013.7
+  },
+  {
+    "worker": "study",
+    "paused_at": 1798261869.331,
+    "free_mib": 4896.668,
+    "threshold_mib": 5120.0,
+    "after_exit_mib": 7937.9
+  },
+  {
+    "worker": "study",
+    "paused_at": 1798262017.899,
+    "free_mib": 5002.941,
+    "threshold_mib": 5120.0,
+    "after_exit_mib": 7928.9
+  },
+  {
+    "worker": "study",
+    "paused_at": 1798262117.491,
+    "free_mib": 5079.23,
+    "threshold_mib": 5120.0,
+    "after_exit_mib": 7825.9
+  },
+  {
+    "worker": "study",
+    "paused_at": 1798262459.082,
+    "free_mib": 4796.711,
+    "threshold_mib": 5120.0,
+    "after_exit_mib": 7752.8
+  },
+  {
+    "worker": "study",
+    "paused_at": 1798263414.272,
+    "free_mib": 4800.16,
+    "threshold_mib": 4864.0,
+    "after_exit_mib": 7752.6
+  },
+  {
+    "worker": "study",
+    "paused_at": 1798263787.784,
+    "free_mib": 4781.902,
+    "threshold_mib": 4864.0,
+    "after_exit_mib": 7579.9
+  },
+  {
+    "worker": "study",
+    "paused_at": 1798263898.265,
+    "free_mib": 4741.293,
+    "threshold_mib": 4864.0,
+    "after_exit_mib": 7674.0
+  },
+  {
+    "worker": "study",
+    "paused_at": 1798264044.028,
+    "free_mib": 3849.328,
+    "threshold_mib": 4352.0,
+    "after_exit_mib": 7825.6
+  },
+  {
+    "worker": "study",
+    "paused_at": 1798264114.904,
+    "free_mib": 4135.672,
+    "threshold_mib": 4352.0,
+    "after_exit_mib": 6469.7
+  }
+]
