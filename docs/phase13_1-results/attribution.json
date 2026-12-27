@@ -1,0 +1,22 @@
+[
+  {
+    "min_length": 3,
+    "n": 129,
+    "contribution": 2.6
+  },
+  {
+    "min_length": 50,
+    "n": 222,
+    "contribution": 1.168
+  },
+  {
+    "min_length": 70,
+    "n": 91,
+    "contribution": 0.276
+  },
+  {
+    "min_length": 80,
+    "n": 58,
+    "contribution": 0.06
+  }
+]

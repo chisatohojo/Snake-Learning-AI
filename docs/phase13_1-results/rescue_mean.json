@@ -1,0 +1,62 @@
+[
+  {
+    "letter": "all",
+    "M0": 56.414,
+    "once": 59.934,
+    "early": 58.986,
+    "late": 57.918,
+    "M1": 60.518,
+    "single": 3.52,
+    "continued": 0.584
+  },
+  {
+    "letter": "A",
+    "M0": 52.44,
+    "once": 54.27,
+    "early": 54.41,
+    "late": 53.24,
+    "M1": 55.35,
+    "single": 1.83,
+    "continued": 1.08
+  },
+  {
+    "letter": "B",
+    "M0": 55.93,
+    "once": 59.39,
+    "early": 58.38,
+    "late": 57.32,
+    "M1": 59.77,
+    "single": 3.46,
+    "continued": 0.38
+  },
+  {
+    "letter": "C",
+    "M0": 57.49,
+    "once": 62.62,
+    "early": 61.64,
+    "late": 58.82,
+    "M1": 62.97,
+    "single": 5.13,
+    "continued": 0.35
+  },
+  {
+    "letter": "D",
+    "M0": 61.23,
+    "once": 63.19,
+    "early": 61.75,
+    "late": 62.79,
+    "M1": 63.31,
+    "single": 1.96,
+    "continued": 0.12
+  },
+  {
+    "letter": "E",
+    "M0": 54.98,
+    "once": 60.2,
+    "early": 58.75,
+    "late": 57.42,
+    "M1": 61.19,
+    "single": 5.22,
+    "continued": 0.99
+  }
+]
