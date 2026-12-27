@@ -1,0 +1,114 @@
+[
+  {
+    "stage": "charts",
+    "workers": 1,
+    "minimum": 6186.98,
+    "exits": 0,
+    "seconds": 4.5
+  },
+  {
+    "stage": "check",
+    "workers": 1,
+    "minimum": 5187.34,
+    "exits": 0,
+    "seconds": 16.454
+  },
+  {
+    "stage": "contrast",
+    "workers": 1,
+    "minimum": 5374.07,
+    "exits": 0,
+    "seconds": 101.578
+  },
+  {
+    "stage": "dev",
+    "workers": 171,
+    "minimum": 4655.51,
+    "exits": 1,
+    "seconds": 845.7599999999999
+  },
+  {
+    "stage": "evaluate",
+    "workers": 1,
+    "minimum": 5011.88,
+    "exits": 0,
+    "seconds": 1267.547
+  },
+  {
+    "stage": "inventory",
+    "workers": 2,
+    "minimum": 5824.2,
+    "exits": 0,
+    "seconds": 818.4839999999999
+  },
+  {
+    "stage": "media",
+    "workers": 1,
+    "minimum": 4789.66,
+    "exits": 0,
+    "seconds": 147.187
+  },
+  {
+    "stage": "panel",
+    "workers": 1,
+    "minimum": 5749.48,
+    "exits": 0,
+    "seconds": 10.281
+  },
+  {
+    "stage": "pilot",
+    "workers": 11,
+    "minimum": 4335.52,
+    "exits": 0,
+    "seconds": 63.547
+  },
+  {
+    "stage": "prepare",
+    "workers": 3,
+    "minimum": 5880.49,
+    "exits": 0,
+    "seconds": 38.719
+  },
+  {
+    "stage": "probe",
+    "workers": 15,
+    "minimum": 4425.52,
+    "exits": 14,
+    "seconds": 200.60899999999998
+  },
+  {
+    "stage": "recheck",
+    "workers": 1,
+    "minimum": 4983.05,
+    "exits": 0,
+    "seconds": 1267.156
+  },
+  {
+    "stage": "register",
+    "workers": 1,
+    "minimum": 6222.29,
+    "exits": 0,
+    "seconds": 2.625
+  },
+  {
+    "stage": "study",
+    "workers": 483,
+    "minimum": 4232.27,
+    "exits": 3,
+    "seconds": 10989.041999999994
+  },
+  {
+    "stage": "summary",
+    "workers": 1,
+    "minimum": 6064.39,
+    "exits": 0,
+    "seconds": 453.562
+  },
+  {
+    "stage": "verify",
+    "workers": 10,
+    "minimum": 4466.25,
+    "exits": 0,
+    "seconds": 86.545
+  }
+]

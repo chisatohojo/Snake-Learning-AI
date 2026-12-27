@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Snake Lab · 4段と6段の比較</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;padding:24px 4%;max-width:1140px;background:#0d1924;color:#edf5fa;font:15px/1.6 system-ui,sans-serif}
+header,nav,.bar{display:flex;align-items:center;gap:10px;flex-wrap:wrap}header{justify-content:space-between}h1{font-size:24px;margin:0}h2{font-size:18px;margin:8px 0}
+small,p{color:#abc2d2}#area{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:14px}section{padding:14px 20px;background:#162838;border-radius:14px}
+button,select,a{background:#20394b;color:white;border:1px solid #456377;border-radius:7px;padding:8px 12px;cursor:pointer;text-decoration:none;font:inherit;max-width:100%}
+button:hover,a:hover{background:#315972}button.active{background:#86e4cf;color:#102131}nav{margin:18px 0}
+canvas{width:100%;max-width:440px;display:block;margin:0 auto 10px}input{accent-color:#74dbc5;flex:1}strong{color:#82ead2}b{color:#ffbd83}
+#pos{font-variant-numeric:tabular-nums} .hidden{display:none}@media(max-width:650px){section{padding:7px}#area{gap:6px}body{padding:10px;font-size:12px}}
+</style>
+<header><div><small>SNAKE LAB　 /　 PHASE 13.0</small><h1>残差段数と退路判断</h1></div><a href="branches.html">反実仮想の4分岐 ↗</a></header>
+<nav><button id="view0">並列プレイ</button><button id="view1">遠方の対照盤面</button><button id="view2">特徴量と入力勾配</button></nav>
+<div class="bar"><select id="clip"></select><select id="stage"></select></div>
+<p id="note"></p>
+<div id="tools" class="bar"><button id="play">再生</button><button id="prev">−1</button><button id="next">+1</button><button id="loss">次の退路喪失</button><button id="last">衝突直前</button><select id="stride"><option>1</option><option selected>5</option><option>20</option></select> 手ずつ</div>
+<div class="bar" id="slider"><input type="range" min="0" id="seek"><span id="pos"></span></div><main id="area"></main>
+<script id="data" type="application/json">__PANEL__</script>
+<script>
+const $=id=>document.getElementById(id), {clips,scenes,maps}=JSON.parse($('data').textContent);
+const action=['直進','左折','右折'],depth=['4段','6段'],marks=[5,8,11,14,17];
+let mode=0,tracks=[],timer=null;
+function options(k,labels){$(k).replaceChildren(...labels.map((v,i)=>new Option(v,i)))}
+options('stage',['I　通常模倣','II　固定教師','III　J2','IV　U2','V　継続']);$('stage').value=4;
+function card(title){
+ const section=document.createElement('section');$('area').append(section);
+ section.innerHTML='<h2>'+title+'</h2>';return section
+}
+function paint(parent,n,draw){
+ const c=document.createElement('canvas');c.width=c.height=500;parent.append(c);
+ const ctx=c.getContext('2d'),u=500/n;
+ for(let i=0;i<n*n;i++){ctx.fillStyle=draw(i);ctx.fillRect(i%n*u,Math.floor(i/n)*u,u-1,u-1)}
+}
+function board(section,b,f,mark=false){
+ const h=b[0],r=h%20,c=h/20|0;
+ paint(section,20,i=>{let k=b.indexOf(i);
+ if(i===f)return '#ff696c';if(k===0)return '#fff';if(k===b.length-1)return '#ffc970';
+ if(k>0)return 'hsl('+(164+50*k/b.length)+' 58% '+(65-35*k/b.length)+'%)';
+ return mark&&Math.max(Math.abs(i%20-r),Math.abs((i/20|0)-c))<=4?'#32485b':'#0c1b28'})
+}
+function frames(t){
+ let b=[210,209,208],d=1;
+ return Array.from(t.actions,a=>{let f=t.apples[b.length-3],z=[b,f,+a];d=(d+[0,3,1][a])%4;
+ let x=b[0]+[-20,1,20,-1][d]; b=[x,...(x===f?b:b.slice(0,-1))];return z})
+}
+function draw(){
+ $('area').replaceChildren();let i=+$('seek').value;
+ $('pos').textContent=(i+1)+' / '+(1+ +$('seek').max);
+ tracks.forEach((t,j)=>{
+ let k=Math.min(i,t.seq.length-1),[b,f,a]=t.seq[k];
+ const el=card(t.method+'　'+depth[j]+'　'+(b.length-3)+' 点　体長 '+b.length);
+ board(el,b,f);
+ let flag=t.losses.includes(k+1)?'<b>退路喪失</b>':t.events.includes(k+1)?'退路なし':'<strong>退路維持</strong>';
+ el.insertAdjacentHTML('beforeend',flag+'　'+action[a]+'　'+(k===t.seq.length-1?t.end_reason:'')+'<br>'+t.probabilities[k].map((v,l)=>action[l]+' '+(100*v).toFixed(1)+'%').join('　'))})
+}
+function stop(){clearInterval(timer);timer=null;$('play').textContent='再生'}
+function jump(i){$('seek').value=i;draw()}
+function reset(){
+ stop();$('area').replaceChildren();
+ let i=+$('clip').value,t=+$('stage').value;
+ if(mode===0){
+ const g=clips[i];tracks=g.tracks.filter(x=>x.stage===t+1).map(x=>({...x,seq:frames(x)}));
+ $('note').textContent='M0 単独推論　｜　白は頭、黄は尾、赤は餌。各手の実行直前を表示。終了した側は最終手で停止。';
+ $('seek').max=Math.max(...tracks.map(x=>x.seq.length))-1;jump(0)
+ }else if(mode===1){
+ const g=scenes[i];$('note').textContent='頭の周囲4マスは同一配置。明るい背景はこの範囲。静的な退路を残せる手は各盤面で1つ。';
+ g.boards.forEach(([b,d,f],k)=>{let el=card('盤面 '+(k+1)+'　維持できる手　'+action[g.target[k]]);
+ board(el,b,f,true);el.insertAdjacentHTML('beforeend','4段　'+action[g.actions[0][k]]+'　　 6段　'+action[g.actions[1][k]])})
+ }else{
+ const batch=maps.filter(v=>v.name.endsWith('ABCDE'[i])&&v.block===marks[t]);
+ $('note').textContent='同じU2診断256入力の平均。上は最終畳み込み活性のRMS、下は最大logitの空間4面への絶対勾配割合。各段数で共通の色尺度。';
+ batch.forEach(v=>{let el=card(v.name+'　遠方 '+(100*v.remote).toFixed(1)+'%');
+ for(let k of ['feature','grad']){let a=v[k],max=Math.max(...batch.flatMap(t=>t[k].flat()));
+ paint(el,a.length,j=>'hsl('+(216-186*a.flat()[j]/max)+' 75% '+(17+54*a.flat()[j]/max)+'%)')}})
+ }
+}
+function show(m){
+ mode=m;for(let i=0;i<3;i++)$('view'+i).classList.toggle('active',i===m);
+ for(let id of ['tools','slider'])$(id).classList.toggle('hidden',m!==0);
+ $('stage').classList.toggle('hidden',m===1);
+ options('clip',m===0?clips.map(c=>c.title+'　'+c.letter+' / '+c.seed):m===1?scenes.map((s,i)=>s.group+'　'+s.letter+'　'+s.title):[...'ABCDE']);reset()
+}
+for(let i=0;i<3;i++)$('view'+i).onclick=()=>show(i);
+$('play').onclick=()=>{if(timer)return stop();if($('seek').value===$('seek').max)jump(0);$('play').textContent='停止';
+timer=setInterval(()=>{jump(+$('seek').value+ +$('stride').value);if($('seek').value===$('seek').max)stop()},80)};
+$('prev').onclick=()=>jump(+$('seek').value-1);$('next').onclick=()=>jump(+$('seek').value+1);
+$('loss').onclick=()=>{let a=tracks.flatMap(t=>t.losses).sort((a,b)=>a-b);if(a.length)jump((a.find(k=>k> +$('seek').value+1)||a[0])-1)};
+$('last').onclick=()=>{let i=tracks.filter(t=>t.end_reason.endsWith('collision')).map(t=>t.seq.length-1).sort((a,b)=>a-b);
+jump(i.find(n=>n> +$('seek').value)??i[0]??$('seek').max)};
+$('seek').oninput=draw;$('clip').onchange=$('stage').onchange=reset;show(0);
+</script></html>

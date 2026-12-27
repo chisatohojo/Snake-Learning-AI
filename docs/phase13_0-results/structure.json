@@ -1,0 +1,42 @@
+[
+  {
+    "depth": 4,
+    "params": 272675,
+    "mac": 6310784,
+    "rf": 25,
+    "mean": 295.84,
+    "full": 4,
+    "residual_adds": 12800,
+    "fc_support": 400
+  },
+  {
+    "depth": 6,
+    "params": 291171,
+    "mac": 8153984,
+    "rf": 33,
+    "mean": 376.36,
+    "full": 16,
+    "residual_adds": 19200,
+    "fc_support": 400
+  },
+  {
+    "depth": 8,
+    "params": 309667,
+    "mac": 9997184,
+    "rf": 41,
+    "mean": 400.0,
+    "full": 25,
+    "residual_adds": 25600,
+    "fc_support": 400
+  },
+  {
+    "depth": 12,
+    "params": 346659,
+    "mac": 13683584,
+    "rf": 57,
+    "mean": 400.0,
+    "full": 25,
+    "residual_adds": 38400,
+    "fc_support": 400
+  }
+]

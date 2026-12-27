@@ -1,0 +1,83 @@
+"""Counterfactual controls: same original state and RNG for both continuations."""
+from statistics import mean
+from time import perf_counter
+from collections import defaultdict
+from .phase1210_branch import common,original,shared_cases,ev,metrics,change
+from .phase130_eval import model
+from .phase130_tasks import ROOT,SEEDS as LABELS,read,table,guarded,rows
+from .phase130_panel import PANEL
+from .phase113 import save
+ALL=("X0","X1")
+
+
+def factorial(block):
+    # Each action is generated once per continuation policy.
+    decisions = {m:g[0]["student"] for m,g in block.items()}
+    def at(first,follow):
+        return next(row for row in block[follow] if row["action"]==decisions[first])
+    for method in ALL[1:]:
+        group = change(at("X0","X0"),at(method,method))
+        for first,follow,arm in [("X0","X0","00"),(method,"X0","10"),("X0",method,"01"),(method,method,"11")]:
+            yield dict(method=method,group=group,arm=arm,**at(first,follow))
+
+
+def contrast(p):
+    p.stage("aggregation",detail="独立L1・U2共通盤面の2×2分岐",evaluated=0,total_evaluations=200)
+    start,done = perf_counter(),0
+    summary = defaultdict(list)
+    for context,cases in (("L1",list(original())),("U2",list(shared_cases()))):
+        assert len(cases)==200 and len({g["seed"] for g,_ in cases})==200
+        valid={(r["seed"],r["at"]) for r in read(PANEL/"allowed.json") if r["source"]==context}
+        assert {(x["seed"],x["at"]) for _,x in cases}==valid
+        raw = []
+        for l in LABELS:
+            index = defaultdict(lambda:defaultdict(list))
+            for m in ALL:
+                name = m+"-"+l
+                policy = ev.BatchPolicy(model(name,17))
+                for j in range(10):
+                    guarded(p)
+                    target = ROOT/"branches"/f"{context}-{name}-{j}.json"
+                    if not target.exists():
+                        save(target,common(policy,name,cases[j*20:j*20+20]))
+                    results = read(target)
+                    assert len(results)==60
+                    for x in results:
+                        compact = dict(context=context,letter=l,seed=x["seed"],student=x["student"],teacher=x["teacher"],
+                            legal=x["legal"],paths=x["tails"],action=x["action"],length=x["length"],at=x["at"],end=x['end'],**metrics(x))
+                        index[x["seed"]][m].append(compact)
+                    done += 1
+                    rate = done/(perf_counter()-start)
+                    p.update(evaluated=done,detail=f"{context} {name} 初手と後続の分離",speed=rate,remaining_s=(200-done)/rate)
+                del policy
+            for block in index.values():
+                for row in factorial(block):
+                    raw.append(row)
+                    for group in (row["group"],"all"):
+                        summary[context,row["method"],group,row["arm"]].append(row)
+        assert len(raw)==4000
+        table("branches_"+context,raw)
+    report = []
+    for (source,method,key,arm),group in sorted(summary.items()):
+        info = dict(source=source,method=method,group=key,arm=arm,n=len(group))
+        for k in ("gain","kept","ate","self_hit","wall","collision","live","timeout","alive10","alive50","alive100","recovered"):
+            good = [x[k] for x in group if x[k] is not None]
+            info[k] = mean(good) if good else None
+            info[k+"_n"] = len(good)
+        report.append(info)
+    table("counterfactual",report)
+    delta = []
+    for (s,m,k,arm),group in sorted(summary.items()):
+        if arm!="00":
+            continue
+        cells = [summary[s,m,k,i] for i in ("00","10","01","11")]
+        for metric in ("gain","alive100","alive50","alive10","ate","self_hit","wall","kept"):
+            valid = [v for v in zip(*[[x[metric] for x in cell] for cell in cells],strict=True) if None not in v]
+            if valid:
+                a,b,c,d = map(sum,zip(*valid))
+                delta.append(dict(source=s,method=m,group=k,metric=metric,n=len(valid),first=b-a,
+                               follow=c-a,total=d-a,interaction=d-b-c+a))
+    table("branch_change",delta)
+    for context in ("L1","U2"):
+        group=rows("branches_"+context)
+        assert all(r["action"]==r["student"] for r in group if r["arm"] in ("00","11"))

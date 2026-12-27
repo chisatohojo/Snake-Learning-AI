@@ -1,0 +1,12 @@
+title,letter,split,seed,public,X0,X1
+X0 最高得点 · 高体長,D,newB,8231132,True,128,74
+X1 最高得点 · newA 改善,A,newA,8231090,True,19,118
+fixed 改善,C,fixed,2000043,True,4,92
+fixed 悪化,C,fixed,2000008,True,83,4
+newA 悪化,E,newA,8231059,False,93,10
+newB 改善,B,newB,8231138,False,44,110
+newB 悪化,D,newB,8231107,False,96,7
+高体長,A,newB,8231136,False,83,83
+高体長,B,fixed,2000038,False,67,100
+高体長,C,fixed,2000082,False,81,88
+高体長,E,newA,8231055,False,97,75

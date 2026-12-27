@@ -1,0 +1,72 @@
+[
+  {
+    "letter": "A",
+    "skip": 5,
+    "score": 37.2,
+    "baseline": 56.14,
+    "episodes": 50
+  },
+  {
+    "letter": "A",
+    "skip": 6,
+    "score": 37.62,
+    "baseline": 56.14,
+    "episodes": 50
+  },
+  {
+    "letter": "B",
+    "skip": 5,
+    "score": 38.04,
+    "baseline": 57.16,
+    "episodes": 50
+  },
+  {
+    "letter": "B",
+    "skip": 6,
+    "score": 47.52,
+    "baseline": 57.16,
+    "episodes": 50
+  },
+  {
+    "letter": "C",
+    "skip": 5,
+    "score": 17.7,
+    "baseline": 55.54,
+    "episodes": 50
+  },
+  {
+    "letter": "C",
+    "skip": 6,
+    "score": 47.38,
+    "baseline": 55.54,
+    "episodes": 50
+  },
+  {
+    "letter": "D",
+    "skip": 5,
+    "score": 26.5,
+    "baseline": 59.2,
+    "episodes": 50
+  },
+  {
+    "letter": "D",
+    "skip": 6,
+    "score": 48.4,
+    "baseline": 59.2,
+    "episodes": 50
+  },
+  {
+    "letter": "E",
+    "skip": 5,
+    "score": 31.64,
+    "baseline": 53.86,
+    "episodes": 50
+  },
+  {
+    "letter": "E",
+    "skip": 6,
+    "score": 13.04,
+    "baseline": 53.86,
+    "episodes": 50
+  }
+]

@@ -1,0 +1,36 @@
+[
+  {
+    "method": "X0",
+    "update_ms": 4.67255312521177,
+    "save_verify_ms": 33.56390004046261,
+    "loss": 0.47287192940711975,
+    "warm": 2395.29296875,
+    "draws": "947666ec396ef02a544b04a52cacbf37319196f39b892039e577c7bff1f9bcf4",
+    "finish": "161785a055e477d6f4ee66175bfdb9e1163822b8cf3a961bc6064ac2a38cec85",
+    "private": 2436.4453125,
+    "rss": 1857.60546875,
+    "commit_free": 4544.8984375,
+    "vram": 120.0,
+    "vram_used": 1155.5,
+    "reproduced": true,
+    "peak_private": 2454.55078125,
+    "min_free": 4527.98828125
+  },
+  {
+    "method": "X1",
+    "update_ms": 5.587255803610398,
+    "save_verify_ms": 36.348599940538406,
+    "loss": 0.47295427322387695,
+    "warm": 2379.73046875,
+    "draws": "947666ec396ef02a544b04a52cacbf37319196f39b892039e577c7bff1f9bcf4",
+    "finish": "fe432d76a17bae3fcbfa4e26269a43a6138ca81a1587ad270e169fe2127c24b6",
+    "private": 2422.1640625,
+    "rss": 1843.09765625,
+    "commit_free": 4561.2734375,
+    "vram": 120.0,
+    "vram_used": 1155.5,
+    "reproduced": true,
+    "peak_private": 2441.6484375,
+    "min_free": 4540.8984375
+  }
+]

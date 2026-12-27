@@ -1,0 +1,30 @@
+[
+  {
+    "method": "W0",
+    "reach40": 858,
+    "reach50": 703,
+    "reach60": 493,
+    "reach70": 282,
+    "reach80": 127,
+    "reach100": 11,
+    "conditional": 0.450354609929078,
+    "ended": 155,
+    "trapped": 131,
+    "avoidable": 23,
+    "hunger": 1
+  },
+  {
+    "method": "W2",
+    "reach40": 884,
+    "reach50": 737,
+    "reach60": 534,
+    "reach70": 330,
+    "reach80": 128,
+    "reach100": 12,
+    "conditional": 0.3878787878787879,
+    "ended": 202,
+    "trapped": 170,
+    "avoidable": 32,
+    "hunger": 0
+  }
+]

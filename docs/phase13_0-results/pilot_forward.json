@@ -1,0 +1,41 @@
+[
+  {
+    "method": "X0",
+    "initial": "01852c2e863d1d044b82617b6d476d01ccf7f9e37acdc0d6df6f4e1c0e85f574",
+    "output": "49b46f7363a92b275a50db3f1d22b1f8e14768848f30dd1aa9c9fe403edbf234",
+    "max_error": 6.51925802230835e-09,
+    "one_ms": 1.089560499531217,
+    "batch_ms": 5.773557999636978,
+    "private": 2277.0703125,
+    "rss": 1451.68359375,
+    "commit_free": 4616.08984375,
+    "vram": 278.0,
+    "vram_used": 1303.5
+  },
+  {
+    "method": "X1",
+    "initial": "f4c8971edb367cd9bf9531bfc41587e3acf12ff0b9e4d3575e5328953a25327e",
+    "output": "49b46f7363a92b275a50db3f1d22b1f8e14768848f30dd1aa9c9fe403edbf234",
+    "max_error": 6.51925802230835e-09,
+    "one_ms": 1.6108965000603348,
+    "batch_ms": 6.829417999833822,
+    "private": 2280.04296875,
+    "rss": 1454.38671875,
+    "commit_free": 4584.5703125,
+    "vram": 278.0,
+    "vram_used": 1303.5
+  },
+  {
+    "method": "X2",
+    "initial": "3d78f59aa4f54fd1d0fa1039cf9ee02b839a9386a45e657df518118d64f95652",
+    "output": "49b46f7363a92b275a50db3f1d22b1f8e14768848f30dd1aa9c9fe403edbf234",
+    "max_error": 6.51925802230835e-09,
+    "one_ms": 1.7643554997630417,
+    "batch_ms": 7.9162040003575385,
+    "private": 2278.94140625,
+    "rss": 1454.58984375,
+    "commit_free": 4553.4921875,
+    "vram": 278.0,
+    "vram_used": 1303.5
+  }
+]

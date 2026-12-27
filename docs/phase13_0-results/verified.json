@@ -1,0 +1,82 @@
+[
+  {
+    "name": "X0-A",
+    "updates": 1024,
+    "exact": true,
+    "adam": 171132,
+    "checkpoint": "66542cea3a62b63ab2e88dca4fbc5dfd88970dc3b4a1d588a31ede0980fbba19",
+    "finish": "01996ece4e6d53960bf3f0bc8357a3180df20e0b9c5935c6a1c3f89d4c2e2d22"
+  },
+  {
+    "name": "X1-A",
+    "updates": 1024,
+    "exact": true,
+    "adam": 171132,
+    "checkpoint": "67788bfb198668a59a7d5dc5d24f3fc8e33d379034078372c1a4e2ffe4422ac7",
+    "finish": "34b35f842dfa7833e613fbf5622c5f261e3d7603e49b1e86d75bda11d760d294"
+  },
+  {
+    "name": "X0-B",
+    "updates": 1024,
+    "exact": true,
+    "adam": 171132,
+    "checkpoint": "28b6af37ce146eea5f84546ed1dbfc3a107bcfb1cbd06c551fd65d6e4677e721",
+    "finish": "5c7f575be9628dd82d49ce223817f6fdf8f7b1d96d1cab2b09013d3eda1124d7"
+  },
+  {
+    "name": "X1-B",
+    "updates": 1024,
+    "exact": true,
+    "adam": 171132,
+    "checkpoint": "e63b0677de3bf462aaa0d458b8a469e2781543960288d7ce35f09cddb8b96e4d",
+    "finish": "87c991972eac1da7271648d0324fff4b8989b9d4078a9594ff515c74c568ca7d"
+  },
+  {
+    "name": "X0-C",
+    "updates": 1024,
+    "exact": true,
+    "adam": 171132,
+    "checkpoint": "97d169f9a637b590f4a7d1638c53d54be7c5c2e8dc59cff7e4db38b7fb659a2f",
+    "finish": "390ff656a238e736ce97e0db884fb743b07ea79b51399046b0e5c1eb466a64af"
+  },
+  {
+    "name": "X1-C",
+    "updates": 1024,
+    "exact": true,
+    "adam": 171132,
+    "checkpoint": "3254710f14b5cfc512ffe9245d0a713f880387ec72333501c54b5833862ded5a",
+    "finish": "df603924b45b6b10def3a791ac2728eb4757a56d5e7d7f6fbb97aa815fb4aeea"
+  },
+  {
+    "name": "X0-D",
+    "updates": 1024,
+    "exact": true,
+    "adam": 171132,
+    "checkpoint": "27ab7d4d5a4d613673199fdb6cb621da9e596bf43d8c1cfa31ca88068f46b682",
+    "finish": "53ffd0f71ced310b6b327fe860f3f30bd8ad33af1a3036d4f73e15875a7eff72"
+  },
+  {
+    "name": "X1-D",
+    "updates": 1024,
+    "exact": true,
+    "adam": 171132,
+    "checkpoint": "41abeeb8c2bd320a4cdd9237e4b0fea3c8acb57b324c3f5bf83d6d432710f960",
+    "finish": "17f236370430cde23102997b1243d7fa295fcb87bd10368827e9780563307518"
+  },
+  {
+    "name": "X0-E",
+    "updates": 1024,
+    "exact": true,
+    "adam": 171132,
+    "checkpoint": "5baf4550ea4222d52dc8850237241da9d494dac097e72dcb17b2e7cf222fe54a",
+    "finish": "99162563162ea8f90dd394016ea4446cb569768204e43354686789f3e9d0e238"
+  },
+  {
+    "name": "X1-E",
+    "updates": 1024,
+    "exact": true,
+    "adam": 171132,
+    "checkpoint": "a92d6795f57be89c50ae05cacae8e831bfd1658175f391a6a5c97564513a7254",
+    "finish": "c266a449e5c652fe47a89eba4b9d116e0b5067c79b1dbea1052d825979dc54af"
+  }
+]

@@ -1,0 +1,101 @@
+[
+  {
+    "title": "X0 \u6700\u9ad8\u5f97\u70b9 \u00b7 \u9ad8\u4f53\u9577",
+    "letter": "D",
+    "split": "newB",
+    "seed": 8231132,
+    "public": true,
+    "X0": 128,
+    "X1": 74
+  },
+  {
+    "title": "X1 \u6700\u9ad8\u5f97\u70b9 \u00b7 newA \u6539\u5584",
+    "letter": "A",
+    "split": "newA",
+    "seed": 8231090,
+    "public": true,
+    "X0": 19,
+    "X1": 118
+  },
+  {
+    "title": "fixed \u6539\u5584",
+    "letter": "C",
+    "split": "fixed",
+    "seed": 2000043,
+    "public": true,
+    "X0": 4,
+    "X1": 92
+  },
+  {
+    "title": "fixed \u60aa\u5316",
+    "letter": "C",
+    "split": "fixed",
+    "seed": 2000008,
+    "public": true,
+    "X0": 83,
+    "X1": 4
+  },
+  {
+    "title": "newA \u60aa\u5316",
+    "letter": "E",
+    "split": "newA",
+    "seed": 8231059,
+    "public": false,
+    "X0": 93,
+    "X1": 10
+  },
+  {
+    "title": "newB \u6539\u5584",
+    "letter": "B",
+    "split": "newB",
+    "seed": 8231138,
+    "public": false,
+    "X0": 44,
+    "X1": 110
+  },
+  {
+    "title": "newB \u60aa\u5316",
+    "letter": "D",
+    "split": "newB",
+    "seed": 8231107,
+    "public": false,
+    "X0": 96,
+    "X1": 7
+  },
+  {
+    "title": "\u9ad8\u4f53\u9577",
+    "letter": "A",
+    "split": "newB",
+    "seed": 8231136,
+    "public": false,
+    "X0": 83,
+    "X1": 83
+  },
+  {
+    "title": "\u9ad8\u4f53\u9577",
+    "letter": "B",
+    "split": "fixed",
+    "seed": 2000038,
+    "public": false,
+    "X0": 67,
+    "X1": 100
+  },
+  {
+    "title": "\u9ad8\u4f53\u9577",
+    "letter": "C",
+    "split": "fixed",
+    "seed": 2000082,
+    "public": false,
+    "X0": 81,
+    "X1": 88
+  },
+  {
+    "title": "\u9ad8\u4f53\u9577",
+    "letter": "E",
+    "split": "newA",
+    "seed": 8231055,
+    "public": false,
+    "X0": 97,
+    "X1": 75
+  }
+]

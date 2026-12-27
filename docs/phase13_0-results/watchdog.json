@@ -1,0 +1,6338 @@
+[
+  {
+    "worker": "inventory",
+    "seconds": 442.688,
+    "cpu": 47.6875,
+    "probes": 6560,
+    "minimum": 5824.2,
+    "drop": 193.21,
+    "code": 0
+  },
+  {
+    "worker": "prepare",
+    "seconds": 7.75,
+    "cpu": 0.89062,
+    "probes": 115,
+    "minimum": 6018.04,
+    "drop": 64.38,
+    "code": 1
+  },
+  {
+    "worker": "prepare",
+    "seconds": 6.469,
+    "cpu": 0.6875,
+    "probes": 96,
+    "minimum": 5942.47,
+    "drop": 273.09,
+    "code": 1
+  },
+  {
+    "worker": "prepare",
+    "seconds": 24.5,
+    "cpu": 2.65625,
+    "probes": 363,
+    "minimum": 5880.49,
+    "drop": 127.31,
+    "code": 0
+  },
+  {
+    "worker": "pilot.X0.forward",
+    "seconds": 4.437,
+    "cpu": 0.46875,
+    "probes": 66,
+    "minimum": 4613.48,
+    "drop": 212.85,
+    "code": 0
+  },
+  {
+    "worker": "pilot.X1.forward",
+    "seconds": 3.984,
+    "cpu": 0.48438,
+    "probes": 59,
+    "minimum": 4582.85,
+    "drop": 412.93,
+    "code": 0
+  },
+  {
+    "worker": "pilot.X2.forward",
+    "seconds": 4.047,
+    "cpu": 0.51562,
+    "probes": 60,
+    "minimum": 4545.2,
+    "drop": 190.01,
+    "code": 0
+  },
+  {
+    "worker": "pilot.X0.train",
+    "seconds": 7.61,
+    "cpu": 0.84375,
+    "probes": 113,
+    "minimum": 4515.39,
+    "drop": 145.33,
+    "code": 0
+  },
+  {
+    "worker": "pilot.X1.train",
+    "seconds": 7.407,
+    "cpu": 0.71875,
+    "probes": 110,
+    "minimum": 4539.74,
+    "drop": 300.72,
+    "code": 0
+  },
+  {
+    "worker": "register",
+    "seconds": 2.625,
+    "cpu": 0.28125,
+    "probes": 39,
+    "minimum": 6222.29,
+    "drop": 154.34,
+    "code": 0
+  },
+  {
+    "worker": "study.X0-A.1",
+    "seconds": 23.922,
+    "cpu": 2.45312,
+    "probes": 353,
+    "minimum": 4496.55,
+    "drop": 228.63,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-A.1",
+    "seconds": 24.031,
+    "cpu": 2.67188,
+    "probes": 354,
+    "minimum": 4427.02,
+    "drop": 250.56,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-A.1",
+    "seconds": 23.953,
+    "cpu": 2.75,
+    "probes": 353,
+    "minimum": 4525.42,
+    "drop": 352.36,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-A.1",
+    "seconds": 24.047,
+    "cpu": 2.6875,
+    "probes": 355,
+    "minimum": 4444.19,
+    "drop": 165.68,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-A.1",
+    "seconds": 23.89,
+    "cpu": 2.67188,
+    "probes": 353,
+    "minimum": 4490.67,
+    "drop": 141.68,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-A.1",
+    "seconds": 23.032,
+    "cpu": 2.75,
+    "probes": 340,
+    "minimum": 4471.21,
+    "drop": 168.86,
+    "code": 76
+  },
+  {
+    "worker": "dev.X0-A.1",
+    "seconds": 4.656,
+    "cpu": 0.42188,
+    "probes": 69,
+    "minimum": 5363.93,
+    "drop": 101.97,
+    "code": 0
+  },
+  {
+    "worker": "study.X0-A.2",
+    "seconds": 23.844,
+    "cpu": 2.70312,
+    "probes": 352,
+    "minimum": 4428.31,
+    "drop": 384.63,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-A.2",
+    "seconds": 23.812,
+    "cpu": 2.65625,
+    "probes": 352,
+    "minimum": 4447.95,
+    "drop": 254.58,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-A.2",
+    "seconds": 23.75,
+    "cpu": 2.57812,
+    "probes": 351,
+    "minimum": 4472.68,
+    "drop": 131.19,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-A.2",
+    "seconds": 23.828,
+    "cpu": 2.625,
+    "probes": 352,
+    "minimum": 4488.79,
+    "drop": 101.22,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-A.2",
+    "seconds": 23.828,
+    "cpu": 2.59375,
+    "probes": 353,
+    "minimum": 4528.5,
+    "drop": 206.89,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-A.2",
+    "seconds": 23.0,
+    "cpu": 2.625,
+    "probes": 339,
+    "minimum": 4481.93,
+    "drop": 324.02,
+    "code": 76
+  },
+  {
+    "worker": "dev.X0-A.2",
+    "seconds": 4.516,
+    "cpu": 0.51562,
+    "probes": 67,
+    "minimum": 5258.95,
+    "drop": 288.12,
+    "code": 0
+  },
+  {
+    "worker": "study.X0-A.3",
+    "seconds": 23.828,
+    "cpu": 2.40625,
+    "probes": 351,
+    "minimum": 4469.16,
+    "drop": 377.31,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-A.3",
+    "seconds": 23.734,
+    "cpu": 2.35938,
+    "probes": 351,
+    "minimum": 4514.44,
+    "drop": 109.48,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-A.3",
+    "seconds": 23.797,
+    "cpu": 2.375,
+    "probes": 352,
+    "minimum": 4496.59,
+    "drop": 161.79,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-A.3",
+    "seconds": 23.797,
+    "cpu": 2.65625,
+    "probes": 353,
+    "minimum": 4471.0,
+    "drop": 177.31,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-A.3",
+    "seconds": 23.766,
+    "cpu": 2.64062,
+    "probes": 352,
+    "minimum": 4553.71,
+    "drop": 245.54,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-A.3",
+    "seconds": 22.969,
+    "cpu": 2.5625,
+    "probes": 340,
+    "minimum": 4460.22,
+    "drop": 451.57,
+    "code": 76
+  },
+  {
+    "worker": "dev.X0-A.3",
+    "seconds": 3.969,
+    "cpu": 0.45312,
+    "probes": 59,
+    "minimum": 5281.8,
+    "drop": 482.51,
+    "code": 0
+  },
+  {
+    "worker": "study.X0-A.4",
+    "seconds": 4.609,
+    "cpu": 0.54688,
+    "probes": 68,
+    "minimum": 4441.48,
+    "drop": 465.31,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-A.4",
+    "seconds": 8.11,
+    "cpu": 0.90625,
+    "probes": 120,
+    "minimum": 4365.16,
+    "drop": 185.17,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-A.4",
+    "seconds": 20.156,
+    "cpu": 2.15625,
+    "probes": 298,
+    "minimum": 4440.81,
+    "drop": 183.51,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-A.4",
+    "seconds": 23.703,
+    "cpu": 2.48438,
+    "probes": 351,
+    "minimum": 4443.02,
+    "drop": 227.59,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-A.4",
+    "seconds": 23.687,
+    "cpu": 2.625,
+    "probes": 351,
+    "minimum": 4498.51,
+    "drop": 79.2,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-A.4",
+    "seconds": 10.562,
+    "cpu": 1.20312,
+    "probes": 156,
+    "minimum": 4395.65,
+    "drop": 340.35,
+    "code": 76
+  },
+  {
+    "worker": "pilot.X0.lean",
+    "seconds": 5.735,
+    "cpu": 0.54688,
+    "probes": 85,
+    "minimum": 4371.02,
+    "drop": 426.32,
+    "code": 0
+  },
+  {
+    "worker": "pilot.X1.lean",
+    "seconds": 6.296,
+    "cpu": 0.5625,
+    "probes": 93,
+    "minimum": 4337.64,
+    "drop": 297.86,
+    "code": 0
+  },
+  {
+    "worker": "study.X0-A.4",
+    "seconds": 16.875,
+    "cpu": 1.875,
+    "probes": 249,
+    "minimum": 4393.41,
+    "drop": 260.71,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-A.4",
+    "seconds": 22.578,
+    "cpu": 2.3125,
+    "probes": 334,
+    "minimum": 4436.5,
+    "drop": 249.04,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-A.4",
+    "seconds": 21.766,
+    "cpu": 2.28125,
+    "probes": 322,
+    "minimum": 4417.95,
+    "drop": 83.43,
+    "code": 76
+  },
+  {
+    "worker": "dev.X0-A.4",
+    "seconds": 4.437,
+    "cpu": 0.46875,
+    "probes": 66,
+    "minimum": 5193.61,
+    "drop": 144.84,
+    "code": 0
+  },
+  {
+    "worker": "study.X0-A.5",
+    "seconds": 22.625,
+    "cpu": 2.45312,
+    "probes": 334,
+    "minimum": 4418.36,
+    "drop": 206.13,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-A.5",
+    "seconds": 22.594,
+    "cpu": 2.375,
+    "probes": 334,
+    "minimum": 4379.77,
+    "drop": 214.05,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-A.5",
+    "seconds": 22.594,
+    "cpu": 2.42188,
+    "probes": 334,
+    "minimum": 4438.04,
+    "drop": 241.34,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-A.5",
+    "seconds": 22.625,
+    "cpu": 2.67188,
+    "probes": 334,
+    "minimum": 4496.17,
+    "drop": 89.88,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-A.5",
+    "seconds": 22.625,
+    "cpu": 2.5,
+    "probes": 335,
+    "minimum": 4440.35,
+    "drop": 221.39,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-A.5",
+    "seconds": 21.875,
+    "cpu": 2.29688,
+    "probes": 323,
+    "minimum": 4447.76,
+    "drop": 143.13,
+    "code": 76
+  },
+  {
+    "worker": "dev.X0-A.5",
+    "seconds": 4.437,
+    "cpu": 0.42188,
+    "probes": 66,
+    "minimum": 5271.25,
+    "drop": 78.46,
+    "code": 0
+  },
+  {
+    "worker": "study.X0-A.6",
+    "seconds": 5.703,
+    "cpu": 0.67188,
+    "probes": 84,
+    "minimum": 4474.65,
+    "drop": 312.58,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-A.6",
+    "seconds": 20.297,
+    "cpu": 2.125,
+    "probes": 300,
+    "minimum": 4406.71,
+    "drop": 129.74,
+    "code": 76
+  },
+  {
+    "worker": "dev.X0-A.6",
+    "seconds": 4.578,
+    "cpu": 0.45312,
+    "probes": 68,
+    "minimum": 5257.26,
+    "drop": 86.6,
+    "code": 0
+  },
+  {
+    "worker": "study.X0-A.7",
+    "seconds": 22.578,
+    "cpu": 2.32812,
+    "probes": 334,
+    "minimum": 4465.12,
+    "drop": 258.39,
+    "code": 76
+  },
+  {
+    "worker": "dev.X0-A.7",
+    "seconds": 4.359,
+    "cpu": 0.42188,
+    "probes": 65,
+    "minimum": 5289.12,
+    "drop": 115.72,
+    "code": 0
+  },
+  {
+    "worker": "study.X0-A.8",
+    "seconds": 22.657,
+    "cpu": 2.45312,
+    "probes": 335,
+    "minimum": 4504.78,
+    "drop": 240.88,
+    "code": 76
+  },
+  {
+    "worker": "dev.X0-A.8",
+    "seconds": 4.782,
+    "cpu": 0.5625,
+    "probes": 71,
+    "minimum": 5318.21,
+    "drop": 416.71,
+    "code": 0
+  },
+  {
+    "worker": "study.X0-A.9",
+    "seconds": 22.718,
+    "cpu": 2.57812,
+    "probes": 335,
+    "minimum": 4472.79,
+    "drop": 110.21,
+    "code": 76
+  },
+  {
+    "worker": "dev.X0-A.9",
+    "seconds": 4.453,
+    "cpu": 0.48438,
+    "probes": 66,
+    "minimum": 5324.14,
+    "drop": 151.82,
+    "code": 0
+  },
+  {
+    "worker": "study.X0-A.10",
+    "seconds": 22.656,
+    "cpu": 2.51562,
+    "probes": 334,
+    "minimum": 4470.23,
+    "drop": 471.54,
+    "code": 76
+  },
+  {
+    "worker": "dev.X0-A.10",
+    "seconds": 4.969,
+    "cpu": 0.51562,
+    "probes": 74,
+    "minimum": 5165.17,
+    "drop": 349.89,
+    "code": 0
+  },
+  {
+    "worker": "study.X0-A.11",
+    "seconds": 22.672,
+    "cpu": 2.39062,
+    "probes": 335,
+    "minimum": 4403.2,
+    "drop": 431.3,
+    "code": 76
+  },
+  {
+    "worker": "dev.X0-A.11",
+    "seconds": 5.047,
+    "cpu": 0.51562,
+    "probes": 75,
+    "minimum": 5199.64,
+    "drop": 228.75,
+    "code": 0
+  },
+  {
+    "worker": "study.X0-A.12",
+    "seconds": 5.688,
+    "cpu": 0.59375,
+    "probes": 84,
+    "minimum": 4423.67,
+    "drop": 359.85,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-A.12",
+    "seconds": 20.313,
+    "cpu": 2.03125,
+    "probes": 300,
+    "minimum": 4432.46,
+    "drop": 211.64,
+    "code": 76
+  },
+  {
+    "worker": "dev.X0-A.12",
+    "seconds": 4.907,
+    "cpu": 0.54688,
+    "probes": 73,
+    "minimum": 5260.44,
+    "drop": 290.41,
+    "code": 0
+  },
+  {
+    "worker": "study.X0-A.13",
+    "seconds": 22.609,
+    "cpu": 2.40625,
+    "probes": 334,
+    "minimum": 4429.06,
+    "drop": 296.62,
+    "code": 76
+  },
+  {
+    "worker": "dev.X0-A.13",
+    "seconds": 5.094,
+    "cpu": 0.57812,
+    "probes": 76,
+    "minimum": 5307.54,
+    "drop": 49.01,
+    "code": 0
+  },
+  {
+    "worker": "study.X0-A.14",
+    "seconds": 22.703,
+    "cpu": 2.54688,
+    "probes": 336,
+    "minimum": 4503.56,
+    "drop": 381.75,
+    "code": 76
+  },
+  {
+    "worker": "dev.X0-A.14",
+    "seconds": 5.109,
+    "cpu": 0.48438,
+    "probes": 76,
+    "minimum": 5270.21,
+    "drop": 55.68,
+    "code": 0
+  },
+  {
+    "worker": "study.X0-A.15",
+    "seconds": 22.625,
+    "cpu": 2.4375,
+    "probes": 335,
+    "minimum": 4485.88,
+    "drop": 108.3,
+    "code": 76
+  },
+  {
+    "worker": "dev.X0-A.15",
+    "seconds": 4.907,
+    "cpu": 0.48438,
+    "probes": 73,
+    "minimum": 5292.84,
+    "drop": 146.09,
+    "code": 0
+  },
+  {
+    "worker": "study.X0-A.16",
+    "seconds": 22.64,
+    "cpu": 2.39062,
+    "probes": 335,
+    "minimum": 4465.43,
+    "drop": 347.08,
+    "code": 76
+  },
+  {
+    "worker": "dev.X0-A.16",
+    "seconds": 5.172,
+    "cpu": 0.5625,
+    "probes": 77,
+    "minimum": 5281.99,
+    "drop": 84.07,
+    "code": 0
+  },
+  {
+    "worker": "study.X0-A.17",
+    "seconds": 8.25,
+    "cpu": 0.875,
+    "probes": 122,
+    "minimum": 4528.84,
+    "drop": 92.71,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-A.17",
+    "seconds": 8.266,
+    "cpu": 0.89062,
+    "probes": 122,
+    "minimum": 4497.75,
+    "drop": 394.39,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-A.17",
+    "seconds": 8.25,
+    "cpu": 0.85938,
+    "probes": 122,
+    "minimum": 4456.24,
+    "drop": 185.5,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-A.17",
+    "seconds": 8.265,
+    "cpu": 0.9375,
+    "probes": 122,
+    "minimum": 4502.79,
+    "drop": 231.42,
+    "code": 76
+  },
+  {
+    "worker": "dev.X0-A.17",
+    "seconds": 5.234,
+    "cpu": 0.5,
+    "probes": 78,
+    "minimum": 5234.66,
+    "drop": 218.01,
+    "code": 0
+  },
+  {
+    "worker": "study.X1-A.1",
+    "seconds": 26.562,
+    "cpu": 2.75,
+    "probes": 393,
+    "minimum": 4437.34,
+    "drop": 243.02,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-A.1",
+    "seconds": 26.563,
+    "cpu": 2.90625,
+    "probes": 393,
+    "minimum": 4380.59,
+    "drop": 138.35,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-A.1",
+    "seconds": 26.563,
+    "cpu": 2.79688,
+    "probes": 394,
+    "minimum": 4437.35,
+    "drop": 166.99,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-A.1",
+    "seconds": 26.547,
+    "cpu": 2.95312,
+    "probes": 392,
+    "minimum": 4351.96,
+    "drop": 219.67,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-A.1",
+    "seconds": 26.563,
+    "cpu": 2.92188,
+    "probes": 392,
+    "minimum": 4412.56,
+    "drop": 242.01,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-A.1",
+    "seconds": 25.547,
+    "cpu": 2.875,
+    "probes": 377,
+    "minimum": 4448.82,
+    "drop": 161.65,
+    "code": 76
+  },
+  {
+    "worker": "dev.X1-A.1",
+    "seconds": 4.719,
+    "cpu": 0.45312,
+    "probes": 70,
+    "minimum": 5307.65,
+    "drop": 150.68,
+    "code": 0
+  },
+  {
+    "worker": "study.X1-A.2",
+    "seconds": 26.531,
+    "cpu": 2.6875,
+    "probes": 393,
+    "minimum": 4545.95,
+    "drop": 382.23,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-A.2",
+    "seconds": 26.453,
+    "cpu": 2.76562,
+    "probes": 392,
+    "minimum": 4565.2,
+    "drop": 352.77,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-A.2",
+    "seconds": 26.64,
+    "cpu": 2.92188,
+    "probes": 394,
+    "minimum": 4522.74,
+    "drop": 98.28,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-A.2",
+    "seconds": 26.531,
+    "cpu": 2.96875,
+    "probes": 393,
+    "minimum": 4574.16,
+    "drop": 217.99,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-A.2",
+    "seconds": 26.657,
+    "cpu": 2.82812,
+    "probes": 394,
+    "minimum": 4521.81,
+    "drop": 103.2,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-A.2",
+    "seconds": 25.594,
+    "cpu": 2.875,
+    "probes": 379,
+    "minimum": 4507.67,
+    "drop": 301.89,
+    "code": 76
+  },
+  {
+    "worker": "dev.X1-A.2",
+    "seconds": 4.844,
+    "cpu": 0.5625,
+    "probes": 72,
+    "minimum": 5315.58,
+    "drop": 202.15,
+    "code": 0
+  },
+  {
+    "worker": "study.X1-A.3",
+    "seconds": 26.5,
+    "cpu": 2.90625,
+    "probes": 392,
+    "minimum": 4493.36,
+    "drop": 185.23,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-A.3",
+    "seconds": 26.562,
+    "cpu": 2.64062,
+    "probes": 393,
+    "minimum": 4514.61,
+    "drop": 304.18,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-A.3",
+    "seconds": 26.5,
+    "cpu": 2.96875,
+    "probes": 392,
+    "minimum": 4416.59,
+    "drop": 178.97,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-A.3",
+    "seconds": 5.781,
+    "cpu": 0.67188,
+    "probes": 85,
+    "minimum": 4338.06,
+    "drop": 300.09,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-A.3",
+    "seconds": 24.454,
+    "cpu": 2.5625,
+    "probes": 362,
+    "minimum": 4449.5,
+    "drop": 212.49,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-A.3",
+    "seconds": 26.64,
+    "cpu": 2.875,
+    "probes": 394,
+    "minimum": 4509.45,
+    "drop": 327.64,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-A.3",
+    "seconds": 25.594,
+    "cpu": 2.67188,
+    "probes": 377,
+    "minimum": 4492.93,
+    "drop": 237.98,
+    "code": 76
+  },
+  {
+    "worker": "dev.X1-A.3",
+    "seconds": 4.563,
+    "cpu": 0.53125,
+    "probes": 68,
+    "minimum": 5308.5,
+    "drop": 292.79,
+    "code": 0
+  },
+  {
+    "worker": "study.X1-A.4",
+    "seconds": 26.531,
+    "cpu": 2.54688,
+    "probes": 392,
+    "minimum": 4562.6,
+    "drop": 380.26,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-A.4",
+    "seconds": 26.578,
+    "cpu": 3.0,
+    "probes": 393,
+    "minimum": 4537.3,
+    "drop": 208.75,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-A.4",
+    "seconds": 26.454,
+    "cpu": 2.90625,
+    "probes": 392,
+    "minimum": 4534.18,
+    "drop": 127.11,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-A.4",
+    "seconds": 26.578,
+    "cpu": 3.0625,
+    "probes": 394,
+    "minimum": 4593.37,
+    "drop": 211.24,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-A.4",
+    "seconds": 26.593,
+    "cpu": 2.89062,
+    "probes": 394,
+    "minimum": 4555.01,
+    "drop": 272.07,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-A.4",
+    "seconds": 25.594,
+    "cpu": 2.70312,
+    "probes": 379,
+    "minimum": 4531.09,
+    "drop": 208.52,
+    "code": 76
+  },
+  {
+    "worker": "dev.X1-A.4",
+    "seconds": 4.641,
+    "cpu": 0.4375,
+    "probes": 69,
+    "minimum": 5303.94,
+    "drop": 118.86,
+    "code": 0
+  },
+  {
+    "worker": "study.X1-A.5",
+    "seconds": 26.609,
+    "cpu": 3.26562,
+    "probes": 393,
+    "minimum": 4463.71,
+    "drop": 216.01,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-A.5",
+    "seconds": 26.578,
+    "cpu": 3.1875,
+    "probes": 393,
+    "minimum": 4353.72,
+    "drop": 255.13,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-A.5",
+    "seconds": 26.625,
+    "cpu": 2.96875,
+    "probes": 393,
+    "minimum": 4353.8,
+    "drop": 376.56,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-A.5",
+    "seconds": 26.719,
+    "cpu": 2.85938,
+    "probes": 395,
+    "minimum": 4382.45,
+    "drop": 166.48,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-A.5",
+    "seconds": 26.531,
+    "cpu": 2.89062,
+    "probes": 393,
+    "minimum": 4360.75,
+    "drop": 191.4,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-A.5",
+    "seconds": 25.594,
+    "cpu": 2.5625,
+    "probes": 379,
+    "minimum": 4437.39,
+    "drop": 216.05,
+    "code": 76
+  },
+  {
+    "worker": "dev.X1-A.5",
+    "seconds": 4.641,
+    "cpu": 0.51562,
+    "probes": 69,
+    "minimum": 5211.24,
+    "drop": 138.41,
+    "code": 0
+  },
+  {
+    "worker": "study.X1-A.6",
+    "seconds": 26.5,
+    "cpu": 2.85938,
+    "probes": 391,
+    "minimum": 4451.07,
+    "drop": 363.25,
+    "code": 76
+  },
+  {
+    "worker": "dev.X1-A.6",
+    "seconds": 4.984,
+    "cpu": 0.51562,
+    "probes": 74,
+    "minimum": 5226.09,
+    "drop": 211.57,
+    "code": 0
+  },
+  {
+    "worker": "study.X1-A.7",
+    "seconds": 26.437,
+    "cpu": 2.8125,
+    "probes": 390,
+    "minimum": 4445.57,
+    "drop": 341.33,
+    "code": 76
+  },
+  {
+    "worker": "dev.X1-A.7",
+    "seconds": 5.031,
+    "cpu": 0.48438,
+    "probes": 75,
+    "minimum": 5226.42,
+    "drop": 156.11,
+    "code": 0
+  },
+  {
+    "worker": "study.X1-A.8",
+    "seconds": 26.469,
+    "cpu": 3.01562,
+    "probes": 392,
+    "minimum": 4453.3,
+    "drop": 120.96,
+    "code": 76
+  },
+  {
+    "worker": "dev.X1-A.8",
+    "seconds": 5.328,
+    "cpu": 0.54688,
+    "probes": 79,
+    "minimum": 5212.44,
+    "drop": 173.86,
+    "code": 0
+  },
+  {
+    "worker": "study.X1-A.9",
+    "seconds": 26.469,
+    "cpu": 2.79688,
+    "probes": 391,
+    "minimum": 4431.93,
+    "drop": 218.42,
+    "code": 76
+  },
+  {
+    "worker": "dev.X1-A.9",
+    "seconds": 5.031,
+    "cpu": 0.5,
+    "probes": 75,
+    "minimum": 5145.71,
+    "drop": 231.21,
+    "code": 0
+  },
+  {
+    "worker": "study.X1-A.10",
+    "seconds": 26.469,
+    "cpu": 2.96875,
+    "probes": 392,
+    "minimum": 4431.54,
+    "drop": 234.55,
+    "code": 76
+  },
+  {
+    "worker": "dev.X1-A.10",
+    "seconds": 5.313,
+    "cpu": 0.5625,
+    "probes": 79,
+    "minimum": 5195.36,
+    "drop": 436.39,
+    "code": 0
+  },
+  {
+    "worker": "study.X1-A.11",
+    "seconds": 20.375,
+    "cpu": 2.23438,
+    "probes": 301,
+    "minimum": 4326.27,
+    "drop": 318.39,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-A.11",
+    "seconds": 9.609,
+    "cpu": 0.95312,
+    "probes": 142,
+    "minimum": 4371.14,
+    "drop": 175.75,
+    "code": 76
+  },
+  {
+    "worker": "dev.X1-A.11",
+    "seconds": 5.437,
+    "cpu": 0.53125,
+    "probes": 81,
+    "minimum": 5239.0,
+    "drop": 156.96,
+    "code": 0
+  },
+  {
+    "worker": "study.X1-A.12",
+    "seconds": 26.422,
+    "cpu": 2.98438,
+    "probes": 391,
+    "minimum": 4437.24,
+    "drop": 132.76,
+    "code": 76
+  },
+  {
+    "worker": "dev.X1-A.12",
+    "seconds": 5.235,
+    "cpu": 0.5,
+    "probes": 78,
+    "minimum": 5255.68,
+    "drop": 58.82,
+    "code": 0
+  },
+  {
+    "worker": "study.X1-A.13",
+    "seconds": 7.937,
+    "cpu": 0.85938,
+    "probes": 117,
+    "minimum": 4303.65,
+    "drop": 473.36,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-A.13",
+    "seconds": 21.875,
+    "cpu": 2.32812,
+    "probes": 324,
+    "minimum": 4378.27,
+    "drop": 370.53,
+    "code": 76
+  },
+  {
+    "worker": "dev.X1-A.13",
+    "seconds": 5.047,
+    "cpu": 0.59375,
+    "probes": 75,
+    "minimum": 5168.99,
+    "drop": 51.69,
+    "code": 0
+  },
+  {
+    "worker": "study.X1-A.14",
+    "seconds": 26.453,
+    "cpu": 2.90625,
+    "probes": 391,
+    "minimum": 4355.18,
+    "drop": 375.0,
+    "code": 76
+  },
+  {
+    "worker": "dev.X1-A.14",
+    "seconds": 5.391,
+    "cpu": 0.54688,
+    "probes": 80,
+    "minimum": 5154.59,
+    "drop": 255.86,
+    "code": 0
+  },
+  {
+    "worker": "study.X1-A.15",
+    "seconds": 26.484,
+    "cpu": 2.85938,
+    "probes": 391,
+    "minimum": 4402.79,
+    "drop": 221.17,
+    "code": 76
+  },
+  {
+    "worker": "dev.X1-A.15",
+    "seconds": 5.047,
+    "cpu": 0.53125,
+    "probes": 75,
+    "minimum": 5197.92,
+    "drop": 35.75,
+    "code": 0
+  },
+  {
+    "worker": "study.X1-A.16",
+    "seconds": 26.438,
+    "cpu": 2.78125,
+    "probes": 390,
+    "minimum": 4445.61,
+    "drop": 305.94,
+    "code": 76
+  },
+  {
+    "worker": "dev.X1-A.16",
+    "seconds": 5.781,
+    "cpu": 0.64062,
+    "probes": 86,
+    "minimum": 5241.67,
+    "drop": 324.55,
+    "code": 0
+  },
+  {
+    "worker": "study.X1-A.17",
+    "seconds": 9.172,
+    "cpu": 0.89062,
+    "probes": 135,
+    "minimum": 4444.98,
+    "drop": 156.8,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-A.17",
+    "seconds": 9.343,
+    "cpu": 1.10938,
+    "probes": 138,
+    "minimum": 4459.74,
+    "drop": 235.84,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-A.17",
+    "seconds": 9.125,
+    "cpu": 0.95312,
+    "probes": 135,
+    "minimum": 4463.83,
+    "drop": 175.09,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-A.17",
+    "seconds": 9.109,
+    "cpu": 1.01562,
+    "probes": 135,
+    "minimum": 4477.13,
+    "drop": 219.52,
+    "code": 76
+  },
+  {
+    "worker": "dev.X1-A.17",
+    "seconds": 5.641,
+    "cpu": 0.5625,
+    "probes": 84,
+    "minimum": 5190.53,
+    "drop": 231.68,
+    "code": 0
+  },
+  {
+    "worker": "study.X0-B.1",
+    "seconds": 22.625,
+    "cpu": 2.45312,
+    "probes": 335,
+    "minimum": 4414.89,
+    "drop": 351.96,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-B.1",
+    "seconds": 17.656,
+    "cpu": 2.03125,
+    "probes": 261,
+    "minimum": 4296.68,
+    "drop": 297.66,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-B.1",
+    "seconds": 8.61,
+    "cpu": 1.03125,
+    "probes": 127,
+    "minimum": 4322.49,
+    "drop": 254.45,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-B.1",
+    "seconds": 3.406,
+    "cpu": 0.46875,
+    "probes": 50,
+    "minimum": 4265.45,
+    "drop": 243.14,
+    "code": 75
+  },
+  {
+    "worker": "study.X0-B.1",
+    "seconds": 22.61,
+    "cpu": 2.3125,
+    "probes": 334,
+    "minimum": 4379.45,
+    "drop": 207.84,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-B.1",
+    "seconds": 22.609,
+    "cpu": 2.54688,
+    "probes": 334,
+    "minimum": 4441.73,
+    "drop": 263.32,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-B.1",
+    "seconds": 22.656,
+    "cpu": 2.5,
+    "probes": 335,
+    "minimum": 4433.76,
+    "drop": 162.79,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-B.1",
+    "seconds": 21.781,
+    "cpu": 2.39062,
+    "probes": 322,
+    "minimum": 4443.16,
+    "drop": 228.4,
+    "code": 76
+  },
+  {
+    "worker": "dev.X0-B.1",
+    "seconds": 4.437,
+    "cpu": 0.45312,
+    "probes": 66,
+    "minimum": 5201.84,
+    "drop": 68.44,
+    "code": 0
+  },
+  {
+    "worker": "study.X0-B.2",
+    "seconds": 22.578,
+    "cpu": 2.4375,
+    "probes": 334,
+    "minimum": 4430.37,
+    "drop": 151.62,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-B.2",
+    "seconds": 22.703,
+    "cpu": 2.4375,
+    "probes": 336,
+    "minimum": 4388.8,
+    "drop": 371.36,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-B.2",
+    "seconds": 22.797,
+    "cpu": 2.57812,
+    "probes": 337,
+    "minimum": 4421.8,
+    "drop": 216.13,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-B.2",
+    "seconds": 22.781,
+    "cpu": 2.51562,
+    "probes": 336,
+    "minimum": 4420.59,
+    "drop": 109.08,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-B.2",
+    "seconds": 22.734,
+    "cpu": 2.4375,
+    "probes": 335,
+    "minimum": 4365.69,
+    "drop": 384.82,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-B.2",
+    "seconds": 21.234,
+    "cpu": 2.42188,
+    "probes": 312,
+    "minimum": 4304.88,
+    "drop": 266.68,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-B.2",
+    "seconds": 4.484,
+    "cpu": 0.54688,
+    "probes": 66,
+    "minimum": 4417.44,
+    "drop": 297.99,
+    "code": 76
+  },
+  {
+    "worker": "dev.X0-B.2",
+    "seconds": 4.656,
+    "cpu": 0.48438,
+    "probes": 69,
+    "minimum": 5202.34,
+    "drop": 165.54,
+    "code": 0
+  },
+  {
+    "worker": "study.X0-B.3",
+    "seconds": 22.672,
+    "cpu": 2.15625,
+    "probes": 335,
+    "minimum": 4482.55,
+    "drop": 262.57,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-B.3",
+    "seconds": 22.656,
+    "cpu": 2.34375,
+    "probes": 334,
+    "minimum": 4413.93,
+    "drop": 162.03,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-B.3",
+    "seconds": 22.641,
+    "cpu": 2.51562,
+    "probes": 335,
+    "minimum": 4488.91,
+    "drop": 232.82,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-B.3",
+    "seconds": 22.735,
+    "cpu": 2.625,
+    "probes": 336,
+    "minimum": 4466.21,
+    "drop": 81.61,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-B.3",
+    "seconds": 5.766,
+    "cpu": 0.65625,
+    "probes": 85,
+    "minimum": 4471.09,
+    "drop": 355.57,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-B.3",
+    "seconds": 20.36,
+    "cpu": 2.23438,
+    "probes": 300,
+    "minimum": 4421.88,
+    "drop": 241.81,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-B.3",
+    "seconds": 21.906,
+    "cpu": 2.4375,
+    "probes": 323,
+    "minimum": 4427.32,
+    "drop": 206.38,
+    "code": 76
+  },
+  {
+    "worker": "dev.X0-B.3",
+    "seconds": 4.578,
+    "cpu": 0.46875,
+    "probes": 68,
+    "minimum": 5271.46,
+    "drop": 405.04,
+    "code": 0
+  },
+  {
+    "worker": "study.X0-B.4",
+    "seconds": 22.734,
+    "cpu": 2.375,
+    "probes": 335,
+    "minimum": 4490.29,
+    "drop": 256.08,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-B.4",
+    "seconds": 22.719,
+    "cpu": 2.45312,
+    "probes": 335,
+    "minimum": 4446.25,
+    "drop": 225.98,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-B.4",
+    "seconds": 22.765,
+    "cpu": 2.51562,
+    "probes": 337,
+    "minimum": 4514.31,
+    "drop": 226.29,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-B.4",
+    "seconds": 22.718,
+    "cpu": 2.48438,
+    "probes": 335,
+    "minimum": 4399.05,
+    "drop": 267.83,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-B.4",
+    "seconds": 22.687,
+    "cpu": 2.625,
+    "probes": 334,
+    "minimum": 4422.59,
+    "drop": 404.41,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-B.4",
+    "seconds": 10.016,
+    "cpu": 1.10938,
+    "probes": 147,
+    "minimum": 4319.32,
+    "drop": 373.6,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-B.4",
+    "seconds": 15.406,
+    "cpu": 1.73438,
+    "probes": 227,
+    "minimum": 4438.8,
+    "drop": 148.87,
+    "code": 76
+  },
+  {
+    "worker": "dev.X0-B.4",
+    "seconds": 4.25,
+    "cpu": 0.48438,
+    "probes": 63,
+    "minimum": 5252.79,
+    "drop": 191.5,
+    "code": 0
+  },
+  {
+    "worker": "study.X0-B.5",
+    "seconds": 22.719,
+    "cpu": 2.625,
+    "probes": 336,
+    "minimum": 4462.31,
+    "drop": 260.12,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-B.5",
+    "seconds": 22.719,
+    "cpu": 2.39062,
+    "probes": 336,
+    "minimum": 4393.49,
+    "drop": 180.51,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-B.5",
+    "seconds": 22.656,
+    "cpu": 2.40625,
+    "probes": 334,
+    "minimum": 4451.42,
+    "drop": 119.7,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-B.5",
+    "seconds": 22.703,
+    "cpu": 2.46875,
+    "probes": 335,
+    "minimum": 4425.86,
+    "drop": 168.11,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-B.5",
+    "seconds": 22.734,
+    "cpu": 2.5,
+    "probes": 336,
+    "minimum": 4480.21,
+    "drop": 179.48,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-B.5",
+    "seconds": 21.797,
+    "cpu": 2.1875,
+    "probes": 322,
+    "minimum": 4510.39,
+    "drop": 232.95,
+    "code": 76
+  },
+  {
+    "worker": "dev.X0-B.5",
+    "seconds": 4.781,
+    "cpu": 0.5,
+    "probes": 71,
+    "minimum": 5305.14,
+    "drop": 167.72,
+    "code": 0
+  },
+  {
+    "worker": "study.X0-B.6",
+    "seconds": 22.657,
+    "cpu": 2.45312,
+    "probes": 335,
+    "minimum": 4484.18,
+    "drop": 142.76,
+    "code": 76
+  },
+  {
+    "worker": "dev.X0-B.6",
+    "seconds": 4.312,
+    "cpu": 0.46875,
+    "probes": 64,
+    "minimum": 5293.42,
+    "drop": 247.0,
+    "code": 0
+  },
+  {
+    "worker": "study.X0-B.7",
+    "seconds": 22.641,
+    "cpu": 2.46875,
+    "probes": 335,
+    "minimum": 4457.21,
+    "drop": 309.86,
+    "code": 76
+  },
+  {
+    "worker": "dev.X0-B.7",
+    "seconds": 4.907,
+    "cpu": 0.45312,
+    "probes": 73,
+    "minimum": 5265.33,
+    "drop": 90.22,
+    "code": 0
+  },
+  {
+    "worker": "study.X0-B.8",
+    "seconds": 22.703,
+    "cpu": 2.48438,
+    "probes": 336,
+    "minimum": 4433.16,
+    "drop": 235.42,
+    "code": 76
+  },
+  {
+    "worker": "dev.X0-B.8",
+    "seconds": 4.781,
+    "cpu": 0.57812,
+    "probes": 71,
+    "minimum": 5191.96,
+    "drop": 498.18,
+    "code": 0
+  },
+  {
+    "worker": "study.X0-B.9",
+    "seconds": 6.235,
+    "cpu": 0.60938,
+    "probes": 92,
+    "minimum": 4338.86,
+    "drop": 216.76,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-B.9",
+    "seconds": 19.891,
+    "cpu": 2.23438,
+    "probes": 294,
+    "minimum": 4402.25,
+    "drop": 182.8,
+    "code": 76
+  },
+  {
+    "worker": "dev.X0-B.9",
+    "seconds": 5.11,
+    "cpu": 0.48438,
+    "probes": 76,
+    "minimum": 5218.37,
+    "drop": 298.75,
+    "code": 0
+  },
+  {
+    "worker": "study.X0-B.10",
+    "seconds": 22.64,
+    "cpu": 2.53125,
+    "probes": 334,
+    "minimum": 4418.54,
+    "drop": 196.87,
+    "code": 76
+  },
+  {
+    "worker": "dev.X0-B.10",
+    "seconds": 4.719,
+    "cpu": 0.45312,
+    "probes": 70,
+    "minimum": 5238.94,
+    "drop": 439.23,
+    "code": 0
+  },
+  {
+    "worker": "study.X0-B.11",
+    "seconds": 22.656,
+    "cpu": 2.39062,
+    "probes": 334,
+    "minimum": 4449.37,
+    "drop": 232.68,
+    "code": 76
+  },
+  {
+    "worker": "dev.X0-B.11",
+    "seconds": 4.985,
+    "cpu": 0.53125,
+    "probes": 74,
+    "minimum": 5293.61,
+    "drop": 239.0,
+    "code": 0
+  },
+  {
+    "worker": "study.X0-B.12",
+    "seconds": 22.625,
+    "cpu": 2.375,
+    "probes": 334,
+    "minimum": 4480.25,
+    "drop": 350.38,
+    "code": 76
+  },
+  {
+    "worker": "dev.X0-B.12",
+    "seconds": 5.375,
+    "cpu": 0.5625,
+    "probes": 80,
+    "minimum": 5332.28,
+    "drop": 449.51,
+    "code": 0
+  },
+  {
+    "worker": "study.X0-B.13",
+    "seconds": 22.719,
+    "cpu": 2.45312,
+    "probes": 336,
+    "minimum": 4521.75,
+    "drop": 230.77,
+    "code": 76
+  },
+  {
+    "worker": "dev.X0-B.13",
+    "seconds": 5.438,
+    "cpu": 0.53125,
+    "probes": 81,
+    "minimum": 5313.04,
+    "drop": 131.58,
+    "code": 0
+  },
+  {
+    "worker": "study.X0-B.14",
+    "seconds": 22.641,
+    "cpu": 2.40625,
+    "probes": 335,
+    "minimum": 4520.82,
+    "drop": 99.82,
+    "code": 76
+  },
+  {
+    "worker": "dev.X0-B.14",
+    "seconds": 5.5,
+    "cpu": 0.53125,
+    "probes": 82,
+    "minimum": 5326.68,
+    "drop": 281.91,
+    "code": 0
+  },
+  {
+    "worker": "study.X0-B.15",
+    "seconds": 22.75,
+    "cpu": 2.42188,
+    "probes": 337,
+    "minimum": 4508.92,
+    "drop": 139.23,
+    "code": 76
+  },
+  {
+    "worker": "dev.X0-B.15",
+    "seconds": 5.297,
+    "cpu": 0.5,
+    "probes": 79,
+    "minimum": 5338.91,
+    "drop": 66.01,
+    "code": 0
+  },
+  {
+    "worker": "study.X0-B.16",
+    "seconds": 22.641,
+    "cpu": 2.48438,
+    "probes": 335,
+    "minimum": 4535.71,
+    "drop": 368.88,
+    "code": 76
+  },
+  {
+    "worker": "dev.X0-B.16",
+    "seconds": 5.578,
+    "cpu": 0.59375,
+    "probes": 83,
+    "minimum": 5312.32,
+    "drop": 322.36,
+    "code": 0
+  },
+  {
+    "worker": "study.X0-B.17",
+    "seconds": 8.188,
+    "cpu": 0.85938,
+    "probes": 121,
+    "minimum": 4563.37,
+    "drop": 215.98,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-B.17",
+    "seconds": 8.172,
+    "cpu": 0.8125,
+    "probes": 121,
+    "minimum": 4518.68,
+    "drop": 65.55,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-B.17",
+    "seconds": 8.187,
+    "cpu": 0.78125,
+    "probes": 121,
+    "minimum": 4514.21,
+    "drop": 72.73,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-B.17",
+    "seconds": 8.25,
+    "cpu": 0.875,
+    "probes": 122,
+    "minimum": 4525.98,
+    "drop": 86.7,
+    "code": 76
+  },
+  {
+    "worker": "dev.X0-B.17",
+    "seconds": 5.11,
+    "cpu": 0.54688,
+    "probes": 76,
+    "minimum": 5290.04,
+    "drop": 220.25,
+    "code": 0
+  },
+  {
+    "worker": "study.X1-B.1",
+    "seconds": 26.5,
+    "cpu": 2.95312,
+    "probes": 392,
+    "minimum": 4453.0,
+    "drop": 114.95,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-B.1",
+    "seconds": 26.484,
+    "cpu": 2.79688,
+    "probes": 392,
+    "minimum": 4429.23,
+    "drop": 188.82,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-B.1",
+    "seconds": 26.625,
+    "cpu": 2.82812,
+    "probes": 394,
+    "minimum": 4385.2,
+    "drop": 224.46,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-B.1",
+    "seconds": 4.281,
+    "cpu": 0.5625,
+    "probes": 63,
+    "minimum": 4272.71,
+    "drop": 480.93,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-B.1",
+    "seconds": 25.687,
+    "cpu": 2.8125,
+    "probes": 378,
+    "minimum": 4420.47,
+    "drop": 220.77,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-B.1",
+    "seconds": 26.421,
+    "cpu": 2.84375,
+    "probes": 389,
+    "minimum": 4441.27,
+    "drop": 208.89,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-B.1",
+    "seconds": 25.547,
+    "cpu": 2.9375,
+    "probes": 376,
+    "minimum": 4394.27,
+    "drop": 221.02,
+    "code": 76
+  },
+  {
+    "worker": "dev.X1-B.1",
+    "seconds": 4.359,
+    "cpu": 0.4375,
+    "probes": 64,
+    "minimum": 4655.51,
+    "drop": 771.34,
+    "code": 75
+  },
+  {
+    "worker": "dev.X1-B.1",
+    "seconds": 4.969,
+    "cpu": 0.57812,
+    "probes": 73,
+    "minimum": 4770.74,
+    "drop": 182.06,
+    "code": 0
+  },
+  {
+    "worker": "panel",
+    "seconds": 10.281,
+    "cpu": 1.125,
+    "probes": 153,
+    "minimum": 5749.48,
+    "drop": 150.02,
+    "code": 0
+  },
+  {
+    "worker": "pilot.X1.light",
+    "seconds": 6.281,
+    "cpu": 0.64062,
+    "probes": 93,
+    "minimum": 4335.52,
+    "drop": 191.48,
+    "code": 0
+  },
+  {
+    "worker": "pilot.X0.light",
+    "seconds": 5.812,
+    "cpu": 0.60938,
+    "probes": 86,
+    "minimum": 4358.81,
+    "drop": 137.0,
+    "code": 0
+  },
+  {
+    "worker": "pilot.X1.limit",
+    "seconds": 6.204,
+    "cpu": 0.6875,
+    "probes": 92,
+    "minimum": 4392.77,
+    "drop": 140.69,
+    "code": 0
+  },
+  {
+    "worker": "pilot.X0.limit",
+    "seconds": 5.734,
+    "cpu": 0.57812,
+    "probes": 85,
+    "minimum": 4430.91,
+    "drop": 239.44,
+    "code": 0
+  },
+  {
+    "worker": "study.X1-B.2",
+    "seconds": 26.437,
+    "cpu": 2.875,
+    "probes": 392,
+    "minimum": 4399.5,
+    "drop": 147.15,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-B.2",
+    "seconds": 26.219,
+    "cpu": 2.73438,
+    "probes": 389,
+    "minimum": 4437.35,
+    "drop": 154.36,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-B.2",
+    "seconds": 26.344,
+    "cpu": 3.0,
+    "probes": 391,
+    "minimum": 4464.33,
+    "drop": 213.14,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-B.2",
+    "seconds": 26.406,
+    "cpu": 2.51562,
+    "probes": 393,
+    "minimum": 4442.37,
+    "drop": 320.0,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-B.2",
+    "seconds": 26.422,
+    "cpu": 2.64062,
+    "probes": 394,
+    "minimum": 4364.79,
+    "drop": 163.46,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-B.2",
+    "seconds": 25.469,
+    "cpu": 2.6875,
+    "probes": 379,
+    "minimum": 4352.36,
+    "drop": 193.14,
+    "code": 76
+  },
+  {
+    "worker": "dev.X1-B.2",
+    "seconds": 4.735,
+    "cpu": 0.42188,
+    "probes": 70,
+    "minimum": 5155.82,
+    "drop": 253.48,
+    "code": 0
+  },
+  {
+    "worker": "study.X1-B.3",
+    "seconds": 26.453,
+    "cpu": 2.78125,
+    "probes": 394,
+    "minimum": 4364.89,
+    "drop": 280.6,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-B.3",
+    "seconds": 26.453,
+    "cpu": 2.70312,
+    "probes": 394,
+    "minimum": 4407.3,
+    "drop": 204.94,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-B.3",
+    "seconds": 26.594,
+    "cpu": 2.64062,
+    "probes": 396,
+    "minimum": 4450.62,
+    "drop": 203.32,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-B.3",
+    "seconds": 26.531,
+    "cpu": 2.51562,
+    "probes": 395,
+    "minimum": 4421.55,
+    "drop": 206.92,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-B.3",
+    "seconds": 26.453,
+    "cpu": 2.6875,
+    "probes": 394,
+    "minimum": 4447.65,
+    "drop": 75.51,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-B.3",
+    "seconds": 25.5,
+    "cpu": 2.53125,
+    "probes": 380,
+    "minimum": 4407.43,
+    "drop": 211.8,
+    "code": 76
+  },
+  {
+    "worker": "dev.X1-B.3",
+    "seconds": 4.438,
+    "cpu": 0.46875,
+    "probes": 66,
+    "minimum": 5189.01,
+    "drop": 399.27,
+    "code": 0
+  },
+  {
+    "worker": "study.X1-B.4",
+    "seconds": 26.438,
+    "cpu": 2.65625,
+    "probes": 394,
+    "minimum": 4410.75,
+    "drop": 321.61,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-B.4",
+    "seconds": 26.563,
+    "cpu": 2.60938,
+    "probes": 396,
+    "minimum": 4446.75,
+    "drop": 80.94,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-B.4",
+    "seconds": 5.719,
+    "cpu": 0.57812,
+    "probes": 85,
+    "minimum": 4455.3,
+    "drop": 355.64,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-B.4",
+    "seconds": 24.156,
+    "cpu": 2.48438,
+    "probes": 359,
+    "minimum": 4418.59,
+    "drop": 280.18,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-B.4",
+    "seconds": 26.563,
+    "cpu": 2.53125,
+    "probes": 395,
+    "minimum": 4367.67,
+    "drop": 298.78,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-B.4",
+    "seconds": 5.641,
+    "cpu": 0.625,
+    "probes": 84,
+    "minimum": 4325.48,
+    "drop": 354.44,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-B.4",
+    "seconds": 24.11,
+    "cpu": 2.53125,
+    "probes": 359,
+    "minimum": 4383.09,
+    "drop": 294.92,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-B.4",
+    "seconds": 25.391,
+    "cpu": 2.48438,
+    "probes": 378,
+    "minimum": 4456.16,
+    "drop": 139.9,
+    "code": 76
+  },
+  {
+    "worker": "dev.X1-B.4",
+    "seconds": 4.437,
+    "cpu": 0.4375,
+    "probes": 66,
+    "minimum": 5256.36,
+    "drop": 217.28,
+    "code": 0
+  },
+  {
+    "worker": "study.X1-B.5",
+    "seconds": 26.39,
+    "cpu": 2.70312,
+    "probes": 394,
+    "minimum": 4463.38,
+    "drop": 116.58,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-B.5",
+    "seconds": 26.484,
+    "cpu": 2.60938,
+    "probes": 395,
+    "minimum": 4530.02,
+    "drop": 75.86,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-B.5",
+    "seconds": 26.469,
+    "cpu": 2.5625,
+    "probes": 395,
+    "minimum": 4513.4,
+    "drop": 125.52,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-B.5",
+    "seconds": 26.532,
+    "cpu": 2.625,
+    "probes": 396,
+    "minimum": 4523.29,
+    "drop": 280.94,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-B.5",
+    "seconds": 26.469,
+    "cpu": 2.79688,
+    "probes": 395,
+    "minimum": 4550.19,
+    "drop": 345.01,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-B.5",
+    "seconds": 25.391,
+    "cpu": 2.53125,
+    "probes": 379,
+    "minimum": 4539.07,
+    "drop": 243.46,
+    "code": 76
+  },
+  {
+    "worker": "dev.X1-B.5",
+    "seconds": 4.766,
+    "cpu": 0.48438,
+    "probes": 71,
+    "minimum": 5289.9,
+    "drop": 327.75,
+    "code": 0
+  },
+  {
+    "worker": "study.X1-B.6",
+    "seconds": 26.391,
+    "cpu": 2.75,
+    "probes": 394,
+    "minimum": 4488.23,
+    "drop": 160.3,
+    "code": 76
+  },
+  {
+    "worker": "dev.X1-B.6",
+    "seconds": 4.828,
+    "cpu": 0.54688,
+    "probes": 72,
+    "minimum": 5195.29,
+    "drop": 253.64,
+    "code": 0
+  },
+  {
+    "worker": "study.X1-B.7",
+    "seconds": 26.391,
+    "cpu": 2.6875,
+    "probes": 392,
+    "minimum": 4389.93,
+    "drop": 92.25,
+    "code": 76
+  },
+  {
+    "worker": "dev.X1-B.7",
+    "seconds": 5.0,
+    "cpu": 0.48438,
+    "probes": 74,
+    "minimum": 5173.89,
+    "drop": 34.57,
+    "code": 0
+  },
+  {
+    "worker": "study.X1-B.8",
+    "seconds": 26.5,
+    "cpu": 2.625,
+    "probes": 394,
+    "minimum": 4413.04,
+    "drop": 140.57,
+    "code": 76
+  },
+  {
+    "worker": "dev.X1-B.8",
+    "seconds": 5.25,
+    "cpu": 0.54688,
+    "probes": 78,
+    "minimum": 5236.13,
+    "drop": 351.25,
+    "code": 0
+  },
+  {
+    "worker": "study.X1-B.9",
+    "seconds": 26.454,
+    "cpu": 2.60938,
+    "probes": 394,
+    "minimum": 4488.23,
+    "drop": 271.98,
+    "code": 76
+  },
+  {
+    "worker": "dev.X1-B.9",
+    "seconds": 5.094,
+    "cpu": 0.5625,
+    "probes": 76,
+    "minimum": 5278.63,
+    "drop": 266.61,
+    "code": 0
+  },
+  {
+    "worker": "study.X1-B.10",
+    "seconds": 26.5,
+    "cpu": 2.625,
+    "probes": 395,
+    "minimum": 4424.34,
+    "drop": 208.54,
+    "code": 76
+  },
+  {
+    "worker": "dev.X1-B.10",
+    "seconds": 4.922,
+    "cpu": 0.5625,
+    "probes": 73,
+    "minimum": 5231.05,
+    "drop": 315.0,
+    "code": 0
+  },
+  {
+    "worker": "study.X1-B.11",
+    "seconds": 26.515,
+    "cpu": 2.79688,
+    "probes": 394,
+    "minimum": 4416.64,
+    "drop": 160.48,
+    "code": 76
+  },
+  {
+    "worker": "dev.X1-B.11",
+    "seconds": 4.922,
+    "cpu": 0.48438,
+    "probes": 73,
+    "minimum": 5213.89,
+    "drop": 290.32,
+    "code": 0
+  },
+  {
+    "worker": "study.X1-B.12",
+    "seconds": 26.484,
+    "cpu": 2.64062,
+    "probes": 394,
+    "minimum": 4480.96,
+    "drop": 220.69,
+    "code": 76
+  },
+  {
+    "worker": "dev.X1-B.12",
+    "seconds": 5.25,
+    "cpu": 0.5625,
+    "probes": 78,
+    "minimum": 5248.44,
+    "drop": 136.83,
+    "code": 0
+  },
+  {
+    "worker": "study.X1-B.13",
+    "seconds": 26.5,
+    "cpu": 2.60938,
+    "probes": 394,
+    "minimum": 4498.92,
+    "drop": 205.57,
+    "code": 76
+  },
+  {
+    "worker": "dev.X1-B.13",
+    "seconds": 5.438,
+    "cpu": 0.54688,
+    "probes": 81,
+    "minimum": 5273.57,
+    "drop": 193.89,
+    "code": 0
+  },
+  {
+    "worker": "study.X1-B.14",
+    "seconds": 26.516,
+    "cpu": 2.53125,
+    "probes": 396,
+    "minimum": 4502.04,
+    "drop": 78.03,
+    "code": 76
+  },
+  {
+    "worker": "dev.X1-B.14",
+    "seconds": 5.5,
+    "cpu": 0.57812,
+    "probes": 82,
+    "minimum": 5271.05,
+    "drop": 63.59,
+    "code": 0
+  },
+  {
+    "worker": "study.X1-B.15",
+    "seconds": 26.547,
+    "cpu": 2.76562,
+    "probes": 396,
+    "minimum": 4502.0,
+    "drop": 194.56,
+    "code": 76
+  },
+  {
+    "worker": "dev.X1-B.15",
+    "seconds": 5.094,
+    "cpu": 0.54688,
+    "probes": 76,
+    "minimum": 5295.11,
+    "drop": 300.04,
+    "code": 0
+  },
+  {
+    "worker": "study.X1-B.16",
+    "seconds": 26.515,
+    "cpu": 2.625,
+    "probes": 396,
+    "minimum": 4443.89,
+    "drop": 223.81,
+    "code": 76
+  },
+  {
+    "worker": "dev.X1-B.16",
+    "seconds": 5.578,
+    "cpu": 0.54688,
+    "probes": 83,
+    "minimum": 5166.51,
+    "drop": 324.56,
+    "code": 0
+  },
+  {
+    "worker": "study.X1-B.17",
+    "seconds": 9.125,
+    "cpu": 0.92188,
+    "probes": 136,
+    "minimum": 4403.54,
+    "drop": 190.3,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-B.17",
+    "seconds": 5.719,
+    "cpu": 0.59375,
+    "probes": 85,
+    "minimum": 4430.5,
+    "drop": 279.59,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-B.17",
+    "seconds": 6.782,
+    "cpu": 0.6875,
+    "probes": 101,
+    "minimum": 4426.36,
+    "drop": 291.91,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-B.17",
+    "seconds": 5.703,
+    "cpu": 0.625,
+    "probes": 85,
+    "minimum": 4414.36,
+    "drop": 320.02,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-B.17",
+    "seconds": 5.656,
+    "cpu": 0.5625,
+    "probes": 84,
+    "minimum": 4434.18,
+    "drop": 275.37,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-B.17",
+    "seconds": 4.579,
+    "cpu": 0.5,
+    "probes": 68,
+    "minimum": 4476.01,
+    "drop": 187.05,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-B.17",
+    "seconds": 9.125,
+    "cpu": 0.90625,
+    "probes": 136,
+    "minimum": 4477.79,
+    "drop": 171.15,
+    "code": 76
+  },
+  {
+    "worker": "dev.X1-B.17",
+    "seconds": 5.375,
+    "cpu": 0.53125,
+    "probes": 80,
+    "minimum": 5212.81,
+    "drop": 65.2,
+    "code": 0
+  },
+  {
+    "worker": "study.X0-C.1",
+    "seconds": 22.672,
+    "cpu": 2.28125,
+    "probes": 337,
+    "minimum": 4437.96,
+    "drop": 373.32,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-C.1",
+    "seconds": 22.719,
+    "cpu": 2.35938,
+    "probes": 338,
+    "minimum": 4455.26,
+    "drop": 302.53,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-C.1",
+    "seconds": 22.656,
+    "cpu": 2.375,
+    "probes": 338,
+    "minimum": 4491.93,
+    "drop": 287.06,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-C.1",
+    "seconds": 13.922,
+    "cpu": 1.45312,
+    "probes": 207,
+    "minimum": 4232.27,
+    "drop": 330.43,
+    "code": 75
+  },
+  {
+    "worker": "study.X0-C.1",
+    "seconds": 22.625,
+    "cpu": 2.39062,
+    "probes": 337,
+    "minimum": 4483.61,
+    "drop": 133.05,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-C.1",
+    "seconds": 22.625,
+    "cpu": 2.1875,
+    "probes": 338,
+    "minimum": 4466.55,
+    "drop": 282.04,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-C.1",
+    "seconds": 21.828,
+    "cpu": 2.29688,
+    "probes": 326,
+    "minimum": 4464.85,
+    "drop": 124.02,
+    "code": 76
+  },
+  {
+    "worker": "dev.X0-C.1",
+    "seconds": 4.157,
+    "cpu": 0.4375,
+    "probes": 62,
+    "minimum": 5277.41,
+    "drop": 240.92,
+    "code": 0
+  },
+  {
+    "worker": "study.X0-C.2",
+    "seconds": 22.735,
+    "cpu": 2.25,
+    "probes": 339,
+    "minimum": 4500.67,
+    "drop": 64.8,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-C.2",
+    "seconds": 22.672,
+    "cpu": 2.17188,
+    "probes": 338,
+    "minimum": 4450.06,
+    "drop": 144.04,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-C.2",
+    "seconds": 22.687,
+    "cpu": 2.29688,
+    "probes": 338,
+    "minimum": 4440.02,
+    "drop": 286.74,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-C.2",
+    "seconds": 22.766,
+    "cpu": 2.4375,
+    "probes": 339,
+    "minimum": 4453.0,
+    "drop": 215.38,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-C.2",
+    "seconds": 22.703,
+    "cpu": 2.17188,
+    "probes": 339,
+    "minimum": 4443.61,
+    "drop": 206.13,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-C.2",
+    "seconds": 21.859,
+    "cpu": 2.21875,
+    "probes": 326,
+    "minimum": 4466.14,
+    "drop": 219.87,
+    "code": 76
+  },
+  {
+    "worker": "dev.X0-C.2",
+    "seconds": 3.953,
+    "cpu": 0.46875,
+    "probes": 59,
+    "minimum": 5306.14,
+    "drop": 45.28,
+    "code": 0
+  },
+  {
+    "worker": "study.X0-C.3",
+    "seconds": 22.688,
+    "cpu": 2.3125,
+    "probes": 338,
+    "minimum": 4482.86,
+    "drop": 206.75,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-C.3",
+    "seconds": 22.719,
+    "cpu": 2.3125,
+    "probes": 339,
+    "minimum": 4480.57,
+    "drop": 272.18,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-C.3",
+    "seconds": 22.688,
+    "cpu": 2.3125,
+    "probes": 337,
+    "minimum": 4441.53,
+    "drop": 219.87,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-C.3",
+    "seconds": 22.734,
+    "cpu": 2.39062,
+    "probes": 338,
+    "minimum": 4470.86,
+    "drop": 344.73,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-C.3",
+    "seconds": 22.75,
+    "cpu": 2.32812,
+    "probes": 339,
+    "minimum": 4478.91,
+    "drop": 196.21,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-C.3",
+    "seconds": 21.812,
+    "cpu": 2.14062,
+    "probes": 325,
+    "minimum": 4457.02,
+    "drop": 204.92,
+    "code": 76
+  },
+  {
+    "worker": "dev.X0-C.3",
+    "seconds": 4.5,
+    "cpu": 0.48438,
+    "probes": 67,
+    "minimum": 5295.85,
+    "drop": 311.74,
+    "code": 0
+  },
+  {
+    "worker": "study.X0-C.4",
+    "seconds": 22.718,
+    "cpu": 2.29688,
+    "probes": 339,
+    "minimum": 4491.18,
+    "drop": 184.6,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-C.4",
+    "seconds": 22.687,
+    "cpu": 2.1875,
+    "probes": 339,
+    "minimum": 4495.91,
+    "drop": 289.87,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-C.4",
+    "seconds": 22.687,
+    "cpu": 2.28125,
+    "probes": 338,
+    "minimum": 4489.0,
+    "drop": 286.95,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-C.4",
+    "seconds": 22.75,
+    "cpu": 2.40625,
+    "probes": 339,
+    "minimum": 4373.41,
+    "drop": 343.19,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-C.4",
+    "seconds": 5.718,
+    "cpu": 0.60938,
+    "probes": 85,
+    "minimum": 4414.41,
+    "drop": 291.02,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-C.4",
+    "seconds": 20.406,
+    "cpu": 2.14062,
+    "probes": 304,
+    "minimum": 4410.27,
+    "drop": 215.89,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-C.4",
+    "seconds": 16.766,
+    "cpu": 1.84375,
+    "probes": 249,
+    "minimum": 4295.71,
+    "drop": 423.84,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-C.4",
+    "seconds": 9.078,
+    "cpu": 0.95312,
+    "probes": 135,
+    "minimum": 4523.83,
+    "drop": 207.27,
+    "code": 76
+  },
+  {
+    "worker": "dev.X0-C.4",
+    "seconds": 4.578,
+    "cpu": 0.46875,
+    "probes": 68,
+    "minimum": 5329.15,
+    "drop": 64.1,
+    "code": 0
+  },
+  {
+    "worker": "study.X0-C.5",
+    "seconds": 22.735,
+    "cpu": 2.3125,
+    "probes": 339,
+    "minimum": 4432.04,
+    "drop": 275.53,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-C.5",
+    "seconds": 22.813,
+    "cpu": 2.35938,
+    "probes": 339,
+    "minimum": 4500.12,
+    "drop": 218.39,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-C.5",
+    "seconds": 22.734,
+    "cpu": 2.32812,
+    "probes": 338,
+    "minimum": 4419.74,
+    "drop": 233.65,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-C.5",
+    "seconds": 22.687,
+    "cpu": 2.40625,
+    "probes": 338,
+    "minimum": 4466.95,
+    "drop": 273.45,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-C.5",
+    "seconds": 22.609,
+    "cpu": 2.34375,
+    "probes": 336,
+    "minimum": 4479.66,
+    "drop": 204.98,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-C.5",
+    "seconds": 21.844,
+    "cpu": 2.3125,
+    "probes": 325,
+    "minimum": 4487.66,
+    "drop": 310.11,
+    "code": 76
+  },
+  {
+    "worker": "dev.X0-C.5",
+    "seconds": 4.844,
+    "cpu": 0.5625,
+    "probes": 72,
+    "minimum": 5311.5,
+    "drop": 325.21,
+    "code": 0
+  },
+  {
+    "worker": "study.X0-C.6",
+    "seconds": 22.641,
+    "cpu": 2.23438,
+    "probes": 337,
+    "minimum": 4500.92,
+    "drop": 215.07,
+    "code": 76
+  },
+  {
+    "worker": "dev.X0-C.6",
+    "seconds": 4.969,
+    "cpu": 0.57812,
+    "probes": 74,
+    "minimum": 5306.62,
+    "drop": 168.92,
+    "code": 0
+  },
+  {
+    "worker": "study.X0-C.7",
+    "seconds": 22.61,
+    "cpu": 2.29688,
+    "probes": 337,
+    "minimum": 4511.3,
+    "drop": 194.1,
+    "code": 76
+  },
+  {
+    "worker": "dev.X0-C.7",
+    "seconds": 5.047,
+    "cpu": 0.51562,
+    "probes": 75,
+    "minimum": 5313.73,
+    "drop": 385.69,
+    "code": 0
+  },
+  {
+    "worker": "study.X0-C.8",
+    "seconds": 22.75,
+    "cpu": 2.32812,
+    "probes": 339,
+    "minimum": 4444.96,
+    "drop": 219.92,
+    "code": 76
+  },
+  {
+    "worker": "dev.X0-C.8",
+    "seconds": 5.109,
+    "cpu": 0.45312,
+    "probes": 76,
+    "minimum": 5225.25,
+    "drop": 327.89,
+    "code": 0
+  },
+  {
+    "worker": "study.X0-C.9",
+    "seconds": 22.656,
+    "cpu": 2.29688,
+    "probes": 337,
+    "minimum": 4445.27,
+    "drop": 295.46,
+    "code": 76
+  },
+  {
+    "worker": "dev.X0-C.9",
+    "seconds": 4.859,
+    "cpu": 0.46875,
+    "probes": 72,
+    "minimum": 5227.3,
+    "drop": 451.1,
+    "code": 0
+  },
+  {
+    "worker": "study.X0-C.10",
+    "seconds": 22.656,
+    "cpu": 2.28125,
+    "probes": 337,
+    "minimum": 4428.74,
+    "drop": 293.2,
+    "code": 76
+  },
+  {
+    "worker": "dev.X0-C.10",
+    "seconds": 4.954,
+    "cpu": 0.5,
+    "probes": 74,
+    "minimum": 5261.02,
+    "drop": 223.3,
+    "code": 0
+  },
+  {
+    "worker": "study.X0-C.11",
+    "seconds": 22.641,
+    "cpu": 2.34375,
+    "probes": 338,
+    "minimum": 4480.71,
+    "drop": 203.32,
+    "code": 76
+  },
+  {
+    "worker": "dev.X0-C.11",
+    "seconds": 5.109,
+    "cpu": 0.54688,
+    "probes": 76,
+    "minimum": 5296.8,
+    "drop": 78.75,
+    "code": 0
+  },
+  {
+    "worker": "study.X0-C.12",
+    "seconds": 22.641,
+    "cpu": 2.21875,
+    "probes": 337,
+    "minimum": 4530.89,
+    "drop": 230.49,
+    "code": 76
+  },
+  {
+    "worker": "dev.X0-C.12",
+    "seconds": 5.25,
+    "cpu": 0.53125,
+    "probes": 78,
+    "minimum": 5289.36,
+    "drop": 74.48,
+    "code": 0
+  },
+  {
+    "worker": "study.X0-C.13",
+    "seconds": 22.703,
+    "cpu": 2.45312,
+    "probes": 338,
+    "minimum": 4476.36,
+    "drop": 281.39,
+    "code": 76
+  },
+  {
+    "worker": "dev.X0-C.13",
+    "seconds": 5.109,
+    "cpu": 0.5,
+    "probes": 76,
+    "minimum": 5217.13,
+    "drop": 91.89,
+    "code": 0
+  },
+  {
+    "worker": "study.X0-C.14",
+    "seconds": 22.703,
+    "cpu": 2.26562,
+    "probes": 338,
+    "minimum": 4438.59,
+    "drop": 118.34,
+    "code": 76
+  },
+  {
+    "worker": "dev.X0-C.14",
+    "seconds": 5.109,
+    "cpu": 0.54688,
+    "probes": 76,
+    "minimum": 5303.06,
+    "drop": 166.57,
+    "code": 0
+  },
+  {
+    "worker": "study.X0-C.15",
+    "seconds": 22.609,
+    "cpu": 2.32812,
+    "probes": 337,
+    "minimum": 4465.93,
+    "drop": 199.81,
+    "code": 76
+  },
+  {
+    "worker": "dev.X0-C.15",
+    "seconds": 5.515,
+    "cpu": 0.57812,
+    "probes": 82,
+    "minimum": 5306.89,
+    "drop": 172.36,
+    "code": 0
+  },
+  {
+    "worker": "study.X0-C.16",
+    "seconds": 22.641,
+    "cpu": 2.35938,
+    "probes": 337,
+    "minimum": 4479.89,
+    "drop": 216.25,
+    "code": 76
+  },
+  {
+    "worker": "dev.X0-C.16",
+    "seconds": 5.11,
+    "cpu": 0.45312,
+    "probes": 76,
+    "minimum": 5258.75,
+    "drop": 112.79,
+    "code": 0
+  },
+  {
+    "worker": "study.X0-C.17",
+    "seconds": 8.265,
+    "cpu": 0.76562,
+    "probes": 123,
+    "minimum": 4486.85,
+    "drop": 248.93,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-C.17",
+    "seconds": 8.218,
+    "cpu": 0.85938,
+    "probes": 122,
+    "minimum": 4545.7,
+    "drop": 262.47,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-C.17",
+    "seconds": 8.203,
+    "cpu": 0.89062,
+    "probes": 122,
+    "minimum": 4507.32,
+    "drop": 212.38,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-C.17",
+    "seconds": 8.203,
+    "cpu": 0.82812,
+    "probes": 122,
+    "minimum": 4524.53,
+    "drop": 200.2,
+    "code": 76
+  },
+  {
+    "worker": "dev.X0-C.17",
+    "seconds": 5.25,
+    "cpu": 0.54688,
+    "probes": 78,
+    "minimum": 5304.45,
+    "drop": 140.02,
+    "code": 0
+  },
+  {
+    "worker": "study.X1-C.1",
+    "seconds": 26.5,
+    "cpu": 2.64062,
+    "probes": 394,
+    "minimum": 4472.67,
+    "drop": 120.29,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-C.1",
+    "seconds": 5.656,
+    "cpu": 0.5625,
+    "probes": 84,
+    "minimum": 4366.31,
+    "drop": 400.19,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-C.1",
+    "seconds": 24.203,
+    "cpu": 2.5,
+    "probes": 360,
+    "minimum": 4433.02,
+    "drop": 220.41,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-C.1",
+    "seconds": 26.594,
+    "cpu": 2.73438,
+    "probes": 397,
+    "minimum": 4481.55,
+    "drop": 74.17,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-C.1",
+    "seconds": 26.563,
+    "cpu": 2.70312,
+    "probes": 396,
+    "minimum": 4487.07,
+    "drop": 304.81,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-C.1",
+    "seconds": 26.594,
+    "cpu": 2.57812,
+    "probes": 397,
+    "minimum": 4495.12,
+    "drop": 272.41,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-C.1",
+    "seconds": 25.547,
+    "cpu": 2.65625,
+    "probes": 381,
+    "minimum": 4530.48,
+    "drop": 155.33,
+    "code": 76
+  },
+  {
+    "worker": "dev.X1-C.1",
+    "seconds": 4.578,
+    "cpu": 0.4375,
+    "probes": 68,
+    "minimum": 5327.25,
+    "drop": 283.96,
+    "code": 0
+  },
+  {
+    "worker": "study.X1-C.2",
+    "seconds": 26.469,
+    "cpu": 2.71875,
+    "probes": 395,
+    "minimum": 4505.42,
+    "drop": 256.41,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-C.2",
+    "seconds": 26.609,
+    "cpu": 2.76562,
+    "probes": 396,
+    "minimum": 4503.97,
+    "drop": 270.12,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-C.2",
+    "seconds": 26.469,
+    "cpu": 2.6875,
+    "probes": 393,
+    "minimum": 4499.38,
+    "drop": 171.13,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-C.2",
+    "seconds": 26.531,
+    "cpu": 2.70312,
+    "probes": 395,
+    "minimum": 4496.68,
+    "drop": 176.1,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-C.2",
+    "seconds": 26.547,
+    "cpu": 2.60938,
+    "probes": 396,
+    "minimum": 4552.85,
+    "drop": 264.92,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-C.2",
+    "seconds": 25.547,
+    "cpu": 2.54688,
+    "probes": 381,
+    "minimum": 4485.14,
+    "drop": 262.86,
+    "code": 76
+  },
+  {
+    "worker": "dev.X1-C.2",
+    "seconds": 4.188,
+    "cpu": 0.42188,
+    "probes": 62,
+    "minimum": 5160.11,
+    "drop": 241.45,
+    "code": 0
+  },
+  {
+    "worker": "study.X1-C.3",
+    "seconds": 26.594,
+    "cpu": 2.9375,
+    "probes": 395,
+    "minimum": 4373.33,
+    "drop": 138.16,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-C.3",
+    "seconds": 26.594,
+    "cpu": 2.64062,
+    "probes": 395,
+    "minimum": 4442.54,
+    "drop": 337.39,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-C.3",
+    "seconds": 26.515,
+    "cpu": 2.6875,
+    "probes": 396,
+    "minimum": 4486.99,
+    "drop": 235.46,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-C.3",
+    "seconds": 26.578,
+    "cpu": 2.64062,
+    "probes": 396,
+    "minimum": 4479.15,
+    "drop": 274.38,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-C.3",
+    "seconds": 26.625,
+    "cpu": 2.78125,
+    "probes": 396,
+    "minimum": 4472.81,
+    "drop": 103.23,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-C.3",
+    "seconds": 25.453,
+    "cpu": 2.67188,
+    "probes": 379,
+    "minimum": 4433.13,
+    "drop": 276.3,
+    "code": 76
+  },
+  {
+    "worker": "dev.X1-C.3",
+    "seconds": 4.469,
+    "cpu": 0.5,
+    "probes": 66,
+    "minimum": 5238.64,
+    "drop": 150.6,
+    "code": 0
+  },
+  {
+    "worker": "study.X1-C.4",
+    "seconds": 26.438,
+    "cpu": 2.65625,
+    "probes": 393,
+    "minimum": 4459.0,
+    "drop": 133.45,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-C.4",
+    "seconds": 26.516,
+    "cpu": 2.67188,
+    "probes": 395,
+    "minimum": 4490.42,
+    "drop": 270.24,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-C.4",
+    "seconds": 26.578,
+    "cpu": 2.67188,
+    "probes": 396,
+    "minimum": 4508.78,
+    "drop": 187.77,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-C.4",
+    "seconds": 26.531,
+    "cpu": 2.70312,
+    "probes": 396,
+    "minimum": 4497.53,
+    "drop": 285.33,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-C.4",
+    "seconds": 26.5,
+    "cpu": 2.73438,
+    "probes": 395,
+    "minimum": 4458.22,
+    "drop": 317.82,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-C.4",
+    "seconds": 25.547,
+    "cpu": 2.54688,
+    "probes": 380,
+    "minimum": 4364.32,
+    "drop": 232.98,
+    "code": 76
+  },
+  {
+    "worker": "dev.X1-C.4",
+    "seconds": 4.438,
+    "cpu": 0.45312,
+    "probes": 66,
+    "minimum": 5156.82,
+    "drop": 198.37,
+    "code": 0
+  },
+  {
+    "worker": "study.X1-C.5",
+    "seconds": 26.391,
+    "cpu": 2.79688,
+    "probes": 393,
+    "minimum": 4366.55,
+    "drop": 236.5,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-C.5",
+    "seconds": 26.563,
+    "cpu": 2.70312,
+    "probes": 395,
+    "minimum": 4465.38,
+    "drop": 216.06,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-C.5",
+    "seconds": 26.453,
+    "cpu": 2.73438,
+    "probes": 393,
+    "minimum": 4506.48,
+    "drop": 136.54,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-C.5",
+    "seconds": 26.5,
+    "cpu": 2.73438,
+    "probes": 394,
+    "minimum": 4516.56,
+    "drop": 159.4,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-C.5",
+    "seconds": 26.546,
+    "cpu": 2.70312,
+    "probes": 395,
+    "minimum": 4520.3,
+    "drop": 216.11,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-C.5",
+    "seconds": 25.437,
+    "cpu": 2.64062,
+    "probes": 380,
+    "minimum": 4486.83,
+    "drop": 426.89,
+    "code": 76
+  },
+  {
+    "worker": "dev.X1-C.5",
+    "seconds": 4.969,
+    "cpu": 0.46875,
+    "probes": 74,
+    "minimum": 5297.02,
+    "drop": 328.59,
+    "code": 0
+  },
+  {
+    "worker": "study.X1-C.6",
+    "seconds": 26.515,
+    "cpu": 2.70312,
+    "probes": 395,
+    "minimum": 4529.75,
+    "drop": 273.91,
+    "code": 76
+  },
+  {
+    "worker": "dev.X1-C.6",
+    "seconds": 5.047,
+    "cpu": 0.48438,
+    "probes": 75,
+    "minimum": 5272.18,
+    "drop": 344.61,
+    "code": 0
+  },
+  {
+    "worker": "study.X1-C.7",
+    "seconds": 26.625,
+    "cpu": 2.76562,
+    "probes": 397,
+    "minimum": 4484.18,
+    "drop": 246.85,
+    "code": 76
+  },
+  {
+    "worker": "dev.X1-C.7",
+    "seconds": 5.031,
+    "cpu": 0.54688,
+    "probes": 75,
+    "minimum": 5275.0,
+    "drop": 157.92,
+    "code": 0
+  },
+  {
+    "worker": "study.X1-C.8",
+    "seconds": 26.515,
+    "cpu": 2.79688,
+    "probes": 394,
+    "minimum": 4427.27,
+    "drop": 219.25,
+    "code": 76
+  },
+  {
+    "worker": "dev.X1-C.8",
+    "seconds": 4.984,
+    "cpu": 0.51562,
+    "probes": 74,
+    "minimum": 5280.71,
+    "drop": 60.08,
+    "code": 0
+  },
+  {
+    "worker": "study.X1-C.9",
+    "seconds": 26.547,
+    "cpu": 2.64062,
+    "probes": 395,
+    "minimum": 4431.44,
+    "drop": 222.59,
+    "code": 76
+  },
+  {
+    "worker": "dev.X1-C.9",
+    "seconds": 5.031,
+    "cpu": 0.51562,
+    "probes": 75,
+    "minimum": 5119.93,
+    "drop": 83.92,
+    "code": 0
+  },
+  {
+    "worker": "study.X1-C.10",
+    "seconds": 26.453,
+    "cpu": 2.67188,
+    "probes": 394,
+    "minimum": 4381.3,
+    "drop": 312.79,
+    "code": 76
+  },
+  {
+    "worker": "dev.X1-C.10",
+    "seconds": 5.047,
+    "cpu": 0.46875,
+    "probes": 75,
+    "minimum": 5192.6,
+    "drop": 213.41,
+    "code": 0
+  },
+  {
+    "worker": "study.X1-C.11",
+    "seconds": 26.5,
+    "cpu": 2.75,
+    "probes": 395,
+    "minimum": 4467.89,
+    "drop": 182.93,
+    "code": 76
+  },
+  {
+    "worker": "dev.X1-C.11",
+    "seconds": 5.234,
+    "cpu": 0.60938,
+    "probes": 78,
+    "minimum": 5287.44,
+    "drop": 233.47,
+    "code": 0
+  },
+  {
+    "worker": "study.X1-C.12",
+    "seconds": 26.484,
+    "cpu": 2.5625,
+    "probes": 395,
+    "minimum": 4536.1,
+    "drop": 333.55,
+    "code": 76
+  },
+  {
+    "worker": "dev.X1-C.12",
+    "seconds": 5.234,
+    "cpu": 0.54688,
+    "probes": 78,
+    "minimum": 5345.75,
+    "drop": 84.06,
+    "code": 0
+  },
+  {
+    "worker": "study.X1-C.13",
+    "seconds": 26.438,
+    "cpu": 2.60938,
+    "probes": 393,
+    "minimum": 4564.84,
+    "drop": 289.48,
+    "code": 76
+  },
+  {
+    "worker": "dev.X1-C.13",
+    "seconds": 5.109,
+    "cpu": 0.51562,
+    "probes": 76,
+    "minimum": 5316.52,
+    "drop": 479.0,
+    "code": 0
+  },
+  {
+    "worker": "study.X1-C.14",
+    "seconds": 26.453,
+    "cpu": 2.71875,
+    "probes": 393,
+    "minimum": 4555.48,
+    "drop": 286.54,
+    "code": 76
+  },
+  {
+    "worker": "dev.X1-C.14",
+    "seconds": 5.047,
+    "cpu": 0.53125,
+    "probes": 75,
+    "minimum": 5364.5,
+    "drop": 337.25,
+    "code": 0
+  },
+  {
+    "worker": "study.X1-C.15",
+    "seconds": 26.5,
+    "cpu": 2.78125,
+    "probes": 395,
+    "minimum": 4560.49,
+    "drop": 217.0,
+    "code": 76
+  },
+  {
+    "worker": "dev.X1-C.15",
+    "seconds": 5.438,
+    "cpu": 0.59375,
+    "probes": 81,
+    "minimum": 5267.98,
+    "drop": 102.8,
+    "code": 0
+  },
+  {
+    "worker": "study.X1-C.16",
+    "seconds": 26.437,
+    "cpu": 2.625,
+    "probes": 394,
+    "minimum": 4544.11,
+    "drop": 77.31,
+    "code": 76
+  },
+  {
+    "worker": "dev.X1-C.16",
+    "seconds": 5.046,
+    "cpu": 0.48438,
+    "probes": 75,
+    "minimum": 5325.8,
+    "drop": 209.67,
+    "code": 0
+  },
+  {
+    "worker": "study.X1-C.17",
+    "seconds": 9.141,
+    "cpu": 0.92188,
+    "probes": 136,
+    "minimum": 4523.57,
+    "drop": 202.89,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-C.17",
+    "seconds": 9.125,
+    "cpu": 0.875,
+    "probes": 136,
+    "minimum": 4548.41,
+    "drop": 304.65,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-C.17",
+    "seconds": 9.187,
+    "cpu": 0.9375,
+    "probes": 137,
+    "minimum": 4549.85,
+    "drop": 95.68,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-C.17",
+    "seconds": 9.281,
+    "cpu": 0.90625,
+    "probes": 138,
+    "minimum": 4583.99,
+    "drop": 366.2,
+    "code": 76
+  },
+  {
+    "worker": "dev.X1-C.17",
+    "seconds": 5.5,
+    "cpu": 0.54688,
+    "probes": 82,
+    "minimum": 5336.77,
+    "drop": 256.99,
+    "code": 0
+  },
+  {
+    "worker": "study.X0-D.1",
+    "seconds": 22.734,
+    "cpu": 2.28125,
+    "probes": 339,
+    "minimum": 4500.39,
+    "drop": 295.91,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-D.1",
+    "seconds": 22.735,
+    "cpu": 2.375,
+    "probes": 338,
+    "minimum": 4459.79,
+    "drop": 210.39,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-D.1",
+    "seconds": 22.688,
+    "cpu": 2.23438,
+    "probes": 338,
+    "minimum": 4494.53,
+    "drop": 188.73,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-D.1",
+    "seconds": 22.734,
+    "cpu": 2.3125,
+    "probes": 339,
+    "minimum": 4510.71,
+    "drop": 165.41,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-D.1",
+    "seconds": 22.719,
+    "cpu": 2.34375,
+    "probes": 339,
+    "minimum": 4530.98,
+    "drop": 148.0,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-D.1",
+    "seconds": 21.922,
+    "cpu": 2.23438,
+    "probes": 327,
+    "minimum": 4529.05,
+    "drop": 115.12,
+    "code": 76
+  },
+  {
+    "worker": "dev.X0-D.1",
+    "seconds": 4.438,
+    "cpu": 0.45312,
+    "probes": 66,
+    "minimum": 5360.23,
+    "drop": 53.81,
+    "code": 0
+  },
+  {
+    "worker": "study.X0-D.2",
+    "seconds": 22.687,
+    "cpu": 2.29688,
+    "probes": 338,
+    "minimum": 4535.98,
+    "drop": 191.39,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-D.2",
+    "seconds": 22.672,
+    "cpu": 2.35938,
+    "probes": 338,
+    "minimum": 4529.16,
+    "drop": 198.32,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-D.2",
+    "seconds": 22.688,
+    "cpu": 2.28125,
+    "probes": 338,
+    "minimum": 4559.64,
+    "drop": 120.78,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-D.2",
+    "seconds": 5.641,
+    "cpu": 0.59375,
+    "probes": 84,
+    "minimum": 4518.63,
+    "drop": 323.61,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-D.2",
+    "seconds": 20.453,
+    "cpu": 2.01562,
+    "probes": 304,
+    "minimum": 4584.71,
+    "drop": 179.74,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-D.2",
+    "seconds": 22.719,
+    "cpu": 2.32812,
+    "probes": 338,
+    "minimum": 4534.22,
+    "drop": 199.73,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-D.2",
+    "seconds": 21.891,
+    "cpu": 2.29688,
+    "probes": 327,
+    "minimum": 4517.79,
+    "drop": 121.12,
+    "code": 76
+  },
+  {
+    "worker": "dev.X0-D.2",
+    "seconds": 4.157,
+    "cpu": 0.45312,
+    "probes": 62,
+    "minimum": 5357.64,
+    "drop": 463.27,
+    "code": 0
+  },
+  {
+    "worker": "study.X0-D.3",
+    "seconds": 22.656,
+    "cpu": 2.39062,
+    "probes": 338,
+    "minimum": 4568.91,
+    "drop": 269.05,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-D.3",
+    "seconds": 22.75,
+    "cpu": 2.3125,
+    "probes": 339,
+    "minimum": 4456.63,
+    "drop": 201.86,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-D.3",
+    "seconds": 22.672,
+    "cpu": 2.40625,
+    "probes": 338,
+    "minimum": 4545.29,
+    "drop": 166.36,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-D.3",
+    "seconds": 22.719,
+    "cpu": 2.34375,
+    "probes": 338,
+    "minimum": 4536.27,
+    "drop": 274.17,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-D.3",
+    "seconds": 22.703,
+    "cpu": 2.5625,
+    "probes": 338,
+    "minimum": 4497.2,
+    "drop": 218.23,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-D.3",
+    "seconds": 21.829,
+    "cpu": 2.14062,
+    "probes": 326,
+    "minimum": 4644.67,
+    "drop": 364.6,
+    "code": 76
+  },
+  {
+    "worker": "dev.X0-D.3",
+    "seconds": 4.375,
+    "cpu": 0.46875,
+    "probes": 65,
+    "minimum": 5430.03,
+    "drop": 24.68,
+    "code": 0
+  },
+  {
+    "worker": "study.X0-D.4",
+    "seconds": 22.688,
+    "cpu": 2.40625,
+    "probes": 338,
+    "minimum": 4639.16,
+    "drop": 55.64,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-D.4",
+    "seconds": 22.703,
+    "cpu": 2.35938,
+    "probes": 339,
+    "minimum": 4599.9,
+    "drop": 308.84,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-D.4",
+    "seconds": 22.75,
+    "cpu": 2.40625,
+    "probes": 339,
+    "minimum": 4595.91,
+    "drop": 310.75,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-D.4",
+    "seconds": 22.656,
+    "cpu": 2.21875,
+    "probes": 338,
+    "minimum": 4625.33,
+    "drop": 213.67,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-D.4",
+    "seconds": 22.688,
+    "cpu": 2.35938,
+    "probes": 339,
+    "minimum": 4649.25,
+    "drop": 186.78,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-D.4",
+    "seconds": 21.906,
+    "cpu": 2.29688,
+    "probes": 327,
+    "minimum": 4625.65,
+    "drop": 82.38,
+    "code": 76
+  },
+  {
+    "worker": "dev.X0-D.4",
+    "seconds": 4.234,
+    "cpu": 0.40625,
+    "probes": 63,
+    "minimum": 5443.74,
+    "drop": 162.76,
+    "code": 0
+  },
+  {
+    "worker": "study.X0-D.5",
+    "seconds": 22.687,
+    "cpu": 2.26562,
+    "probes": 337,
+    "minimum": 4678.15,
+    "drop": 227.69,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-D.5",
+    "seconds": 22.75,
+    "cpu": 2.21875,
+    "probes": 338,
+    "minimum": 4601.84,
+    "drop": 427.2,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-D.5",
+    "seconds": 22.703,
+    "cpu": 2.39062,
+    "probes": 337,
+    "minimum": 4499.29,
+    "drop": 236.37,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-D.5",
+    "seconds": 22.609,
+    "cpu": 2.4375,
+    "probes": 336,
+    "minimum": 4538.58,
+    "drop": 118.16,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-D.5",
+    "seconds": 22.859,
+    "cpu": 2.42188,
+    "probes": 341,
+    "minimum": 4536.38,
+    "drop": 301.46,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-D.5",
+    "seconds": 21.797,
+    "cpu": 2.20312,
+    "probes": 325,
+    "minimum": 4552.14,
+    "drop": 215.27,
+    "code": 76
+  },
+  {
+    "worker": "dev.X0-D.5",
+    "seconds": 4.641,
+    "cpu": 0.4375,
+    "probes": 69,
+    "minimum": 5473.16,
+    "drop": 229.11,
+    "code": 0
+  },
+  {
+    "worker": "study.X0-D.6",
+    "seconds": 22.64,
+    "cpu": 2.21875,
+    "probes": 338,
+    "minimum": 4692.78,
+    "drop": 220.04,
+    "code": 76
+  },
+  {
+    "worker": "dev.X0-D.6",
+    "seconds": 4.766,
+    "cpu": 0.46875,
+    "probes": 71,
+    "minimum": 5472.36,
+    "drop": 274.52,
+    "code": 0
+  },
+  {
+    "worker": "study.X0-D.7",
+    "seconds": 22.656,
+    "cpu": 2.26562,
+    "probes": 338,
+    "minimum": 4663.09,
+    "drop": 229.27,
+    "code": 76
+  },
+  {
+    "worker": "dev.X0-D.7",
+    "seconds": 5.11,
+    "cpu": 0.57812,
+    "probes": 76,
+    "minimum": 5463.75,
+    "drop": 263.42,
+    "code": 0
+  },
+  {
+    "worker": "study.X0-D.8",
+    "seconds": 22.61,
+    "cpu": 2.375,
+    "probes": 337,
+    "minimum": 4693.82,
+    "drop": 227.24,
+    "code": 76
+  },
+  {
+    "worker": "dev.X0-D.8",
+    "seconds": 4.953,
+    "cpu": 0.51562,
+    "probes": 74,
+    "minimum": 5452.18,
+    "drop": 238.02,
+    "code": 0
+  },
+  {
+    "worker": "study.X0-D.9",
+    "seconds": 22.672,
+    "cpu": 2.28125,
+    "probes": 339,
+    "minimum": 4663.09,
+    "drop": 263.67,
+    "code": 76
+  },
+  {
+    "worker": "dev.X0-D.9",
+    "seconds": 5.109,
+    "cpu": 0.51562,
+    "probes": 76,
+    "minimum": 5467.11,
+    "drop": 184.33,
+    "code": 0
+  },
+  {
+    "worker": "study.X0-D.10",
+    "seconds": 22.656,
+    "cpu": 2.28125,
+    "probes": 338,
+    "minimum": 4680.06,
+    "drop": 319.75,
+    "code": 76
+  },
+  {
+    "worker": "dev.X0-D.10",
+    "seconds": 5.234,
+    "cpu": 0.51562,
+    "probes": 78,
+    "minimum": 5455.02,
+    "drop": 86.07,
+    "code": 0
+  },
+  {
+    "worker": "study.X0-D.11",
+    "seconds": 22.672,
+    "cpu": 2.42188,
+    "probes": 339,
+    "minimum": 4690.32,
+    "drop": 196.6,
+    "code": 76
+  },
+  {
+    "worker": "dev.X0-D.11",
+    "seconds": 5.031,
+    "cpu": 0.5,
+    "probes": 75,
+    "minimum": 5464.55,
+    "drop": 339.11,
+    "code": 0
+  },
+  {
+    "worker": "study.X0-D.12",
+    "seconds": 22.719,
+    "cpu": 2.3125,
+    "probes": 339,
+    "minimum": 4630.91,
+    "drop": 203.0,
+    "code": 76
+  },
+  {
+    "worker": "dev.X0-D.12",
+    "seconds": 4.89,
+    "cpu": 0.51562,
+    "probes": 73,
+    "minimum": 5464.6,
+    "drop": 359.05,
+    "code": 0
+  },
+  {
+    "worker": "study.X0-D.13",
+    "seconds": 22.672,
+    "cpu": 2.32812,
+    "probes": 338,
+    "minimum": 4584.62,
+    "drop": 192.37,
+    "code": 76
+  },
+  {
+    "worker": "dev.X0-D.13",
+    "seconds": 5.047,
+    "cpu": 0.51562,
+    "probes": 75,
+    "minimum": 5335.59,
+    "drop": 293.9,
+    "code": 0
+  },
+  {
+    "worker": "study.X0-D.14",
+    "seconds": 22.671,
+    "cpu": 2.34375,
+    "probes": 337,
+    "minimum": 4505.52,
+    "drop": 207.12,
+    "code": 76
+  },
+  {
+    "worker": "dev.X0-D.14",
+    "seconds": 4.968,
+    "cpu": 0.51562,
+    "probes": 74,
+    "minimum": 5386.62,
+    "drop": 221.3,
+    "code": 0
+  },
+  {
+    "worker": "study.X0-D.15",
+    "seconds": 22.766,
+    "cpu": 2.35938,
+    "probes": 338,
+    "minimum": 4567.5,
+    "drop": 202.29,
+    "code": 76
+  },
+  {
+    "worker": "dev.X0-D.15",
+    "seconds": 4.985,
+    "cpu": 0.54688,
+    "probes": 74,
+    "minimum": 5397.54,
+    "drop": 238.18,
+    "code": 0
+  },
+  {
+    "worker": "study.X0-D.16",
+    "seconds": 22.609,
+    "cpu": 2.28125,
+    "probes": 338,
+    "minimum": 4622.57,
+    "drop": 94.3,
+    "code": 76
+  },
+  {
+    "worker": "dev.X0-D.16",
+    "seconds": 5.297,
+    "cpu": 0.53125,
+    "probes": 79,
+    "minimum": 5443.78,
+    "drop": 276.11,
+    "code": 0
+  },
+  {
+    "worker": "study.X0-D.17",
+    "seconds": 8.187,
+    "cpu": 0.79688,
+    "probes": 122,
+    "minimum": 4682.67,
+    "drop": 80.09,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-D.17",
+    "seconds": 8.203,
+    "cpu": 0.84375,
+    "probes": 122,
+    "minimum": 4645.2,
+    "drop": 318.03,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-D.17",
+    "seconds": 8.438,
+    "cpu": 0.89062,
+    "probes": 125,
+    "minimum": 4626.37,
+    "drop": 267.48,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-D.17",
+    "seconds": 8.297,
+    "cpu": 0.90625,
+    "probes": 123,
+    "minimum": 4628.28,
+    "drop": 319.33,
+    "code": 76
+  },
+  {
+    "worker": "dev.X0-D.17",
+    "seconds": 5.312,
+    "cpu": 0.53125,
+    "probes": 79,
+    "minimum": 5366.65,
+    "drop": 152.19,
+    "code": 0
+  },
+  {
+    "worker": "study.X1-D.1",
+    "seconds": 26.5,
+    "cpu": 2.64062,
+    "probes": 395,
+    "minimum": 4613.96,
+    "drop": 301.62,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-D.1",
+    "seconds": 26.532,
+    "cpu": 2.73438,
+    "probes": 396,
+    "minimum": 4620.29,
+    "drop": 226.77,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-D.1",
+    "seconds": 26.5,
+    "cpu": 2.54688,
+    "probes": 395,
+    "minimum": 4663.05,
+    "drop": 214.64,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-D.1",
+    "seconds": 26.516,
+    "cpu": 2.54688,
+    "probes": 396,
+    "minimum": 4654.91,
+    "drop": 278.57,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-D.1",
+    "seconds": 26.516,
+    "cpu": 2.5625,
+    "probes": 396,
+    "minimum": 4676.23,
+    "drop": 112.3,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-D.1",
+    "seconds": 25.5,
+    "cpu": 2.57812,
+    "probes": 381,
+    "minimum": 4628.02,
+    "drop": 283.82,
+    "code": 76
+  },
+  {
+    "worker": "dev.X1-D.1",
+    "seconds": 4.64,
+    "cpu": 0.53125,
+    "probes": 69,
+    "minimum": 5356.72,
+    "drop": 106.67,
+    "code": 0
+  },
+  {
+    "worker": "study.X1-D.2",
+    "seconds": 26.547,
+    "cpu": 2.64062,
+    "probes": 396,
+    "minimum": 4519.64,
+    "drop": 100.39,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-D.2",
+    "seconds": 26.532,
+    "cpu": 2.8125,
+    "probes": 395,
+    "minimum": 4469.53,
+    "drop": 363.67,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-D.2",
+    "seconds": 26.578,
+    "cpu": 2.67188,
+    "probes": 396,
+    "minimum": 4572.81,
+    "drop": 206.76,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-D.2",
+    "seconds": 26.546,
+    "cpu": 2.54688,
+    "probes": 395,
+    "minimum": 4607.31,
+    "drop": 206.85,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-D.2",
+    "seconds": 26.5,
+    "cpu": 2.75,
+    "probes": 394,
+    "minimum": 4583.14,
+    "drop": 135.8,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-D.2",
+    "seconds": 25.469,
+    "cpu": 2.46875,
+    "probes": 380,
+    "minimum": 4563.57,
+    "drop": 187.86,
+    "code": 76
+  },
+  {
+    "worker": "dev.X1-D.2",
+    "seconds": 4.516,
+    "cpu": 0.48438,
+    "probes": 67,
+    "minimum": 5424.99,
+    "drop": 95.14,
+    "code": 0
+  },
+  {
+    "worker": "study.X1-D.3",
+    "seconds": 26.453,
+    "cpu": 2.6875,
+    "probes": 395,
+    "minimum": 4611.36,
+    "drop": 113.39,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-D.3",
+    "seconds": 26.5,
+    "cpu": 2.78125,
+    "probes": 396,
+    "minimum": 4622.63,
+    "drop": 185.97,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-D.3",
+    "seconds": 26.562,
+    "cpu": 2.625,
+    "probes": 396,
+    "minimum": 4571.23,
+    "drop": 124.36,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-D.3",
+    "seconds": 26.484,
+    "cpu": 2.57812,
+    "probes": 396,
+    "minimum": 4600.68,
+    "drop": 296.52,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-D.3",
+    "seconds": 26.531,
+    "cpu": 2.59375,
+    "probes": 396,
+    "minimum": 4631.12,
+    "drop": 277.83,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-D.3",
+    "seconds": 25.547,
+    "cpu": 2.64062,
+    "probes": 381,
+    "minimum": 4575.57,
+    "drop": 295.33,
+    "code": 76
+  },
+  {
+    "worker": "dev.X1-D.3",
+    "seconds": 4.704,
+    "cpu": 0.40625,
+    "probes": 70,
+    "minimum": 5295.88,
+    "drop": 108.15,
+    "code": 0
+  },
+  {
+    "worker": "study.X1-D.4",
+    "seconds": 26.563,
+    "cpu": 2.76562,
+    "probes": 396,
+    "minimum": 4517.51,
+    "drop": 209.62,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-D.4",
+    "seconds": 26.516,
+    "cpu": 2.51562,
+    "probes": 395,
+    "minimum": 4583.1,
+    "drop": 306.09,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-D.4",
+    "seconds": 26.515,
+    "cpu": 2.76562,
+    "probes": 396,
+    "minimum": 4619.69,
+    "drop": 217.45,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-D.4",
+    "seconds": 26.547,
+    "cpu": 2.54688,
+    "probes": 396,
+    "minimum": 4612.88,
+    "drop": 182.68,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-D.4",
+    "seconds": 26.546,
+    "cpu": 2.6875,
+    "probes": 395,
+    "minimum": 4635.49,
+    "drop": 304.31,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-D.4",
+    "seconds": 25.5,
+    "cpu": 2.60938,
+    "probes": 379,
+    "minimum": 4615.03,
+    "drop": 310.05,
+    "code": 76
+  },
+  {
+    "worker": "dev.X1-D.4",
+    "seconds": 4.516,
+    "cpu": 0.48438,
+    "probes": 67,
+    "minimum": 5385.89,
+    "drop": 233.96,
+    "code": 0
+  },
+  {
+    "worker": "study.X1-D.5",
+    "seconds": 26.5,
+    "cpu": 2.79688,
+    "probes": 395,
+    "minimum": 4605.84,
+    "drop": 216.19,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-D.5",
+    "seconds": 26.406,
+    "cpu": 2.67188,
+    "probes": 394,
+    "minimum": 4637.91,
+    "drop": 166.55,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-D.5",
+    "seconds": 26.5,
+    "cpu": 2.71875,
+    "probes": 396,
+    "minimum": 4638.2,
+    "drop": 158.01,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-D.5",
+    "seconds": 26.593,
+    "cpu": 2.70312,
+    "probes": 397,
+    "minimum": 4623.0,
+    "drop": 181.95,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-D.5",
+    "seconds": 26.609,
+    "cpu": 2.64062,
+    "probes": 397,
+    "minimum": 4499.77,
+    "drop": 215.03,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-D.5",
+    "seconds": 25.593,
+    "cpu": 2.59375,
+    "probes": 381,
+    "minimum": 4543.82,
+    "drop": 168.94,
+    "code": 76
+  },
+  {
+    "worker": "dev.X1-D.5",
+    "seconds": 4.781,
+    "cpu": 0.45312,
+    "probes": 71,
+    "minimum": 5360.18,
+    "drop": 42.59,
+    "code": 0
+  },
+  {
+    "worker": "study.X1-D.6",
+    "seconds": 10.703,
+    "cpu": 1.07812,
+    "probes": 159,
+    "minimum": 4387.27,
+    "drop": 329.05,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-D.6",
+    "seconds": 19.578,
+    "cpu": 2.04688,
+    "probes": 292,
+    "minimum": 4351.5,
+    "drop": 241.61,
+    "code": 76
+  },
+  {
+    "worker": "dev.X1-D.6",
+    "seconds": 5.11,
+    "cpu": 0.53125,
+    "probes": 76,
+    "minimum": 5386.02,
+    "drop": 277.99,
+    "code": 0
+  },
+  {
+    "worker": "study.X1-D.7",
+    "seconds": 26.5,
+    "cpu": 2.67188,
+    "probes": 395,
+    "minimum": 4644.07,
+    "drop": 401.24,
+    "code": 76
+  },
+  {
+    "worker": "dev.X1-D.7",
+    "seconds": 5.125,
+    "cpu": 0.5,
+    "probes": 76,
+    "minimum": 5421.7,
+    "drop": 202.67,
+    "code": 0
+  },
+  {
+    "worker": "study.X1-D.8",
+    "seconds": 5.719,
+    "cpu": 0.64062,
+    "probes": 85,
+    "minimum": 4569.28,
+    "drop": 378.53,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-D.8",
+    "seconds": 24.125,
+    "cpu": 2.4375,
+    "probes": 360,
+    "minimum": 4608.18,
+    "drop": 373.09,
+    "code": 76
+  },
+  {
+    "worker": "dev.X1-D.8",
+    "seconds": 4.968,
+    "cpu": 0.51562,
+    "probes": 74,
+    "minimum": 5319.61,
+    "drop": 88.54,
+    "code": 0
+  },
+  {
+    "worker": "study.X1-D.9",
+    "seconds": 26.407,
+    "cpu": 2.6875,
+    "probes": 393,
+    "minimum": 4569.65,
+    "drop": 210.23,
+    "code": 76
+  },
+  {
+    "worker": "dev.X1-D.9",
+    "seconds": 5.125,
+    "cpu": 0.53125,
+    "probes": 76,
+    "minimum": 5399.97,
+    "drop": 204.1,
+    "code": 0
+  },
+  {
+    "worker": "study.X1-D.10",
+    "seconds": 26.547,
+    "cpu": 2.85938,
+    "probes": 394,
+    "minimum": 4651.55,
+    "drop": 273.25,
+    "code": 76
+  },
+  {
+    "worker": "dev.X1-D.10",
+    "seconds": 4.984,
+    "cpu": 0.57812,
+    "probes": 74,
+    "minimum": 5397.76,
+    "drop": 276.86,
+    "code": 0
+  },
+  {
+    "worker": "study.X1-D.11",
+    "seconds": 26.422,
+    "cpu": 2.625,
+    "probes": 392,
+    "minimum": 4642.7,
+    "drop": 103.21,
+    "code": 76
+  },
+  {
+    "worker": "dev.X1-D.11",
+    "seconds": 5.437,
+    "cpu": 0.625,
+    "probes": 81,
+    "minimum": 5353.18,
+    "drop": 161.94,
+    "code": 0
+  },
+  {
+    "worker": "study.X1-D.12",
+    "seconds": 26.437,
+    "cpu": 2.6875,
+    "probes": 394,
+    "minimum": 4615.86,
+    "drop": 234.7,
+    "code": 76
+  },
+  {
+    "worker": "dev.X1-D.12",
+    "seconds": 5.125,
+    "cpu": 0.51562,
+    "probes": 76,
+    "minimum": 5403.62,
+    "drop": 540.37,
+    "code": 0
+  },
+  {
+    "worker": "study.X1-D.13",
+    "seconds": 26.469,
+    "cpu": 2.46875,
+    "probes": 394,
+    "minimum": 4540.47,
+    "drop": 227.82,
+    "code": 76
+  },
+  {
+    "worker": "dev.X1-D.13",
+    "seconds": 4.969,
+    "cpu": 0.48438,
+    "probes": 74,
+    "minimum": 5317.71,
+    "drop": 51.66,
+    "code": 0
+  },
+  {
+    "worker": "study.X1-D.14",
+    "seconds": 26.453,
+    "cpu": 2.60938,
+    "probes": 394,
+    "minimum": 4548.24,
+    "drop": 272.14,
+    "code": 76
+  },
+  {
+    "worker": "dev.X1-D.14",
+    "seconds": 5.047,
+    "cpu": 0.5,
+    "probes": 75,
+    "minimum": 5275.84,
+    "drop": 512.91,
+    "code": 0
+  },
+  {
+    "worker": "study.X1-D.15",
+    "seconds": 26.469,
+    "cpu": 2.60938,
+    "probes": 394,
+    "minimum": 4520.52,
+    "drop": 155.7,
+    "code": 76
+  },
+  {
+    "worker": "dev.X1-D.15",
+    "seconds": 5.391,
+    "cpu": 0.5625,
+    "probes": 80,
+    "minimum": 5365.59,
+    "drop": 69.34,
+    "code": 0
+  },
+  {
+    "worker": "study.X1-D.16",
+    "seconds": 26.422,
+    "cpu": 2.54688,
+    "probes": 394,
+    "minimum": 4620.21,
+    "drop": 209.44,
+    "code": 76
+  },
+  {
+    "worker": "dev.X1-D.16",
+    "seconds": 5.5,
+    "cpu": 0.64062,
+    "probes": 81,
+    "minimum": 5142.91,
+    "drop": 576.93,
+    "code": 0
+  },
+  {
+    "worker": "study.X1-D.17",
+    "seconds": 9.454,
+    "cpu": 1.0,
+    "probes": 140,
+    "minimum": 4378.92,
+    "drop": 245.75,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-D.17",
+    "seconds": 9.312,
+    "cpu": 0.98438,
+    "probes": 138,
+    "minimum": 4380.83,
+    "drop": 149.5,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-D.17",
+    "seconds": 9.312,
+    "cpu": 0.98438,
+    "probes": 138,
+    "minimum": 4484.45,
+    "drop": 219.8,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-D.17",
+    "seconds": 5.734,
+    "cpu": 0.54688,
+    "probes": 85,
+    "minimum": 4473.55,
+    "drop": 311.0,
+    "code": 75
+  },
+  {
+    "worker": "study.X1-D.17",
+    "seconds": 9.172,
+    "cpu": 0.96875,
+    "probes": 136,
+    "minimum": 4533.13,
+    "drop": 293.39,
+    "code": 76
+  },
+  {
+    "worker": "dev.X1-D.17",
+    "seconds": 5.61,
+    "cpu": 0.60938,
+    "probes": 83,
+    "minimum": 5281.77,
+    "drop": 308.58,
+    "code": 0
+  },
+  {
+    "worker": "study.X0-E.1",
+    "seconds": 22.75,
+    "cpu": 2.26562,
+    "probes": 338,
+    "minimum": 4507.43,
+    "drop": 393.23,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-E.1",
+    "seconds": 22.64,
+    "cpu": 2.26562,
+    "probes": 337,
+    "minimum": 4518.23,
+    "drop": 277.89,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-E.1",
+    "seconds": 22.703,
+    "cpu": 2.25,
+    "probes": 338,
+    "minimum": 4502.18,
+    "drop": 313.95,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-E.1",
+    "seconds": 22.766,
+    "cpu": 2.32812,
+    "probes": 339,
+    "minimum": 4555.02,
+    "drop": 301.34,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-E.1",
+    "seconds": 22.672,
+    "cpu": 2.23438,
+    "probes": 337,
+    "minimum": 4535.73,
+    "drop": 218.55,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-E.1",
+    "seconds": 21.891,
+    "cpu": 2.23438,
+    "probes": 325,
+    "minimum": 4466.23,
+    "drop": 344.72,
+    "code": 76
+  },
+  {
+    "worker": "dev.X0-E.1",
+    "seconds": 4.11,
+    "cpu": 0.40625,
+    "probes": 61,
+    "minimum": 5250.83,
+    "drop": 118.27,
+    "code": 0
+  },
+  {
+    "worker": "study.X0-E.2",
+    "seconds": 5.64,
+    "cpu": 0.625,
+    "probes": 84,
+    "minimum": 4459.13,
+    "drop": 314.08,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-E.2",
+    "seconds": 20.468,
+    "cpu": 2.03125,
+    "probes": 305,
+    "minimum": 4456.19,
+    "drop": 309.92,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-E.2",
+    "seconds": 22.687,
+    "cpu": 2.35938,
+    "probes": 337,
+    "minimum": 4475.19,
+    "drop": 300.34,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-E.2",
+    "seconds": 22.718,
+    "cpu": 2.40625,
+    "probes": 339,
+    "minimum": 4466.61,
+    "drop": 290.62,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-E.2",
+    "seconds": 22.782,
+    "cpu": 2.32812,
+    "probes": 340,
+    "minimum": 4533.14,
+    "drop": 306.79,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-E.2",
+    "seconds": 22.781,
+    "cpu": 2.375,
+    "probes": 339,
+    "minimum": 4515.92,
+    "drop": 307.6,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-E.2",
+    "seconds": 21.922,
+    "cpu": 2.125,
+    "probes": 327,
+    "minimum": 4576.47,
+    "drop": 262.84,
+    "code": 76
+  },
+  {
+    "worker": "dev.X0-E.2",
+    "seconds": 4.313,
+    "cpu": 0.35938,
+    "probes": 64,
+    "minimum": 5341.05,
+    "drop": 536.98,
+    "code": 0
+  },
+  {
+    "worker": "study.X0-E.3",
+    "seconds": 22.843,
+    "cpu": 2.32812,
+    "probes": 340,
+    "minimum": 4585.43,
+    "drop": 168.17,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-E.3",
+    "seconds": 22.812,
+    "cpu": 2.3125,
+    "probes": 339,
+    "minimum": 4567.74,
+    "drop": 83.68,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-E.3",
+    "seconds": 22.703,
+    "cpu": 2.29688,
+    "probes": 338,
+    "minimum": 4507.57,
+    "drop": 207.35,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-E.3",
+    "seconds": 22.735,
+    "cpu": 2.34375,
+    "probes": 338,
+    "minimum": 4527.66,
+    "drop": 249.79,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-E.3",
+    "seconds": 22.594,
+    "cpu": 2.29688,
+    "probes": 336,
+    "minimum": 4542.01,
+    "drop": 261.45,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-E.3",
+    "seconds": 21.89,
+    "cpu": 2.20312,
+    "probes": 327,
+    "minimum": 4530.31,
+    "drop": 216.23,
+    "code": 76
+  },
+  {
+    "worker": "dev.X0-E.3",
+    "seconds": 4.562,
+    "cpu": 0.45312,
+    "probes": 68,
+    "minimum": 5381.7,
+    "drop": 74.88,
+    "code": 0
+  },
+  {
+    "worker": "study.X0-E.4",
+    "seconds": 5.765,
+    "cpu": 0.625,
+    "probes": 86,
+    "minimum": 4520.59,
+    "drop": 380.32,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-E.4",
+    "seconds": 20.359,
+    "cpu": 2.17188,
+    "probes": 303,
+    "minimum": 4473.19,
+    "drop": 325.64,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-E.4",
+    "seconds": 22.687,
+    "cpu": 2.3125,
+    "probes": 337,
+    "minimum": 4440.35,
+    "drop": 295.38,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-E.4",
+    "seconds": 22.672,
+    "cpu": 2.42188,
+    "probes": 337,
+    "minimum": 4487.1,
+    "drop": 109.09,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-E.4",
+    "seconds": 22.719,
+    "cpu": 2.3125,
+    "probes": 338,
+    "minimum": 4492.12,
+    "drop": 218.72,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-E.4",
+    "seconds": 22.687,
+    "cpu": 2.21875,
+    "probes": 339,
+    "minimum": 4570.96,
+    "drop": 168.3,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-E.4",
+    "seconds": 21.891,
+    "cpu": 2.23438,
+    "probes": 327,
+    "minimum": 4504.88,
+    "drop": 321.97,
+    "code": 76
+  },
+  {
+    "worker": "dev.X0-E.4",
+    "seconds": 4.25,
+    "cpu": 0.48438,
+    "probes": 63,
+    "minimum": 5319.43,
+    "drop": 65.37,
+    "code": 0
+  },
+  {
+    "worker": "study.X0-E.5",
+    "seconds": 22.656,
+    "cpu": 2.4375,
+    "probes": 337,
+    "minimum": 4575.71,
+    "drop": 219.45,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-E.5",
+    "seconds": 22.844,
+    "cpu": 2.3125,
+    "probes": 339,
+    "minimum": 4456.93,
+    "drop": 136.32,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-E.5",
+    "seconds": 22.89,
+    "cpu": 2.53125,
+    "probes": 339,
+    "minimum": 4414.43,
+    "drop": 311.0,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-E.5",
+    "seconds": 22.843,
+    "cpu": 2.60938,
+    "probes": 338,
+    "minimum": 4382.73,
+    "drop": 280.32,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-E.5",
+    "seconds": 5.672,
+    "cpu": 0.53125,
+    "probes": 84,
+    "minimum": 4451.6,
+    "drop": 302.16,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-E.5",
+    "seconds": 20.516,
+    "cpu": 2.0,
+    "probes": 304,
+    "minimum": 4383.15,
+    "drop": 220.81,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-E.5",
+    "seconds": 19.157,
+    "cpu": 1.96875,
+    "probes": 284,
+    "minimum": 4316.01,
+    "drop": 347.22,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-E.5",
+    "seconds": 6.562,
+    "cpu": 0.625,
+    "probes": 97,
+    "minimum": 4413.7,
+    "drop": 311.47,
+    "code": 76
+  },
+  {
+    "worker": "dev.X0-E.5",
+    "seconds": 4.672,
+    "cpu": 0.40625,
+    "probes": 69,
+    "minimum": 5222.29,
+    "drop": 269.62,
+    "code": 0
+  },
+  {
+    "worker": "study.X0-E.6",
+    "seconds": 22.5,
+    "cpu": 2.26562,
+    "probes": 333,
+    "minimum": 4421.92,
+    "drop": 270.25,
+    "code": 76
+  },
+  {
+    "worker": "dev.X0-E.6",
+    "seconds": 5.078,
+    "cpu": 0.60938,
+    "probes": 75,
+    "minimum": 5187.09,
+    "drop": 341.53,
+    "code": 0
+  },
+  {
+    "worker": "study.X0-E.7",
+    "seconds": 22.453,
+    "cpu": 2.4375,
+    "probes": 333,
+    "minimum": 4360.39,
+    "drop": 140.79,
+    "code": 76
+  },
+  {
+    "worker": "dev.X0-E.7",
+    "seconds": 4.375,
+    "cpu": 0.42188,
+    "probes": 65,
+    "minimum": 5170.45,
+    "drop": 476.79,
+    "code": 0
+  },
+  {
+    "worker": "study.X0-E.8",
+    "seconds": 22.579,
+    "cpu": 2.35938,
+    "probes": 335,
+    "minimum": 4385.86,
+    "drop": 300.37,
+    "code": 76
+  },
+  {
+    "worker": "dev.X0-E.8",
+    "seconds": 5.172,
+    "cpu": 0.53125,
+    "probes": 77,
+    "minimum": 5195.2,
+    "drop": 128.95,
+    "code": 0
+  },
+  {
+    "worker": "study.X0-E.9",
+    "seconds": 22.532,
+    "cpu": 2.39062,
+    "probes": 336,
+    "minimum": 4405.7,
+    "drop": 194.54,
+    "code": 76
+  },
+  {
+    "worker": "dev.X0-E.9",
+    "seconds": 5.25,
+    "cpu": 0.5625,
+    "probes": 78,
+    "minimum": 5146.5,
+    "drop": 223.29,
+    "code": 0
+  },
+  {
+    "worker": "study.X0-E.10",
+    "seconds": 22.515,
+    "cpu": 2.20312,
+    "probes": 335,
+    "minimum": 4382.57,
+    "drop": 214.86,
+    "code": 76
+  },
+  {
+    "worker": "dev.X0-E.10",
+    "seconds": 5.375,
+    "cpu": 0.53125,
+    "probes": 80,
+    "minimum": 5206.94,
+    "drop": 484.01,
+    "code": 0
+  },
+  {
+    "worker": "study.X0-E.11",
+    "seconds": 22.781,
+    "cpu": 2.4375,
+    "probes": 339,
+    "minimum": 4419.46,
+    "drop": 145.86,
+    "code": 76
+  },
+  {
+    "worker": "dev.X0-E.11",
+    "seconds": 5.188,
+    "cpu": 0.54688,
+    "probes": 77,
+    "minimum": 5232.87,
+    "drop": 186.94,
+    "code": 0
+  },
+  {
+    "worker": "study.X0-E.12",
+    "seconds": 22.578,
+    "cpu": 2.21875,
+    "probes": 336,
+    "minimum": 4417.84,
+    "drop": 88.49,
+    "code": 76
+  },
+  {
+    "worker": "dev.X0-E.12",
+    "seconds": 5.391,
+    "cpu": 0.5625,
+    "probes": 80,
+    "minimum": 5210.48,
+    "drop": 257.37,
+    "code": 0
+  },
+  {
+    "worker": "study.X0-E.13",
+    "seconds": 22.625,
+    "cpu": 2.375,
+    "probes": 336,
+    "minimum": 4344.14,
+    "drop": 205.38,
+    "code": 76
+  },
+  {
+    "worker": "dev.X0-E.13",
+    "seconds": 5.375,
+    "cpu": 0.51562,
+    "probes": 80,
+    "minimum": 5152.18,
+    "drop": 562.43,
+    "code": 0
+  },
+  {
+    "worker": "study.X0-E.14",
+    "seconds": 22.656,
+    "cpu": 2.35938,
+    "probes": 337,
+    "minimum": 4354.56,
+    "drop": 205.67,
+    "code": 76
+  },
+  {
+    "worker": "dev.X0-E.14",
+    "seconds": 5.453,
+    "cpu": 0.54688,
+    "probes": 81,
+    "minimum": 5147.04,
+    "drop": 176.09,
+    "code": 0
+  },
+  {
+    "worker": "study.X0-E.15",
+    "seconds": 22.594,
+    "cpu": 2.26562,
+    "probes": 336,
+    "minimum": 4352.39,
+    "drop": 256.5,
+    "code": 76
+  },
+  {
+    "worker": "dev.X0-E.15",
+    "seconds": 5.188,
+    "cpu": 0.53125,
+    "probes": 77,
+    "minimum": 5187.86,
+    "drop": 267.54,
+    "code": 0
+  },
+  {
+    "worker": "study.X0-E.16",
+    "seconds": 5.64,
+    "cpu": 0.59375,
+    "probes": 84,
+    "minimum": 4442.89,
+    "drop": 338.04,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-E.16",
+    "seconds": 20.375,
+    "cpu": 2.03125,
+    "probes": 304,
+    "minimum": 4423.25,
+    "drop": 363.56,
+    "code": 76
+  },
+  {
+    "worker": "dev.X0-E.16",
+    "seconds": 5.172,
+    "cpu": 0.5625,
+    "probes": 77,
+    "minimum": 5230.95,
+    "drop": 62.04,
+    "code": 0
+  },
+  {
+    "worker": "study.X0-E.17",
+    "seconds": 8.203,
+    "cpu": 0.95312,
+    "probes": 122,
+    "minimum": 4431.89,
+    "drop": 97.2,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-E.17",
+    "seconds": 8.265,
+    "cpu": 0.89062,
+    "probes": 123,
+    "minimum": 4441.22,
+    "drop": 156.45,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-E.17",
+    "seconds": 8.297,
+    "cpu": 0.82812,
+    "probes": 123,
+    "minimum": 4425.36,
+    "drop": 146.77,
+    "code": 76
+  },
+  {
+    "worker": "study.X0-E.17",
+    "seconds": 8.157,
+    "cpu": 0.84375,
+    "probes": 121,
+    "minimum": 4422.61,
+    "drop": 237.91,
+    "code": 76
+  },
+  {
+    "worker": "dev.X0-E.17",
+    "seconds": 5.266,
+    "cpu": 0.5,
+    "probes": 78,
+    "minimum": 5206.8,
+    "drop": 232.6,
+    "code": 0
+  },
+  {
+    "worker": "study.X1-E.1",
+    "seconds": 26.484,
+    "cpu": 2.79688,
+    "probes": 393,
+    "minimum": 4462.83,
+    "drop": 224.52,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-E.1",
+    "seconds": 26.578,
+    "cpu": 2.67188,
+    "probes": 395,
+    "minimum": 4415.83,
+    "drop": 83.91,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-E.1",
+    "seconds": 26.547,
+    "cpu": 2.625,
+    "probes": 396,
+    "minimum": 4451.23,
+    "drop": 80.39,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-E.1",
+    "seconds": 26.516,
+    "cpu": 2.5625,
+    "probes": 395,
+    "minimum": 4483.46,
+    "drop": 102.16,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-E.1",
+    "seconds": 26.547,
+    "cpu": 2.6875,
+    "probes": 396,
+    "minimum": 4508.48,
+    "drop": 221.49,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-E.1",
+    "seconds": 25.594,
+    "cpu": 2.51562,
+    "probes": 382,
+    "minimum": 4484.98,
+    "drop": 335.32,
+    "code": 76
+  },
+  {
+    "worker": "dev.X1-E.1",
+    "seconds": 4.5,
+    "cpu": 0.48438,
+    "probes": 67,
+    "minimum": 5240.62,
+    "drop": 169.9,
+    "code": 0
+  },
+  {
+    "worker": "study.X1-E.2",
+    "seconds": 26.531,
+    "cpu": 2.67188,
+    "probes": 395,
+    "minimum": 4393.97,
+    "drop": 281.83,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-E.2",
+    "seconds": 26.562,
+    "cpu": 2.65625,
+    "probes": 396,
+    "minimum": 4449.86,
+    "drop": 111.17,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-E.2",
+    "seconds": 26.532,
+    "cpu": 2.78125,
+    "probes": 396,
+    "minimum": 4504.6,
+    "drop": 306.28,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-E.2",
+    "seconds": 26.515,
+    "cpu": 2.67188,
+    "probes": 396,
+    "minimum": 4531.8,
+    "drop": 84.03,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-E.2",
+    "seconds": 26.531,
+    "cpu": 2.59375,
+    "probes": 396,
+    "minimum": 4502.68,
+    "drop": 237.16,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-E.2",
+    "seconds": 25.516,
+    "cpu": 2.53125,
+    "probes": 380,
+    "minimum": 4511.98,
+    "drop": 149.39,
+    "code": 76
+  },
+  {
+    "worker": "dev.X1-E.2",
+    "seconds": 4.25,
+    "cpu": 0.46875,
+    "probes": 63,
+    "minimum": 5305.25,
+    "drop": 239.23,
+    "code": 0
+  },
+  {
+    "worker": "study.X1-E.3",
+    "seconds": 26.547,
+    "cpu": 2.6875,
+    "probes": 396,
+    "minimum": 4536.66,
+    "drop": 184.12,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-E.3",
+    "seconds": 26.5,
+    "cpu": 2.65625,
+    "probes": 394,
+    "minimum": 4511.13,
+    "drop": 301.14,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-E.3",
+    "seconds": 26.469,
+    "cpu": 2.64062,
+    "probes": 394,
+    "minimum": 4503.0,
+    "drop": 280.05,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-E.3",
+    "seconds": 26.532,
+    "cpu": 2.76562,
+    "probes": 396,
+    "minimum": 4523.47,
+    "drop": 195.73,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-E.3",
+    "seconds": 26.531,
+    "cpu": 2.625,
+    "probes": 395,
+    "minimum": 4519.5,
+    "drop": 263.52,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-E.3",
+    "seconds": 25.563,
+    "cpu": 2.64062,
+    "probes": 382,
+    "minimum": 4447.77,
+    "drop": 80.49,
+    "code": 76
+  },
+  {
+    "worker": "dev.X1-E.3",
+    "seconds": 4.094,
+    "cpu": 0.42188,
+    "probes": 61,
+    "minimum": 5237.97,
+    "drop": 143.74,
+    "code": 0
+  },
+  {
+    "worker": "study.X1-E.4",
+    "seconds": 26.89,
+    "cpu": 2.95312,
+    "probes": 398,
+    "minimum": 4436.69,
+    "drop": 390.7,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-E.4",
+    "seconds": 27.297,
+    "cpu": 2.76562,
+    "probes": 404,
+    "minimum": 4485.88,
+    "drop": 276.92,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-E.4",
+    "seconds": 27.016,
+    "cpu": 2.84375,
+    "probes": 402,
+    "minimum": 4550.56,
+    "drop": 127.2,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-E.4",
+    "seconds": 26.532,
+    "cpu": 2.60938,
+    "probes": 395,
+    "minimum": 4558.12,
+    "drop": 282.21,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-E.4",
+    "seconds": 26.625,
+    "cpu": 2.70312,
+    "probes": 397,
+    "minimum": 4556.75,
+    "drop": 187.17,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-E.4",
+    "seconds": 25.578,
+    "cpu": 2.57812,
+    "probes": 381,
+    "minimum": 4549.31,
+    "drop": 263.71,
+    "code": 76
+  },
+  {
+    "worker": "dev.X1-E.4",
+    "seconds": 4.641,
+    "cpu": 0.54688,
+    "probes": 69,
+    "minimum": 5338.2,
+    "drop": 324.17,
+    "code": 0
+  },
+  {
+    "worker": "study.X1-E.5",
+    "seconds": 26.61,
+    "cpu": 2.67188,
+    "probes": 397,
+    "minimum": 4564.76,
+    "drop": 333.56,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-E.5",
+    "seconds": 26.516,
+    "cpu": 2.57812,
+    "probes": 396,
+    "minimum": 4611.64,
+    "drop": 176.25,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-E.5",
+    "seconds": 26.547,
+    "cpu": 2.5625,
+    "probes": 395,
+    "minimum": 4577.75,
+    "drop": 302.84,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-E.5",
+    "seconds": 26.547,
+    "cpu": 2.64062,
+    "probes": 394,
+    "minimum": 4528.9,
+    "drop": 266.46,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-E.5",
+    "seconds": 26.562,
+    "cpu": 2.73438,
+    "probes": 395,
+    "minimum": 4427.39,
+    "drop": 304.31,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-E.5",
+    "seconds": 25.547,
+    "cpu": 2.5625,
+    "probes": 381,
+    "minimum": 4478.98,
+    "drop": 124.67,
+    "code": 76
+  },
+  {
+    "worker": "dev.X1-E.5",
+    "seconds": 4.625,
+    "cpu": 0.42188,
+    "probes": 69,
+    "minimum": 5268.84,
+    "drop": 299.0,
+    "code": 0
+  },
+  {
+    "worker": "study.X1-E.6",
+    "seconds": 26.515,
+    "cpu": 2.6875,
+    "probes": 395,
+    "minimum": 4545.98,
+    "drop": 90.49,
+    "code": 76
+  },
+  {
+    "worker": "dev.X1-E.6",
+    "seconds": 5.312,
+    "cpu": 0.51562,
+    "probes": 79,
+    "minimum": 5365.12,
+    "drop": 196.84,
+    "code": 0
+  },
+  {
+    "worker": "study.X1-E.7",
+    "seconds": 26.547,
+    "cpu": 2.64062,
+    "probes": 396,
+    "minimum": 4604.59,
+    "drop": 240.1,
+    "code": 76
+  },
+  {
+    "worker": "dev.X1-E.7",
+    "seconds": 4.828,
+    "cpu": 0.5,
+    "probes": 72,
+    "minimum": 5408.12,
+    "drop": 154.83,
+    "code": 0
+  },
+  {
+    "worker": "study.X1-E.8",
+    "seconds": 26.5,
+    "cpu": 2.625,
+    "probes": 395,
+    "minimum": 4570.84,
+    "drop": 277.2,
+    "code": 76
+  },
+  {
+    "worker": "dev.X1-E.8",
+    "seconds": 5.312,
+    "cpu": 0.59375,
+    "probes": 79,
+    "minimum": 5238.92,
+    "drop": 381.84,
+    "code": 0
+  },
+  {
+    "worker": "study.X1-E.9",
+    "seconds": 26.547,
+    "cpu": 2.71875,
+    "probes": 396,
+    "minimum": 4592.48,
+    "drop": 218.83,
+    "code": 76
+  },
+  {
+    "worker": "dev.X1-E.9",
+    "seconds": 5.235,
+    "cpu": 0.5625,
+    "probes": 78,
+    "minimum": 5392.0,
+    "drop": 150.68,
+    "code": 0
+  },
+  {
+    "worker": "study.X1-E.10",
+    "seconds": 26.515,
+    "cpu": 2.76562,
+    "probes": 396,
+    "minimum": 4607.63,
+    "drop": 153.43,
+    "code": 76
+  },
+  {
+    "worker": "dev.X1-E.10",
+    "seconds": 5.297,
+    "cpu": 0.625,
+    "probes": 79,
+    "minimum": 5373.62,
+    "drop": 235.05,
+    "code": 0
+  },
+  {
+    "worker": "study.X1-E.11",
+    "seconds": 26.516,
+    "cpu": 2.75,
+    "probes": 396,
+    "minimum": 4584.67,
+    "drop": 249.07,
+    "code": 76
+  },
+  {
+    "worker": "dev.X1-E.11",
+    "seconds": 5.172,
+    "cpu": 0.5625,
+    "probes": 77,
+    "minimum": 5395.52,
+    "drop": 325.37,
+    "code": 0
+  },
+  {
+    "worker": "study.X1-E.12",
+    "seconds": 26.516,
+    "cpu": 2.75,
+    "probes": 396,
+    "minimum": 4568.8,
+    "drop": 140.21,
+    "code": 76
+  },
+  {
+    "worker": "dev.X1-E.12",
+    "seconds": 5.031,
+    "cpu": 0.5,
+    "probes": 75,
+    "minimum": 5387.33,
+    "drop": 76.21,
+    "code": 0
+  },
+  {
+    "worker": "study.X1-E.13",
+    "seconds": 26.5,
+    "cpu": 2.67188,
+    "probes": 395,
+    "minimum": 4607.04,
+    "drop": 319.23,
+    "code": 76
+  },
+  {
+    "worker": "dev.X1-E.13",
+    "seconds": 5.328,
+    "cpu": 0.57812,
+    "probes": 79,
+    "minimum": 5289.39,
+    "drop": 345.72,
+    "code": 0
+  },
+  {
+    "worker": "study.X1-E.14",
+    "seconds": 26.484,
+    "cpu": 2.73438,
+    "probes": 393,
+    "minimum": 4506.52,
+    "drop": 141.7,
+    "code": 76
+  },
+  {
+    "worker": "dev.X1-E.14",
+    "seconds": 5.235,
+    "cpu": 0.54688,
+    "probes": 78,
+    "minimum": 5323.29,
+    "drop": 317.64,
+    "code": 0
+  },
+  {
+    "worker": "study.X1-E.15",
+    "seconds": 26.5,
+    "cpu": 2.75,
+    "probes": 394,
+    "minimum": 4523.75,
+    "drop": 309.45,
+    "code": 76
+  },
+  {
+    "worker": "dev.X1-E.15",
+    "seconds": 5.25,
+    "cpu": 0.53125,
+    "probes": 78,
+    "minimum": 5363.17,
+    "drop": 234.56,
+    "code": 0
+  },
+  {
+    "worker": "study.X1-E.16",
+    "seconds": 470.578,
+    "cpu": 60.8125,
+    "probes": 6798,
+    "minimum": 4506.79,
+    "drop": 222.95,
+    "code": 4294967295
+  },
+  {
+    "worker": "dev.X1-E.16",
+    "seconds": 5.109,
+    "cpu": 0.54688,
+    "probes": 76,
+    "minimum": 5316.29,
+    "drop": 328.48,
+    "code": 0
+  },
+  {
+    "worker": "study.X1-E.17",
+    "seconds": 9.047,
+    "cpu": 0.96875,
+    "probes": 133,
+    "minimum": 4547.8,
+    "drop": 297.62,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-E.17",
+    "seconds": 9.047,
+    "cpu": 0.96875,
+    "probes": 133,
+    "minimum": 4587.39,
+    "drop": 245.09,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-E.17",
+    "seconds": 9.032,
+    "cpu": 1.0625,
+    "probes": 133,
+    "minimum": 4593.52,
+    "drop": 296.24,
+    "code": 76
+  },
+  {
+    "worker": "study.X1-E.17",
+    "seconds": 8.969,
+    "cpu": 1.03125,
+    "probes": 132,
+    "minimum": 4502.45,
+    "drop": 167.55,
+    "code": 76
+  },
+  {
+    "worker": "dev.X1-E.17",
+    "seconds": 5.375,
+    "cpu": 0.54688,
+    "probes": 80,
+    "minimum": 5295.02,
+    "drop": 322.71,
+    "code": 0
+  },
+  {
+    "worker": "verify.X0-A",
+    "seconds": 8.125,
+    "cpu": 0.875,
+    "probes": 121,
+    "minimum": 4564.5,
+    "drop": 149.98,
+    "code": 0
+  },
+  {
+    "worker": "verify.X1-A",
+    "seconds": 9.141,
+    "cpu": 0.92188,
+    "probes": 136,
+    "minimum": 4520.95,
+    "drop": 209.34,
+    "code": 0
+  },
+  {
+    "worker": "verify.X0-B",
+    "seconds": 8.187,
+    "cpu": 0.78125,
+    "probes": 122,
+    "minimum": 4551.98,
+    "drop": 185.57,
+    "code": 0
+  },
+  {
+    "worker": "verify.X1-B",
+    "seconds": 9.125,
+    "cpu": 0.92188,
+    "probes": 136,
+    "minimum": 4466.25,
+    "drop": 293.62,
+    "code": 0
+  },
+  {
+    "worker": "verify.X0-C",
+    "seconds": 8.187,
+    "cpu": 0.875,
+    "probes": 122,
+    "minimum": 4560.68,
+    "drop": 77.93,
+    "code": 0
+  },
+  {
+    "worker": "verify.X1-C",
+    "seconds": 9.125,
+    "cpu": 0.96875,
+    "probes": 136,
+    "minimum": 4544.36,
+    "drop": 212.23,
+    "code": 0
+  },
+  {
+    "worker": "verify.X0-D",
+    "seconds": 8.187,
+    "cpu": 0.875,
+    "probes": 122,
+    "minimum": 4581.39,
+    "drop": 294.86,
+    "code": 0
+  },
+  {
+    "worker": "verify.X1-D",
+    "seconds": 9.125,
+    "cpu": 0.98438,
+    "probes": 136,
+    "minimum": 4536.34,
+    "drop": 118.53,
+    "code": 0
+  },
+  {
+    "worker": "verify.X0-E",
+    "seconds": 8.203,
+    "cpu": 0.90625,
+    "probes": 122,
+    "minimum": 4599.51,
+    "drop": 202.11,
+    "code": 0
+  },
+  {
+    "worker": "verify.X1-E",
+    "seconds": 9.14,
+    "cpu": 0.98438,
+    "probes": 136,
+    "minimum": 4600.93,
+    "drop": 217.41,
+    "code": 0
+  },
+  {
+    "worker": "evaluate",
+    "seconds": 1267.547,
+    "cpu": 127.09375,
+    "probes": 18938,
+    "minimum": 5011.88,
+    "drop": 160.5,
+    "code": 0
+  },
+  {
+    "worker": "recheck",
+    "seconds": 1267.156,
+    "cpu": 127.60938,
+    "probes": 18933,
+    "minimum": 4983.05,
+    "drop": 301.33,
+    "code": 0
+  },
+  {
+    "worker": "summary",
+    "seconds": 453.562,
+    "cpu": 45.375,
+    "probes": 6786,
+    "minimum": 6064.39,
+    "drop": 131.66,
+    "code": 0
+  },
+  {
+    "worker": "probe",
+    "seconds": 5.859,
+    "cpu": 0.625,
+    "probes": 87,
+    "minimum": 4570.8,
+    "drop": 280.4,
+    "code": 75
+  },
+  {
+    "worker": "probe",
+    "seconds": 5.515,
+    "cpu": 0.57812,
+    "probes": 82,
+    "minimum": 4591.17,
+    "drop": 136.94,
+    "code": 75
+  },
+  {
+    "worker": "probe",
+    "seconds": 5.454,
+    "cpu": 0.5625,
+    "probes": 81,
+    "minimum": 4543.04,
+    "drop": 250.77,
+    "code": 75
+  },
+  {
+    "worker": "probe",
+    "seconds": 5.516,
+    "cpu": 0.65625,
+    "probes": 82,
+    "minimum": 4539.71,
+    "drop": 298.27,
+    "code": 75
+  },
+  {
+    "worker": "probe",
+    "seconds": 5.516,
+    "cpu": 0.53125,
+    "probes": 82,
+    "minimum": 4528.53,
+    "drop": 266.36,
+    "code": 75
+  },
+  {
+    "worker": "probe",
+    "seconds": 5.531,
+    "cpu": 0.59375,
+    "probes": 82,
+    "minimum": 4425.52,
+    "drop": 330.23,
+    "code": 75
+  },
+  {
+    "worker": "probe",
+    "seconds": 18.594,
+    "cpu": 1.9375,
+    "probes": 276,
+    "minimum": 4489.99,
+    "drop": 241.18,
+    "code": 75
+  },
+  {
+    "worker": "probe",
+    "seconds": 8.484,
+    "cpu": 0.79688,
+    "probes": 126,
+    "minimum": 4724.5,
+    "drop": 291.89,
+    "code": 75
+  },
+  {
+    "worker": "probe",
+    "seconds": 23.0,
+    "cpu": 2.42188,
+    "probes": 342,
+    "minimum": 4588.77,
+    "drop": 151.75,
+    "code": 75
+  },
+  {
+    "worker": "probe",
+    "seconds": 8.343,
+    "cpu": 0.9375,
+    "probes": 124,
+    "minimum": 4714.31,
+    "drop": 313.8,
+    "code": 75
+  },
+  {
+    "worker": "probe",
+    "seconds": 21.343,
+    "cpu": 2.28125,
+    "probes": 317,
+    "minimum": 4439.3,
+    "drop": 186.72,
+    "code": 75
+  },
+  {
+    "worker": "probe",
+    "seconds": 8.016,
+    "cpu": 0.90625,
+    "probes": 119,
+    "minimum": 4563.66,
+    "drop": 186.43,
+    "code": 75
+  },
+  {
+    "worker": "probe",
+    "seconds": 8.078,
+    "cpu": 0.76562,
+    "probes": 120,
+    "minimum": 4556.96,
+    "drop": 184.23,
+    "code": 75
+  },
+  {
+    "worker": "probe",
+    "seconds": 17.063,
+    "cpu": 1.8125,
+    "probes": 253,
+    "minimum": 4549.72,
+    "drop": 118.61,
+    "code": 75
+  },
+  {
+    "worker": "probe",
+    "seconds": 54.297,
+    "cpu": 5.5,
+    "probes": 806,
+    "minimum": 4661.44,
+    "drop": 139.93,
+    "code": 0
+  },
+  {
+    "worker": "contrast",
+    "seconds": 101.578,
+    "cpu": 10.53125,
+    "probes": 1518,
+    "minimum": 5374.07,
+    "drop": 147.99,
+    "code": 0
+  },
+  {
+    "worker": "charts",
+    "seconds": 4.5,
+    "cpu": 0.40625,
+    "probes": 67,
+    "minimum": 6186.98,
+    "drop": 133.81,
+    "code": 0
+  },
+  {
+    "worker": "media",
+    "seconds": 147.187,
+    "cpu": 15.04688,
+    "probes": 2194,
+    "minimum": 4789.66,
+    "drop": 210.16,
+    "code": 0
+  },
+  {
+    "worker": "check",
+    "seconds": 16.454,
+    "cpu": 1.71875,
+    "probes": 242,
+    "minimum": 5187.34,
+    "drop": 258.55,
+    "code": 0
+  },
+  {
+    "worker": "inventory",
+    "seconds": 375.796,
+    "cpu": 40.26562,
+    "probes": 5568,
+    "minimum": 5860.18,
+    "drop": 172.51,
+    "code": 0
+  }
+]
