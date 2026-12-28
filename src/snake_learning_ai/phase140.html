@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="ja">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Snake AI | 編集素材ライブラリ</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--bg:#070f1e;--ink:#f0f6ff;--line:#28374d;--muted:#a9bcd5;--lime:#bcfa56}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 "Yu Gothic UI",Meiryo,sans-serif}
+main{max-width:1600px;margin:auto;padding:22px 3vw 60px}
+header,nav,.meta,.line{display:flex;align-items:center;flex-wrap:wrap;gap:10px}
+header{justify-content:space-between;border-bottom:1px solid var(--line);padding:0 0 18px}
+.brand{font:bold 18px Consolas,monospace;letter-spacing:.1em}
+.brand b,button[aria-pressed=true]{color:var(--lime)}
+a{color:#75e6e3;text-decoration:none}
+a:hover{text-decoration:underline}
+button,input,.btn{padding:8px 14px;border-radius:9px;font:inherit;background:#122139;border:1px solid var(--line);color:var(--ink);cursor:pointer}
+button:hover,.btn:hover{border-color:var(--lime);text-decoration:none}
+.intro{margin:22px 0 15px;color:var(--muted)}
+strong{color:var(--ink)}
+nav{gap:7px;margin:12px 0 18px}
+nav button{font-size:14px}
+nav button[aria-pressed=true]{background:#19322f;border-color:#427259}
+.layout{display:grid;grid-template-columns:minmax(0,1.85fr) minmax(335px,1fr);gap:25px}
+#preview{aspect-ratio:16/9;background:#030913;display:grid;place-items:center;overflow:hidden;border-radius:14px;border:1px solid var(--line)}
+video,img{width:100%;height:100%;min-height:0;object-fit:contain}
+#preview.alpha{background:repeating-conic-gradient(#26344b 0 25%,#1a2940 0 50%) 50%/36px 36px}
+#preview>span{padding:20px;color:var(--muted)}
+#list{overflow:auto;max-height:66vh;padding-right:6px}
+.line{gap:6px}
+.line input{flex:1;width:120px;background:#0c192c}
+#count,.meta,small,#cue{color:var(--muted);font-size:13px}
+#count{padding:0 10px}
+#list button{width:100%;text-align:left;display:block;margin:8px 0;padding:12px;background:#0d1a2f;overflow-wrap:anywhere}
+#list button[aria-pressed=true]{border-color:#5f8e5e;background:#152d30}
+#list small{display:block;margin-top:4px}
+#list em{font:12px Consolas,monospace;float:right;color:#86dcd5}
+#title{margin:15px 0 6px;font-size:21px}
+#path{display:block;word-break:break-all;margin-top:12px;font:14px/1.5 Consolas,monospace}
+#cue{margin:12px 0}
+#cue button{font-size:13px;padding:5px 10px;margin:3px 6px 0 0}
+#open{background:var(--lime);color:#071520;font-weight:bold}
+footer{font-size:13px;color:var(--muted);margin-top:28px;padding-top:14px;border-top:1px solid var(--line)}
+@media(max-width:900px){.layout{grid-template-columns:1fr}#list{max-height:46vh}main{padding:16px}}
+</style>
+<main>
+<header><div class="brand"><b>SNAKE</b> / AI　<span style="color:#88a0c4">14.0</span></div>
+<div class="line"><a class="btn" href="asset-list.csv">素材台帳 CSV</a><a class="btn" href="contact-stills.png">写真一覧</a><a class="btn" href="contact-transparent.png">透過一覧</a><a class="btn" href="../09-data/research-summary.md">研究メモ</a></div></header>
+<p class="intro"><strong>編集素材ライブラリ</strong>　134点はNN単独。397点はNNに退路維持補助を加えたプレイです。</p>
+<nav id="cats"></nav>
+<div class="layout">
+<section><div id="preview"></div>
+<h1 id="title"></h1><div id="meta" class="meta"></div><a id="path" target="_blank"></a>
+<div id="cue"></div><a class="btn" id="open" target="_blank">ファイルを開く ↗</a></section>
+<section><div class="line"><input type="search" id="q" placeholder="ファイル名・seed・内容を検索" aria-label="素材を検索"><span id="count"></span></div><div id="list"></div></section>
+</div>
+<footer>映像はすべて60 fps・無音。タイムコードは時・分・秒・フレーム。ショート素材は縦画面です。フォルダ構成を保って移動してください。</footer>
+</main>
+<script>
+const data=__DATA__;
+const $=id=>document.getElementById(id);
+const types=['すべて','成長','NN最高点','完全制覇','左右比較','縦動画','静止画','透過素材','グラフ','研究資料','引き渡し'];
+let cat=3,selected,player;
+function duration(s){return Math.floor(s/60)+":"+String(Math.floor(s%60)).padStart(2,"0")}
+function pick(it) {
+ if(player)player.pause();
+ player=null; selected=it;
+ const src="../"+it.file,ext=it.file.split('.').pop();
+ const view=$('preview');view.replaceChildren();view.className=it.file.startsWith('07-')?'alpha':'';
+ if(ext==='mp4'){
+  player=document.createElement('video');player.controls=true;player.playsInline=true;player.src=src;player.preload="metadata";view.append(player);
+ }else if(['png','svg'].includes(ext)){
+  const img=new Image();img.src=src;img.alt=it.note;view.append(img)
+ }else{
+  const label=document.createElement("span");label.textContent=ext.toUpperCase()+"　下のリンクから開いてください。";view.append(label)
+ }
+ $('title').textContent=it.note;
+ $('path').textContent=it.file;
+ $('path').href=$('open').href=src;
+ $('meta').textContent=[it.model,it.seed!==""&&it.seed!=null?"seed "+it.seed:"",it.mode,it.res,it.seconds?duration(it.seconds)+"　60 fps":""].filter(Boolean).join("　／　");
+ $('cue').replaceChildren();
+ if(it.cue&&player)for(const line of it.cue.split(' ／ ')){
+  let b=document.createElement('button'); b.textContent=line;
+  b.onclick=()=>{const [h,m,s,f]=line.split(' ')[0].split(':').map(Number);player.pause();player.currentTime=h*3600+m*60+s+f/60};
+  $('cue').append(b)
+ }
+ for(const b of $('list').children)b.setAttribute('aria-pressed',b.value===it.file)
+}
+function show(){
+ const q=$('q').value.toLowerCase();
+ const subset=data.filter(it=>(!cat||Number(it.file.slice(0,2))===cat)&&JSON.stringify(it).toLowerCase().includes(q));
+ $('count').textContent=subset.length+"件";
+ $('list').replaceChildren();
+ for(const it of subset){
+  const b=document.createElement("button"),small=document.createElement('small'),em=document.createElement('em');
+  b.value=it.file;em.textContent=it.seconds?duration(it.seconds):it.file.split('.').pop().toUpperCase();
+  small.textContent=it.file.split('/').pop();
+  b.append(em,it.note,small);b.onclick=()=>pick(it);
+  b.setAttribute('aria-pressed',selected===it);$('list').append(b)
+ }
+ for(const [i,b] of [...$('cats').children].entries())b.setAttribute("aria-pressed",i===cat)
+ if(subset.length&&!subset.includes(selected))pick(subset[0])
+}
+types.forEach((t,i)=>{const b=document.createElement('button');b.textContent=t;b.onclick=()=>{cat=i;$('q').value='';show()};$('cats').append(b)});
+$('q').oninput=show;show()
+</script></html>

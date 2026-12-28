@@ -295,11 +295,14 @@ class Dashboard:
         self.banner = ttk.Label(window, padding=(16, 8), font=("Yu Gothic UI", 11, "bold"), justify="left")
         self.banner.pack(fill="x", padx=18)
         self.bars = []
+        self.meter_titles = []
         meters = ttk.Frame(window, padding=(20, 6))
         meters.pack(fill="x")
         meters.columnconfigure(1, weight=1)
         for i, (name, kind) in enumerate((("全工程", "All"), ("全体学習", "All"), ("現試行", "Trial"))):
-            ttk.Label(meters, text=name, width=10).grid(row=i, column=0, sticky="w")
+            caption = ttk.Label(meters, text=name, width=10)
+            caption.grid(row=i, column=0, sticky="w")
+            self.meter_titles.append(caption)
             meter = ttk.Progressbar(meters, maximum=100, style=kind+".Horizontal.TProgressbar")
             meter.grid(row=i, column=1, sticky="ew", pady=6)
             pct = ttk.Label(meters, text=DASH, width=11, anchor="e")
@@ -328,13 +331,16 @@ class Dashboard:
         canvas.bind("<Configure>", resize)
         window.bind("<MouseWheel>", lambda e: canvas.yview_scroll(-int(e.delta / 120), "units")
                     if canvas.bbox("all")[3] > canvas.winfo_height() else None)
+        self.row_titles = {}
         for title, rows in zip(("作業進捗", "PC リソース"), values({"stage": "ready"}, {}, None)[2:]):
             ttk.Label(stack, text=title, style="Group.TLabel").pack(anchor="w", pady=(4, 5))
             card = ttk.Frame(stack, style="Card.TFrame", padding=(14, 7))
             card.pack(fill="x")
             card.columnconfigure(1, weight=1)
             for i, key in enumerate(rows):
-                ttk.Label(card, text=key, width=24, style="Key.TLabel").grid(row=i, column=0, sticky="nw", pady=2)
+                caption = ttk.Label(card, text=key, width=24, style="Key.TLabel")
+                caption.grid(row=i, column=0, sticky="nw", pady=2)
+                self.row_titles[key] = caption
                 label = ttk.Label(card, style="Card.TLabel", justify="left")
                 label.grid(row=i, column=1, sticky="w", pady=2)
                 self.labels[key] = label
@@ -391,6 +397,18 @@ class Dashboard:
             hardware, size = {}, None
         overall, current, rows, system = values(s, hardware, size if folder else None)
         workflow = workflow_percent(s)
+        media = s.get("phase") == "14.0"
+        captions = ("全工程", "映像全体", "現素材") if media else ("全工程", "全体学習", "現試行")
+        for label, caption in zip(self.meter_titles, captions):
+            label.configure(text=caption)
+        titles = {"学習方式": "出力フォルダ", "試行名 / 学習 seed": "生成ファイル",
+                  "完了試行": "完成映像 / 予定",
+                  "現試行・実行済み / 予定": "現素材・実行済み / 予定"} if media else {}
+        if media:
+            rows["学習方式"] = str(Path("artifacts/phase14-0").resolve())
+            rows["試行名 / 学習 seed"] = s.get("trial") or DASH
+        for key, label in self.row_titles.items():
+            label.configure(text=titles.get(key, key))
         for (meter, pct), percent, total in zip(self.bars, (workflow or 0, overall, current),
                                                  (workflow is not None, s.get("total_transitions"), s.get("trial_total"))):
             meter["value"] = percent

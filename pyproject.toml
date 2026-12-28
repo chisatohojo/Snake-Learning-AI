@@ -15,6 +15,7 @@ render = ["pygame-ce>=2.5,<3"]
 test = ["pytest>=8,<10", "pygame-ce>=2.5,<3", "torch==2.9.1"]
 train = ["torch==2.9.1"]
 analysis = ["matplotlib>=3.8,<4"]
+media = ["av==17.1.0", "Pillow>=10,<13", "matplotlib>=3.8,<4"]
 
 [project.scripts]
 snake-ai = "snake_learning_ai.cli:main"
@@ -23,7 +24,7 @@ snake-ai = "snake_learning_ai.cli:main"
 where = ["src"]
 
 [tool.setuptools.package-data]
-snake_learning_ai = ["configs/*.json", "viewer.html"]
+snake_learning_ai = ["configs/*.json", "viewer.html", "phase140.html"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
