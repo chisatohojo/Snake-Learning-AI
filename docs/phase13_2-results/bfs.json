@@ -1,0 +1,1202 @@
+[
+  {
+    "seed": 8351000,
+    "score": 64,
+    "steps": 1011,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351001,
+    "score": 53,
+    "steps": 882,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351002,
+    "score": 67,
+    "steps": 849,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351003,
+    "score": 38,
+    "steps": 531,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351004,
+    "score": 50,
+    "steps": 733,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351005,
+    "score": 93,
+    "steps": 1495,
+    "reason": "wall_collision"
+  },
+  {
+    "seed": 8351006,
+    "score": 53,
+    "steps": 891,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351007,
+    "score": 73,
+    "steps": 1214,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351008,
+    "score": 77,
+    "steps": 1181,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351009,
+    "score": 88,
+    "steps": 1309,
+    "reason": "wall_collision"
+  },
+  {
+    "seed": 8351010,
+    "score": 65,
+    "steps": 1162,
+    "reason": "wall_collision"
+  },
+  {
+    "seed": 8351011,
+    "score": 76,
+    "steps": 1290,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351012,
+    "score": 62,
+    "steps": 1004,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351013,
+    "score": 52,
+    "steps": 914,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351014,
+    "score": 40,
+    "steps": 519,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351015,
+    "score": 38,
+    "steps": 590,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351016,
+    "score": 80,
+    "steps": 1093,
+    "reason": "wall_collision"
+  },
+  {
+    "seed": 8351017,
+    "score": 60,
+    "steps": 1088,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351018,
+    "score": 64,
+    "steps": 980,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351019,
+    "score": 59,
+    "steps": 974,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351020,
+    "score": 87,
+    "steps": 1623,
+    "reason": "wall_collision"
+  },
+  {
+    "seed": 8351021,
+    "score": 79,
+    "steps": 1505,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351022,
+    "score": 54,
+    "steps": 940,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351023,
+    "score": 63,
+    "steps": 940,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351024,
+    "score": 66,
+    "steps": 1146,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351025,
+    "score": 89,
+    "steps": 1566,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351026,
+    "score": 84,
+    "steps": 1394,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351027,
+    "score": 77,
+    "steps": 1431,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351028,
+    "score": 92,
+    "steps": 1577,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351029,
+    "score": 53,
+    "steps": 788,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351030,
+    "score": 58,
+    "steps": 797,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351031,
+    "score": 87,
+    "steps": 1613,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351032,
+    "score": 56,
+    "steps": 804,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351033,
+    "score": 42,
+    "steps": 614,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351034,
+    "score": 70,
+    "steps": 1051,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351035,
+    "score": 68,
+    "steps": 1203,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351036,
+    "score": 62,
+    "steps": 935,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351037,
+    "score": 61,
+    "steps": 969,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351038,
+    "score": 59,
+    "steps": 868,
+    "reason": "wall_collision"
+  },
+  {
+    "seed": 8351039,
+    "score": 68,
+    "steps": 1044,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351040,
+    "score": 77,
+    "steps": 1325,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351041,
+    "score": 51,
+    "steps": 818,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351042,
+    "score": 58,
+    "steps": 874,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351043,
+    "score": 81,
+    "steps": 1328,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351044,
+    "score": 24,
+    "steps": 276,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351045,
+    "score": 74,
+    "steps": 1153,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351046,
+    "score": 98,
+    "steps": 1576,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351047,
+    "score": 82,
+    "steps": 1371,
+    "reason": "wall_collision"
+  },
+  {
+    "seed": 8351048,
+    "score": 59,
+    "steps": 936,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351049,
+    "score": 98,
+    "steps": 1720,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351050,
+    "score": 78,
+    "steps": 1260,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351051,
+    "score": 30,
+    "steps": 439,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351052,
+    "score": 41,
+    "steps": 516,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351053,
+    "score": 47,
+    "steps": 667,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351054,
+    "score": 4,
+    "steps": 26,
+    "reason": "wall_collision"
+  },
+  {
+    "seed": 8351055,
+    "score": 62,
+    "steps": 859,
+    "reason": "wall_collision"
+  },
+  {
+    "seed": 8351056,
+    "score": 79,
+    "steps": 1471,
+    "reason": "wall_collision"
+  },
+  {
+    "seed": 8351057,
+    "score": 49,
+    "steps": 696,
+    "reason": "wall_collision"
+  },
+  {
+    "seed": 8351058,
+    "score": 38,
+    "steps": 566,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351059,
+    "score": 29,
+    "steps": 399,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351060,
+    "score": 65,
+    "steps": 1161,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351061,
+    "score": 53,
+    "steps": 700,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351062,
+    "score": 69,
+    "steps": 1055,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351063,
+    "score": 53,
+    "steps": 811,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351064,
+    "score": 72,
+    "steps": 1133,
+    "reason": "wall_collision"
+  },
+  {
+    "seed": 8351065,
+    "score": 54,
+    "steps": 865,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351066,
+    "score": 69,
+    "steps": 1001,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351067,
+    "score": 64,
+    "steps": 943,
+    "reason": "wall_collision"
+  },
+  {
+    "seed": 8351068,
+    "score": 51,
+    "steps": 688,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351069,
+    "score": 86,
+    "steps": 1315,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351070,
+    "score": 35,
+    "steps": 452,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351071,
+    "score": 62,
+    "steps": 1111,
+    "reason": "wall_collision"
+  },
+  {
+    "seed": 8351072,
+    "score": 68,
+    "steps": 1019,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351073,
+    "score": 75,
+    "steps": 1321,
+    "reason": "wall_collision"
+  },
+  {
+    "seed": 8351074,
+    "score": 75,
+    "steps": 1257,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351075,
+    "score": 67,
+    "steps": 1130,
+    "reason": "wall_collision"
+  },
+  {
+    "seed": 8351076,
+    "score": 52,
+    "steps": 874,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351077,
+    "score": 73,
+    "steps": 1238,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351078,
+    "score": 58,
+    "steps": 944,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351079,
+    "score": 61,
+    "steps": 989,
+    "reason": "wall_collision"
+  },
+  {
+    "seed": 8351080,
+    "score": 39,
+    "steps": 604,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351081,
+    "score": 54,
+    "steps": 709,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351082,
+    "score": 30,
+    "steps": 415,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351083,
+    "score": 56,
+    "steps": 979,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351084,
+    "score": 71,
+    "steps": 1165,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351085,
+    "score": 68,
+    "steps": 1018,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351086,
+    "score": 34,
+    "steps": 508,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351087,
+    "score": 56,
+    "steps": 841,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351088,
+    "score": 40,
+    "steps": 565,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351089,
+    "score": 88,
+    "steps": 1428,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351090,
+    "score": 47,
+    "steps": 691,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351091,
+    "score": 25,
+    "steps": 377,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351092,
+    "score": 65,
+    "steps": 1047,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351093,
+    "score": 68,
+    "steps": 1308,
+    "reason": "wall_collision"
+  },
+  {
+    "seed": 8351094,
+    "score": 37,
+    "steps": 530,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351095,
+    "score": 65,
+    "steps": 973,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351096,
+    "score": 67,
+    "steps": 1171,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351097,
+    "score": 37,
+    "steps": 483,
+    "reason": "wall_collision"
+  },
+  {
+    "seed": 8351098,
+    "score": 61,
+    "steps": 1008,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351099,
+    "score": 35,
+    "steps": 504,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351100,
+    "score": 64,
+    "steps": 988,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351101,
+    "score": 26,
+    "steps": 379,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351102,
+    "score": 61,
+    "steps": 960,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351103,
+    "score": 36,
+    "steps": 544,
+    "reason": "wall_collision"
+  },
+  {
+    "seed": 8351104,
+    "score": 56,
+    "steps": 830,
+    "reason": "wall_collision"
+  },
+  {
+    "seed": 8351105,
+    "score": 74,
+    "steps": 1310,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351106,
+    "score": 30,
+    "steps": 450,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351107,
+    "score": 56,
+    "steps": 747,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351108,
+    "score": 38,
+    "steps": 579,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351109,
+    "score": 34,
+    "steps": 535,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351110,
+    "score": 54,
+    "steps": 859,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351111,
+    "score": 78,
+    "steps": 1346,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351112,
+    "score": 51,
+    "steps": 754,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351113,
+    "score": 74,
+    "steps": 1057,
+    "reason": "wall_collision"
+  },
+  {
+    "seed": 8351114,
+    "score": 72,
+    "steps": 1083,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351115,
+    "score": 66,
+    "steps": 893,
+    "reason": "wall_collision"
+  },
+  {
+    "seed": 8351116,
+    "score": 76,
+    "steps": 1251,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351117,
+    "score": 31,
+    "steps": 415,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351118,
+    "score": 74,
+    "steps": 1338,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351119,
+    "score": 61,
+    "steps": 950,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351120,
+    "score": 55,
+    "steps": 920,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351121,
+    "score": 66,
+    "steps": 960,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351122,
+    "score": 65,
+    "steps": 1048,
+    "reason": "wall_collision"
+  },
+  {
+    "seed": 8351123,
+    "score": 44,
+    "steps": 762,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351124,
+    "score": 79,
+    "steps": 1305,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351125,
+    "score": 59,
+    "steps": 837,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351126,
+    "score": 40,
+    "steps": 593,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351127,
+    "score": 26,
+    "steps": 347,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351128,
+    "score": 51,
+    "steps": 783,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351129,
+    "score": 52,
+    "steps": 755,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351130,
+    "score": 32,
+    "steps": 489,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351131,
+    "score": 35,
+    "steps": 451,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351132,
+    "score": 45,
+    "steps": 649,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351133,
+    "score": 39,
+    "steps": 524,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351134,
+    "score": 62,
+    "steps": 1087,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351135,
+    "score": 44,
+    "steps": 658,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351136,
+    "score": 58,
+    "steps": 860,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351137,
+    "score": 67,
+    "steps": 1055,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351138,
+    "score": 48,
+    "steps": 759,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351139,
+    "score": 96,
+    "steps": 1818,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351140,
+    "score": 42,
+    "steps": 610,
+    "reason": "wall_collision"
+  },
+  {
+    "seed": 8351141,
+    "score": 54,
+    "steps": 731,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351142,
+    "score": 54,
+    "steps": 875,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351143,
+    "score": 72,
+    "steps": 1091,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351144,
+    "score": 53,
+    "steps": 798,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351145,
+    "score": 83,
+    "steps": 1349,
+    "reason": "wall_collision"
+  },
+  {
+    "seed": 8351146,
+    "score": 52,
+    "steps": 770,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351147,
+    "score": 73,
+    "steps": 1094,
+    "reason": "wall_collision"
+  },
+  {
+    "seed": 8351148,
+    "score": 47,
+    "steps": 703,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351149,
+    "score": 47,
+    "steps": 746,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351150,
+    "score": 61,
+    "steps": 884,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351151,
+    "score": 72,
+    "steps": 1110,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351152,
+    "score": 61,
+    "steps": 953,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351153,
+    "score": 67,
+    "steps": 1073,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351154,
+    "score": 86,
+    "steps": 1283,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351155,
+    "score": 63,
+    "steps": 959,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351156,
+    "score": 79,
+    "steps": 1309,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351157,
+    "score": 68,
+    "steps": 1093,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351158,
+    "score": 66,
+    "steps": 1040,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351159,
+    "score": 63,
+    "steps": 1020,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351160,
+    "score": 61,
+    "steps": 832,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351161,
+    "score": 45,
+    "steps": 663,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351162,
+    "score": 69,
+    "steps": 1133,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351163,
+    "score": 67,
+    "steps": 975,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351164,
+    "score": 57,
+    "steps": 844,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351165,
+    "score": 43,
+    "steps": 677,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351166,
+    "score": 76,
+    "steps": 1256,
+    "reason": "wall_collision"
+  },
+  {
+    "seed": 8351167,
+    "score": 49,
+    "steps": 795,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351168,
+    "score": 49,
+    "steps": 845,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351169,
+    "score": 64,
+    "steps": 1104,
+    "reason": "wall_collision"
+  },
+  {
+    "seed": 8351170,
+    "score": 56,
+    "steps": 833,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351171,
+    "score": 48,
+    "steps": 664,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351172,
+    "score": 58,
+    "steps": 847,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351173,
+    "score": 44,
+    "steps": 638,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351174,
+    "score": 51,
+    "steps": 829,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351175,
+    "score": 62,
+    "steps": 1149,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351176,
+    "score": 39,
+    "steps": 569,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351177,
+    "score": 44,
+    "steps": 608,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351178,
+    "score": 62,
+    "steps": 1089,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351179,
+    "score": 91,
+    "steps": 1676,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351180,
+    "score": 83,
+    "steps": 1534,
+    "reason": "wall_collision"
+  },
+  {
+    "seed": 8351181,
+    "score": 55,
+    "steps": 841,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351182,
+    "score": 67,
+    "steps": 956,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351183,
+    "score": 57,
+    "steps": 844,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351184,
+    "score": 51,
+    "steps": 771,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351185,
+    "score": 55,
+    "steps": 877,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351186,
+    "score": 66,
+    "steps": 1108,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351187,
+    "score": 61,
+    "steps": 1018,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351188,
+    "score": 76,
+    "steps": 1267,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351189,
+    "score": 58,
+    "steps": 948,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351190,
+    "score": 79,
+    "steps": 1408,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351191,
+    "score": 80,
+    "steps": 1231,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351192,
+    "score": 20,
+    "steps": 302,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351193,
+    "score": 78,
+    "steps": 1527,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351194,
+    "score": 60,
+    "steps": 908,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351195,
+    "score": 45,
+    "steps": 729,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351196,
+    "score": 77,
+    "steps": 1259,
+    "reason": "wall_collision"
+  },
+  {
+    "seed": 8351197,
+    "score": 48,
+    "steps": 762,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351198,
+    "score": 61,
+    "steps": 898,
+    "reason": "self_collision"
+  },
+  {
+    "seed": 8351199,
+    "score": 54,
+    "steps": 864,
+    "reason": "self_collision"
+  }
+]

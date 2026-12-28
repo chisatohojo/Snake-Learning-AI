@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Snake Lab · 補助学習と退路</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;padding:24px 4%;max-width:1140px;background:#0d1924;color:#edf5fa;font:15px/1.6 system-ui,sans-serif}
+header,nav,.bar{display:flex;align-items:center;gap:10px;flex-wrap:wrap}header{justify-content:space-between}h1{font-size:24px;margin:0}h2{font-size:18px;margin:8px 0}
+small,p{color:#abc2d2}#area{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:14px}section{padding:14px 20px;background:#162838;border-radius:14px}
+button,select,a{background:#20394b;color:white;border:1px solid #456377;border-radius:7px;padding:8px 12px;cursor:pointer;text-decoration:none;font:inherit;max-width:100%}
+button:hover,a:hover{background:#315972}button.active{background:#86e4cf;color:#102131}nav{margin:18px 0}
+canvas{width:100%;max-width:440px;display:block;margin:0 auto 10px}input{accent-color:#74dbc5;flex:1}strong{color:#82ead2}b{color:#ffbd83}
+#pos{font-variant-numeric:tabular-nums} .hidden{display:none}@media(max-width:650px){section{padding:7px}#area{gap:6px}body{padding:10px;font-size:12px}}
+table{width:100%;font-variant-numeric:tabular-nums;border-collapse:collapse}td,th{text-align:right;padding:4px;border-bottom:1px solid #354652}tr.chosen{background:#245448}td.bad{color:#ff957b}td.good{color:#88eacd}@media(max-width:680px){#area{grid-template-columns:1fr}}</style>
+<header><div><small>SNAKE LAB　 /　 PHASE 13.2</small><h1>静的退路の予測と行動選択</h1></div><small>内部シミュレータ · M0</small></header>
+<nav><select id="clip"></select><select id="left"></select>と<select id="right"></select></nav>
+<div class="bar"><button id="play">再生</button><button id="prev">−1</button><button id="next">+1</button><button id="loss">次の退路喪失</button><button id="danger">次の危険選択</button><button id="last">終了直前</button><select id="stride"><option>1</option><option selected>5</option><option>20</option></select> 手ずつ</div>
+<div class="bar"><input type="range" min="0" id="seek"><span id="pos"></span></div><main id="area"></main>
+<p>背景の緑が記録された行動。安全・退路の各列は予測確率と正解（○／×）。衝突する手の退路は対象外。X0には補助出力がなく、Y0の補助出力は未訓練。Z0は通常の両補助、Z1は喪失候補、Z2は混在盤面に重み付け、Z3は順位学習を併用。退路順は安全候補の中で退路維持の予測値が高い順。行動は全方式とも行動ヘッドだけで決定。表示用の確率は保存軌跡から再計算。</p>
+<script id="data" type="application/json">__PANEL__</script><script>
+const $=id=>document.getElementById(id),clips=JSON.parse($('data').textContent);
+const action=['直進','左折','右折'],names=['X0','Y0','Z0','Z1','Z2','Z3'];
+let tracks=[],timer=null;
+function options(k,labels){$(k).replaceChildren(...labels.map((v,i)=>new Option(v,i)))}
+
+function card(title){
+ const section=document.createElement('section');$('area').append(section);
+ section.innerHTML='<h2>'+title+'</h2>';return section
+}
+function paint(parent,n,draw){
+ const c=document.createElement('canvas');c.width=c.height=500;parent.append(c);
+ const ctx=c.getContext('2d'),u=500/n;
+ for(let i=0;i<n*n;i++){ctx.fillStyle=draw(i);ctx.fillRect(i%n*u,Math.floor(i/n)*u,u-1,u-1)}
+}
+function board(section,b,f,mark=false){
+ const h=b[0],r=h%20,c=h/20|0;
+ paint(section,20,i=>{let k=b.indexOf(i);
+ if(i===f)return '#ff696c';if(k===0)return '#fff';if(k===b.length-1)return '#ffc970';
+ if(k>0)return 'hsl('+(164+50*k/b.length)+' 58% '+(65-35*k/b.length)+'%)';
+ return mark&&Math.max(Math.abs(i%20-r),Math.abs((i/20|0)-c))<=4?'#32485b':'#0c1b28'})
+}
+function frames(t){
+ let b=[210,209,208],d=1;
+ return Array.from(t.actions,a=>{let f=t.apples[b.length-3],z=[b,f,+a];d=(d+[0,3,1][a])%4;
+ let x=b[0]+[-20,1,20,-1][d]; b=[x,...(x===f?b:b.slice(0,-1))];return z})
+}
+
+function draw(){
+ $('area').replaceChildren();let t=+$('seek').value;$('pos').textContent=(t+1)+' 手目';
+ for(const [key,g] of tracks){
+ const j=Math.min(t,g.actions.length-1),[b,f,a]=g.states[j],v=g.pred[j],lab=g.labels[j];
+ const sec=card(key+'　'+(b.length-3)+'点　体長 '+b.length);
+ board(sec,b,f);const fmt=i=>(v[i]/100).toFixed(1)+'%';
+ let body='<table><tr><th>行動</th><th>行動確率</th><th>安全</th><th>退路</th><th>退路順</th></tr>';
+ for(let k=0;k<3;k++){
+ let ok=lab&(1<<k);
+ const out=(n,hit)=>'<td class="'+(hit?'good':'bad')+'">'+(v.length>3?fmt(n):'—')+(hit?' ○':' ×')+'</td>';
+ body+='<tr class="'+(k===a?'chosen':'')+'"><td>'+action[k]+'</td><td>'+fmt(k)+'</td>'+out(k+3,ok)+(ok?out(k+6,lab&(8<<k)):'<td>対象外</td>')+'<td>'+(g.ranks[j]?.[k]||'—')+'</td></tr>'
+ }
+ sec.insertAdjacentHTML('beforeend',body+'</table><p>'+(g.losses.includes(j+1)?'<b>退路喪失</b> ':'')+(j===g.actions.length-1?g.end_reason+' · '+g.food_eaten+'点':'全'+g.actions.length+'手')+'</p>')
+ }}
+function stop(){clearInterval(timer);timer=null;$('play').textContent='再生'}
+function reset(){
+ stop(); const c=clips[+$('clip').value];
+ tracks=['left','right'].map(id=>{let k=names[+$(id).value],g=c.tracks[k];return[k,{...g,states:frames(g)}]});
+ $('seek').max=Math.max(...tracks.map(x=>x[1].actions.length))-1;$('seek').value=0;draw()
+}
+options('clip',clips.map(c=>c.title+' · '+c.letter+' / '+c.seed));
+for(const id of ['left','right'])options(id,names);
+$('left').value=2;$('right').value=5;
+for(const id of ['clip','left','right'])$(id).onchange=reset;
+function go(n){$('seek').value=n;if(n>=+$('seek').max)stop();draw()}
+function jump(test){let at=Infinity;for(const [,g] of tracks)for(let i=+$('seek').value+1;i<g.actions.length;i++){if(test(g,i)){at=Math.min(at,i);break}}if(isFinite(at))go(at)}
+$('play').onclick=()=>{if(timer)return stop();$('play').textContent='停止';timer=setInterval(()=>go(+$('seek').value+ +$('stride').value),100)};
+$('prev').onclick=()=>go(+$('seek').value-1);$('next').onclick=()=>go(+$('seek').value+1);
+$('loss').onclick=()=>jump((g,i)=>g.losses.includes(i+1));$('danger').onclick=()=>jump((g,i)=>!(g.labels[i]&(1<<g.actions[i])));
+$('last').onclick=()=>jump((g,i)=>i===g.actions.length-1);$('seek').oninput=draw;reset()
+</script></html>

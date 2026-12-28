@@ -147,13 +147,22 @@ def fraction(done, total):
     return f"{done or 0:,} / " + (f"{total:,}" if total is not None else UNKNOWN)
 
 
+def workflow_percent(s):
+    if s.get("stage") == "done":
+        return 100.0
+    total, done = s.get("workflow_total"), s.get("workflow_done")
+    if not isinstance(total, (float, int)) or not isinstance(done, (float, int)):
+        return None
+    return ratio(done, total) if total > 0 and 0 <= done < total else None
+
+
 def values(s, hardware, size, now=None):
     now = time() if now is None else now
     stage = s["stage"]
     overall = ratio(s.get("transitions"), s.get("total_transitions"))
     current = ratio(s.get("trial_steps"), s.get("trial_total"))
     started = s.get("started")
-    end = s.get("ended") or (s.get("updated") if stage in PASSIVE else now)
+    end = s.get("ended") or (s.get("updated") if stage == "stale" else now)
     elapsed = max(0, end - started) if started and end else None
     remaining = s.get("remaining_s") if stage not in PASSIVE else None
     eta = s["updated"] + remaining if remaining is not None and remaining > 0 else None
@@ -182,7 +191,13 @@ def values(s, hardware, size, now=None):
         progress += " " + str(s.get("unit", "遷移"))
     if trial != DASH:
         trial += " " + str(s.get("unit", "遷移"))
+    workflow_end = s.get("ended") if stage == "done" else s.get("workflow_eta")
+    if stage != "done" and (stage in PASSIVE or not isinstance(workflow_end, (float, int)) or workflow_end <= now):
+        workflow_end = None
+    workflow_left = 0 if stage == "done" else (workflow_end - now if workflow_end else None)
     rows = {
+        "全工程・経過 / 残り": f"{duration(elapsed)} / {duration(workflow_left)}",
+        "全工程・完了予定日時": stamp(workflow_end, UNKNOWN),
         "学習方式": field("method"),
         "試行名 / 学習 seed": f"{field('trial')} / {s.get('seed') if s.get('seed') is not None else DASH}",
         "完了試行": trials,
@@ -283,7 +298,7 @@ class Dashboard:
         meters = ttk.Frame(window, padding=(20, 6))
         meters.pack(fill="x")
         meters.columnconfigure(1, weight=1)
-        for i, (name, kind) in enumerate((("全体学習", "All"), ("現試行", "Trial"))):
+        for i, (name, kind) in enumerate((("全工程", "All"), ("全体学習", "All"), ("現試行", "Trial"))):
             ttk.Label(meters, text=name, width=10).grid(row=i, column=0, sticky="w")
             meter = ttk.Progressbar(meters, maximum=100, style=kind+".Horizontal.TProgressbar")
             meter.grid(row=i, column=1, sticky="ew", pady=6)
@@ -375,8 +390,9 @@ class Dashboard:
         if previous != self.sampler.target:
             hardware, size = {}, None
         overall, current, rows, system = values(s, hardware, size if folder else None)
-        for (meter, pct), percent, total in zip(self.bars, (overall, current),
-                                                 (s.get("total_transitions"), s.get("trial_total"))):
+        workflow = workflow_percent(s)
+        for (meter, pct), percent, total in zip(self.bars, (workflow or 0, overall, current),
+                                                 (workflow is not None, s.get("total_transitions"), s.get("trial_total"))):
             meter["value"] = percent
             pct.configure(text=f"{percent:.2f}%" if total else DASH)
         for key, val in (rows | system).items():

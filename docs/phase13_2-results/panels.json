@@ -1,0 +1,27 @@
+[
+  {
+    "group": "new",
+    "initial": 41327,
+    "kept": 40886
+  },
+  {
+    "group": "forward_loss",
+    "initial": 290,
+    "kept": 80
+  },
+  {
+    "group": "length70",
+    "initial": 275,
+    "kept": 80
+  },
+  {
+    "group": "wall",
+    "initial": 902,
+    "kept": 80
+  },
+  {
+    "group": "left_right",
+    "initial": 965,
+    "kept": 80
+  }
+]

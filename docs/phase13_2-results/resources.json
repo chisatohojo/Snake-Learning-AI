@@ -1,0 +1,191 @@
+[
+  {
+    "job": "tests",
+    "attempts": 5,
+    "worker_seconds": 277.48,
+    "min_free_mib": 4314.02,
+    "peak_private_mib": 1244.97,
+    "peak_rss_mib": 910.97,
+    "early_exits": 2
+  },
+  {
+    "job": "inventory",
+    "attempts": 4,
+    "worker_seconds": 1954.08,
+    "min_free_mib": 4517.53,
+    "peak_private_mib": 200.58,
+    "peak_rss_mib": 209.2,
+    "early_exits": 2
+  },
+  {
+    "job": "pre",
+    "attempts": 1,
+    "worker_seconds": 6.38,
+    "min_free_mib": 6751.66,
+    "peak_private_mib": 53.67,
+    "peak_rss_mib": 211.55,
+    "early_exits": 0
+  },
+  {
+    "job": "panel",
+    "attempts": 1,
+    "worker_seconds": 21.53,
+    "min_free_mib": 6564.8,
+    "peak_private_mib": 103.54,
+    "peak_rss_mib": 177.86,
+    "early_exits": 0
+  },
+  {
+    "job": "profile",
+    "attempts": 8,
+    "worker_seconds": 34.89,
+    "min_free_mib": 4547.28,
+    "peak_private_mib": 2150.1,
+    "peak_rss_mib": 1515.16,
+    "early_exits": 1
+  },
+  {
+    "job": "baseline",
+    "attempts": 7,
+    "worker_seconds": 57.62,
+    "min_free_mib": 4536.68,
+    "peak_private_mib": 2245.29,
+    "peak_rss_mib": 1620.09,
+    "early_exits": 6
+  },
+  {
+    "job": "pilot",
+    "attempts": 1,
+    "worker_seconds": 16.23,
+    "min_free_mib": 4657.67,
+    "peak_private_mib": 2117.33,
+    "peak_rss_mib": 1589.42,
+    "early_exits": 0
+  },
+  {
+    "job": "register",
+    "attempts": 1,
+    "worker_seconds": 2.45,
+    "min_free_mib": 6178.37,
+    "peak_private_mib": 651.21,
+    "peak_rss_mib": 442.34,
+    "early_exits": 0
+  },
+  {
+    "job": "study",
+    "attempts": 61,
+    "worker_seconds": 1525.54,
+    "min_free_mib": 4544.74,
+    "peak_private_mib": 2041.89,
+    "peak_rss_mib": 1600.76,
+    "early_exits": 1
+  },
+  {
+    "job": "verify",
+    "attempts": 16,
+    "worker_seconds": 166.83,
+    "min_free_mib": 4557.2,
+    "peak_private_mib": 2030.56,
+    "peak_rss_mib": 1597.13,
+    "early_exits": 1
+  },
+  {
+    "job": "bfs",
+    "attempts": 2,
+    "worker_seconds": 41.98,
+    "min_free_mib": 5486.87,
+    "peak_private_mib": 24.94,
+    "peak_rss_mib": 37.17,
+    "early_exits": 1
+  },
+  {
+    "job": "evaluate",
+    "attempts": 1,
+    "worker_seconds": 3567.34,
+    "min_free_mib": 5447.66,
+    "peak_private_mib": 1751.56,
+    "peak_rss_mib": 1175.05,
+    "early_exits": 0
+  },
+  {
+    "job": "recheck",
+    "attempts": 9,
+    "worker_seconds": 1565.14,
+    "min_free_mib": 4416.42,
+    "peak_private_mib": 1743.64,
+    "peak_rss_mib": 1181.99,
+    "early_exits": 9
+  },
+  {
+    "job": "probe",
+    "attempts": 1,
+    "worker_seconds": 571.06,
+    "min_free_mib": 5083.17,
+    "peak_private_mib": 707.86,
+    "peak_rss_mib": 490.66,
+    "early_exits": 0
+  },
+  {
+    "job": "scores",
+    "attempts": 1,
+    "worker_seconds": 18.72,
+    "min_free_mib": 5650.16,
+    "peak_private_mib": 148.21,
+    "peak_rss_mib": 158.31,
+    "early_exits": 0
+  },
+  {
+    "job": "summary",
+    "attempts": 17,
+    "worker_seconds": 871.11,
+    "min_free_mib": 4541.02,
+    "peak_private_mib": 674.57,
+    "peak_rss_mib": 441.46,
+    "early_exits": 16
+  },
+  {
+    "job": "clips",
+    "attempts": 1,
+    "worker_seconds": 30.45,
+    "min_free_mib": 5225.79,
+    "peak_private_mib": 1055.46,
+    "peak_rss_mib": 722.83,
+    "early_exits": 0
+  },
+  {
+    "job": "viewer",
+    "attempts": 1,
+    "worker_seconds": 1.11,
+    "min_free_mib": 6144.06,
+    "peak_private_mib": 104.17,
+    "peak_rss_mib": 116.12,
+    "early_exits": 0
+  },
+  {
+    "job": "charts",
+    "attempts": 1,
+    "worker_seconds": 2.72,
+    "min_free_mib": 6177.35,
+    "peak_private_mib": 156.43,
+    "peak_rss_mib": 139.69,
+    "early_exits": 0
+  },
+  {
+    "job": "contrast",
+    "attempts": 3,
+    "worker_seconds": 125.27,
+    "min_free_mib": 4764.11,
+    "peak_private_mib": 1594.8,
+    "peak_rss_mib": 956.25,
+    "early_exits": 2
+  },
+  {
+    "job": "staging",
+    "attempts": 4,
+    "worker_seconds": 13.78,
+    "min_free_mib": 4557.21,
+    "peak_private_mib": 1542.92,
+    "peak_rss_mib": 911.67,
+    "early_exits": 4
+  }
+]

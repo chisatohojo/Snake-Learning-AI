@@ -1,0 +1,42 @@
+[
+  {
+    "name": "Y3-A",
+    "updates": 1024,
+    "exact": true,
+    "initial": "c1cc4ba7cbcd874a41e3012de387031204737a232d26c6e3c5ec6f3baa23f018",
+    "sha": "4c5076798207a96eb59f16ca5641f987083ce1028577fc0c01de91aa9a2abe96",
+    "weights": "bae59477a0261433e675ed96b05f9e02cb34e93026a8c4a869e6edb230c1c0f0"
+  },
+  {
+    "name": "Y3-B",
+    "updates": 1024,
+    "exact": true,
+    "initial": "6c484ac1745daeffd4de694f53172341f086f3063bbcef4f1212dcc162dbca6b",
+    "sha": "b046b4564a13363a955c7254d2d6a6e7081692c2094005ba85d7cf3905c83268",
+    "weights": "0c3b859adb2bc4d25061298aa3a563ac47f3425cda92fdfe30e988701295056c"
+  },
+  {
+    "name": "Y3-C",
+    "updates": 1024,
+    "exact": true,
+    "initial": "4d9a40529b47723af49bc94c763102a993970bfe6fef97ff178fad4794c3e328",
+    "sha": "af65aa03a9689bffc1166f3c0eeeae97c4ec268a9465ea64834f548752e7235d",
+    "weights": "dc93c99ab75d157f838378931c62fc8eb09da86f1062aaf23961cc7de97f131e"
+  },
+  {
+    "name": "Y3-D",
+    "updates": 1024,
+    "exact": true,
+    "initial": "01764dcbe6d02bf1af480d736e89623fb85abef9b908008f13c9152bdb509a2f",
+    "sha": "36eb8ca5303cfd87bb84af0e19e7aa237eb3c4d10010bba5c2ff97ed16006e5b",
+    "weights": "18e6ff326638a8a5a30aa498b96c7ac49906afd7709df67a59f217693236dbc5"
+  },
+  {
+    "name": "Y3-E",
+    "updates": 1024,
+    "exact": true,
+    "initial": "491a9eca07fe984534d083f336dda1224f9a7f7b8adbe1279143a458f91111e1",
+    "sha": "964d73c4f119af59d835b0cceae67696c36202e1d178e7fa6380b6a5b148e93d",
+    "weights": "707497a50c546a85317e36a069a125ac0f40ae0f11ce2c8a0d8f63ab4a7bcd5a"
+  }
+]
